@@ -78,12 +78,16 @@ def configure_trial(mode, initial_state=None):
     fixed and evolving begin identically.
     """
     global _trial
-    if initial_state is not None and 'probe_evidence' in initial_state:
+    if initial_state is not None and 'framework' in initial_state:
+        from draft_rsi.framework import FrameworkTrial
+        _trial = FrameworkTrial(mode, initial_state)
+    elif initial_state is not None and 'probe_evidence' in initial_state:
         from draft_rsi.probe_skill import ProbeTrial
         _trial = ProbeTrial(mode, initial_state)
     else:
         _trial = TrialController(mode, initial_state)
-    _trial.update_after = frozenset((initial_state or {}).get('update_after', (8, 16, 24)))
+    _trial.update_after = frozenset(() if hasattr(_trial, 'switches') else
+        (initial_state or {}).get('update_after', (8, 16, 24)))
     return _trial.active_hash
 
 
@@ -191,20 +195,28 @@ def _entailment_judge(gate):
 
 
 def _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, incumbent):
-    from draft_rsi.probe_skill import PAIRED_ENTAILMENT, lookup, paired_request, strict_separation
+    from draft_rsi.probe_skill import PAIRED_ENTAILMENT, lookup, paired_request, schedule, strict_separation
 
     history = public['history']
-    action = active['probes'][fact['kind']]
-    child = _trial.shadow_action(fact)
+    scheduled = _trial.schedule_reads
+    action = _trial.plan(fact) if scheduled else active['probes'][fact['kind']]
+    child = _trial.plan(fact, shadow=True) if scheduled else _trial.shadow_action(fact)
     shadow_checkpoint = copy.deepcopy(checkpoint) if child else None
     shadow_spans = copy.deepcopy(spans) if child else None
-    reads = lookup(checkpoint, history, cards, spans, action, fact, incumbent)
+
+    def perform(plan, target, target_spans):
+        if scheduled:
+            return schedule(plan, fact, lambda skill, prior: lookup(
+                target, history, cards, target_spans, skill, fact, incumbent, previous_reads=prior))
+        return lookup(target, history, cards, target_spans, plan, fact, incumbent), None
+
+    reads, dispatch = perform(action, checkpoint, spans)
     if child is None:
         request = entailment_request(fact['incumbent_prediction'], fact['alternative_prediction'], reads, fact.get('search_term'))
         report = _entailment_judge(gate)(request, folder/'entailment') if request['observed_quotes'] else {}
-        return reads, report, None
+        return reads, report, None, dispatch
 
-    shadow_reads = lookup(shadow_checkpoint, history, cards, shadow_spans, child, fact, incumbent)
+    shadow_reads, shadow_dispatch = perform(child, shadow_checkpoint, shadow_spans)
     request, (parent_label, child_label) = paired_request(fact, reads, shadow_reads)
     groups = request['quote_groups']
     reply = {}
@@ -229,9 +241,11 @@ def _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, i
             'parent_report': parent_report, 'child_report': child_report,
             'parent_separates': strict_separation(parent_report), 'child_separates': strict_separation(child_report),
             'error': not valid}
+    if scheduled:
+        pair.update(parent_dispatch=dispatch, child_dispatch=shadow_dispatch)
     visible = {side: dict(item, locators=[h.split('_',1)[1] for h in item['locators']])
                for side,item in parent_report.items()}
-    return reads, visible, pair
+    return reads, visible, pair, dispatch
 
 
 def _side_distinguishing_tokens(request, side):
@@ -281,6 +295,7 @@ def run_case(folder,gate,row,skill,judge=False):
     final_attempted = False
     reply = None
     probe = _trial is not None and hasattr(_trial, 'expose_evidence')
+    scheduled = probe and _trial.schedule_reads
     pair = None
     try:
         before_packet=_bind_active(packet, active)
@@ -293,7 +308,9 @@ def run_case(folder,gate,row,skill,judge=False):
             result['before']={'step':step,'agent':cards[step]['recorded_speaker']}
         if fact:
             if probe:
-                result['reads'], report, pair = _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, row['incumbent'])
+                result['reads'], report, pair, dispatch = _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, row['incumbent'])
+                if scheduled:
+                    result['dispatch'] = dict(dispatch, kind=fact['kind'], policy_hash=_trial.active_hash)
                 result['probe_execution'] = {'kind':fact['kind'],'action':active['probes'][fact['kind']],
                                              'active_hash':_trial.active_hash}
                 result['probe_judgment'] = bind_support_map(report)
@@ -376,31 +393,47 @@ def run_case(folder,gate,row,skill,judge=False):
             else:
                 decision=legacy.dispatch(gate,folder/'v28',checkpoint.comparison_request(),4096)
             checked=checkpoint.validate_decision(decision,require_quote=True)
-            if not result.get('scored_reattribution'):
+            if scheduled:
+                recommendation = result.get('evidence_recommendation')
+                result['comparison_decision'] = checked
+                comparison_off = hasattr(_trial, 'switches') and not _trial.switches['contrast']
+                if comparison_off or (recommendation and
+                        (recommendation['agent'], recommendation['step']) == (checked['agent'], checked['step'])):
+                    result['decision'] = checked
+            elif not result.get('scored_reattribution'):
                 result['decision']=checked
             else:
                 result['comparison_decision']=checked
         except Exception as exc:
             result['errors'].append(f'comparison: {type(exc).__name__}: {exc}'[:400])
     if _trial is not None:
+        if hasattr(_trial, 'switches'):
+            _trial.observe(result)
         # Persist actual public receipts before the next skill proposal. Both modes
         # pay the same learning calls; only evolving mode activates valid edits.
         _trial.task_receipts.append({k:copy.deepcopy(result.get(k)) for k in
             ('dispute','before','reads','verdict','after','errors','appended','prediction_support',
              'scored_reattribution')})
+        if scheduled:
+            _trial.task_receipts[-1]['dispatch'] = copy.deepcopy(result.get('dispatch'))
+            _trial.task_receipts[-1]['probe_judgment'] = copy.deepcopy(result.get('probe_judgment'))
         ordinal=len(_trial.task_receipts)
         if probe and pair is not None:
             _trial.record_pair(pair)
         if ordinal in _trial.update_after:
             try:
                 if probe:
-                    from draft_rsi.probe_skill import LEARN_PROBE
+                    from draft_rsi.probe_skill import LEARN_PROBE, LEARN_SCHEDULE
                     # Both fixed controls receive the same learning inputs. The
                     # evidence mask only changes adjudication, never the learner.
                     receipts = [{k:r[k] for k in ('dispute','reads')} for r in _trial.task_receipts[-8:]]
+                    if scheduled:
+                        for receipt, observed in zip(receipts, _trial.task_receipts[-8:], strict=True):
+                            receipt['dispatch'] = observed['dispatch']
+                            receipt['evidence'] = observed['probe_judgment']
                     _trial.finish_pending()
                     learner_dir = folder.parent/'learning'/f'after_{ordinal:02d}'
-                    proposal = legacy.ask(gate, learner_dir, LEARN_PROBE,
+                    proposal = legacy.ask(gate, learner_dir, LEARN_SCHEDULE if scheduled else LEARN_PROBE,
                         {'active_policy':_trial.active_policy,'base_hash':_trial.active_hash,
                          'actual_receipts':receipts,'last_draft':_trial.inherited_drafts[-1:]})
                     entry = _trial.propose_probe(proposal, receipts)

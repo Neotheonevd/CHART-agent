@@ -193,9 +193,9 @@ def _separating_query(base,raw):
     return ' '.join(prefix + ([base] if base else []))
 
 
-def choose_step(op,pivot,query,history,scope,used):
+def choose_step(op,pivot,query,history,scope,used, *, excluded=()):
     if op=='read_original':
-        return pivot
+        return pivot if pivot not in excluded else None
     before=range(max(0,pivot-6) if scope=='local' else 0,pivot)
     # `query` is the separating probe composed by execute_reads: the distinguishing
     # tokens (symmetric difference of the two predictions) lead, then the search term.
@@ -207,7 +207,7 @@ def choose_step(op,pivot,query,history,scope,used):
         literal=int(bool(query) and query.casefold() in content.casefold())
         tool=int(bool(TOOL.search(content))) if op=='tool_precondition' else 0
         return (literal,overlap+2*tool,int(i not in used),i)
-    candidates=list(before)
+    candidates=[step for step in before if step not in excluded]
     return max(candidates,key=score) if candidates else None
 
 
@@ -224,7 +224,7 @@ def extract(text,query):
     return offset,text[offset:offset+WINDOW]
 
 
-def execute_reads(checkpoint,history,cards,spans,actions,raw,incumbent):
+def execute_reads(checkpoint,history,cards,spans,actions,raw,incumbent, *, previous_reads=()):
     if not isinstance(raw,dict) or not set(raw)>={'reads'} or not isinstance(raw['reads'],list) or len(raw['reads'])>READ_LIMIT:
         raise ValueError('Expected bounded read requests')
     requests={}
@@ -235,7 +235,8 @@ def execute_reads(checkpoint,history,cards,spans,actions,raw,incumbent):
                 or item['step'] not in cards or not isinstance(item['query'],str) or len(item['query'])>160):
             raise ValueError('Unknown, repeated or malformed read action')
         requests[item['op']]=item
-    used=set()
+    excluded={receipt['step'] for receipt in previous_reads if receipt['status']=='read'}
+    used=set(excluded)
     receipts=[]
     for i,node in enumerate(actions):
         op=node['op']
@@ -255,14 +256,14 @@ def execute_reads(checkpoint,history,cards,spans,actions,raw,incumbent):
             pivot=incumbent['step']
         else:
             pivot=request['step'] if request else incumbent['step']
-        step=choose_step(op,pivot,query,history,node['scope'],used)
+        step=choose_step(op,pivot,query,history,node['scope'],used,excluded=excluded)
         if step is None or step not in cards or not history[step]['content'].strip():
             receipts.append({'op':op,'pivot':pivot,'status':'no_source'})
             continue
         used.add(step)
         original=history[step]['content']
         offset,text=extract(original,query)
-        handle=f'r{i}'
+        handle=f'r{len(previous_reads)+i}'
         card=cards[step]
         spans[handle]=checkpoint.record_read(card['id'],step,offset,text,original)
         receipts.append({'op':op,'pivot':pivot,'status':'read','step':step,'offset':offset,
