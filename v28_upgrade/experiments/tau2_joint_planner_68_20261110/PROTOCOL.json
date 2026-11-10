@@ -1,0 +1,38 @@
+{
+  "arms": [
+    "fixed",
+    "learned",
+    "joint",
+    "bottom_off",
+    "all_off"
+  ],
+  "cumulative": [
+    "learned",
+    "joint",
+    "bottom_off",
+    "all_off"
+  ],
+  "model_calls": 0,
+  "frozen_joint_reference_sha256": "e546430ce67ff3e87e45814c26c2ebbce52af13a998544d757117fb38101bcec",
+  "fixed_predictions_sha256": "e46a1e31a8f6b4a835fb9d66a940090e489ec5974e0fcd2f66615bf3bbbe5533",
+  "live_model_source": "tau2_evidence_action_v2_live90_20261110",
+  "source_predictions_sha256": "8127bc436f89bcd5d1cbd4d972452607749a33089f676d7bc695407a5881bf7d",
+  "cohort_sha256": "af132bf32f2e8519dceb2d388fed0d402106cdeb52aa2a34c91e7113b5b0e918",
+  "policy_sha256": "1451effad1592585898c5430326ff9d895dac48dfff61f3f25a948bfb1660ee1",
+  "code": {
+    "run_tau2_adaptive_evidence_planner.py": "297bee138f0fb035d7304c8dc8dbc23ff309984db6ba2a653ce829f4b06005d1",
+    "run_tau2_evidence_action_ablation.py": "9ead6ec0fabada8f01ec26be54770c7878508e3e08c6b5456d2c769d9b94b6a6",
+    "run_tau2_learned_stopping_ablation.py": "d4b1df6f855c17278e0568723148bf3a529cc5c58d43c40e5731ca9c6fd9bcfb",
+    "run_tau2_residual_experience.py": "a850dae1eb77a9d02582fe9ca72b86930a16e13da1ceb42376e92b6d43d9263b"
+  },
+  "added_native_caps": {
+    "queries": 6,
+    "replays": 6
+  },
+  "total_native_caps": {
+    "queries": 32,
+    "replays": 32,
+    "actions": 10
+  },
+  "scope": "Native continuation on frozen real-model traces; original post-90 development cohort. Historical predictions and planning policy are not updated on these cases."
+}

@@ -1,0 +1,115 @@
+{
+  "arms": [
+    "joint"
+  ],
+  "model_calls": 0,
+  "tail_source": "tau2_evidence_action_v2_live90_20261110",
+  "tail_predictions_sha256": "8127bc436f89bcd5d1cbd4d972452607749a33089f676d7bc695407a5881bf7d",
+  "previous_comparison_sha256": "ba7e9ad34513a071b903914be9aa017c9f38f3bff4b7ef637bcae224c4000fbe",
+  "knowledge": {
+    "training_receipts": [
+      {
+        "ordinal": 7,
+        "receipt": "studies\\v28_additive_86\\cases\\7\\v28_rsi\\RESULT.json",
+        "receipt_sha256": "087436ac90c89d8b44570500ff730b61cc8e2718f8fad537eed27f203e3269ce",
+        "routes_tested": [
+          "line"
+        ],
+        "necessary_routes": [
+          "line"
+        ],
+        "necessary_permissions": []
+      },
+      {
+        "ordinal": 12,
+        "receipt": "studies\\v28_additive_86\\cases\\12\\v28_rsi\\RESULT.json",
+        "receipt_sha256": "8eb9198b6721b6474dab8d098dd52ae73d30446fbf040cc5b3f2c74bc8be7450",
+        "routes_tested": [
+          "permission",
+          "line"
+        ],
+        "necessary_routes": [
+          "permission",
+          "line"
+        ],
+        "necessary_permissions": [
+          "sms"
+        ]
+      },
+      {
+        "ordinal": 66,
+        "receipt": "studies\\v28_additive_86\\cases\\66\\v28_rsi\\RESULT.json",
+        "receipt_sha256": "eb705557287c41547e5849466e5c2519ca9c32ef323ac6112f6b006d9e69ce6d",
+        "routes_tested": [
+          "permission"
+        ],
+        "necessary_routes": [
+          "permission"
+        ],
+        "necessary_permissions": [
+          "storage"
+        ]
+      },
+      {
+        "ordinal": 69,
+        "receipt": "studies\\v28_additive_86\\cases\\69\\v28_rsi\\RESULT.json",
+        "receipt_sha256": "532343c10c1f3cce7cf4404e991cdc1fab71c6644c7cc58615524c3497eb6bd2",
+        "routes_tested": [
+          "permission"
+        ],
+        "necessary_routes": [
+          "permission"
+        ],
+        "necessary_permissions": [
+          "sms"
+        ]
+      },
+      {
+        "ordinal": 79,
+        "receipt": "studies\\v28_additive_86\\cases\\79\\v28_rsi\\RESULT.json",
+        "receipt_sha256": "279d644365640c0431b1f0fc6b6d2e26baf34cd3dd3bcfa1e0d7e7e43285b7b0",
+        "routes_tested": [
+          "wifi"
+        ],
+        "necessary_routes": [
+          "wifi"
+        ],
+        "necessary_permissions": []
+      }
+    ],
+    "necessary_route_counts": {
+      "line": 2,
+      "permission": 3,
+      "wifi": 1
+    },
+    "learned_order": [
+      "permission",
+      "wifi",
+      "line"
+    ],
+    "fixed_order": [
+      "wifi",
+      "permission",
+      "line"
+    ],
+    "permissions": [
+      "sms",
+      "storage"
+    ],
+    "estimated_read_cost": {
+      "wifi": 1,
+      "permission": 1,
+      "line": 4
+    }
+  },
+  "added_native_caps": {
+    "queries": 6,
+    "replays": 6
+  },
+  "code": {
+    "run_repair_comparison.py": "e5d8cfb18800cf83a4ea5c9a41312e80d96cfdddd0ee6857f9f6f3ab66b79b53",
+    "run_tau2_adaptive_evidence_planner.py": "340c84d758654f935748a549b6a095cb54ed97eb0dd86e8d18f35a2cebda9603",
+    "run_tau2_residual_experience.py": "a850dae1eb77a9d02582fe9ca72b86930a16e13da1ceb42376e92b6d43d9263b"
+  },
+  "scope": "Same sealed live model traces; held local budgets; reused development cohort."
+}

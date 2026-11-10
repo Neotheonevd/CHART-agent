@@ -1,0 +1,2376 @@
+{
+  "case": 94,
+  "family": "mms",
+  "eligible_for_residual": true,
+  "arms": {
+    "fixed": {
+      "success": true,
+      "queries": 1,
+      "replays": 2,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "0fc53702b016f85ffda95d30d30d07d9c046d3a01d12d4e9af12369ae5691a87",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": null,
+          "actual_new_reads": 1,
+          "reused_native_receipt": false,
+          "retained": true,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "68e0806e0d1ea2635a7819f6fde14667105c10ec54cb84ed11e3a610f267e2e6",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+      }
+    },
+    "learned": {
+      "success": true,
+      "queries": 2,
+      "replays": 2,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "5c0f774bd65f0a9da580ae35d1366f56ed23c83fd9f5efcf3ec08dcbf3bf450c",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "c8c052658e6cec01eaf63a20fadd19e030cf1a89dc64785cade6d763db7e450a",
+          "observed_state": {
+            "wifi_calling": "off"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+      }
+    },
+    "joint": {
+      "success": true,
+      "queries": 2,
+      "replays": 2,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "5c0f774bd65f0a9da580ae35d1366f56ed23c83fd9f5efcf3ec08dcbf3bf450c",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "c8c052658e6cec01eaf63a20fadd19e030cf1a89dc64785cade6d763db7e450a",
+          "observed_state": {
+            "wifi_calling": "off"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+      }
+    },
+    "bottom_off": {
+      "success": true,
+      "queries": 2,
+      "replays": 2,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "5c0f774bd65f0a9da580ae35d1366f56ed23c83fd9f5efcf3ec08dcbf3bf450c",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "c8c052658e6cec01eaf63a20fadd19e030cf1a89dc64785cade6d763db7e450a",
+          "observed_state": {
+            "wifi_calling": "off"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+      }
+    },
+    "all_off": {
+      "success": true,
+      "queries": 2,
+      "replays": 2,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "5c0f774bd65f0a9da580ae35d1366f56ed23c83fd9f5efcf3ec08dcbf3bf450c",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "refuted",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "f46525fb024bf2e1a2d71d22ba55f5bbddc0c5be650be507f92f3b6d72b75dbf",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+              },
+              {
+                "position": 2,
+                "tool": "toggle_data",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "c8c052658e6cec01eaf63a20fadd19e030cf1a89dc64785cade6d763db7e450a",
+          "observed_state": {
+            "wifi_calling": "off"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "16085f6ca7bce5ff601b4784eec465cd268e04e18d2eb176b425a226d09560be"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "562967f19d107f2593cea5503382e0afd5e0c721b2921ff094dae74776560ada"
+          },
+          {
+            "position": 2,
+            "tool": "toggle_data",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "f122684e3cfecf2d0a40e0215f590e4c88d0d8e612c9f64fd6b4fc98d577e398"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "5e57b4d5cc9f8ae95248ce731b5f1d8aa5d0984afd2229c8bc203f35c0f46058"
+      }
+    }
+  }
+}

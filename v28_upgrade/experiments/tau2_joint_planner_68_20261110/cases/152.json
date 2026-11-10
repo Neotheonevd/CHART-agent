@@ -1,0 +1,3900 @@
+{
+  "case": 152,
+  "family": "mms",
+  "eligible_for_residual": true,
+  "arms": {
+    "fixed": {
+      "success": true,
+      "queries": 2,
+      "replays": 3,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "96b25e3ca2f316b11ab80a53b0360567fe2d6d7b73e0f170166ce1f266c1cf8e",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": null,
+          "actual_new_reads": 1,
+          "reused_native_receipt": true,
+          "retained": true,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": false,
+            "absolute_error": 1,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": false
+                },
+                "receipt_sha256": "0b5e464ddca06d680a6ee271f4006bb6ed7da9406e828066004ddae36620ce9d"
+              }
+            ],
+            "native_outcome_sha256": "660a70d0fd1008cd0ed9a225578823f0e8aa4c598ea82f8ba8cfd465e103db68"
+          }
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "153cbf7c2651e11e140104e99a92bdda258905051f99d123670b414252602b5d",
+          "planned_read_depth": null,
+          "actual_new_reads": 1,
+          "reused_native_receipt": false,
+          "retained": true,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "675fc2a8bc804b2ab78cc777e11b337e76da248176ccf87211a7a1c969360b46"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "68e0806e0d1ea2635a7819f6fde14667105c10ec54cb84ed11e3a610f267e2e6",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "da878f9f5d0b2e42cd4d1005ca5fabff424b7ecde52950375fecb2c0c0798658",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "wifi_calling": "off"
+            },
+            "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "675fc2a8bc804b2ab78cc777e11b337e76da248176ccf87211a7a1c969360b46"
+      }
+    },
+    "learned": {
+      "success": true,
+      "queries": 2,
+      "replays": 2,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "d60908d85eec7730f599ec67c7679d35d566398608880bfd1205ab1ab8b065db",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "joint": true,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "675fc2a8bc804b2ab78cc777e11b337e76da248176ccf87211a7a1c969360b46"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "1f3983eeef410f43361dc4b2f7e83be7d15c5bd862355bb8dfa8ff7cb98b1281",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "0a5e98586b4d671985cf38f9155edbc22d67214013e1cc564725305f0b681cde"
+          },
+          "observation_sha256": "d455eb4bfe082261f187ad4c56a777e7b5a14fbc86ba5a951e7c741900458fcb",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "wifi_calling": "off"
+            },
+            "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "675fc2a8bc804b2ab78cc777e11b337e76da248176ccf87211a7a1c969360b46"
+      }
+    },
+    "joint": {
+      "success": true,
+      "queries": 2,
+      "replays": 2,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 0,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "d60908d85eec7730f599ec67c7679d35d566398608880bfd1205ab1ab8b065db",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "joint": true,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "675fc2a8bc804b2ab78cc777e11b337e76da248176ccf87211a7a1c969360b46"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "1f3983eeef410f43361dc4b2f7e83be7d15c5bd862355bb8dfa8ff7cb98b1281",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "0a5e98586b4d671985cf38f9155edbc22d67214013e1cc564725305f0b681cde"
+          },
+          "observation_sha256": "d455eb4bfe082261f187ad4c56a777e7b5a14fbc86ba5a951e7c741900458fcb",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 5,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "wifi_calling": "off"
+            },
+            "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "675fc2a8bc804b2ab78cc777e11b337e76da248176ccf87211a7a1c969360b46"
+      }
+    },
+    "bottom_off": {
+      "success": true,
+      "queries": 4,
+      "replays": 4,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 1,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "6d8f140afd68e3d80255d801ba196a300cd573913b45b9553237e6be25b2de62",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": false,
+            "absolute_error": 1,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": false
+                },
+                "receipt_sha256": "0b5e464ddca06d680a6ee271f4006bb6ed7da9406e828066004ddae36620ce9d"
+              }
+            ],
+            "native_outcome_sha256": "660a70d0fd1008cd0ed9a225578823f0e8aa4c598ea82f8ba8cfd465e103db68"
+          }
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": false,
+            "absolute_error": 1,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": false
+                },
+                "receipt_sha256": "0b5e464ddca06d680a6ee271f4006bb6ed7da9406e828066004ddae36620ce9d"
+              }
+            ],
+            "native_outcome_sha256": "e568d5bffffdde806e047bd1089dab0731d72c074dbbabe7c1e4608a74fc9afa"
+          }
+        },
+        {
+          "event": "switch_explanation_anchor",
+          "to": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "queries_left": 4
+        },
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "refuted",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 5,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 5,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 5,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "ff22997e7d67416e53ba69967b046b9af929a1f072511f5efaa771d64c225ff9"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "1f3983eeef410f43361dc4b2f7e83be7d15c5bd862355bb8dfa8ff7cb98b1281",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "0a5e98586b4d671985cf38f9155edbc22d67214013e1cc564725305f0b681cde"
+          },
+          "observation_sha256": "d455eb4bfe082261f187ad4c56a777e7b5a14fbc86ba5a951e7c741900458fcb",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "1f3983eeef410f43361dc4b2f7e83be7d15c5bd862355bb8dfa8ff7cb98b1281",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "eae498e403228e2bc035ca75770dffe249196765c968ccb17ebf8ab859125790",
+          "observed_state": {
+            "observed_permissions": [
+              "sms",
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "0a5e98586b4d671985cf38f9155edbc22d67214013e1cc564725305f0b681cde"
+          },
+          "observation_sha256": "d455eb4bfe082261f187ad4c56a777e7b5a14fbc86ba5a951e7c741900458fcb",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 5,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 5,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 5,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "wifi_calling": "off"
+            },
+            "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "ff22997e7d67416e53ba69967b046b9af929a1f072511f5efaa771d64c225ff9"
+      }
+    },
+    "all_off": {
+      "success": true,
+      "queries": 4,
+      "replays": 4,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 1,
+      "status": "native_residual_attempt",
+      "source_file_sha256": "6d8f140afd68e3d80255d801ba196a300cd573913b45b9553237e6be25b2de62",
+      "planning": [
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": false,
+            "absolute_error": 1,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": false
+                },
+                "receipt_sha256": "0b5e464ddca06d680a6ee271f4006bb6ed7da9406e828066004ddae36620ce9d"
+              }
+            ],
+            "native_outcome_sha256": "660a70d0fd1008cd0ed9a225578823f0e8aa4c598ea82f8ba8cfd465e103db68"
+          }
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "e81e09ca9330bb25b75b0bba3bad96c71056d34a80039c9da5bc8b2c9adbfbe9",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 5,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": false,
+            "absolute_error": 1,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 5,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 6,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": false
+                },
+                "receipt_sha256": "0b5e464ddca06d680a6ee271f4006bb6ed7da9406e828066004ddae36620ce9d"
+              }
+            ],
+            "native_outcome_sha256": "e568d5bffffdde806e047bd1089dab0731d72c074dbbabe7c1e4608a74fc9afa"
+          }
+        },
+        {
+          "event": "switch_explanation_anchor",
+          "to": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "queries_left": 4
+        },
+        {
+          "event": "assess_explanation",
+          "route": "line",
+          "premise_state": "refuted",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "permission",
+          "premise_state": "refuted",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "planned_read_depth": 1,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "assess_explanation",
+          "route": "wifi",
+          "premise_state": "supported",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "planned_read_depth": 0,
+          "actual_new_reads": 0
+        },
+        {
+          "event": "test_explanation",
+          "anchor_sha256": "17576db91f9e7c125e3dc948adb056db9ec931ab8e2c430ea436d4af4c358d77",
+          "joint": false,
+          "native_candidate": {
+            "proposed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 5,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "executed_actions": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "argument_fields": [
+                  "apn_settings"
+                ],
+                "safe_arguments": {},
+                "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+              },
+              {
+                "position": 4,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "argument_fields": [
+                  "app_name",
+                  "permission"
+                ],
+                "safe_arguments": {
+                  "permission": "sms"
+                },
+                "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+              },
+              {
+                "position": 5,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "argument_fields": [
+                  "customer_id",
+                  "gb_amount",
+                  "line_id"
+                ],
+                "safe_arguments": {
+                  "gb_amount": 2.0
+                },
+                "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "argument_fields": [],
+                "safe_arguments": {},
+                "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+              }
+            ],
+            "native_success": true,
+            "absolute_error": 0,
+            "tool_errors": [],
+            "tool_receipts": [
+              {
+                "position": 1,
+                "tool": "toggle_airplane_mode",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+              },
+              {
+                "position": 2,
+                "tool": "reseat_sim_card",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+              },
+              {
+                "position": 3,
+                "tool": "set_apn_settings",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {},
+                "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+              },
+              {
+                "position": 4,
+                "tool": "grant_app_permission",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "grant_confirmed": true
+                },
+                "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+              },
+              {
+                "position": 5,
+                "tool": "refuel_data",
+                "actor": "assistant",
+                "mutating": true,
+                "semantic": {
+                  "refuel_confirmed": true
+                },
+                "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+              },
+              {
+                "position": 6,
+                "tool": "toggle_wifi_calling",
+                "actor": "user",
+                "mutating": true,
+                "semantic": {
+                  "wifi_calling": "off"
+                },
+                "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+              },
+              {
+                "position": 7,
+                "tool": "can_send_mms",
+                "actor": "user",
+                "mutating": false,
+                "semantic": {
+                  "mms_sendable": true
+                },
+                "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+              }
+            ],
+            "native_outcome_sha256": "ff22997e7d67416e53ba69967b046b9af929a1f072511f5efaa771d64c225ff9"
+          }
+        }
+      ],
+      "observations": [
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "1f3983eeef410f43361dc4b2f7e83be7d15c5bd862355bb8dfa8ff7cb98b1281",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "0e069e35ee2a723f1f54267f3281c13f6b739635eb19c1a0a30c3f2c6825fbca",
+          "observed_state": {
+            "observed_permissions": [
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "0a5e98586b4d671985cf38f9155edbc22d67214013e1cc564725305f0b681cde"
+          },
+          "observation_sha256": "d455eb4bfe082261f187ad4c56a777e7b5a14fbc86ba5a951e7c741900458fcb",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_wifi_calling_status",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "2884aa02e189e0fb23162d8098c9f52936d0d9fb82ec60ac37a4d329e5e1031e"
+          },
+          "observation_sha256": "1f3983eeef410f43361dc4b2f7e83be7d15c5bd862355bb8dfa8ff7cb98b1281",
+          "observed_state": {
+            "wifi_calling": "on"
+          }
+        },
+        {
+          "scope": "after_anchor",
+          "joint_scoped_replay": true,
+          "query": {
+            "tool": "check_app_permissions",
+            "actor": "user",
+            "argument_fields": [
+              "app_name"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "e2e259efd8ad539c5f8bf7171d1b98ab3b5fed2ec40ec07477240145e77c6533"
+          },
+          "observation_sha256": "eae498e403228e2bc035ca75770dffe249196765c968ccb17ebf8ab859125790",
+          "observed_state": {
+            "observed_permissions": [
+              "sms",
+              "storage",
+              "phone"
+            ]
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_customer_by_phone",
+            "actor": "assistant",
+            "argument_fields": [
+              "phone_number"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "02f0ca3d4e97c62b6d5f35aaca6a5507433fbb66065274733dd37212d7d416e7"
+          },
+          "observation_sha256": "54911e84a0760aab41068b3ba4303614d7c573a534a08515d48f1d02f9ecbd2f",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "85e6753ac5cea1c3a4f1a95fbf44fed2c671751344a10078e7e3173153b32433"
+          },
+          "observation_sha256": "351425ffef4a137b34acfa20197dd8c5ec9eca3e80a07676bfc10408d97343fd",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        },
+        {
+          "scope": "original",
+          "reused_receipt": "upstream_original_observation",
+          "query": {
+            "tool": "get_details_by_id",
+            "actor": "assistant",
+            "argument_fields": [
+              "id"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "0a5e98586b4d671985cf38f9155edbc22d67214013e1cc564725305f0b681cde"
+          },
+          "observation_sha256": "d455eb4bfe082261f187ad4c56a777e7b5a14fbc86ba5a951e7c741900458fcb",
+          "observed_state": {
+            "identity_fields_present": true
+          }
+        }
+      ],
+      "best_native_plan": {
+        "proposed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 5,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "executed_actions": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "395aaa93ee34a41706cfe5a791a1fb974a13b0d20a4ca394fb6f21e373e6d2f9"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "7dd71efb0f20c270a54ef6f1d9c75c9f10876bca348fc481152453fff0b87197"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "argument_fields": [
+              "apn_settings"
+            ],
+            "safe_arguments": {},
+            "action_sha256": "7c44f6d6a510480f3340a41196f9ca8ce0757889c976d93d51bc061ecf98c65d"
+          },
+          {
+            "position": 4,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "argument_fields": [
+              "app_name",
+              "permission"
+            ],
+            "safe_arguments": {
+              "permission": "sms"
+            },
+            "action_sha256": "62c94f81194824b926ef4b92bf0ac2037aecd76e08605a3ead149582b8b971f8"
+          },
+          {
+            "position": 5,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "argument_fields": [
+              "customer_id",
+              "gb_amount",
+              "line_id"
+            ],
+            "safe_arguments": {
+              "gb_amount": 2.0
+            },
+            "action_sha256": "1dd7afbf1db24a41d9076439557cd24520d46296acabeddb4e11842bf54137fa"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "c7544dcaa11b9d3c6e01e91f21e69d6e8b2c2170b653db70bd746b0bf6d0dd0a"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "argument_fields": [],
+            "safe_arguments": {},
+            "action_sha256": "60a39a328d63edf02155cc107b96bb4cfeedd6653ba0533b57a32dfa6a10c9b1"
+          }
+        ],
+        "native_success": true,
+        "absolute_error": 0,
+        "tool_errors": [],
+        "tool_receipts": [
+          {
+            "position": 1,
+            "tool": "toggle_airplane_mode",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "c25cef00d960fec8b2ca835a0e175ede93d51894ccc3e7a567df0884deebca91"
+          },
+          {
+            "position": 2,
+            "tool": "reseat_sim_card",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "bcaa4465eab33bd4cf70079ae2dc7472da247408856bf21bd52efd63aead437a"
+          },
+          {
+            "position": 3,
+            "tool": "set_apn_settings",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {},
+            "receipt_sha256": "4185e2700df8d46652e8dfa477765d4daa687419de46500172a886eed8ff3d12"
+          },
+          {
+            "position": 4,
+            "tool": "grant_app_permission",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "grant_confirmed": true
+            },
+            "receipt_sha256": "d3860cd1c3a7f53e25558d68836e6795f527799a2788c55769a1a655fe52fa5b"
+          },
+          {
+            "position": 5,
+            "tool": "refuel_data",
+            "actor": "assistant",
+            "mutating": true,
+            "semantic": {
+              "refuel_confirmed": true
+            },
+            "receipt_sha256": "f49019eeba3d088649fc1bf315f934f8f1ef9b20407e1a0e003986974555c140"
+          },
+          {
+            "position": 6,
+            "tool": "toggle_wifi_calling",
+            "actor": "user",
+            "mutating": true,
+            "semantic": {
+              "wifi_calling": "off"
+            },
+            "receipt_sha256": "f70ae0244ed560bfc04eed303d86099fa8fab02ba2a628a8a87dbcd357f5d8fa"
+          },
+          {
+            "position": 7,
+            "tool": "can_send_mms",
+            "actor": "user",
+            "mutating": false,
+            "semantic": {
+              "mms_sendable": true
+            },
+            "receipt_sha256": "0f96693122726aa0a95c42cb901567212cb7e202687378a0d96e5e92fb79d7b1"
+          }
+        ],
+        "native_outcome_sha256": "ff22997e7d67416e53ba69967b046b9af929a1f072511f5efaa771d64c225ff9"
+      }
+    }
+  }
+}

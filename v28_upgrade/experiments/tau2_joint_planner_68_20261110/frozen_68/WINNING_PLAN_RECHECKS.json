@@ -1,0 +1,142 @@
+{
+  "model_calls": 0,
+  "cases": [
+    {
+      "ordinal": 90,
+      "source_sha256": "39272a9fada6c7b190be91d9cacb4bca4a90355de865c69a7e57a66121d19e62",
+      "intact": {
+        "success": true,
+        "absolute_error": 0,
+        "receipt_sha256": "bd23e7ff35349656af5290351b9948b7d0c5bd6ea1e0b11e02e0bd65f241fc9b"
+      },
+      "single_action_removals": [
+        {
+          "position": 1,
+          "tool": "toggle_airplane_mode",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "632fdd3ad4f0f7c2b25448708dff5ebed5489f05109a476cbca81601ed235c89"
+        },
+        {
+          "position": 2,
+          "tool": "reseat_sim_card",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "e5226fa15f1fc859241040c9387184054ddb5b25f04db4c52b47a20bdb1cc303"
+        },
+        {
+          "position": 3,
+          "tool": "set_network_mode_preference",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "0f72ee1747b1fe1bb087d4ed2a85f5b39ddf2ca3434f295632208b072d70dca2"
+        },
+        {
+          "position": 4,
+          "tool": "grant_app_permission",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "837705d06cecd73cd2ee3d06482b091d44f7e2fd4cd6fc9481f432b4f678879f"
+        },
+        {
+          "position": 5,
+          "tool": "grant_app_permission",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "cf14f0500d935906ed5d28397b8728c70bab841cce3476aab05f761d2d9726e8"
+        },
+        {
+          "position": 6,
+          "tool": "enable_roaming",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "dd64037ecba457500531fa9ffde4e6a895c5611600c47be4be9666adbd11e9cc"
+        },
+        {
+          "position": 7,
+          "tool": "toggle_wifi_calling",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "e78d376aa2d8b9ac065d215ceab929814107e8ed8436a62e17f8c5338e8997b2"
+        },
+        {
+          "position": 8,
+          "tool": "can_send_mms",
+          "success": true,
+          "absolute_error": 0,
+          "receipt_sha256": "5cf4d7e96ad22b171bc57eed1c494be3d445c9993a5361bbdb22167a870432ec"
+        }
+      ],
+      "earlier_candidate_errors": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "ordinal": 120,
+      "source_sha256": "fe6f3a134ec17a0460b0f5610dec265cb391808fc8ddc8414af631a1145d606f",
+      "intact": {
+        "success": true,
+        "absolute_error": 0,
+        "receipt_sha256": "4c90b0960fa9ad67fffde383429acb50951b937cc350341bbce035b6939244d3"
+      },
+      "single_action_removals": [
+        {
+          "position": 1,
+          "tool": "toggle_airplane_mode",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "0ad3fc31fc48b53c13254a08ae41281cca8b5948b8f06a04004651a87cb91fa2"
+        },
+        {
+          "position": 2,
+          "tool": "set_network_mode_preference",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "0e95b102a76f9ff7aa5031bcf046f49e8af692e7e7460e84d187ff6c898e1083"
+        },
+        {
+          "position": 3,
+          "tool": "enable_roaming",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "14ab6adbe2cb5fccc69d0738639e97ed8099040344bc4e6a26418e34f699a452"
+        },
+        {
+          "position": 4,
+          "tool": "refuel_data",
+          "success": false,
+          "absolute_error": 2,
+          "receipt_sha256": "861094d307e6e2a87608c4ec00c6f275f1b5ef21f35cb9b2354ca34bf4ebd974"
+        },
+        {
+          "position": 5,
+          "tool": "toggle_wifi_calling",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "f10286ad2bcb1f190bfb7df063664c02c6650b077e3d10699b35249a2c3e6ed5"
+        },
+        {
+          "position": 6,
+          "tool": "grant_app_permission",
+          "success": false,
+          "absolute_error": 1,
+          "receipt_sha256": "1a0274f71f95438667f7042e6b19986a11d34372233adbf59eca7094305dd15f"
+        },
+        {
+          "position": 7,
+          "tool": "can_send_mms",
+          "success": true,
+          "absolute_error": 0,
+          "receipt_sha256": "afecce4afd72e64afaf7ca85d4773da69fd0fc9380d7d031f29a1435becc9b98"
+        }
+      ],
+      "earlier_candidate_errors": [
+        1,
+        1,
+        1
+      ]
+    }
+  ]
+}

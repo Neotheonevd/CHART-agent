@@ -1,0 +1,1779 @@
+{
+  "selected": "stop_after_two_supported",
+  "policy": {
+    "ready_after": 2,
+    "minimum_read_depth": 1
+  },
+  "n_training_failures": 26,
+  "training_cases": [
+    {
+      "ordinal": 0,
+      "failure_receipt": "studies/repair_full_180_94/cases/0/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "9e796ca1302ab076daf03ee064cdacd1d13036b4dc2ab3d61801dd511e904d27",
+      "upstream_receipt": "studies/v28_additive_86/cases/0/v28_rsi/RESULT.json",
+      "upstream_sha256": "8dbbebc7431565ff1ed5734b6438b385ce0e3a3e2f27bda10a108e271e093883",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 6,
+      "failure_receipt": "studies/repair_full_180_94/cases/6/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "cec61848cfbcbc102e18317499be8a7f16282c5d31c42cd8a3287ee75121f5a7",
+      "upstream_receipt": "studies/v28_additive_86/cases/6/v28_rsi/RESULT.json",
+      "upstream_sha256": "da128db56cd74a5e1bef8c4f68fe9075175e8906d13ff0d5fb542b6580b74c3e",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 19,
+      "failure_receipt": "studies/repair_full_180_94/cases/19/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "d98c09dc8daae266256cf013b04e5b67acbc548a5bf4795a73aa57587a30790a",
+      "upstream_receipt": "studies/v28_additive_86/cases/19/v28_rsi/RESULT.json",
+      "upstream_sha256": "500ccdc6cdf15191fbc17ac8b8261e0119b7d2da2a0d6c6d69cb2b39fb21abed",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 21,
+      "failure_receipt": "studies/repair_full_180_94/cases/21/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "7ae7ce74f03ad121eca2284edba4458d86a90fac11b4788a14e38c0e4240f28f",
+      "upstream_receipt": "studies/v28_additive_86/cases/21/v28_rsi/RESULT.json",
+      "upstream_sha256": "fcc9c9def222302d9426cc80522f03d324966ba5590ff912dcf3bd7bdb72e273",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 27,
+      "failure_receipt": "studies/repair_full_180_94/cases/27/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "fe4686c4af9d710d9841d276d423cc75c73bb72e186de5aed9e11834cd6706c7",
+      "upstream_receipt": "studies/v28_additive_86/cases/27/v28_rsi/RESULT.json",
+      "upstream_sha256": "cdfaf6804cb94f75d5af150e6efc269fc1c380190572ae2225523bcdd342131f",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 2,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 2,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 2,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 2,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 29,
+      "failure_receipt": "studies/repair_full_180_94/cases/29/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "d84d8cdd319538a5ae748711026ba87a00ac8fa6ea16d1d6ea43cc73bdf22436",
+      "upstream_receipt": "studies/v28_additive_86/cases/29/v28_rsi/RESULT.json",
+      "upstream_sha256": "7f162f3ae392feb6a9c30518c26fbedb8a91a113f198626870efa1a642ea8ee1",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 30,
+      "failure_receipt": "studies/repair_full_180_94/cases/30/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "33ceb58f9253f02fb874e6af91c5ccac32ea3f862dfff0f9907b2101934c86cc",
+      "upstream_receipt": "studies/v28_additive_86/cases/30/v28_rsi/RESULT.json",
+      "upstream_sha256": "83fd3ed5f620993bb6a0e28bc5a5b78ead6080202bbb0dc773e573608607a877",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 3,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 32,
+      "failure_receipt": "studies/repair_full_180_94/cases/32/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "c88d84f18fddb76f2d06c5097ac1c7ad7b074f39331031c87bbb58b40e4fede7",
+      "upstream_receipt": "studies/v28_additive_86/cases/32/v28_rsi/RESULT.json",
+      "upstream_sha256": "9dbca52d9ad9964038f5a2f58d9342d1fba77ab4f92105e1505f5c53cd6c712b",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 34,
+      "failure_receipt": "studies/repair_full_180_94/cases/34/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "732e68bb366eb741297a80d8622a59d55fb219285bee121758ba95326b40065e",
+      "upstream_receipt": "studies/v28_additive_86/cases/34/v28_rsi/RESULT.json",
+      "upstream_sha256": "11391b7a631bbcc42d06aff2e9c425206656ab50b2fc84571e496ae49cd62f1d",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 5,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 5,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 39,
+      "failure_receipt": "studies/repair_full_180_94/cases/39/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "48be333dd995dacfade1ae71676b38b3f077004548661927b53e32f8b9d31491",
+      "upstream_receipt": "studies/v28_additive_86/cases/39/v28_rsi/RESULT.json",
+      "upstream_sha256": "2ce3481b0d6b86b961b9260039a984c75bf68121fd368a45e29be5814ad02d67",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 44,
+      "failure_receipt": "studies/repair_full_180_94/cases/44/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "d6635f5d84ab11df3dcdfa5318d6fc2bccd77fcc174eccc72821a7b72bddbee3",
+      "upstream_receipt": "studies/v28_additive_86/cases/44/v28_rsi/RESULT.json",
+      "upstream_sha256": "ca459a7a4b60a533fa3d317a2fa231965a180122f51a5be2fa2bb80576badd05",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 45,
+      "failure_receipt": "studies/repair_full_180_94/cases/45/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "8c9b595c1a79f1bb76f00be3b33ea94c97692db48714b43a373fa320d91f73f9",
+      "upstream_receipt": "studies/v28_additive_86/cases/45/v28_rsi/RESULT.json",
+      "upstream_sha256": "fbc3c82de5f4c6302c1e92ed334c0f177538d6e9d0bc1d1b09f5b6aba93fdbfc",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 49,
+      "failure_receipt": "studies/repair_full_180_94/cases/49/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "6d2daff5642861682ff3c324ff1cc2ccd9c02dae5872f1272968dffaf5ad8da5",
+      "upstream_receipt": "studies/v28_additive_86/cases/49/v28_rsi/RESULT.json",
+      "upstream_sha256": "e745ba65a6c3cff4a7152cb29e261dd7c50358280f48cdb45161bae9f20672ad",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 54,
+      "failure_receipt": "studies/repair_full_180_94/cases/54/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "d12915ca2073241bf8edbfb43e58584d379609e5c040b05fafdeb523d1a26e09",
+      "upstream_receipt": "studies/v28_additive_86/cases/54/v28_rsi/RESULT.json",
+      "upstream_sha256": "5d4c0bb7f67d42de7e0048966dcb2515949bb099887c7ca62fd9646ffe596a19",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 57,
+      "failure_receipt": "studies/repair_full_180_94/cases/57/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "bfdac89573b43bfd84ed12ec0e24def4ccbb73785eeee6c9a83561987dc25b73",
+      "upstream_receipt": "studies/v28_additive_86/cases/57/v28_rsi/RESULT.json",
+      "upstream_sha256": "37d2416e7c5c85b65313eab6e0f15e28421ef351f050c1a2e00efd2db13ab8f7",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 6,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 59,
+      "failure_receipt": "studies/repair_full_180_94/cases/59/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "7efb02a5e07a4bcfae873ef8f6f4cb10baba445ba1579925e9ca39afc13252c8",
+      "upstream_receipt": "studies/v28_additive_86/cases/59/v28_rsi/RESULT.json",
+      "upstream_sha256": "504dbb9f0c0d286479337db343a1b5cbc4b0545aae00912d6f02e8d8f81e00e2",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 60,
+      "failure_receipt": "studies/repair_full_180_94/cases/60/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "821003878bd4843ed04561c54a2429ecfafdf0fa939a7c31a8079ec483fa4299",
+      "upstream_receipt": "studies/v28_additive_86/cases/60/v28_rsi/RESULT.json",
+      "upstream_sha256": "e9c5d618e880092ba0cc757015fd83152cf297125575acec3f8780088a997dcb",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 62,
+      "failure_receipt": "studies/repair_full_180_94/cases/62/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "e28510a3766c726507f6da99f0d2396f369dd8cf7774a1f1574ab393995f2616",
+      "upstream_receipt": "studies/v28_additive_86/cases/62/v28_rsi/RESULT.json",
+      "upstream_sha256": "9a873f6fb49d8c3c272d51df6074c40d664947ea0ae90830779bf81f4f42df3d",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 2,
+          "replays": 1,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 67,
+      "failure_receipt": "studies/repair_full_180_94/cases/67/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "282610039994d4a452ed1e08e8197795fa00648667eeb49af3a3471783e58f6f",
+      "upstream_receipt": "studies/v28_additive_86/cases/67/v28_rsi/RESULT.json",
+      "upstream_sha256": "f02b9fe1ca0b8f095817730ca35bef38fbccbf3fd453d4d162aa73ba1a87b593",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 72,
+      "failure_receipt": "studies/repair_full_180_94/cases/72/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "7f0fa22072ce85c5f32eea656b55d5f4f6d1002a494a539022df20ea061d34a2",
+      "upstream_receipt": "studies/v28_additive_86/cases/72/v28_rsi/RESULT.json",
+      "upstream_sha256": "ede2a9b6513354c02e607d69c715942d01f9697c8c840fd19f9e3b54bf60f9d1",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 75,
+      "failure_receipt": "studies/repair_full_180_94/cases/75/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "70c87338cb167208d23de2913fe60568778f5a7b4e9640b278f60ed6ee228232",
+      "upstream_receipt": "studies/v28_additive_86/cases/75/v28_rsi/RESULT.json",
+      "upstream_sha256": "19d9ad5d7dd77f868ae423575f92913d909125aeca5b44987de5a0132a740ca2",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 5,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 77,
+      "failure_receipt": "studies/repair_full_180_94/cases/77/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "68c91475c7056e876a66e5a95adfe60a9b5ed20bc44bcf5a62fa1e7aa82b48fe",
+      "upstream_receipt": "studies/v28_additive_86/cases/77/v28_rsi/RESULT.json",
+      "upstream_sha256": "cd8e8dad43cd55eba31710e055c83c60629722ebef823a23d66ca5d1b7af0f51",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 3,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 3,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 3,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 3,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 82,
+      "failure_receipt": "studies/repair_full_180_94/cases/82/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "ab6fb5520a451c2d3338e1212cd9c523ffe561f4ee398754a9e726cee830d507",
+      "upstream_receipt": "studies/v28_additive_86/cases/82/v28_rsi/RESULT.json",
+      "upstream_sha256": "23e01be77fe038724b8fc66683c7b877d8f4cf7fae3c68d7d32f260d5d311e4e",
+      "policies": {
+        "joint_reference": {
+          "success": true,
+          "queries": 4,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_on_stall": {
+          "success": true,
+          "queries": 4,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "switch_after_failed_joint": {
+          "success": true,
+          "queries": 4,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_supported": {
+          "success": true,
+          "queries": 4,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": true,
+          "queries": 4,
+          "replays": 2,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": true,
+          "queries": 2,
+          "replays": 2,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 0
+        }
+      }
+    },
+    {
+      "ordinal": 84,
+      "failure_receipt": "studies/repair_full_180_94/cases/84/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "cc3f3eed90eedc5bf335ee76fb8a3a3687ed2498940ab80338929075f9c518d3",
+      "upstream_receipt": "studies/v28_additive_86/cases/84/v28_rsi/RESULT.json",
+      "upstream_sha256": "f518ff867f5b70bf95ddad1bbe8f6d49ec7db41c59bc5843e924879b85d6df38",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 1,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 87,
+      "failure_receipt": "studies/repair_full_180_94/cases/87/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "8c940de60612cb3ded229258adf25ac987f250a3e2c52602ed33f68ec66a3876",
+      "upstream_receipt": "studies/v28_additive_86/cases/87/v28_rsi/RESULT.json",
+      "upstream_sha256": "c827e076e68c88ac086198adae8e565157cef98f80a3c97ed19e4b35f721da51",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 3,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    },
+    {
+      "ordinal": 89,
+      "failure_receipt": "studies/repair_full_180_94/cases/89/corex_evidence_fallback/RESULT.json",
+      "failure_sha256": "b3a4209f5d81a21fcb78e8a3d26ff858ae852f30532a476564367ce29f44b6a7",
+      "upstream_receipt": "studies/v28_additive_86/cases/89/v28_rsi/RESULT.json",
+      "upstream_sha256": "bc35dfc93c6f03281bc4ce75d152c4c55796aa22fe4ffb6d10e2cbae42ecc381",
+      "policies": {
+        "joint_reference": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "switch_after_failed_joint": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_after_two_supported": {
+          "success": false,
+          "queries": 6,
+          "replays": 4,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_when_next_chain_is_deep": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 1
+        },
+        "stop_after_two_and_switch_on_stall": {
+          "success": false,
+          "queries": 6,
+          "replays": 5,
+          "sufficient_stops": 0,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        },
+        "stop_before_deep_read_and_switch_on_stall": {
+          "success": false,
+          "queries": 4,
+          "replays": 5,
+          "sufficient_stops": 1,
+          "failure_switches": 0,
+          "anchor_switches": 2
+        }
+      }
+    }
+  ],
+  "training_scores": {
+    "joint_reference": {
+      "success": 10,
+      "queries": 93,
+      "replays": 76,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 16,
+      "lost_reference_successes": [],
+      "new_successes": []
+    },
+    "switch_on_stall": {
+      "success": 10,
+      "queries": 111,
+      "replays": 87,
+      "sufficient_stops": 0,
+      "failure_switches": 6,
+      "anchor_switches": 32,
+      "lost_reference_successes": [],
+      "new_successes": []
+    },
+    "switch_after_failed_joint": {
+      "success": 10,
+      "queries": 111,
+      "replays": 86,
+      "sufficient_stops": 0,
+      "failure_switches": 7,
+      "anchor_switches": 32,
+      "lost_reference_successes": [],
+      "new_successes": []
+    },
+    "stop_after_two_supported": {
+      "success": 10,
+      "queries": 90,
+      "replays": 76,
+      "sufficient_stops": 1,
+      "failure_switches": 0,
+      "anchor_switches": 16,
+      "lost_reference_successes": [],
+      "new_successes": []
+    },
+    "stop_when_next_chain_is_deep": {
+      "success": 8,
+      "queries": 82,
+      "replays": 76,
+      "sufficient_stops": 6,
+      "failure_switches": 0,
+      "anchor_switches": 18,
+      "lost_reference_successes": [
+        19,
+        30
+      ],
+      "new_successes": []
+    },
+    "stop_after_two_and_switch_on_stall": {
+      "success": 10,
+      "queries": 108,
+      "replays": 87,
+      "sufficient_stops": 1,
+      "failure_switches": 6,
+      "anchor_switches": 32,
+      "lost_reference_successes": [],
+      "new_successes": []
+    },
+    "stop_before_deep_read_and_switch_on_stall": {
+      "success": 8,
+      "queries": 106,
+      "replays": 90,
+      "sufficient_stops": 6,
+      "failure_switches": 6,
+      "anchor_switches": 36,
+      "lost_reference_successes": [
+        19,
+        30
+      ],
+      "new_successes": []
+    }
+  },
+  "selection": "Admit only candidates preserving every joint-reference training success. Maximize native recoveries, then minimize replays and reads."
+}

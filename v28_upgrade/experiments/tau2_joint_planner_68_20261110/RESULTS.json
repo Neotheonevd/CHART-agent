@@ -1,0 +1,115 @@
+{
+  "n": 90,
+  "model_calls": 0,
+  "training_failures": 26,
+  "selected_policy": "stop_after_two_supported",
+  "eligible": 28,
+  "arms": {
+    "fixed": {
+      "success": 66,
+      "queries": 86,
+      "replays": 112,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 14
+    },
+    "learned": {
+      "success": 68,
+      "queries": 84,
+      "replays": 90,
+      "sufficient_stops": 6,
+      "failure_switches": 0,
+      "anchor_switches": 18
+    },
+    "joint": {
+      "success": 68,
+      "queries": 97,
+      "replays": 94,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 18
+    },
+    "bottom_off": {
+      "success": 63,
+      "queries": 111,
+      "replays": 104,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 25
+    },
+    "all_off": {
+      "success": 60,
+      "queries": 118,
+      "replays": 108,
+      "sufficient_stops": 0,
+      "failure_switches": 0,
+      "anchor_switches": 28
+    }
+  },
+  "paired": [
+    {
+      "left": "learned",
+      "right": "fixed",
+      "only_left": [
+        90,
+        120
+      ],
+      "only_right": [],
+      "net": 2
+    },
+    {
+      "left": "learned",
+      "right": "joint",
+      "only_left": [],
+      "only_right": [],
+      "net": 0
+    },
+    {
+      "left": "joint",
+      "right": "bottom_off",
+      "only_left": [
+        96,
+        102,
+        156,
+        164,
+        165
+      ],
+      "only_right": [],
+      "net": 5
+    },
+    {
+      "left": "bottom_off",
+      "right": "all_off",
+      "only_left": [
+        90,
+        97,
+        179
+      ],
+      "only_right": [],
+      "net": 3
+    }
+  ],
+  "report_correction": "The fixed arm anchor-switch count is read from its sealed source. The raw comparison omitted this field when copying fixed predictions.",
+  "sufficient_stop_cases": [
+    92,
+    119,
+    127,
+    154,
+    156,
+    169
+  ],
+  "adoption": {
+    "frozen_reference": "tau2_joint_evidence_planner_native90_20261110",
+    "frozen_reference_score": 68,
+    "learned_policy": "efficiency_candidate",
+    "new_successes_vs_frozen_reference": 0,
+    "queries_saved": 13,
+    "replays_saved": 4
+  },
+  "sha256": {
+    "TRAINED_POLICY.json": "1451effad1592585898c5430326ff9d895dac48dfff61f3f25a948bfb1660ee1",
+    "PROTOCOL.json": "f4aa22d8ad27dc1c110e9e1a300cb75c55f11545a5bde7731b9370fc7e12d425",
+    "PREDICTIONS.json": "c20a12937e53116609370c65b9811977b584445fc067837adf375dddbaafc0c6",
+    "RESULTS.json": "47a68f9a379f11a29f2efccd5f0b1c368feba626daae74142da4af2f98f15585"
+  }
+}

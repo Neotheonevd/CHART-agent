@@ -1,0 +1,89 @@
+{
+  "fixed_evidence_order": {
+    "success": 66,
+    "added_queries": 86,
+    "added_replays": 112,
+    "anchor_switches": 14,
+    "only_this": [],
+    "gain_vs_previous": [],
+    "loss_vs_previous": []
+  },
+  "adaptive_sequential": {
+    "success": 66,
+    "added_queries": 81,
+    "added_replays": 108,
+    "anchor_switches": 14,
+    "only_this": [],
+    "gain_vs_previous": [],
+    "loss_vs_previous": []
+  },
+  "joint_with_training_rank": {
+    "success": 68,
+    "added_queries": 97,
+    "added_replays": 94,
+    "anchor_switches": 18,
+    "only_this": [
+      90,
+      120
+    ],
+    "gain_vs_previous": [
+      90,
+      120
+    ],
+    "loss_vs_previous": []
+  },
+  "joint_without_training_rank": {
+    "success": 68,
+    "added_queries": 97,
+    "added_replays": 94,
+    "anchor_switches": 18,
+    "only_this": [
+      90,
+      120
+    ],
+    "gain_vs_previous": [
+      90,
+      120
+    ],
+    "loss_vs_previous": []
+  },
+  "training_rank_only_wins": [],
+  "training_rank_only_losses": [],
+  "assessment_orders_changed_by_training_rank": [
+    90,
+    92,
+    94,
+    96,
+    102,
+    109,
+    112,
+    119,
+    120,
+    124,
+    126,
+    127,
+    132,
+    134,
+    135,
+    137,
+    139,
+    142,
+    144,
+    149,
+    152,
+    154,
+    156,
+    164,
+    165,
+    167,
+    169
+  ],
+  "same_source_and_cap": true,
+  "new_model_calls": 0,
+  "winning_plan_rechecks_sha256": "015fe970e28fe912c844e9d7dd0041f5790a00d5aaa36f4ebaecc1b25f9b88ae",
+  "predictions_sha256": {
+    "tau2_adaptive_evidence_planner_native90_20261110": "e46a1e31a8f6b4a835fb9d66a940090e489ec5974e0fcd2f66615bf3bbbe5533",
+    "tau2_joint_evidence_planner_native90_20261110": "9eadd47e86b870272ad0168eab1b74e4f866b4318c685c9bad20d3e31f41fbfe",
+    "tau2_joint_evidence_planner_noprior_native90_20261110": "a04f2ce94b24d2fb5c8a17f8a6567558105fd3f93ccc2901c61c6035a2c5e79a"
+  }
+}
