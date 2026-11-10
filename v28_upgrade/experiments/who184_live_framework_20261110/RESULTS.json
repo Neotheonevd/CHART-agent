@@ -1,0 +1,570 @@
+{
+  "n": 184,
+  "scope": "All 184 in one chronological policy stream. Original development32 first, then historical evaluation152 in frozen cohort order. No score feedback during either segment.",
+  "ledger": {
+    "physical_calls": 1391,
+    "known_tokens": 15064900,
+    "reserved_or_inflight_tokens": 0,
+    "new_unknowns": 0,
+    "recovery_prefix_cost": {
+      "known_tokens": 0,
+      "reserved_tokens": 0,
+      "physical_calls": 0
+    },
+    "stopped": false
+  },
+  "arms": {
+    "full": {
+      "metrics": {
+        "agent": {
+          "correct": 111,
+          "full_wins": 0,
+          "full_losses": 0,
+          "ties": 184,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        "step": {
+          "correct": 80,
+          "full_wins": 0,
+          "full_losses": 0,
+          "ties": 184,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        "joint": {
+          "correct": 77,
+          "full_wins": 0,
+          "full_losses": 0,
+          "ties": 184,
+          "mcnemar_exact_two_sided_p": 1.0
+        }
+      },
+      "valid": 174,
+      "response_slots": {
+        "before": 184,
+        "v28": 38,
+        "judge": 146,
+        "after": 146
+      },
+      "charged_tokens": 4818228,
+      "read_slots": 294,
+      "independent_separations": 41,
+      "skill_updates": 6,
+      "later_cases_using_new_action": 146,
+      "planner_reorders": 146,
+      "decision_changes_from_incumbent": 4
+    },
+    "contrast_off": {
+      "metrics": {
+        "agent": {
+          "correct": 111,
+          "full_wins": 2,
+          "full_losses": 2,
+          "ties": 180,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        "step": {
+          "correct": 79,
+          "full_wins": 3,
+          "full_losses": 2,
+          "ties": 179,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        "joint": {
+          "correct": 76,
+          "full_wins": 3,
+          "full_losses": 2,
+          "ties": 179,
+          "mcnemar_exact_two_sided_p": 1.0
+        }
+      },
+      "valid": 183,
+      "response_slots": {
+        "before": 184,
+        "v28": 38,
+        "judge": 146,
+        "after": 146
+      },
+      "charged_tokens": 4120234,
+      "read_slots": 294,
+      "independent_separations": 41,
+      "skill_updates": 6,
+      "later_cases_using_new_action": 146,
+      "planner_reorders": 146,
+      "decision_changes_from_incumbent": 2
+    },
+    "planner_experience_off": {
+      "metrics": {
+        "agent": {
+          "correct": 109,
+          "full_wins": 4,
+          "full_losses": 2,
+          "ties": 178,
+          "mcnemar_exact_two_sided_p": 0.6875
+        },
+        "step": {
+          "correct": 78,
+          "full_wins": 4,
+          "full_losses": 2,
+          "ties": 178,
+          "mcnemar_exact_two_sided_p": 0.6875
+        },
+        "joint": {
+          "correct": 75,
+          "full_wins": 4,
+          "full_losses": 2,
+          "ties": 178,
+          "mcnemar_exact_two_sided_p": 0.6875
+        }
+      },
+      "valid": 177,
+      "response_slots": {
+        "before": 184,
+        "v28": 38,
+        "judge": 146,
+        "after": 146
+      },
+      "charged_tokens": 4808448,
+      "read_slots": 296,
+      "independent_separations": 45,
+      "skill_updates": 6,
+      "later_cases_using_new_action": 144,
+      "planner_reorders": 0,
+      "decision_changes_from_incumbent": 5
+    },
+    "component_experience_off": {
+      "metrics": {
+        "agent": {
+          "correct": 109,
+          "full_wins": 3,
+          "full_losses": 1,
+          "ties": 180,
+          "mcnemar_exact_two_sided_p": 0.625
+        },
+        "step": {
+          "correct": 78,
+          "full_wins": 4,
+          "full_losses": 2,
+          "ties": 178,
+          "mcnemar_exact_two_sided_p": 0.6875
+        },
+        "joint": {
+          "correct": 75,
+          "full_wins": 4,
+          "full_losses": 2,
+          "ties": 178,
+          "mcnemar_exact_two_sided_p": 0.6875
+        }
+      },
+      "valid": 178,
+      "response_slots": {
+        "before": 184,
+        "v28": 50,
+        "judge": 134,
+        "after": 134
+      },
+      "charged_tokens": 4839821,
+      "read_slots": 290,
+      "independent_separations": 18,
+      "skill_updates": 0,
+      "later_cases_using_new_action": 0,
+      "planner_reorders": 46,
+      "decision_changes_from_incumbent": 1
+    },
+    "champion": {
+      "metrics": {
+        "agent": {
+          "correct": 111,
+          "full_wins": 2,
+          "full_losses": 2,
+          "ties": 180,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        "step": {
+          "correct": 79,
+          "full_wins": 3,
+          "full_losses": 2,
+          "ties": 179,
+          "mcnemar_exact_two_sided_p": 1.0
+        },
+        "joint": {
+          "correct": 76,
+          "full_wins": 3,
+          "full_losses": 2,
+          "ties": 179,
+          "mcnemar_exact_two_sided_p": 1.0
+        }
+      },
+      "valid": 184,
+      "response_slots": {},
+      "charged_tokens": 0,
+      "read_slots": 0,
+      "independent_separations": 0,
+      "skill_updates": 0,
+      "later_cases_using_new_action": 0,
+      "planner_reorders": 0,
+      "decision_changes_from_incumbent": 0
+    }
+  },
+  "splits": {
+    "development32": {
+      "n": 32,
+      "arms": {
+        "full": {
+          "metrics": {
+            "agent": {
+              "correct": 16,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "step": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "joint": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            }
+          },
+          "valid": 32
+        },
+        "contrast_off": {
+          "metrics": {
+            "agent": {
+              "correct": 16,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "step": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "joint": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            }
+          },
+          "valid": 32
+        },
+        "planner_experience_off": {
+          "metrics": {
+            "agent": {
+              "correct": 16,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "step": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "joint": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            }
+          },
+          "valid": 32
+        },
+        "component_experience_off": {
+          "metrics": {
+            "agent": {
+              "correct": 16,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "step": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "joint": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            }
+          },
+          "valid": 32
+        },
+        "champion": {
+          "metrics": {
+            "agent": {
+              "correct": 16,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "step": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            },
+            "joint": {
+              "correct": 12,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 32
+            }
+          },
+          "valid": 32
+        }
+      }
+    },
+    "remaining152": {
+      "n": 152,
+      "arms": {
+        "full": {
+          "metrics": {
+            "agent": {
+              "correct": 95,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 152
+            },
+            "step": {
+              "correct": 68,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 152
+            },
+            "joint": {
+              "correct": 65,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 152
+            }
+          },
+          "valid": 142
+        },
+        "contrast_off": {
+          "metrics": {
+            "agent": {
+              "correct": 95,
+              "full_wins": 2,
+              "full_losses": 2,
+              "ties": 148
+            },
+            "step": {
+              "correct": 67,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 147
+            },
+            "joint": {
+              "correct": 64,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 147
+            }
+          },
+          "valid": 151
+        },
+        "planner_experience_off": {
+          "metrics": {
+            "agent": {
+              "correct": 93,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 146
+            },
+            "step": {
+              "correct": 66,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 146
+            },
+            "joint": {
+              "correct": 63,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 146
+            }
+          },
+          "valid": 145
+        },
+        "component_experience_off": {
+          "metrics": {
+            "agent": {
+              "correct": 93,
+              "full_wins": 3,
+              "full_losses": 1,
+              "ties": 148
+            },
+            "step": {
+              "correct": 66,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 146
+            },
+            "joint": {
+              "correct": 63,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 146
+            }
+          },
+          "valid": 146
+        },
+        "champion": {
+          "metrics": {
+            "agent": {
+              "correct": 95,
+              "full_wins": 2,
+              "full_losses": 2,
+              "ties": 148
+            },
+            "step": {
+              "correct": 67,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 147
+            },
+            "joint": {
+              "correct": 64,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 147
+            }
+          },
+          "valid": 152
+        }
+      }
+    },
+    "without_pilot_gain_case": {
+      "n": 183,
+      "arms": {
+        "full": {
+          "metrics": {
+            "agent": {
+              "correct": 111,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 183
+            },
+            "step": {
+              "correct": 80,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 183
+            },
+            "joint": {
+              "correct": 77,
+              "full_wins": 0,
+              "full_losses": 0,
+              "ties": 183
+            }
+          },
+          "valid": 173
+        },
+        "contrast_off": {
+          "metrics": {
+            "agent": {
+              "correct": 111,
+              "full_wins": 2,
+              "full_losses": 2,
+              "ties": 179
+            },
+            "step": {
+              "correct": 79,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 178
+            },
+            "joint": {
+              "correct": 76,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 178
+            }
+          },
+          "valid": 182
+        },
+        "planner_experience_off": {
+          "metrics": {
+            "agent": {
+              "correct": 109,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 177
+            },
+            "step": {
+              "correct": 78,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 177
+            },
+            "joint": {
+              "correct": 75,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 177
+            }
+          },
+          "valid": 176
+        },
+        "component_experience_off": {
+          "metrics": {
+            "agent": {
+              "correct": 109,
+              "full_wins": 3,
+              "full_losses": 1,
+              "ties": 179
+            },
+            "step": {
+              "correct": 78,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 177
+            },
+            "joint": {
+              "correct": 75,
+              "full_wins": 4,
+              "full_losses": 2,
+              "ties": 177
+            }
+          },
+          "valid": 177
+        },
+        "champion": {
+          "metrics": {
+            "agent": {
+              "correct": 111,
+              "full_wins": 2,
+              "full_losses": 2,
+              "ties": 179
+            },
+            "step": {
+              "correct": 79,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 178
+            },
+            "joint": {
+              "correct": 76,
+              "full_wins": 3,
+              "full_losses": 2,
+              "ties": 178
+            }
+          },
+          "valid": 183
+        }
+      }
+    }
+  }
+}

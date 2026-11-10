@@ -1,0 +1,48 @@
+{
+  "n": 117,
+  "model": "deepseek-flash",
+  "endpoint": "https://api.deepseek.com",
+  "arms": [
+    "corex_span",
+    "holistic_batched"
+  ],
+  "archived_arms": [
+    "draft",
+    "full",
+    "local_control"
+  ],
+  "cohort_sha256": "14c93d432522e3d522ebe46be850e5b2bf9e43fea688fb97b48175d5ab85e9c9",
+  "source": "trail_gaia117_roles_20261110_v4",
+  "source_predictions_sha256": "463bfa9300cb97d05572525b22e1b0479586fbcc302dee2b96508962aa0e21ba",
+  "scorer_sha256": "37ac72c9d0382779a34d6a84ecca7c31ab97a669cf8e4140c1a81d2007a9e20a",
+  "code": {
+    "v28_upgrade/run_trail_role_full.py": "9c2d9eb7d1abf3b837126989e4ce2b5eafae98e5dbd4d3122d658ec816ed4157",
+    "v28_upgrade/run_trail_framework_pilot.py": "4149de2e538cf3f58661629e6ed3698d244d347ac8454b46b7b5e560bd0b6041",
+    "v28_upgrade/v28_rsi/trail_native.py": "4df8511a6cfe045178c01432a1566b8645a09eee5de8d3cb60cc15bba4563cf4",
+    "v28_upgrade/v28_rsi/trail_relations.py": "eb4602c367f56190718b1509f2b12323723a3d63eb3b7706c0438ccea148100f",
+    "v28_upgrade/v28_rsi/benchmarks.py": "49721c310ae9bd9d41f9bd13c7dc8a13537154099a7b7a0cb337fbf0beb38cc7",
+    "v28_upgrade/run_three_capability_trial.py": "4f7fba624092a2c734e455b5e9c917ae5917503b2e2a56d77716917daa5e5b99",
+    "v28_upgrade/run_skill_stream.py": "84c5fcf0645bf42befbff9f20dd991eefe502a7843bfb01b0ae2a8d0f5455d30",
+    "v28_upgrade/run_who184_accumulation.py": "603a05ca0659703d031c612a23507b252fe0ca2ea3664943bd255f7668afcedf",
+    "v28_upgrade/run_who184_guarded.py": "c5d50016d16bc4f73dcefcb34dac78dab4969acf9965141110d07c491c40ef9b",
+    "v28_upgrade/v28_rsi/pooled_http.py": "2599b30e40f282e290ee9907e1764f0808d91449ff91a7f7e41596403ad7e2fc",
+    "upgrade_v2/runtime/http_provider.py": "b734e1e8f9b326414294d196bd87914844058a5eb8073f1734c4f69661692e30",
+    "v28_upgrade/run_attribution.py": "399251a532190d3b39bf1aae285c6304fba28a086a2faf08acf3a213730f613b",
+    "v28_upgrade/run_capability_pilot.py": "ac546f19f83e5ace215394cccd69158d57824ce75b4fe1b5533e04503c816537",
+    "v28_upgrade/run_framework_live_ablation.py": "69b186f99352fcc9737f8b23e3f2d8ead5e6e60ad79670de4246cc8a0cf0f4db",
+    "v28_upgrade/v28_rsi/additive_io.py": "cffbfdae2c5a9143153986b7e73255b9c92a9feac8fef73c02a086f5d5a5cfc2",
+    "v28_upgrade/run_trail_span_comparison.py": "f45d62b3176d3acf803c41b8679f394244ed37d2817e2f7039b87213abe0af66"
+  },
+  "per_case_arm": {
+    "logical_calls": 4,
+    "read_slots": 16,
+    "known_plus_reserved_tokens": 360000
+  },
+  "physical_caps": {
+    "calls": 702,
+    "known_plus_reserved_tokens": 24000000
+  },
+  "comparison": "Identical DeepSeek, public catalogue, expanded windows, shared one-call draft and 3 new calls. Corex compares local error alternatives then resolves relationships. Holistic baseline groups bottom-up rubric inspection then top-down taxonomy mapping.",
+  "paper_reference": "https://arxiv.org/html/2605.14865v1#S4.T4",
+  "scope": "Same-budget batched structural implementation from the paper; original code unavailable in the checked sources. Not the per-span original schedule or a reported SOTA reproduction."
+}
