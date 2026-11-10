@@ -1,0 +1,992 @@
+{
+  "scope": "Controlled tau2 telecom repair, post-90 cohort from a reused 180-case development set. This is not an official full-dialogue leaderboard evaluation.",
+  "case_count": 90,
+  "same_case_caps": {
+    "model_calls": 49,
+    "tokens_including_reservations": 2000000,
+    "queries": 32,
+    "replays": 32,
+    "actions_per_replay": 10
+  },
+  "planner_comparison": {
+    "scores": {
+      "corex_evidence_fallback": 54,
+      "corex_verified_continuation": 54,
+      "corex_planned_continuation": 55
+    },
+    "planned_vs_fixed": {
+      "new_successes": [
+        152
+      ],
+      "lost_successes": [],
+      "net": 1
+    },
+    "case_152_local_action_ablation": {
+      "neither": {
+        "success": false,
+        "absolute_error": 1
+      },
+      "permission_only": {
+        "success": false,
+        "absolute_error": 1
+      },
+      "wifi_only": {
+        "success": false,
+        "absolute_error": 1
+      },
+      "both": {
+        "success": true,
+        "absolute_error": 0
+      }
+    }
+  },
+  "component_comparison": {
+    "n": 90,
+    "full": 55,
+    "batch_stop": false,
+    "arms": {
+      "contrast_off": {
+        "success": 53,
+        "rerun_upstream_success": 28,
+        "note_slots_removed": 0,
+        "cases_with_notes_removed": 0,
+        "different_diagnosis_event_or_agent": 3,
+        "lost_vs_full": [
+          91,
+          139,
+          141,
+          152,
+          156,
+          162,
+          177
+        ],
+        "gained_vs_full": [
+          94,
+          112,
+          129,
+          144,
+          174
+        ],
+        "errors": [
+          90,
+          91,
+          92,
+          97,
+          107,
+          113,
+          122,
+          123,
+          126,
+          127,
+          149,
+          156,
+          162,
+          172
+        ]
+      },
+      "component_experience_off": {
+        "success": 58,
+        "rerun_upstream_success": 31,
+        "note_slots_removed": 945,
+        "cases_with_notes_removed": 46,
+        "different_diagnosis_event_or_agent": 0,
+        "lost_vs_full": [
+          139,
+          152
+        ],
+        "gained_vs_full": [
+          111,
+          117,
+          132,
+          164,
+          174
+        ],
+        "errors": [
+          107,
+          112,
+          113,
+          122,
+          123,
+          172
+        ]
+      }
+    }
+  },
+  "component_use": {
+    "contrast_off": {
+      "direct_diagnoses": 68,
+      "same_event_and_agent": 65,
+      "different_reason_text": 68,
+      "unchanged_skill_library": 68,
+      "direct_diagnosis_used_in_upstream_model_request": 45,
+      "comparable_first_model_proposals": 45,
+      "changed_first_model_proposals": 36,
+      "comparable_first_native_action_lists": 66,
+      "changed_first_native_action_lists": 32,
+      "planner_dispatched": 21
+    },
+    "component_experience_off": {
+      "unchanged_skill_library": 68,
+      "cases_with_experience_removed": 46,
+      "comparable_first_model_proposals": 46,
+      "changed_first_model_proposals": 30,
+      "comparable_first_native_action_lists": 68,
+      "changed_first_native_action_lists": 34,
+      "planner_dispatched": 23
+    }
+  },
+  "control_exposure": {
+    "comparison_handoffs_to_repair": 68,
+    "cases_with_diagnosis_in_upstream_model_request": 46,
+    "cases_with_notes_in_upstream_model_request": 46,
+    "upstream_responses_to_note_bearing_requests": 893
+  },
+  "transport_sensitivity": {
+    "contrast_off": {
+      "excluded_unknown_case_ids": [
+        90,
+        91,
+        92,
+        97,
+        126,
+        127,
+        137,
+        156,
+        162
+      ],
+      "n": 81,
+      "full": 52,
+      "ablated": 53
+    },
+    "component_experience_off": {
+      "excluded_unknown_case_ids": [
+        112,
+        137
+      ],
+      "n": 88,
+      "full": 55,
+      "ablated": 58
+    }
+  },
+  "missing_common_initial": [
+    107,
+    113,
+    122,
+    123,
+    172
+  ],
+  "paired_success_by_ordinal": [
+    {
+      "ordinal": 90,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 91,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 92,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 93,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 94,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": true,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 95,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 96,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 97,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 98,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 99,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 100,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 101,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 102,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 103,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 104,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 105,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 106,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 107,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 108,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 109,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 110,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 111,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 112,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": true,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 113,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 114,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 115,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 116,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 117,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 118,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 119,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 120,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 121,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 122,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 123,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 124,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 125,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 126,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 127,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 128,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 129,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": true,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 130,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 131,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 132,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 133,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 134,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 135,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 136,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 137,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 138,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 139,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 140,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 141,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 142,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 143,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 144,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": true,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 145,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 146,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 147,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 148,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 149,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 150,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 151,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 152,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 153,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 154,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 155,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 156,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 157,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 158,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 159,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 160,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 161,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 162,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 163,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 164,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 165,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 166,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 167,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 168,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 169,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 170,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 171,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 172,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    },
+    {
+      "ordinal": 173,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 174,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 175,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 176,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 177,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": false,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 178,
+      "original_fallback": true,
+      "fixed_continuation": true,
+      "full_planner": true,
+      "contrast_off": true,
+      "component_experience_off": true
+    },
+    {
+      "ordinal": 179,
+      "original_fallback": false,
+      "fixed_continuation": false,
+      "full_planner": false,
+      "contrast_off": false,
+      "component_experience_off": false
+    }
+  ],
+  "provenance": {
+    "control_study": "tau2_original_fallback_planner_live90_20261110",
+    "component_ablation_study": "tau2_planner_component_ablation90_20261110",
+    "control_predictions_sha256": "cf2847bbc14400b1cdf11ca90b519739a74846f6f2cc0c9ba8466641ff9352ec",
+    "ablation_predictions_sha256": "be45bc9ed5a44fe71e3c6409893a96beeb5c67014aaae197437268a6a27783e5",
+    "ablation_protocol_sha256": "e9c358259b3683244f9b502c05cebc7e2a57e103bc93a335b42458194a79f83f",
+    "frozen_code_sha256": {
+      "v28_upgrade/run_repair_comparison.py": "e5d8cfb18800cf83a4ea5c9a41312e80d96cfdddd0ee6857f9f6f3ab66b79b53",
+      "v28_upgrade/run_v28_additive_upgrade.py": "23c741fd01ee7117072b360038afd2cfcb08979751dc96ba0ec3217d15fb7046",
+      "v28_upgrade/run_three_capability_trial.py": "4f7fba624092a2c734e455b5e9c917ae5917503b2e2a56d77716917daa5e5b99",
+      "v28_upgrade/run_who184_accumulation.py": "603a05ca0659703d031c612a23507b252fe0ca2ea3664943bd255f7668afcedf",
+      "v28_upgrade/run_who184_guarded.py": "c5d50016d16bc4f73dcefcb34dac78dab4969acf9965141110d07c491c40ef9b",
+      "v28_upgrade/run_skill_stream.py": "84c5fcf0645bf42befbff9f20dd991eefe502a7843bfb01b0ae2a8d0f5455d30",
+      "v28_upgrade/run_executable_skill_trial.py": "796cc02638a686cbfd1085acdf58a0e0c6177bf8a25d2ff91701f2d4e91e9c9e",
+      "v28_upgrade/run_capability_pilot.py": "ac546f19f83e5ace215394cccd69158d57824ce75b4fe1b5533e04503c816537",
+      "v28_upgrade/run_attribution.py": "399251a532190d3b39bf1aae285c6304fba28a086a2faf08acf3a213730f613b",
+      "v28_upgrade/run_repair.py": "92fb01f75ade106eb9bd37bcc6bb53bb4127cd909ca8b2945911dc1a9b862831",
+      "v28_upgrade/v28_rsi/__init__.py": "9a7dd74b21249b41375f26e3df56e2bbaecdff235031dcb71218433695096707",
+      "v28_upgrade/v28_rsi/_vendor/__init__.py": "35e8a4d0450445fc55542d816476c18da1fccd71c3b39783c9b0cc3546920ee2",
+      "v28_upgrade/v28_rsi/_vendor/aig_paper_run_r7.py": "c1a1185809ae82fdc276577373c08d3207ec667cd0b664e95f99fd3e42ea2d42",
+      "v28_upgrade/v28_rsi/_vendor/candidate_v28.py": "6cbd44d65c56c752404a33aca1a2b8472648c57cba3974aee5687a1f28d69014",
+      "v28_upgrade/v28_rsi/_vendor/corex_anchor_v2.py": "9d9f9a31dff314410657d4860f5b5f2957812f83623302949f8c70829b221452",
+      "v28_upgrade/v28_rsi/_vendor/corex_population_v1.py": "2c3956ce47cc54369e1c666c8d0b49118a9d6ef484a1122a4431456583cd46e7",
+      "v28_upgrade/v28_rsi/_vendor/reader_judger_full_v11.py": "c540def7fffd503496a24cf6bf40a62b21580f55a44b9e5b1effbc22b29fa527",
+      "v28_upgrade/v28_rsi/_vendor/reader_judger_v10.py": "a00404b9ab743c1fe26e0759bbf1639c371c27c850afbb999f7965ece4da9ad3",
+      "v28_upgrade/v28_rsi/accumulating_policy.py": "6a9aa889e0c3eaa59d5a44bfda40db6b47cd352bd8640558bc0212af223ef6aa",
+      "v28_upgrade/v28_rsi/additive_io.py": "cffbfdae2c5a9143153986b7e73255b9c92a9feac8fef73c02a086f5d5a5cfc2",
+      "v28_upgrade/v28_rsi/additive_learning.py": "c93a2bc825643227d27476ba741fc6ece01cb53cd4c77f46bf51054a41934bd1",
+      "v28_upgrade/v28_rsi/additive_memory.py": "1b4a18568e1c928ac8d842ee6608e295d209f1de584408cd4eb380b769e84193",
+      "v28_upgrade/v28_rsi/additive_repair.py": "c63ed26bc4faa2d4c46632b9bbd3767f8b8a77a0d0119c0a072b6cd241f9597f",
+      "v28_upgrade/v28_rsi/additive_skill_protocol.py": "24ee809c475171f33d510f6c874e736c7d638d591e14e34ea5c3224147ecb254",
+      "v28_upgrade/v28_rsi/benchmarks.py": "49721c310ae9bd9d41f9bd13c7dc8a13537154099a7b7a0cb337fbf0beb38cc7",
+      "v28_upgrade/v28_rsi/capability_agent.py": "d046fddd3410d425bcfc7e06581dc90d8ae9ee67e66d0f55afd0b44578a87841",
+      "v28_upgrade/v28_rsi/capability_seeds.py": "491ef23e81897a71c771454320e58571c1de9450c617046acfa36cb5d776ce98",
+      "v28_upgrade/v28_rsi/complete_process_feedback.py": "ed275c2bd4a68526dd232f2b6e14fd22cbc9e125ac6d6ade4131fca81d48c0cc",
+      "v28_upgrade/v28_rsi/contrast_program_seed.py": "a6a6b37293937b367b21bc8d6ca98f1b70163429560d3ee676cfaeb9e8ec0fcd",
+      "v28_upgrade/v28_rsi/core.py": "921b38278504ddc339ebf90ef1226f502a9048e4cc07a95f8deef6ee9b1cc303",
+      "v28_upgrade/v28_rsi/correctable_policy.py": "d795373edf786704e7d0b8e5a4b715ea06bccba0d09576be9862df44572faac5",
+      "v28_upgrade/v28_rsi/coverage_program_seed.py": "3b5492e2ee41f0fa131ade02af3e83803759229ccd602b70d602a49fc09e9059",
+      "v28_upgrade/v28_rsi/declarative_agent.py": "30565fbe4a79dc6223da662fb3b873ec12969439b6767ca963db474922588126",
+      "v28_upgrade/v28_rsi/declarative_policy.py": "20a6578fc8742519fa86a68cbe8944d3216193c45f236d22013e255fe7625c6f",
+      "v28_upgrade/v28_rsi/delta_capability_modifier.py": "b313a47af4c33392eb0312c69e17c4bf698f695534823f7b251164e6cd9b8617",
+      "v28_upgrade/v28_rsi/delta_program_seed.py": "7b6a1bdc36108c980c843d2d8048bc1fd902e22ef7e3b661cb7d5a74585f8fa2",
+      "v28_upgrade/v28_rsi/discriminating_feedback.py": "e6e99972006112c5460f09f978c7c8e7a7dbf1f438f8c9f1db1d726443288204",
+      "v28_upgrade/v28_rsi/evidence_program_seed.py": "3dfa07f88527c2e67336333923abb9d2088be53d7b7a2bbcb988a8c5af7fd05f",
+      "v28_upgrade/v28_rsi/evolution.py": "a1252ce44e79648ccc03cd3a28472792c390acf9a25b1a78405d9dc031f61598",
+      "v28_upgrade/v28_rsi/executable_repair_skills.py": "31788515fd772197a83ec2afbc2722fc92576b98688f8f66cfad21b64a556908",
+      "v28_upgrade/v28_rsi/experience_feedback.py": "5e7106d5e9cf83d22668d35d6f981eb08b67e787f6da78b654850bec5684a17e",
+      "v28_upgrade/v28_rsi/external_prompt_policy.py": "64bb77cf87d7f19ad1a58efc1477fb6daed43ad80d6a5062609f17474623167a",
+      "v28_upgrade/v28_rsi/fragment_program_seed.py": "6090a5b62c0abb43c18fbc4e83b08672ccd0d35843331691eb57a9fe56d27020",
+      "v28_upgrade/v28_rsi/frontend.py": "732b45c64a7e7ff062db8a554142100da902b22363c9b6babcb58bd3f9e6b258",
+      "v28_upgrade/v28_rsi/frontier_program_seed.py": "f3ea4fce11f5589a08be1d346f1d7e8121b485874ebae07dba0d27ab151419a8",
+      "v28_upgrade/v28_rsi/gated_program_seed.py": "8d5fbbb627de77d9d652a51e19b817799ca5152d9636afc7461e18827b204287",
+      "v28_upgrade/v28_rsi/judger_lenses.py": "49be31e8b78b35aabb9dca9cd434ddcb9dd3ec72e73d7bd225eea6735e68d219",
+      "v28_upgrade/v28_rsi/ledger_program_seed.py": "48bf74e40734b09054d2f189c8aede57484dd87efbce09bc9567b9ab92563b42",
+      "v28_upgrade/v28_rsi/ledger_prompt_overlay.py": "0cca43762281b7abf7ed77526737035311e6111317e1d79ee86578e12a63eb05",
+      "v28_upgrade/v28_rsi/meta_utility.py": "5221e8890a7414c6fa0cc16b4c3a75ffc7aa04643ca825130c7fa0a04987223d",
+      "v28_upgrade/v28_rsi/paired_oracle.py": "99104d60f0a674ebf03cf8dcbdc0b41ff7ea4b94a23018356ef3f39bb76cc62a",
+      "v28_upgrade/v28_rsi/pooled_http.py": "2599b30e40f282e290ee9907e1764f0808d91449ff91a7f7e41596403ad7e2fc",
+      "v28_upgrade/v28_rsi/procedural_memory.py": "463fb499233a4edf1a315cbb831d1a26b39d1c1ccd7d76e38896caf567efbde3",
+      "v28_upgrade/v28_rsi/process_trigger.py": "2bfbb14930e2449947f2187900c29af9821fd4379386d92e31eabeb309345f1a",
+      "v28_upgrade/v28_rsi/program_agent.py": "1525d501e109f49ce85bc7be9254f0c95c5f608cd7c55eb1b1d388084455cb70",
+      "v28_upgrade/v28_rsi/program_runtime.py": "3ac6287889b435b48fc46c09239223db5bbae053c77e1844f73ad103eccfabfa",
+      "v28_upgrade/v28_rsi/program_seed.py": "0d5308848a68465674402048a349036a7fd01cdfea129c96195ffc69af6beed2",
+      "v28_upgrade/v28_rsi/query_bindings.py": "cbfed8ab094cdfb9b5672d86155b24b366c5ccb043013073aa5e2cfb3bf43756",
+      "v28_upgrade/v28_rsi/recursive.py": "c1f0f38cdcd2fa11176da99050e6f41a05ef72febdd4d19422abe4f03c3cb622",
+      "v28_upgrade/v28_rsi/repair.py": "6527deb5cd63638f1be589fd926ae70499b9adfe646c0fef7f07044961d06626",
+      "v28_upgrade/v28_rsi/repair_archive.py": "8d14d77f2e69dfc515440c6994f32fbf826cfedf972e6284b019ecda59667993",
+      "v28_upgrade/v28_rsi/repair_fragments.py": "ac0bee2aa137be62249c2cc60c114227884eeddfd5a08d14676133053a0e271f",
+      "v28_upgrade/v28_rsi/repair_frontier.py": "e09449db2f90fa2a143f6c3e99ec30f9dbe62b7ecafb23d31563d2d22ecc3e45",
+      "v28_upgrade/v28_rsi/repair_prompt_trial.py": "0788c2a46f81c8791f6930ea7cb8ae6ea8f980b19dcf16c669fe06716e126071",
+      "v28_upgrade/v28_rsi/replay_memory_repair.py": "7160c3a9fd01e3a198e5f5df5ad0aabce90e9d801d0abe1b6840be4e357c49ff",
+      "v28_upgrade/v28_rsi/role_program_seed.py": "85bb5b369978bb6de5eb304f7756133968118b41bb759bafba58f1610d888d1e",
+      "v28_upgrade/v28_rsi/rule_admission.py": "659d1c8fa27de556380cf1231331fa20156665767e4f937d7ab28635e960f241",
+      "v28_upgrade/v28_rsi/selective_evidence_program_seed.py": "e8db272d5350d4ff786988cc6d9240661092e7f44d4cc4ff54df1bfe886eed28",
+      "v28_upgrade/v28_rsi/self_evidence_program_seed.py": "e1ad678e49151b5b1234cd76e6518fbff8a6056943bb4f85242c79ce3a35cc77",
+      "v28_upgrade/v28_rsi/skill_delta.py": "30f9614572cf7d7c9d0ce9b8a00f40cbf82721c4efa7691048698b2b6b86e740",
+      "v28_upgrade/v28_rsi/skill_training_data.py": "97d8c2de65bfd6fa7f612c7c9526c6aa4c6847f36dc8dfc5bf3bae0407866a87",
+      "v28_upgrade/v28_rsi/staged_evidence_program_seed.py": "292e7549b19f7220843ae50ad1dcf657e0bde94ea0cb15115ad5b97817f9400c",
+      "v28_upgrade/v28_rsi/strong_ledger_agent.py": "e5da5aa9a5f7630e6ecbc7fc9d7259115d0d867b2662f4976d12311f93e55f6f",
+      "v28_upgrade/v28_rsi/strong_ledger_policy.py": "bdce3d290a0185ddd2a0e27714e91dbf9148e318f35cddd89afba524a26c31e3",
+      "v28_upgrade/v28_rsi/terminal_sources.py": "cab5837aed0fd0d9a2b7a34d51846bf08fb0b5a6e47beebf538400f46d38357f",
+      "v28_upgrade/v28_rsi/three_capabilities.py": "f8e30e61688ef10e05aa49793649f9aac67216a79d77061a1f8e668ac483af39",
+      "v28_upgrade/v28_rsi/trail_native.py": "4df8511a6cfe045178c01432a1566b8645a09eee5de8d3cb60cc15bba4563cf4",
+      "v28_upgrade/v28_rsi/trail_relations.py": "eb4602c367f56190718b1509f2b12323723a3d63eb3b7706c0438ccea148100f",
+      "v28_upgrade/v28_rsi/witness_packets.py": "b8ff0d428bab054f9472b1b9e66bd7e4f3c20c311a8f92728cc94daa8d693128",
+      "implementation/corex_rsi/tau2_adapter.py": "2f512b16c81e051295d7822d6b187167c981b3d7d2a7718070e7a9d1fc953b12",
+      "upgrade_v2/runtime/http_provider.py": "b734e1e8f9b326414294d196bd87914844058a5eb8073f1734c4f69661692e30",
+      "v28_upgrade/draft_rsi/repair_predicates.py": "89afb442c183c5ea13c716903eee5a19502b0a06b24f88e119f8b8ad94977f06",
+      "v28_upgrade/run_tau2_planner_component_ablation.py": "edb662fd6414521416609bc6f196437db8b077fcb19e6dc4694128afee7957d6"
+    }
+  }
+}
