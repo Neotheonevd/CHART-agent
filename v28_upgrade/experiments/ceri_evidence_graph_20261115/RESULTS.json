@@ -1,0 +1,581 @@
+{
+  "who_and_when": {
+    "n": 184,
+    "later_ablation": {
+      "full": {
+        "agent": 116,
+        "step": 82,
+        "joint": 79
+      },
+      "fixed": {
+        "agent": 116,
+        "step": 82,
+        "joint": 79
+      },
+      "previous_handoff": {
+        "agent": 116,
+        "step": 82,
+        "joint": 79
+      },
+      "champion": {
+        "agent": 111,
+        "step": 79,
+        "joint": 76
+      }
+    },
+    "paper_adaptations": {
+      "defa_paper": {
+        "n": 184,
+        "joint": 57
+      },
+      "emfa_paper": {
+        "n": 184,
+        "joint": 50
+      }
+    }
+  },
+  "tau2": {
+    "previous_full": {
+      "completed": {
+        "ceri_graph_a": 114,
+        "ceri_graph_ab": 114,
+        "ceri_graph_abc": 114
+      },
+      "scored": {
+        "ceri_graph_a": 95,
+        "ceri_graph_ab": 95,
+        "ceri_graph_abc": 95
+      },
+      "common_scored": 95,
+      "success": {
+        "ceri_graph_a": 91,
+        "ceri_graph_ab": 93,
+        "ceri_graph_abc": 93
+      },
+      "actual_quota_reads": {
+        "ceri_graph_a": 88,
+        "ceri_graph_ab": 93,
+        "ceri_graph_abc": 92
+      },
+      "bottom_vs_learning": {
+        "n": 95,
+        "left": 93,
+        "right": 93,
+        "gains": [
+          58,
+          107
+        ],
+        "losses": [
+          64,
+          92
+        ]
+      },
+      "old_vs_new_joint_three": {
+        "n": 94,
+        "left": 93,
+        "right": 92,
+        "gains": [
+          105
+        ],
+        "losses": [
+          64,
+          92
+        ]
+      },
+      "after_activation": {
+        "activation_case": 12,
+        "bottom_vs_learning": {
+          "n": 86,
+          "left": 84,
+          "right": 84,
+          "gains": [
+            58,
+            107
+          ],
+          "losses": [
+            64,
+            92
+          ]
+        },
+        "on_reuse_pairs": {
+          "n": 18,
+          "left": 16,
+          "right": 17,
+          "gains": [
+            58,
+            107
+          ],
+          "losses": [
+            64
+          ]
+        },
+        "actual_quota_reads": {
+          "ceri_graph_a": 77,
+          "ceri_graph_ab": 83,
+          "ceri_graph_abc": 82
+        }
+      }
+    },
+    "account_reuse_cases": [
+      53,
+      54,
+      55,
+      58,
+      64,
+      69,
+      70,
+      71,
+      72,
+      78,
+      86,
+      89,
+      97,
+      100,
+      105,
+      107,
+      109,
+      111
+    ],
+    "same_checkpoint_13": {
+      "n_paired_scored": 13,
+      "success": {
+        "fixed": 13,
+        "learned": 13
+      },
+      "quota_reads": {
+        "fixed": 15,
+        "learned": 11
+      },
+      "gains": [],
+      "losses": [],
+      "net": 0,
+      "pairs": [
+        {
+          "fixed": {
+            "case": 53,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 18,
+            "tokens": 127555
+          },
+          "learned": {
+            "case": 53,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 31,
+            "tokens": 220349
+          }
+        },
+        {
+          "learned": {
+            "case": 54,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 16,
+            "tokens": 112506
+          },
+          "fixed": {
+            "case": 54,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 10,
+            "tokens": 72384
+          }
+        },
+        {
+          "fixed": {
+            "case": 55,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 18,
+            "tokens": 136076
+          },
+          "learned": {
+            "case": 55,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 14,
+            "tokens": 96729
+          }
+        },
+        {
+          "learned": {
+            "case": 58,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 25,
+            "tokens": 179676
+          },
+          "fixed": {
+            "case": 58,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 27,
+            "tokens": 204936
+          }
+        },
+        {
+          "learned": {
+            "case": 60,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 18,
+            "tokens": 101466
+          },
+          "fixed": {
+            "case": 60,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 30,
+            "tokens": 196032
+          }
+        },
+        {
+          "learned": {
+            "case": 64,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 21,
+            "tokens": 157787
+          },
+          "fixed": {
+            "case": 64,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 24,
+            "tokens": 183710
+          }
+        },
+        {
+          "fixed": {
+            "case": 69,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 44,
+            "tokens": 278589
+          },
+          "learned": {
+            "case": 69,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 0,
+            "calls": 36,
+            "tokens": 220717
+          }
+        },
+        {
+          "fixed": {
+            "case": 71,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 2,
+            "calls": 31,
+            "tokens": 219428
+          },
+          "learned": {
+            "case": 71,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 30,
+            "tokens": 212454
+          }
+        },
+        {
+          "learned": {
+            "case": 74,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 14,
+            "tokens": 82750
+          },
+          "fixed": {
+            "case": 74,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 12,
+            "tokens": 71115
+          }
+        },
+        {
+          "learned": {
+            "case": 78,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 24,
+            "tokens": 157506
+          },
+          "fixed": {
+            "case": 78,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 32,
+            "tokens": 220846
+          }
+        },
+        {
+          "learned": {
+            "case": 100,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 0,
+            "calls": 29,
+            "tokens": 170796
+          },
+          "fixed": {
+            "case": 100,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 42,
+            "tokens": 268388
+          }
+        },
+        {
+          "fixed": {
+            "case": 107,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 28,
+            "tokens": 211505
+          },
+          "learned": {
+            "case": 107,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 24,
+            "tokens": 175692
+          }
+        },
+        {
+          "fixed": {
+            "case": 111,
+            "arm": "fixed",
+            "success": true,
+            "scored": true,
+            "quota_reads": 2,
+            "calls": 49,
+            "tokens": 359848
+          },
+          "learned": {
+            "case": 111,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 48,
+            "tokens": 354934
+          }
+        }
+      ]
+    },
+    "new_failure_checkpoints": {
+      "n_paired_scored": 3,
+      "success": {
+        "fixed": 0,
+        "learned": 2
+      },
+      "quota_reads": {
+        "fixed": 3,
+        "learned": 3
+      },
+      "gains": [
+        12,
+        109
+      ],
+      "losses": [],
+      "net": 2,
+      "pairs": [
+        {
+          "learned": {
+            "case": 12,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 21,
+            "tokens": 151055
+          },
+          "fixed": {
+            "case": 12,
+            "arm": "fixed",
+            "success": false,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 27,
+            "tokens": 211702
+          }
+        },
+        {
+          "fixed": {
+            "case": 105,
+            "arm": "fixed",
+            "success": false,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 5,
+            "tokens": 38795
+          },
+          "learned": {
+            "case": 105,
+            "arm": "learned",
+            "success": false,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 7,
+            "tokens": 51395
+          }
+        },
+        {
+          "fixed": {
+            "case": 109,
+            "arm": "fixed",
+            "success": false,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 3,
+            "tokens": 28014
+          },
+          "learned": {
+            "case": 109,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 1,
+            "calls": 8,
+            "tokens": 65858
+          }
+        }
+      ]
+    },
+    "confirmed_blocker_rescue": {
+      "n_paired_scored": 2,
+      "success": {
+        "fixed": 0,
+        "learned": 2
+      },
+      "quota_reads": {
+        "fixed": 0,
+        "learned": 0
+      },
+      "gains": [
+        64,
+        92
+      ],
+      "losses": [],
+      "net": 2,
+      "pairs": [
+        {
+          "learned": {
+            "case": 64,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 0,
+            "calls": 4,
+            "tokens": 26931
+          },
+          "fixed": {
+            "case": 64,
+            "arm": "fixed",
+            "success": false,
+            "scored": true,
+            "quota_reads": 0,
+            "calls": 2,
+            "tokens": 17365
+          }
+        },
+        {
+          "learned": {
+            "case": 92,
+            "arm": "learned",
+            "success": true,
+            "scored": true,
+            "quota_reads": 0,
+            "calls": 9,
+            "tokens": 62149
+          },
+          "fixed": {
+            "case": 92,
+            "arm": "fixed",
+            "success": false,
+            "scored": true,
+            "quota_reads": 0,
+            "calls": 2,
+            "tokens": 15778
+          }
+        }
+      ]
+    }
+  },
+  "trail_gaia": {
+    "n": 117,
+    "location_category_joint": {
+      "draft": 0.1951843977485003,
+      "full": 0.21032168211655392,
+      "local_control": 0.21264471520881778,
+      "corex_span": 0.21618319951653284,
+      "holistic_batched": 0.21174388289772905
+    },
+    "joint_pairs": {
+      "corex_span_vs_local_control": {
+        "wins": 19,
+        "losses": 11,
+        "ties": 87
+      },
+      "corex_span_vs_holistic_batched": {
+        "wins": 14,
+        "losses": 10,
+        "ties": 93
+      },
+      "holistic_batched_vs_local_control": {
+        "wins": 15,
+        "losses": 11,
+        "ties": 91
+      }
+    }
+  }
+}

@@ -36,6 +36,7 @@ class ReadCheckpoint(V28Checkpoint):
         super().__init__(case,request)
         self.register_history(history)
         self._read_sources=[]
+        self._offered_cards=[]
 
     def record_read(self,card_id,step,offset,text,original):
         if not text or original[offset:offset+len(text)]!=text:
@@ -43,6 +44,18 @@ class ReadCheckpoint(V28Checkpoint):
         value={'card_id':card_id,'step':step,'offset':offset,'quote':text}
         self._read_sources.append(value)
         return {'card_id':card_id,'quote':text}
+
+    def offer_original_event(self, card_id):
+        """Expose an immutable source card as a hypothesis without an invented explanation."""
+        if any(c['id'] == card_id for c in self._payload['event_cards']):
+            return False
+        card = self._registry.get(card_id)
+        if card is None:
+            return False
+        self._payload['event_cards'].append(copy.deepcopy(card))
+        self.verify_invariants()
+        self._offered_cards.append(card_id)
+        return True
 
     def check_citation(self,citation):
         if super().check_citation(citation):
@@ -129,9 +142,17 @@ class ReadCheckpoint(V28Checkpoint):
 
     def comparison_request(self):
         request=super().comparison_request()
-        if self._read_sources:
+        if self._read_sources or self._offered_cards:
             user=json.loads(request['messages'][1]['content'])
-            user['original_tool_reads']=copy.deepcopy(self._read_sources)
+            if self._read_sources:
+                user['original_tool_reads']=copy.deepcopy(self._read_sources)
+            for card_id in self._offered_cards:
+                card=self._registry[card_id]
+                candidates=user['candidates']
+                if any(c['step']==card['step'] and c['agent']==card['agent'] for c in candidates):
+                    continue
+                candidate=_vendor_candidate._base_candidate(self.case_id,card,{},'original_source',0)
+                candidates.append(dict(candidate,label=f'C{len(candidates)+1}'))
             request['messages'][1]['content']=json.dumps(user,ensure_ascii=False)
         return request
 

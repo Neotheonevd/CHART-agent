@@ -163,7 +163,7 @@ def lookup(checkpoint, history, cards, spans, action, fact, incumbent, *, previo
                          incumbent, previous_reads=previous_reads)
 
 
-def schedule(plan, fact, perform):
+def schedule(plan, fact, perform, *, use_followup=False):
     """Spend a second read slot only when the first does not surface a predicted fact."""
     reads = perform(plan['first'], ())
     incumbent = terms(fact['incumbent_prediction'])
@@ -174,7 +174,7 @@ def schedule(plan, fact, perform):
     first_status = ('no_source' if not quotes else
                     'prediction_terms_found' if any(side and side <= first_terms for side in distinctive)
                     else 'prediction_terms_missing')
-    followup = plan['followup'] if first_status != 'prediction_terms_found' else None
+    followup = plan['followup'] if use_followup or first_status != 'prediction_terms_found' else None
     steps = [{'slot': 'first', 'skill': plan['first'], 'feedback': first_status}]
     if followup is not None:
         next_reads = perform(followup, reads)

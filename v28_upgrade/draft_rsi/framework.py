@@ -24,6 +24,8 @@ class FrameworkTrial(ProbeTrial):
 
     def plan(self, fact, *, shadow=False):
         plan = super().plan(fact, shadow=shadow)
+        if not shadow and self.checking_draft(fact):
+            return {'first':self.pending['parent'],'followup':self.pending['child']}
         if plan is None or shadow or not self.switches['planner'] or not plan['followup']:
             return plan
         kind = fact['kind']
@@ -36,12 +38,23 @@ class FrameworkTrial(ProbeTrial):
             return {'first': plan['followup'], 'followup': plan['first']}
         return plan
 
+    def checking_draft(self, fact):
+        return bool(getattr(self,'live_ablation',False) and self.pending
+                    and self.pending['kind']==fact['kind'])
+
+    def record_pair(self, receipt):
+        parent = self.active_hash
+        super().record_pair(receipt)
+        if self.active_hash != parent:
+            self.skill_parent = parent
+
     def observe(self, result):
         fact, dispatch = result['dispute'], result.get('dispatch')
         if not fact or not dispatch:
             return
         kind = fact['kind']
         steps = dispatch['steps']
+        draft_test = dispatch.get('draft_test', False)
         report = result.get('probe_judgment') or {}
         locators = set()
         if report.get('separating'):
@@ -55,12 +68,13 @@ class FrameworkTrial(ProbeTrial):
             self.route_history[kind, digest(action)] = [hits + int(receipt.get('handle') in locators), count + 1]
         self.execution.append({'kind': kind, 'skill_hash': result['skill_hash'],
                                'parent_hash': self.skill_parent, 'actions': deepcopy(steps),
-                               'updated_action_executed': any(step['skill'] not in (
+                               'updated_action_executed': not draft_test and any(step['skill'] not in (
                                    self.initial_policy['probes'][kind], self.initial_policy['followup_probes'][kind])
                                    for step in steps),
-                               'planner_reordered': steps[0]['skill'] != self.active_policy['probes'][kind],
+                               'draft_action_tested': draft_test,
+                               'planner_reordered': not draft_test and steps[0]['skill'] != self.active_policy['probes'][kind],
                                'independent_separation': bool(locators)})
-        if self.mode == 'fixed' or not self.switches['components'] or len(steps) < 2 or locators:
+        if self.mode == 'fixed' or not self.switches['components'] or len(steps) < 2 or locators or self.pending:
             return
         # A witnessed two-probe failure proposes a different grounded read route.
         # The experimental arm deploys the structurally valid draft on later cases.
@@ -73,11 +87,22 @@ class FrameworkTrial(ProbeTrial):
                                      ('failure_backtrace', 'failure'),
                                      ('tool_precondition', 'incumbent'))
                   if op != first['op']]
-        tried = [draft['old'] for draft in self.drafts if draft['kind'] == kind]
+        tried = [draft['child'] for draft in self.drafts if draft['kind'] == kind]
         child = next((route for route in routes if route != followup and route not in tried), None)
         if child is None:
             return
         parent = self.active_hash
+        if getattr(self, 'live_ablation', False):
+            if followup is None:
+                return
+            entry = {'base_hash':parent,'kind':kind,'slot':'followup','parent':deepcopy(followup),'child':child,
+                     'validation':'pending','activated':False,'pairs':[],'feedback':deepcopy(steps)}
+            prior = [draft for draft in self.inherited_drafts if draft.get('kind')==kind]
+            if prior:
+                entry['inherits'] = digest(prior[-1])
+            self.pending = entry
+            self.drafts.append(entry)
+            return
         draft = {'parent_hash': parent, 'kind': kind, 'old': deepcopy(followup),
                  'child': child, 'feedback': deepcopy(steps), 'activated': True}
         if self.inherited_drafts and self.inherited_drafts[-1].get('activated_hash') == parent:

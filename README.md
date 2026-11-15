@@ -1,20 +1,26 @@
-# CoREx RSI
+# CERI
 
-This private repository contains the CoREx framework built on v28. It uses grounded experience, reusable skills, and a planner that chooses which evidence to collect next. The relation expert proposes competing explanations. The Reader retrieves original source spans and an independent Judger checks the two predictions before the framework changes the attribution.
+CERI (formerly CoREx) attributes and repairs agent failures. The evidence graph tracks how a suspected error originates, propagates, or is corrected. Local competing explanations identify the observation that would change the judgment, and the Reader retrieves the corresponding source spans. The repair graph tracks confirmed blockers, interventions, and goal retests. Its feedback guides which diagnostic or repair capability to improve and when a validated experience can be reused.
 
-## Current τ2 repair handoff
+## Current evidence
 
-The frozen joint-evidence planner and the learned stopping version both repair **68/90** cases on the sealed τ2 development traces. The learned version saves 13 evidence reads and 4 native replays. Start with the [handoff notes](v28_upgrade/experiments/tau2_joint_planner_68_20261110/README.md) and open any case from the [replay index](v28_upgrade/experiments/tau2_joint_planner_68_20261110/CASE_INDEX.md).
+- **Who&When (184 traces).** The later evidence-graph run reached 79 exact agent-and-step matches. The learning and fixed arms in that run tied at 79.
+- **τ² Telecom (114 scheduled tasks).** In the finished persistent-repair run, 95 tasks had valid scores for all three arms. Fixed, component-experience, and graph-guided learning arms solved 91, 93, and 93. The learning arm changed the next action in 18 tasks. It solved 92 of the 94 tasks shared with the earlier 93/94 run.
+- **τ² matched checkpoints.** In the 13-pair comparison, both methods solved 13 tasks, and quota reads fell from 15 to 11. The follow-up on three historical failures was 0/3 fixed versus 2/3 with reuse. The blocker guard rescued both of two separately selected automatic-handoff checkpoints. These development comparisons isolate specific mechanisms.
+- **TRAIL-GAIA (117 traces).** The earlier span-based comparison scored 21.62% on joint location and category versus 21.17% for the batched holistic control. The new directional-read comparison and the full τ² blocker-guard evaluation were pending when this snapshot was prepared.
 
-## Entry points
+See the [curated results and paired counts](v28_upgrade/experiments/ceri_evidence_graph_20261115/RESULTS.json).
 
-- `v28_upgrade/run_framework_ablation.py` runs the matched offline attribution ablation. The full configuration and the controls share the same initial policy and per-case caps. The three switches disable the contrastive decision rule, planner experience, or Reader skill updates. The combined no-RSI control disables both update paths.
-- `v28_upgrade/run_three_capability_trial.py` runs the original three-capability experiment. `v28_upgrade/run_repair_comparison.py` runs the native repair comparison against the archived repair reference.
-- `v28_upgrade/run_tau2_planner_component_ablation.py` isolates the effect of explanation comparison or inherited procedural notes on the same τ2 repair cohort. The [repair handoff](v28_upgrade/experiments/tau2_planner_handoff_20261110/README.md) records the results, frozen inputs, and experiment entry points.
-- `v28_upgrade/run_tau2_adaptive_evidence_planner.py` implements scoped joint evidence checks and candidate switching. `v28_upgrade/run_tau2_learned_stopping_ablation.py` fits the stopping rule on the earlier failure traces and runs the cumulative ablation.
+## Current entry points
 
-The attribution ablation uses the frozen 76/184 Joint v28 reference as its starting point. On the historical development 32, all arms obtained 12/32 Joint in a conditional offline replay. The full arm made six skill updates. Twelve later cases used a changed read action and eleven used a reordered plan. Only one full-arm case had a reusable independent evidence judgment and no final recorded judgments matched the new context, so this run measures execution changes and cannot determine the effect on attribution accuracy. See `v28_upgrade/experiments/framework_ablation_20261110/RESULTS.json`.
+Run these from `v28_upgrade/` with the local inputs of the corresponding study.
 
-## Local inputs
+| Experiment | Entry point |
+|---|---|
+| Who&When evidence flow and Reader-policy ablation | `run_who_edge_rsi.py`, `run_who_reallocated_stop.py` |
+| TRAIL-GAIA relation-directed reads | `run_trail_graph_coverage_queue.py` |
+| τ² account evidence reuse | `run_tau2_persistent_checkpoint13.py`, `run_tau2_persistent_new_failures.py` |
+| τ² retained-blocker repair and full evaluation | `run_tau2_pending_blocker_pair.py`, `run_tau2_pending_blocker_full.py` |
+| τ² offline repair checks and full-run audit | `audit_tau2_persistent_repair.py`, `audit_tau2_persistent_full.py` |
 
-The runners require local benchmark data, raw frozen checkpoints and response tapes. Those inputs, credentials and runtime state stay local. The handoff folders contain published prediction summaries and redacted native replay receipts. The files under `implementation/` and `upgrade_v2/` are runtime dependencies of the current version. Earlier standalone versions are available in Git history.
+The live runners require a local τ² checkout or public TRAIL data, frozen study inputs, and a configured DeepSeek API. Credentials, provider requests, local runtime state, and raw trajectories stay local. The historical [68/90 repair handoff](v28_upgrade/experiments/tau2_joint_planner_68_20261110/README.md) remains available for reproduction with its original protocol.

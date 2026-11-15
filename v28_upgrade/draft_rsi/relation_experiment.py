@@ -41,6 +41,11 @@ the dispute is inconclusive. Apply the comparison rules to comparison_context
 and use the original attribution output schema for that nested object:
 agent, step, selected_candidate_id, selected_event with source_step and an exact
 source quote, and reason. Do not put the dispute fields inside decision."""
+LIVE_FINAL_SOURCE = """For the final choice use the candidate label shown in candidates.
+Return {"candidate_label":"C1","source_window_index":0,"reason":"evidence and responsibility"}.
+source_window_index is the zero-based index on that candidate's source event card.
+If the supporting text is further into a long window, also return a short literal
+quote_anchor. The host binds the candidate's agent, step, and original quote."""
 
 PROBE_DECISION = """Before changing responsibility, check the source that
 introduced or adopted the disputed value and its connection to the failed
@@ -107,7 +112,7 @@ def _active_policy(skill):
     return skill
 
 
-def _bind_active(payload, skill):
+def _bind_active(payload, skill, trial=None):
     """Force active_policy + active_skill_hash into a role-request user payload.
 
     The host audits that every before/after model payload carries the current active
@@ -115,10 +120,64 @@ def _bind_active(payload, skill):
     tasks rather than emitted as inert text.
     """
     bound = dict(payload)
-    policy = _active_policy(skill)
+    policy = trial.active_policy if trial is not None else _active_policy(skill)
     bound['active_policy'] = policy
     bound['active_skill_hash'] = digest(policy)
     return bound
+
+
+def live_final_packet(packet, comparison_context):
+    """Keep the full v28 comparison and the dispute's original source locations."""
+    relevant = {packet['predeclared_dispute']['pivot']}
+    for choice in (packet['incumbent'], packet['provisional_alternative']):
+        if isinstance(choice, dict):
+            relevant.add(choice.get('step'))
+    relevant.update(r['step'] for r in packet['actual_reads'] if r.get('status') == 'read')
+    original_events = [e for e in packet['original_events'] if e['step'] in relevant]
+    handles = sorted({quote['id'] for event in original_events for quote in event['excerpts']})
+    contract = dict(packet['source_handle_contract'], original_excerpt_ids=handles,
+                    original_example=handles[0] if handles else None)
+    result = {key: packet[key] for key in ('incumbent', 'predeclared_dispute', 'provisional_alternative',
+              'actual_reads', 'independent_evidence', 'active_policy', 'active_skill_hash')}
+    return dict(result, original_events=original_events, source_handle_contract=contract,
+                comparison_context=comparison_context)
+
+
+def bind_final_window(decision, context):
+    """Resolve an explicit window index on the selected card to exact source text."""
+    event = decision.get('selected_event') if isinstance(decision, dict) else None
+    if not isinstance(event, dict) or 'source_window_index' not in event:
+        return decision
+    index = event['source_window_index']
+    if type(index) is not int or index < 0:
+        raise ValueError('Invalid source window index')
+    card = next((c for c in context['event_cards'] if c['id'] == decision.get('selected_candidate_id')), None)
+    if (card is None or type(event.get('source_step')) is not int or event['source_step'] != card['step']
+            or index >= len(card['source_windows'])):
+        raise ValueError('Source window does not belong to the selected event')
+    text = card['source_windows'][index]['content']
+    anchor = event.get('quote_anchor')
+    start = 0
+    if anchor is not None:
+        if not isinstance(anchor, str) or not 1 <= len(anchor) <= 160 or anchor not in text:
+            raise ValueError('Quote anchor is absent from the selected source window')
+        start = max(0, min(text.index(anchor) - 120, len(text) - 1200))
+    selected = {k: v for k, v in event.items() if k not in ('source_window_index', 'quote_anchor')}
+    return dict(decision, selected_event=dict(selected, quote=text[start:start+1200]))
+
+
+def bind_final_choice(decision, context):
+    """Bind one offered explanation instead of asking the model to retype its identity."""
+    if not isinstance(decision, dict) or 'candidate_label' not in decision:
+        return bind_final_window(decision, context)
+    matches = [c for c in context['candidates'] if c['label'] == decision['candidate_label']]
+    if len(matches) != 1 or type(decision.get('source_window_index')) is not int:
+        raise ValueError('Final choice requires one offered candidate and its source window')
+    candidate = matches[0]
+    return bind_final_window({'agent':candidate['agent'], 'step':candidate['step'],
+        'selected_candidate_id':candidate['source_card_id'], 'reason':decision.get('reason'),
+        'selected_event':{'source_step':candidate['step'], 'source_window_index':decision['source_window_index'],
+                          'quote_anchor':decision.get('quote_anchor')}}, context)
 
 
 def learn_trial_update(folder, gate, skill, update_id, observed_process=None):
@@ -194,24 +253,58 @@ def _entailment_judge(gate):
     return judge
 
 
-def _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, incumbent):
+def _judge_quote_groups(gate, folder, request, system):
+    groups = request['quote_groups']
+    if not any(groups.values()):
+        return {label:_checked_report({},quotes) for label,quotes in groups.items()}, True
+    raw = previous.prior.legacy.ask(gate,folder/'entailment'/'judge',system,request)
+    raw = raw if isinstance(raw,dict) else {}
+    checked = {label:_checked_report(raw.get(label),quotes) for label,quotes in groups.items()}
+    valid = set(raw)==set(groups) and all(isinstance(raw[label],dict) and set(raw[label])==set(report)
+        and all(isinstance(raw[label][side],dict) and raw[label][side].get('status')==item['status']
+                for side,item in report.items()) for label,report in checked.items())
+    return checked,valid
+
+
+def _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, incumbent, trial):
     from draft_rsi.probe_skill import PAIRED_ENTAILMENT, lookup, paired_request, schedule, strict_separation
 
     history = public['history']
-    scheduled = _trial.schedule_reads
-    action = _trial.plan(fact) if scheduled else active['probes'][fact['kind']]
-    child = _trial.plan(fact, shadow=True) if scheduled else _trial.shadow_action(fact)
+    scheduled = trial.schedule_reads
+    live = scheduled and getattr(trial, 'live_ablation', False)
+    draft_test = live and trial.checking_draft(fact)
+    action = trial.plan(fact) if scheduled else active['probes'][fact['kind']]
+    child = None if live else trial.plan(fact, shadow=True) if scheduled else trial.shadow_action(fact)
     shadow_checkpoint = copy.deepcopy(checkpoint) if child else None
     shadow_spans = copy.deepcopy(spans) if child else None
 
     def perform(plan, target, target_spans):
         if scheduled:
             return schedule(plan, fact, lambda skill, prior: lookup(
-                target, history, cards, target_spans, skill, fact, incumbent, previous_reads=prior))
+                target, history, cards, target_spans, skill, fact, incumbent, previous_reads=prior),
+                use_followup=live)
         return lookup(target, history, cards, target_spans, plan, fact, incumbent), None
 
     reads, dispatch = perform(action, checkpoint, spans)
     if child is None:
+        if draft_test:
+            dispatch['draft_test'] = True
+            request, (parent_label,child_label) = paired_request(fact, reads[:1], reads[1:])
+            groups = request['quote_groups']
+            reports,valid = _judge_quote_groups(gate,folder,request,PAIRED_ENTAILMENT)
+            parent,challenger = reports[parent_label],reports[child_label]
+            parent_wins,child_wins = strict_separation(parent),strict_separation(challenger)
+            same_verdict = parent['incumbent']['status']==challenger['incumbent']['status']
+            report = {}
+            if valid and not (parent_wins and child_wins and not same_verdict):
+                source = challenger if child_wins and not parent_wins else parent
+                report = {side:dict(item,locators=[h.split('_',1)[1] for h in item['locators']])
+                          for side,item in source.items()}
+            pair = {'parent_action':action['first'], 'child_action':action['followup'],
+                    'parent_separates':parent_wins,'child_separates':child_wins,'error':not valid,
+                    'parent_quotes':groups[parent_label],'child_quotes':groups[child_label],
+                    'parent_report':parent,'child_report':challenger}
+            return reads, report, pair, dispatch
         request = entailment_request(fact['incumbent_prediction'], fact['alternative_prediction'], reads, fact.get('search_term'))
         report = _entailment_judge(gate)(request, folder/'entailment') if request['observed_quotes'] else {}
         return reads, report, None, dispatch
@@ -219,19 +312,8 @@ def _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, i
     shadow_reads, shadow_dispatch = perform(child, shadow_checkpoint, shadow_spans)
     request, (parent_label, child_label) = paired_request(fact, reads, shadow_reads)
     groups = request['quote_groups']
-    reply = {}
-    if any(groups.values()):
-        reply = previous.prior.legacy.ask(gate, folder/'entailment'/'judge', PAIRED_ENTAILMENT, request)
-    valid = not any(groups.values()) or isinstance(reply, dict) and set(reply) == set(groups) and all(
-        isinstance(value, dict) and set(value) == {'incumbent', 'alternative'} for value in reply.values())
-    reply = reply if isinstance(reply, dict) else {}
-    parent_report = _checked_report(reply.get(parent_label), groups[parent_label])
-    child_report = _checked_report(reply.get(child_label), groups[child_label])
-    if valid and any(groups.values()):
-        valid = all(isinstance(reply[label][side], dict)
-                    and reply[label][side].get('status') == item['status']
-                    for label, report in ((parent_label,parent_report),(child_label,child_report))
-                    for side,item in report.items())
+    reports,valid = _judge_quote_groups(gate,folder,request,PAIRED_ENTAILMENT)
+    parent_report,child_report = reports[parent_label],reports[child_label]
     # Repeated identical source reads are a tie even if the model varies its output.
     if [q['quote'] for q in groups[parent_label]] == [q['quote'] for q in groups[child_label]]:
         child_report = {side: dict(item, locators=[child_label+'_'+h.split('_',1)[1] for h in item['locators']])
@@ -281,41 +363,45 @@ def _reads_carrying_side_tokens(request, tokens):
     return hits
 
 
-def run_case(folder,gate,row,skill,judge=False):
+def run_case(folder,gate,row,skill,judge=False,*,trial=None):
+    trial = _trial if trial is None else trial
     legacy=previous.prior.legacy
     public=legacy.who_public(row['source_path'])
     # The policy actually consulted (and bound into every role request): the trial's
     # active policy when a fixed/evolving trial is configured, else the host skill.
-    active=_active_policy(skill)
+    active=trial.active_policy if trial is not None else skill
     checkpoint,packet,spans,cards=start(row['case'],row['request'],public,row['incumbent'],[])
     packet.pop('investigation_program')
     relation=active['relation']
     result={'case':row['case'],'skill_hash':digest(active),'dispute':None,'before':None,'reads':[],
         'verdict':'no_dispute','after':None,'errors':[],'decision':row['incumbent']}
     final_attempted = False
+    live_ablation = getattr(trial, 'live_ablation', False)
+    contrast_off = hasattr(trial, 'switches') and not trial.switches['contrast']
     reply = None
-    probe = _trial is not None and hasattr(_trial, 'expose_evidence')
-    scheduled = probe and _trial.schedule_reads
+    final_context = None
+    probe = trial is not None and hasattr(trial, 'expose_evidence')
+    scheduled = probe and trial.schedule_reads
     pair = None
     try:
-        before_packet=_bind_active(packet, active)
+        before_packet=_bind_active(packet, active, trial)
         raw=legacy.ask(gate,folder/'before',FIRST+'\n'+FOCUS[relation['focus']],before_packet)
-        if _trial is not None:
-            _trial.record_use(before_packet)
+        if trial is not None:
+            trial.record_use(before_packet)
         fact,step=get_dispute(raw,cards)
         result['dispute']=fact
         if step is not None:
             result['before']={'step':step,'agent':cards[step]['recorded_speaker']}
         if fact:
             if probe:
-                result['reads'], report, pair, dispatch = _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, row['incumbent'])
+                result['reads'], report, pair, dispatch = _probe_reads(folder, gate, checkpoint, public, cards, spans, active, fact, row['incumbent'], trial)
                 if scheduled:
-                    result['dispatch'] = dict(dispatch, kind=fact['kind'], policy_hash=_trial.active_hash)
+                    result['dispatch'] = dict(dispatch, kind=fact['kind'], policy_hash=trial.active_hash)
                 result['probe_execution'] = {'kind':fact['kind'],'action':active['probes'][fact['kind']],
-                                             'active_hash':_trial.active_hash}
+                                             'active_hash':trial.active_hash}
                 result['probe_judgment'] = bind_support_map(report)
-                result['evidence_exposed'] = _trial.expose_evidence
-                if not _trial.expose_evidence:
+                result['evidence_exposed'] = trial.expose_evidence
+                if not trial.expose_evidence:
                     report = {}
                 result['prediction_support'] = bind_support_map(report)
                 if pair is not None:
@@ -334,20 +420,40 @@ def run_case(folder,gate,row,skill,judge=False):
                     result['prediction_support'] = bind_support_map(report)
                 after_packet=_bind_active(dict(packet,predeclared_dispute=fact,provisional_alternative=result['before'],
                         actual_reads=result['reads'],independent_evidence=result['prediction_support'],
-                        source_handle_contract=source_handle_contract(spans,result['reads'])), active)
+                        source_handle_contract=source_handle_contract(spans,result['reads'])), active, trial)
                 after_system = SECOND+'\n'+REVISION[relation['revision']]
                 if probe:
                     after_system += '\n'+PROBE_DECISION
                 if judge:
+                    if live_ablation:
+                        before = result['before'] or {}
+                        step = before.get('step')
+                        if step in cards and any(r.get('status')=='read' and r.get('step')==step for r in result['reads']):
+                            if checkpoint.offer_original_event(cards[step]['id']):
+                                result['new_candidate_step'] = step
                     comparison = checkpoint.comparison_request()['messages']
-                    after_packet['comparison_context'] = json.loads(comparison[1]['content'])
-                    after_system += '\nComparison rules:\n'+comparison[0]['content']+'\n'+FINAL_DECISION
+                    comparison_context = json.loads(comparison[1]['content'])
+                    after_packet['comparison_context'] = comparison_context
+                    after_system += '\nComparison rules:\n'+comparison[0]['content']
+                    if live_ablation:
+                        final_context = comparison_context
+                        after_packet = live_final_packet(after_packet, final_context)
+                        after_system += ('\nReturn the dispute verdict at top level and put the final choice in decision.\n'
+                                         +LIVE_FINAL_SOURCE)
+                    else:
+                        after_system += '\n'+FINAL_DECISION
                     # The third call returns both the revision and the final choice.
                     # An invalid third response must not trigger another dispatch.
                     final_attempted = True
-                reply=legacy.ask(gate,folder/'after',after_system,after_packet)
-                if _trial is not None:
-                    _trial.record_use(after_packet)
+                if live_ablation and contrast_off and judge:
+                    ordinary = {'messages':[dict(comparison[0],content=comparison[0]['content']+'\n'+LIVE_FINAL_SOURCE),
+                                             comparison[1]]}
+                    reply = {'verdict': 'inconclusive', 'decision': legacy.dispatch(
+                        gate, folder/'after', ordinary, 2048)}
+                else:
+                    reply=legacy.ask(gate,folder/'after',after_system,after_packet)
+                if trial is not None:
+                    trial.record_use(after_packet)
                 incumbent_step=row['incumbent'].get('step')
                 incumbent_card_id=(cards[incumbent_step]['id']
                     if isinstance(incumbent_step,int) and incumbent_step in cards else None)
@@ -390,14 +496,21 @@ def run_case(folder,gate,row,skill,judge=False):
         try:
             if final_attempted:
                 decision = reply.get('decision') if isinstance(reply, dict) else None
+                if final_context is not None:
+                    decision = bind_final_choice(decision, final_context)
             else:
-                decision=legacy.dispatch(gate,folder/'v28',checkpoint.comparison_request(),4096)
+                request = checkpoint.comparison_request()
+                if live_ablation:
+                    context = json.loads(request['messages'][1]['content'])
+                    request['messages'][0]['content'] += '\n'+LIVE_FINAL_SOURCE
+                decision=legacy.dispatch(gate,folder/'v28',request,4096)
+                if live_ablation:
+                    decision = bind_final_choice(decision, context)
             checked=checkpoint.validate_decision(decision,require_quote=True)
             if scheduled:
                 recommendation = result.get('evidence_recommendation')
                 result['comparison_decision'] = checked
-                comparison_off = hasattr(_trial, 'switches') and not _trial.switches['contrast']
-                if comparison_off or (recommendation and
+                if (contrast_off and (not live_ablation or final_attempted)) or (recommendation and
                         (recommendation['agent'], recommendation['step']) == (checked['agent'], checked['step'])):
                     result['decision'] = checked
             elif not result.get('scored_reattribution'):
@@ -406,52 +519,52 @@ def run_case(folder,gate,row,skill,judge=False):
                 result['comparison_decision']=checked
         except Exception as exc:
             result['errors'].append(f'comparison: {type(exc).__name__}: {exc}'[:400])
-    if _trial is not None:
-        if hasattr(_trial, 'switches'):
-            _trial.observe(result)
+    if trial is not None:
+        if hasattr(trial, 'switches'):
+            trial.observe(result)
         # Persist actual public receipts before the next skill proposal. Both modes
         # pay the same learning calls; only evolving mode activates valid edits.
-        _trial.task_receipts.append({k:copy.deepcopy(result.get(k)) for k in
+        trial.task_receipts.append({k:copy.deepcopy(result.get(k)) for k in
             ('dispute','before','reads','verdict','after','errors','appended','prediction_support',
              'scored_reattribution')})
         if scheduled:
-            _trial.task_receipts[-1]['dispatch'] = copy.deepcopy(result.get('dispatch'))
-            _trial.task_receipts[-1]['probe_judgment'] = copy.deepcopy(result.get('probe_judgment'))
-        ordinal=len(_trial.task_receipts)
+            trial.task_receipts[-1]['dispatch'] = copy.deepcopy(result.get('dispatch'))
+            trial.task_receipts[-1]['probe_judgment'] = copy.deepcopy(result.get('probe_judgment'))
+        ordinal=len(trial.task_receipts)
         if probe and pair is not None:
-            _trial.record_pair(pair)
-        if ordinal in _trial.update_after:
+            trial.record_pair(pair)
+        if ordinal in trial.update_after:
             try:
                 if probe:
                     from draft_rsi.probe_skill import LEARN_PROBE, LEARN_SCHEDULE
                     # Both fixed controls receive the same learning inputs. The
                     # evidence mask only changes adjudication, never the learner.
-                    receipts = [{k:r[k] for k in ('dispute','reads')} for r in _trial.task_receipts[-8:]]
+                    receipts = [{k:r[k] for k in ('dispute','reads')} for r in trial.task_receipts[-8:]]
                     if scheduled:
-                        for receipt, observed in zip(receipts, _trial.task_receipts[-8:], strict=True):
+                        for receipt, observed in zip(receipts, trial.task_receipts[-8:], strict=True):
                             receipt['dispatch'] = observed['dispatch']
                             receipt['evidence'] = observed['probe_judgment']
-                    _trial.finish_pending()
+                    trial.finish_pending()
                     learner_dir = folder.parent/'learning'/f'after_{ordinal:02d}'
                     proposal = legacy.ask(gate, learner_dir, LEARN_SCHEDULE if scheduled else LEARN_PROBE,
-                        {'active_policy':_trial.active_policy,'base_hash':_trial.active_hash,
-                         'actual_receipts':receipts,'last_draft':_trial.inherited_drafts[-1:]})
-                    entry = _trial.propose_probe(proposal, receipts)
+                        {'active_policy':trial.active_policy,'base_hash':trial.active_hash,
+                         'actual_receipts':receipts,'last_draft':trial.inherited_drafts[-1:]})
+                    entry = trial.propose_probe(proposal, receipts)
                     validation,reason=entry['validation'],entry.get('reason')
                 else:
                     _,validation,reason=learn_trial_update(folder,gate,active,
-                        f'after_{ordinal:02d}',_trial.task_receipts[-8:])
+                        f'after_{ordinal:02d}',trial.task_receipts[-8:])
                 result['learning_update']={'after_case':ordinal,'validation':validation,
-                    'reason':reason,'active_hash_after':_trial.active_hash}
+                    'reason':reason,'active_hash_after':trial.active_hash}
             except Exception as exc:
                 message='Learning failure: '+str(exc)[:300]
                 result['errors'].append(message)
-                failed={'base_hash':_trial.active_hash,'proposal':None,
+                failed={'base_hash':trial.active_hash,'proposal':None,
                     'validation':'rejected','validation_error':message,
                     'activated':False,'artifact_folder':str(folder.parent/'learning'/f'after_{ordinal:02d}')}
-                _trial.drafts.append(failed)
-                _trial.inherited_drafts.append(copy.deepcopy(failed))
-                _trial.task_receipts[-1]['learning_update_error']=message
+                trial.drafts.append(failed)
+                trial.inherited_drafts.append(copy.deepcopy(failed))
+                trial.task_receipts[-1]['learning_update_error']=message
     save(folder/'PREDICTION.json',result)
     return result
 
