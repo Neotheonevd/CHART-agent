@@ -10,3 +10,5 @@ src 保留本轮实际执行的独立研究目录结构。脚本从该包根目�
 评测需要 numpy/scipy/scikit-learn/python-dotenv；离线 token 预估还需 tokenizers 及官方 tokenizer 资产。当前获许可环境是 common_env。配置用 COREX_ENV_FILE 指向已有 DeepSeek 环境文件；不提供、复制或提交密钥。只有明确 live 入口才发送真实评测请求。连接未知不自动重发，已知上下文拒绝不伪造usage。
 
 本包没有原始基准源码或其他论文实现；评分工具在运行时要求取得官方原文件并校验固定Git blob。论文来源保留链接，未经审查的外部脚本不得直接执行。
+
+上传文本统一为LF换行；transport.py本地原为CRLF。SOURCE_PINS的sha256记录仓库内容，original_local_sha256记录实际运行源文件，二者不应混用。逻辑未改动；原始运行协议和预测封存哈希仍指向本地原始材料。
