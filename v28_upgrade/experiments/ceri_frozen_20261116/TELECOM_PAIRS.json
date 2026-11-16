@@ -1,0 +1,125 @@
+{
+  "scheduled": 114,
+  "attempted": 114,
+  "passed": 95,
+  "stopped": false,
+  "historical_pairs": {
+    "ceri_graph_ab": {
+      "same_scored_cases": 95,
+      "old_success": 94,
+      "new_success": 95,
+      "gains": [
+        105
+      ],
+      "losses": []
+    },
+    "ceri_graph_abc": {
+      "same_scored_cases": 95,
+      "old_success": 93,
+      "new_success": 95,
+      "gains": [
+        34,
+        58
+      ],
+      "losses": []
+    },
+    "quota_guard": {
+      "same_scored_cases": 95,
+      "old_success": 94,
+      "new_success": 95,
+      "gains": [
+        53
+      ],
+      "losses": []
+    }
+  },
+  "gap_events": {
+    "114": [
+      {
+        "target": "resolve_carrier_roaming_scope",
+        "action": "ask_travel",
+        "line": "L1002",
+        "carrier_source": 8,
+        "network_source": 15,
+        "phone_source": 11,
+        "travel_source": null,
+        "failed_retest": 17,
+        "decision": "apply_graph_gap",
+        "planner_used": true,
+        "witness_tasks": [
+          0,
+          1,
+          3,
+          5,
+          15,
+          24,
+          32,
+          33,
+          37,
+          38,
+          41,
+          48,
+          52,
+          53,
+          58,
+          70,
+          71,
+          73,
+          77,
+          78,
+          90,
+          97,
+          105,
+          106,
+          108,
+          109,
+          110
+        ]
+      }
+    ]
+  },
+  "usage": {
+    "calls": 2935,
+    "tokens_or_reserved": 18493654,
+    "peak_nanos": 525994926
+  },
+  "repair_actions": {
+    "105": [
+      {
+        "target": "check_unverified_quota",
+        "line": {
+          "customer_id": "C1001",
+          "line_id": "L1002"
+        },
+        "permissions_source": 33,
+        "apn_source": 21,
+        "network_source": 31,
+        "failed_retest": 35,
+        "decision": "apply_quota_gap"
+      }
+    ],
+    "114": [
+      {
+        "target": "resolve_carrier_roaming_scope",
+        "action": "carrier_supported",
+        "line": "L1002",
+        "carrier_source": 8,
+        "network_source": 15,
+        "phone_source": 11,
+        "travel_source": 19,
+        "failed_retest": 17,
+        "arguments": {
+          "customer_id": "C1001",
+          "line_id": "L1002"
+        },
+        "decision": "execute_carrier_roaming",
+        "planner_used": true,
+        "tool_call_id": "155b145b1e174c8a80ccea23b0bd00a9"
+      },
+      {
+        "decision": "verify_carrier_roaming",
+        "tool_call_id": "155b145b1e174c8a80ccea23b0bd00a9"
+      }
+    ]
+  }
+}

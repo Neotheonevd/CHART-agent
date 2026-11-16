@@ -1,0 +1,218 @@
+{
+  "who_184": {
+    "ceri": [
+      116,
+      82,
+      79
+    ],
+    "without_local_competition": [
+      111,
+      79,
+      76
+    ],
+    "baselines": {
+      "defa_paper": [
+        86,
+        58,
+        57
+      ],
+      "emfa_paper": [
+        74,
+        51,
+        50
+      ]
+    },
+    "agentrx_nl_one_shot": [
+      102,
+      67,
+      66
+    ],
+    "metric_order": [
+      "agent",
+      "step",
+      "joint"
+    ]
+  },
+  "telecom_114": {
+    "scheduled": 114,
+    "scored": {
+      "ceri_graph_abc": 95,
+      "matched_react": 87,
+      "matched_reflexion": 90,
+      "llm_agent": 94
+    },
+    "common_count": 82,
+    "common_case_numbers": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      9,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      32,
+      33,
+      34,
+      35,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      47,
+      48,
+      49,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      68,
+      69,
+      70,
+      71,
+      72,
+      74,
+      79,
+      81,
+      82,
+      83,
+      85,
+      86,
+      87,
+      89,
+      90,
+      91,
+      92,
+      94,
+      96,
+      97,
+      98,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      113,
+      114
+    ],
+    "same_case_success": {
+      "ceri_graph_abc": 82,
+      "matched_react": 66,
+      "matched_reflexion": 57,
+      "llm_agent": 65
+    },
+    "frozen_AB_vs_C_diagnostic_checks": [
+      682,
+      664
+    ],
+    "frozen_AB_vs_C_model_requests": [
+      2985,
+      2935
+    ]
+  },
+  "trail_117": {
+    "n": 117,
+    "arms": {
+      "draft": {
+        "n": 117,
+        "weighted_category_f1": 0.40525179841698766,
+        "location_accuracy": 0.4537952787952788,
+        "location_category_joint": 0.18800084056494312,
+        "pair_precision": 0.23253135753135754,
+        "scope": "Native TRAIL localization/category metrics on sanitized public input; missing/invalid outputs retained as misses. Pair precision is supplementary.",
+        "errors": 0,
+        "covered": 115,
+        "with_relation": 0,
+        "reader_slots": 0,
+        "paired_relation_additions": 0,
+        "edits": 0,
+        "logical_calls": 0,
+        "logical_tokens": 0
+      },
+      "local_floor": {
+        "n": 117,
+        "weighted_category_f1": 0.44777402306762304,
+        "location_accuracy": 0.5208180708180707,
+        "location_category_joint": 0.19968175224585483,
+        "pair_precision": 0.16173741413282572,
+        "scope": "Native TRAIL localization/category metrics on sanitized public input; missing/invalid outputs retained as misses. Pair precision is supplementary.",
+        "errors": 0,
+        "covered": 115,
+        "with_relation": 0,
+        "reader_slots": 1206,
+        "paired_relation_additions": 0,
+        "edits": 257,
+        "logical_calls": 468,
+        "logical_tokens": 3627725
+      },
+      "full": {
+        "n": 117,
+        "weighted_category_f1": 0.4499933201906882,
+        "location_accuracy": 0.5258038258038258,
+        "location_category_joint": 0.19968175224585483,
+        "pair_precision": 0.15947242765731293,
+        "scope": "Native TRAIL localization/category metrics on sanitized public input; missing/invalid outputs retained as misses. Pair precision is supplementary.",
+        "errors": 0,
+        "covered": 115,
+        "with_relation": 117,
+        "reader_slots": 2547,
+        "paired_relation_additions": 0,
+        "edits": 9,
+        "logical_calls": 819,
+        "logical_tokens": 6972755
+      },
+      "local_control": {
+        "n": 117,
+        "weighted_category_f1": 0.4490649038669923,
+        "location_accuracy": 0.5282254782254782,
+        "location_category_joint": 0.20253075509485766,
+        "pair_precision": 0.16116761356302517,
+        "scope": "Native TRAIL localization/category metrics on sanitized public input; missing/invalid outputs retained as misses. Pair precision is supplementary.",
+        "errors": 0,
+        "covered": 115,
+        "with_relation": 0,
+        "reader_slots": 2430,
+        "paired_relation_additions": 0,
+        "edits": 6,
+        "logical_calls": 819,
+        "logical_tokens": 6494128
+      }
+    },
+    "joint_pairs": {
+      "wins": 0,
+      "losses": 1,
+      "ties": 116
+    }
+  }
+}
