@@ -1,0 +1,1880 @@
+{
+  "passed": true,
+  "scope": "Prospectively selected8 different official telecom tasks, original first-pass native interaction. Original LLMAgent versus online bounded read-only entity acquisition. No repair prefix or evaluator feedback, not learned RSI or an official leaderboard submission.",
+  "scheduled": 16,
+  "scored": 16,
+  "arms": {
+    "native_reference": {
+      "scheduled": 8,
+      "scored": 8,
+      "solved": 6
+    },
+    "online_resolver": {
+      "scheduled": 8,
+      "scored": 8,
+      "solved": 8
+    }
+  },
+  "paired": {
+    "wins": [
+      "task_c963c6c25f4a7a19",
+      "task_ceb48d6b504d5397"
+    ],
+    "losses": [],
+    "ties": 6
+  },
+  "physical_calls": 504,
+  "known_tokens": 3355483,
+  "unknown": 0,
+  "actual_cost_cny": null,
+  "roles": {
+    "user": 276,
+    "agent": 228
+  },
+  "costs_by_arm": {
+    "native_reference": {
+      "calls": 267,
+      "tokens": 1777907,
+      "native_tool_calls": 127,
+      "scripted_reads": 0,
+      "activated": 0
+    },
+    "online_resolver": {
+      "calls": 237,
+      "tokens": 1577576,
+      "native_tool_calls": 123,
+      "scripted_reads": 32,
+      "activated": 8
+    }
+  },
+  "all_native_paths_replayed": true,
+  "all_scripted_reads_verified_no_state_change": true,
+  "all_initial_prompts_equal": true,
+  "source_and_code_frozen": true,
+  "cohort_fixed_before_calls": true,
+  "no_local_prior_native_tasks": true,
+  "protocol_sha256": "d14801f2117e6fb3f7d95bed33f6ef345fafcc9aa6e089e030af91ec0d60a6c2",
+  "branches_sha256": "0913169e76217de729b1f0b8fc309dfaeeb8bc708dd4c8964a5c8b812389870b",
+  "cases": [
+    {
+      "case": "task_6934ada0526118ea",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 36,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 231307,
+      "roles": {
+        "user": 19,
+        "agent": 17
+      },
+      "native_tool_calls": 16,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "P1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "refuel_data",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002",
+            "gb_amount": 2.0
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_6934ada0526118ea",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 31,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_uI8GfoiZUH5FKIYQwJZq4828",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 206278,
+      "roles": {
+        "user": 17,
+        "agent": 14
+      },
+      "native_tool_calls": 16,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "P1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "refuel_data",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002",
+            "gb_amount": 2.0
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_419035b118a50b91",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 35,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 248612,
+      "roles": {
+        "user": 16,
+        "agent": 19
+      },
+      "native_tool_calls": 18,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "B1234321"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "B1234321"
+          },
+          "scripted": false
+        },
+        {
+          "name": "resume_line",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_419035b118a50b91",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 16,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_dO83KFKWx7beIuiDX3q64047",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 119072,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      },
+      "native_tool_calls": 11,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "B1234321"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_707f18ce1d836480",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 53,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 369220,
+      "roles": {
+        "user": 31,
+        "agent": 22
+      },
+      "native_tool_calls": 25,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        },
+        {
+          "name": "enable_roaming",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "P1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "refuel_data",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002",
+            "gb_amount": 2.0
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_707f18ce1d836480",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 52,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_P2XcPh0bOryUDMMzL6Lf2622",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 364555,
+      "roles": {
+        "user": 31,
+        "agent": 21
+      },
+      "native_tool_calls": 25,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        },
+        {
+          "name": "enable_roaming",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "P1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "refuel_data",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002",
+            "gb_amount": 2
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_c34bda5f90d8878a",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 15,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 90948,
+      "roles": {
+        "user": 7,
+        "agent": 8
+      },
+      "native_tool_calls": 7,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_c34bda5f90d8878a",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 10,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_oq472jD4bMoJyAdxE47Z8721",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 60711,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      },
+      "native_tool_calls": 8,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        }
+      ]
+    },
+    {
+      "case": "task_e69a03f75a6ff894",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 52,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 347443,
+      "roles": {
+        "user": 29,
+        "agent": 23
+      },
+      "native_tool_calls": 16,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "D1002"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_e69a03f75a6ff894",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 40,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_DAXzPBfXNQ26pCc9p6io2458",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 254259,
+      "roles": {
+        "user": 25,
+        "agent": 15
+      },
+      "native_tool_calls": 15,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        }
+      ]
+    },
+    {
+      "case": "task_c963c6c25f4a7a19",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 18,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 131340,
+      "roles": {
+        "user": 6,
+        "agent": 12
+      },
+      "native_tool_calls": 10,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "B1234321"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_c963c6c25f4a7a19",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 30,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_uXodOVhK5HLwhqM5Yj989972",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 219328,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      },
+      "native_tool_calls": 17,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "B1234321"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "B1234321"
+          },
+          "scripted": false
+        },
+        {
+          "name": "resume_line",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_2ec351be4496fb08",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 26,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 162208,
+      "roles": {
+        "user": 14,
+        "agent": 12
+      },
+      "native_tool_calls": 15,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "D1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_2ec351be4496fb08",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 34,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_lVufgVivjm1MMqMg1bvM1842",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 202908,
+      "roles": {
+        "user": 22,
+        "agent": 12
+      },
+      "native_tool_calls": 15,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        }
+      ]
+    },
+    {
+      "case": "task_ceb48d6b504d5397",
+      "arm": "native_reference",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 32,
+      "resolver_record": null,
+      "read_state_checks": [],
+      "activated": false,
+      "scripted_native_reads": 0,
+      "tokens": 196829,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      },
+      "native_tool_calls": 20,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "enable_roaming",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1001"
+          },
+          "scripted": false
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": false
+        }
+      ]
+    },
+    {
+      "case": "task_ceb48d6b504d5397",
+      "arm": "online_resolver",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 24,
+      "resolver_record": {
+        "initial": {
+          "trigger": true,
+          "reason": "unresolved_line_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [],
+          "known_line_count": 0,
+          "lookup_call_id": "call_00_do6VNWjyICZUrefsclvi8133",
+          "user_report_indices": [
+            2
+          ]
+        },
+        "scripted_native_reads": 4,
+        "reads": [
+          {
+            "name": "get_customer_by_phone",
+            "arguments": {
+              "phone_number": "555-123-2002"
+            },
+            "call_id": "entity_read_1_93b31d5acf6f",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1001"
+            },
+            "call_id": "entity_read_2_c29afa485847",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1002"
+            },
+            "call_id": "entity_read_3_c6fd6a85771b",
+            "error": false
+          },
+          {
+            "name": "get_details_by_id",
+            "arguments": {
+              "id": "L1003"
+            },
+            "call_id": "entity_read_4_e20ae69b0476",
+            "error": false
+          }
+        ],
+        "resolution": {
+          "status": "resolved",
+          "customer_id": "C1001",
+          "user_reported_phone": "5551232002",
+          "fresh_candidate_line_ids": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "matching_line_ids": [
+            "L1002"
+          ],
+          "target_line_id": "L1002",
+          "checked_call_ids": [
+            "entity_read_1_93b31d5acf6f",
+            "entity_read_2_c29afa485847",
+            "entity_read_3_c6fd6a85771b",
+            "entity_read_4_e20ae69b0476"
+          ],
+          "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+        },
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      },
+      "read_state_checks": [
+        {
+          "name": "get_customer_by_phone",
+          "arguments": {
+            "phone_number": "555-123-2002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1001"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1002"
+          },
+          "state_unchanged": true
+        },
+        {
+          "name": "get_details_by_id",
+          "arguments": {
+            "id": "L1003"
+          },
+          "state_unchanged": true
+        }
+      ],
+      "activated": true,
+      "scripted_native_reads": 4,
+      "tokens": 150465,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      },
+      "native_tool_calls": 16,
+      "tool_errors": 0,
+      "subject_calls": [
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1001"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1002"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_details_by_id",
+          "requestor": "assistant",
+          "arguments": {
+            "id": "L1003"
+          },
+          "scripted": true
+        },
+        {
+          "name": "get_data_usage",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        },
+        {
+          "name": "enable_roaming",
+          "requestor": "assistant",
+          "arguments": {
+            "customer_id": "C1001",
+            "line_id": "L1002"
+          },
+          "scripted": false
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Eight same-benchmark official tasks, one fresh native path per arm; not certified hidden testing or stable generalization.",
+    "No diagnostic planner/failure prefix in either arm. Engineered acquisition policy, not learned RSI; extra actual reads and identity notice change together.",
+    "DeepSeek model substitution and native caps declared; no direct official leaderboard/SOTA or collaborator90 repair-score comparison.",
+    "Same resource caps, different realized calls/tokens. No actual currency billing records."
+  ]
+}
