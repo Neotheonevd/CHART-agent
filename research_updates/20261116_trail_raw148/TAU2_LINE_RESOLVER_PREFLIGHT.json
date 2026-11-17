@@ -1,0 +1,147 @@
+[
+  {
+    "case": "task_97ff8a8c6c8b577d",
+    "activated": false,
+    "scripted_reads": 0,
+    "environment_unchanged": true,
+    "resolution": null,
+    "unchanged_branch_exact_replay": {
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 6,
+      "resolver_record": {
+        "initial": {
+          "trigger": false,
+          "reason": "complete_unique_observed_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [
+            "L1002"
+          ],
+          "known_line_count": 3,
+          "lookup_call_id": "call_00_WN8i4fwC6XCvJKAhuy9n3250",
+          "user_report_indices": [
+            3
+          ]
+        },
+        "scripted_native_reads": 0,
+        "reads": [],
+        "resolution": null,
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      }
+    }
+  },
+  {
+    "case": "task_94d47fedac1ecf7c",
+    "activated": true,
+    "scripted_reads": 4,
+    "environment_unchanged": true,
+    "resolution": {
+      "status": "resolved",
+      "customer_id": "C1001",
+      "user_reported_phone": "5551232002",
+      "fresh_candidate_line_ids": [
+        "L1001",
+        "L1002",
+        "L1003"
+      ],
+      "matching_line_ids": [
+        "L1002"
+      ],
+      "target_line_id": "L1002",
+      "checked_call_ids": [
+        "entity_read_1_93b31d5acf6f",
+        "entity_read_2_c29afa485847",
+        "entity_read_3_c6fd6a85771b",
+        "entity_read_4_e20ae69b0476"
+      ],
+      "evidence_scope": "Exact tool receipts; user intent remains reported and may be challenged. No repair, consent or service success inferred."
+    },
+    "unchanged_branch_exact_replay": null
+  },
+  {
+    "case": "task_39958e0a3cf3e793",
+    "activated": false,
+    "scripted_reads": 0,
+    "environment_unchanged": true,
+    "resolution": null,
+    "unchanged_branch_exact_replay": {
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 11,
+      "resolver_record": {
+        "initial": {
+          "trigger": false,
+          "reason": "complete_unique_observed_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [
+            "L1002"
+          ],
+          "known_line_count": 3,
+          "lookup_call_id": "call_00_o7l1kUrYhBDJ2QF0e3fe4760",
+          "user_report_indices": [
+            3
+          ]
+        },
+        "scripted_native_reads": 0,
+        "reads": [],
+        "resolution": null,
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      }
+    }
+  },
+  {
+    "case": "task_22efb30e61ce6e16",
+    "activated": false,
+    "scripted_reads": 0,
+    "environment_unchanged": true,
+    "resolution": null,
+    "unchanged_branch_exact_replay": {
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 11,
+      "resolver_record": {
+        "initial": {
+          "trigger": false,
+          "reason": "complete_unique_observed_binding",
+          "phone": "5551232002",
+          "lookup_phone": "555-123-2002",
+          "customer_id": "C1001",
+          "original_lines": [
+            "L1001",
+            "L1002",
+            "L1003"
+          ],
+          "observed_matches": [
+            "L1002"
+          ],
+          "known_line_count": 3,
+          "lookup_call_id": "call_00_pnembWdKsFCoPuj5R0g68547",
+          "user_report_indices": [
+            3
+          ]
+        },
+        "scripted_native_reads": 0,
+        "reads": [],
+        "resolution": null,
+        "model_selected_calls_rewritten": 0,
+        "scripted_mutations": 0
+      }
+    }
+  }
+]
