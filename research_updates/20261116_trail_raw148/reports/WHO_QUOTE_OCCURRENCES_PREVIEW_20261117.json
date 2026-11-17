@@ -1,0 +1,4480 @@
+{
+  "status": "Offline hypothesis preview only; no measured accuracy gain and no deployment",
+  "hypothesis": "Explicit quote multiplicity may prevent repeated upstream operations being misattributed as newly authored downstream decisions. It never proves causality by text equality.",
+  "inputs": "Already supplied final source_windows and verified Reader quote strings only. No full-log scan, no gold labels or score-based selection.",
+  "n": 184,
+  "existing_final_requests": 338,
+  "changed_by_arm": {
+    "coverage": 15,
+    "route_off": 15
+  },
+  "all_request_pins": [
+    {
+      "case": "Algorithm-Generated-1",
+      "arm": "coverage",
+      "request_sha256": "17a7ea117be5b2cb8e29f2ee2721c7e93b0b91efc16f8b250259b4f88f6bbc6d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-1",
+      "arm": "route_off",
+      "request_sha256": "17a7ea117be5b2cb8e29f2ee2721c7e93b0b91efc16f8b250259b4f88f6bbc6d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-2",
+      "arm": "coverage",
+      "request_sha256": "b6571a81f7b2c036fbbefced136147d28cb715c5f99f761842624e0401e02011",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-2",
+      "arm": "route_off",
+      "request_sha256": "0b30b90989e0be72e24e47efe0d5ebd69d4e5ed7d2a23fcb6b7321a708bcc021",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "arm": "coverage",
+      "request_sha256": "ffed07d74f2d28f1813370406a14e6fb723420dcd1e8e1f6c977ea9ebb7f5a1f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "arm": "route_off",
+      "request_sha256": "ffed07d74f2d28f1813370406a14e6fb723420dcd1e8e1f6c977ea9ebb7f5a1f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-4",
+      "arm": "coverage",
+      "request_sha256": "dc4b07be604ad6ac78dfc4b358d7534118b7162222fc52315ff8273c5917ecff",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-4",
+      "arm": "route_off",
+      "request_sha256": "dc4b07be604ad6ac78dfc4b358d7534118b7162222fc52315ff8273c5917ecff",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "arm": "coverage",
+      "request_sha256": "f788b398cbce07236ef145d88ef4f664a272da857902e1f3e4704b9b5dccca76",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "is \"clichéd.\"",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            },
+            {
+              "source_id": "0b",
+              "step": 0,
+              "start": 536,
+              "end": 549
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 846
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "arm": "route_off",
+      "request_sha256": "f788b398cbce07236ef145d88ef4f664a272da857902e1f3e4704b9b5dccca76",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "is \"clichéd.\"",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            },
+            {
+              "source_id": "0b",
+              "step": 0,
+              "start": 536,
+              "end": 549
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 846
+    },
+    {
+      "case": "Algorithm-Generated-7",
+      "arm": "coverage",
+      "request_sha256": "d19a3ef07c25a5be736d83ef1b3b8ef7e9df7267aa3c5177418cb164e2ddc517",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-7",
+      "arm": "route_off",
+      "request_sha256": "d19a3ef07c25a5be736d83ef1b3b8ef7e9df7267aa3c5177418cb164e2ddc517",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-8",
+      "arm": "coverage",
+      "request_sha256": "145d0040027b061796890ae060299d1672b40b90170991a4dc361f0d634b213f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-8",
+      "arm": "route_off",
+      "request_sha256": "145d0040027b061796890ae060299d1672b40b90170991a4dc361f0d634b213f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-9",
+      "arm": "coverage",
+      "request_sha256": "dab17fc32e27a1868465233bb222369cbf89ba93782b020b4f48b9bf11a12481",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-9",
+      "arm": "route_off",
+      "request_sha256": "dab17fc32e27a1868465233bb222369cbf89ba93782b020b4f48b9bf11a12481",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-10",
+      "arm": "coverage",
+      "request_sha256": "fd4876eb2ac531ad0c598305b7d59e8f5b872999542ff97c281b44b49a160cf8",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-10",
+      "arm": "route_off",
+      "request_sha256": "fd4876eb2ac531ad0c598305b7d59e8f5b872999542ff97c281b44b49a160cf8",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-11",
+      "arm": "coverage",
+      "request_sha256": "9b41a6cf1f77d72ff46b399ea8b5979c4d05744c4eeb00ba7a020f89ae4a7af7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-11",
+      "arm": "route_off",
+      "request_sha256": "9b41a6cf1f77d72ff46b399ea8b5979c4d05744c4eeb00ba7a020f89ae4a7af7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-13",
+      "arm": "coverage",
+      "request_sha256": "659cb5913e02e6373823c38bacbe418af319e19f909bb84baabc4f9db865ed29",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-13",
+      "arm": "route_off",
+      "request_sha256": "659cb5913e02e6373823c38bacbe418af319e19f909bb84baabc4f9db865ed29",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-14",
+      "arm": "coverage",
+      "request_sha256": "cafc2176ddf1d81a01d40e4407949fefabe2d52ee85c4764d330c41ca2792883",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-14",
+      "arm": "route_off",
+      "request_sha256": "cafc2176ddf1d81a01d40e4407949fefabe2d52ee85c4764d330c41ca2792883",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "arm": "coverage",
+      "request_sha256": "c32711af6c983fd26cdcc713ff68118689c938431d14c094eca8935157a82a3b",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "The longest word found is: ",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 412,
+              "end": 439
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 398,
+              "end": 425
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 811
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "arm": "route_off",
+      "request_sha256": "c32711af6c983fd26cdcc713ff68118689c938431d14c094eca8935157a82a3b",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "The longest word found is: ",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 412,
+              "end": 439
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 398,
+              "end": 425
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 811
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "arm": "coverage",
+      "request_sha256": "49bfe38f0fdc31e0dd5cb59be2a3b5a04c5564ce846779dd19ed75c1eee9428f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "arm": "route_off",
+      "request_sha256": "49bfe38f0fdc31e0dd5cb59be2a3b5a04c5564ce846779dd19ed75c1eee9428f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-17",
+      "arm": "coverage",
+      "request_sha256": "b8ba97a73b6dc78441b3fd5a533725dbcf9529411205ef445e53e00ef3c46cb7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-17",
+      "arm": "route_off",
+      "request_sha256": "b8ba97a73b6dc78441b3fd5a533725dbcf9529411205ef445e53e00ef3c46cb7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-18",
+      "arm": "coverage",
+      "request_sha256": "3464378bc6b15607f1d51e023e3e0f17f591dc7aa9739e4bf3e81c37e634400b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-18",
+      "arm": "route_off",
+      "request_sha256": "3464378bc6b15607f1d51e023e3e0f17f591dc7aa9739e4bf3e81c37e634400b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "arm": "coverage",
+      "request_sha256": "08eca6690a5c60fbbf95942c5c711b0efab7d1c3d4512cd68acb8b407106e86a",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "arm": "route_off",
+      "request_sha256": "08eca6690a5c60fbbf95942c5c711b0efab7d1c3d4512cd68acb8b407106e86a",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-20",
+      "arm": "coverage",
+      "request_sha256": "0943717466384cee1cc4fd6864ee802f6964f4f96af3a8f0a980a1070b2694ee",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-20",
+      "arm": "route_off",
+      "request_sha256": "0943717466384cee1cc4fd6864ee802f6964f4f96af3a8f0a980a1070b2694ee",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-21",
+      "arm": "coverage",
+      "request_sha256": "f77b6fa63a049d1277398b6775c131ba43c423c29fb96d5c9760e88cc638ea1c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-21",
+      "arm": "route_off",
+      "request_sha256": "f77b6fa63a049d1277398b6775c131ba43c423c29fb96d5c9760e88cc638ea1c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-23",
+      "arm": "coverage",
+      "request_sha256": "6f4ae0cbd7053503ac15ef7519fc5862e7102c53bc99803a1ab6b0ccb3506442",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-23",
+      "arm": "route_off",
+      "request_sha256": "6f4ae0cbd7053503ac15ef7519fc5862e7102c53bc99803a1ab6b0ccb3506442",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-24",
+      "arm": "coverage",
+      "request_sha256": "52ced6c057f744f3ab7cbea4530bbe88f2bf05cd1a68b5301b18cd769df0eec2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-24",
+      "arm": "route_off",
+      "request_sha256": "52ced6c057f744f3ab7cbea4530bbe88f2bf05cd1a68b5301b18cd769df0eec2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-25",
+      "arm": "coverage",
+      "request_sha256": "b6fb0922b15f02f02d9f6420b5c6426dd4638a1dca9d8c6390e22aee798373c9",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-25",
+      "arm": "route_off",
+      "request_sha256": "b6fb0922b15f02f02d9f6420b5c6426dd4638a1dca9d8c6390e22aee798373c9",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "arm": "coverage",
+      "request_sha256": "44a85b800f11972acf2997554b609827cf85e04f8088f83a528e190f52eb2b9d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "arm": "route_off",
+      "request_sha256": "44a85b800f11972acf2997554b609827cf85e04f8088f83a528e190f52eb2b9d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-27",
+      "arm": "coverage",
+      "request_sha256": "601fce57db6a48f2b3a01a0282be110d6b12afcd00a2b913480a88ce1ac9465a",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-27",
+      "arm": "route_off",
+      "request_sha256": "601fce57db6a48f2b3a01a0282be110d6b12afcd00a2b913480a88ce1ac9465a",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "arm": "coverage",
+      "request_sha256": "ffe511cf617d253f673f8360a028da373906e8f905e77997e6a5c055f9d3afaf",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "page_url = \"https://emuseum.mfah.org/people/8856/carl-nebel\"",
+          "reader_fields": [
+            "consumer",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 100,
+              "end": 160
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 100,
+              "end": 160
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 876
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "arm": "route_off",
+      "request_sha256": "ffe511cf617d253f673f8360a028da373906e8f905e77997e6a5c055f9d3afaf",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "page_url = \"https://emuseum.mfah.org/people/8856/carl-nebel\"",
+          "reader_fields": [
+            "consumer",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 100,
+              "end": 160
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 100,
+              "end": 160
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 876
+    },
+    {
+      "case": "Algorithm-Generated-29",
+      "arm": "coverage",
+      "request_sha256": "6d2e6e8500ba2e511eea920a82327e4a6ce5af668d2edd8681c1762d937e16a7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-29",
+      "arm": "route_off",
+      "request_sha256": "6d2e6e8500ba2e511eea920a82327e4a6ce5af668d2edd8681c1762d937e16a7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "arm": "coverage",
+      "request_sha256": "3954b329a4d51ce4ada51d7d624aff08eb25e9c697a9193b3633a76067bcbb2e",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "arm": "route_off",
+      "request_sha256": "3954b329a4d51ce4ada51d7d624aff08eb25e9c697a9193b3633a76067bcbb2e",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-31",
+      "arm": "coverage",
+      "request_sha256": "a88b7fef07d617d63fe9c7f0d6cf7173f240dd1c3d655d68f52c1206d483be8b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-31",
+      "arm": "route_off",
+      "request_sha256": "a88b7fef07d617d63fe9c7f0d6cf7173f240dd1c3d655d68f52c1206d483be8b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "arm": "coverage",
+      "request_sha256": "2f0ee8b89fe51c45d94d7779716e4dc2dcbbb5a1b7db3a40a0a9d0ac01c248fa",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "arm": "route_off",
+      "request_sha256": "2f0ee8b89fe51c45d94d7779716e4dc2dcbbb5a1b7db3a40a0a9d0ac01c248fa",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "arm": "coverage",
+      "request_sha256": "a4fadaecf9ad65453651d232d2053f10def7447b3ef68fa3801a93884b6d5739",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "arm": "route_off",
+      "request_sha256": "a4fadaecf9ad65453651d232d2053f10def7447b3ef68fa3801a93884b6d5739",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-34",
+      "arm": "coverage",
+      "request_sha256": "918c64be4e34f615f430113984dbf5b00a97270fea003062e36e986a79ab967d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-34",
+      "arm": "route_off",
+      "request_sha256": "918c64be4e34f615f430113984dbf5b00a97270fea003062e36e986a79ab967d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-35",
+      "arm": "coverage",
+      "request_sha256": "96049dceb2b60b18287d561c1d2f898fd4bd9df851c6cea58c225b9d90c1035f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-35",
+      "arm": "route_off",
+      "request_sha256": "96049dceb2b60b18287d561c1d2f898fd4bd9df851c6cea58c225b9d90c1035f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-36",
+      "arm": "coverage",
+      "request_sha256": "85659ea29d148b1f05d525ce81f9f896604da6053542c24e53f2e79b04e6b0e2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-36",
+      "arm": "route_off",
+      "request_sha256": "85659ea29d148b1f05d525ce81f9f896604da6053542c24e53f2e79b04e6b0e2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-37",
+      "arm": "coverage",
+      "request_sha256": "0cf845492a857221cd3428857f927a80f25d6e25b3b1e7f9924f60b4ecea6665",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-37",
+      "arm": "route_off",
+      "request_sha256": "0cf845492a857221cd3428857f927a80f25d6e25b3b1e7f9924f60b4ecea6665",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "arm": "coverage",
+      "request_sha256": "d430b956c5a138d349e6f5a56ccfc3cd45379c3b73cefaf18bab3bae854db58a",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "arm": "route_off",
+      "request_sha256": "d430b956c5a138d349e6f5a56ccfc3cd45379c3b73cefaf18bab3bae854db58a",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-39",
+      "arm": "coverage",
+      "request_sha256": "4ab5c03ea55842a74154809a0b044541aa19efc65d1c3b9c2777636d752dcdf7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-39",
+      "arm": "route_off",
+      "request_sha256": "4ab5c03ea55842a74154809a0b044541aa19efc65d1c3b9c2777636d752dcdf7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "arm": "coverage",
+      "request_sha256": "ce788a679175d2fe2cb1060308a51ec4f664d6d9b53097c4827902382bf28066",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Find the correct accusative form of 'apples'",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "1a",
+              "step": 1,
+              "start": 410,
+              "end": 454
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 216,
+              "end": 260
+            },
+            {
+              "source_id": "r1",
+              "step": 1,
+              "start": 3,
+              "end": 47
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 866
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "arm": "route_off",
+      "request_sha256": "ce788a679175d2fe2cb1060308a51ec4f664d6d9b53097c4827902382bf28066",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Find the correct accusative form of 'apples'",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "1a",
+              "step": 1,
+              "start": 410,
+              "end": 454
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 216,
+              "end": 260
+            },
+            {
+              "source_id": "r1",
+              "step": 1,
+              "start": 3,
+              "end": 47
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 866
+    },
+    {
+      "case": "Algorithm-Generated-42",
+      "arm": "coverage",
+      "request_sha256": "01c9c76f8c07edd641965c729919cd70806819628442e581eb1e7191db165ee9",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-42",
+      "arm": "route_off",
+      "request_sha256": "01c9c76f8c07edd641965c729919cd70806819628442e581eb1e7191db165ee9",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "arm": "coverage",
+      "request_sha256": "5f1debf191172e9f280d71b1585efdcc097775355aa527d7bdb2f425ecd867af",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "arm": "route_off",
+      "request_sha256": "5f1debf191172e9f280d71b1585efdcc097775355aa527d7bdb2f425ecd867af",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-44",
+      "arm": "coverage",
+      "request_sha256": "3ee8086f4875d036d9b9de57a7894ba516b39c7561e24e14c06bcd43a3ffc65b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-44",
+      "arm": "route_off",
+      "request_sha256": "3ee8086f4875d036d9b9de57a7894ba516b39c7561e24e14c06bcd43a3ffc65b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-45",
+      "arm": "coverage",
+      "request_sha256": "4f029b8f6563e4be53db5ff7945866ccb5896ea0a06de4f176865e22ae1078b5",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-45",
+      "arm": "route_off",
+      "request_sha256": "4f029b8f6563e4be53db5ff7945866ccb5896ea0a06de4f176865e22ae1078b5",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-46",
+      "arm": "coverage",
+      "request_sha256": "7fba39b40a8493b259e06cd1a55eaccdfd6d3f016abc48f00a594361cfc85b66",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-46",
+      "arm": "route_off",
+      "request_sha256": "7fba39b40a8493b259e06cd1a55eaccdfd6d3f016abc48f00a594361cfc85b66",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-48",
+      "arm": "coverage",
+      "request_sha256": "a5f65a4289f42689bbcb9e0eb809f58168f8f4479c46c12026f95dd7b48080cd",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-48",
+      "arm": "route_off",
+      "request_sha256": "a5f65a4289f42689bbcb9e0eb809f58168f8f4479c46c12026f95dd7b48080cd",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-49",
+      "arm": "coverage",
+      "request_sha256": "894f58c5656979c7c465d191ad834405a7a6cf3ddb44c5d1aa26ad3e6eef9e3b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-49",
+      "arm": "route_off",
+      "request_sha256": "894f58c5656979c7c465d191ad834405a7a6cf3ddb44c5d1aa26ad3e6eef9e3b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-50",
+      "arm": "coverage",
+      "request_sha256": "dd0db00cd473055cf1a08009861838bc38f27978543ca568bf2bf8a35442520c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-50",
+      "arm": "route_off",
+      "request_sha256": "dd0db00cd473055cf1a08009861838bc38f27978543ca568bf2bf8a35442520c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "arm": "coverage",
+      "request_sha256": "a95a9bc136bb4e17048c3e284c5e2a1ee0f036092ac11a4dabee8c7ed988d3f8",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "arm": "route_off",
+      "request_sha256": "a95a9bc136bb4e17048c3e284c5e2a1ee0f036092ac11a4dabee8c7ed988d3f8",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "arm": "coverage",
+      "request_sha256": "346a3582df1e6c562d5b6127a9297985d9eec87c50cde16a8d7e4943d17b97b5",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "check_digit_value = total_sum % 11",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 396,
+              "end": 430
+            },
+            {
+              "source_id": "r1",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 923
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "arm": "route_off",
+      "request_sha256": "346a3582df1e6c562d5b6127a9297985d9eec87c50cde16a8d7e4943d17b97b5",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "check_digit_value = total_sum % 11",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 396,
+              "end": 430
+            },
+            {
+              "source_id": "r1",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 923
+    },
+    {
+      "case": "Algorithm-Generated-53",
+      "arm": "coverage",
+      "request_sha256": "97ef552c882c5c25bf7c2f3a5f21a57890616ba69341deaacb8cac98ab3b6274",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-53",
+      "arm": "route_off",
+      "request_sha256": "97ef552c882c5c25bf7c2f3a5f21a57890616ba69341deaacb8cac98ab3b6274",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-54",
+      "arm": "coverage",
+      "request_sha256": "c80f89753b22c047b7f653df3ae0f00065ae014885abe5af8149a6db33c7391b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-54",
+      "arm": "route_off",
+      "request_sha256": "c80f89753b22c047b7f653df3ae0f00065ae014885abe5af8149a6db33c7391b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-56",
+      "arm": "coverage",
+      "request_sha256": "fc96827069486614e1ee2b4c506692252c1fb34ee4084efd0eeb5745b38f3096",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-56",
+      "arm": "route_off",
+      "request_sha256": "fc96827069486614e1ee2b4c506692252c1fb34ee4084efd0eeb5745b38f3096",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-57",
+      "arm": "coverage",
+      "request_sha256": "1bbc97aac7e2b63ee8b6dd4555a909c307fb199603da1a05d10003ec4f36fa04",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-57",
+      "arm": "route_off",
+      "request_sha256": "1bbc97aac7e2b63ee8b6dd4555a909c307fb199603da1a05d10003ec4f36fa04",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "arm": "coverage",
+      "request_sha256": "08109d79ea0a4099d16656e937c48183b46cd0208673c1ae237684eb08db7289",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "**\"BaseBagging\"**",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 397,
+              "end": 414
+            },
+            {
+              "source_id": "1b",
+              "step": 1,
+              "start": 300,
+              "end": 317
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 347,
+              "end": 364
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 849
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "arm": "route_off",
+      "request_sha256": "08109d79ea0a4099d16656e937c48183b46cd0208673c1ae237684eb08db7289",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "**\"BaseBagging\"**",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 397,
+              "end": 414
+            },
+            {
+              "source_id": "1b",
+              "step": 1,
+              "start": 300,
+              "end": 317
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 347,
+              "end": 364
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 849
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "arm": "coverage",
+      "request_sha256": "b159d62f9bdfd22839e445ff5b753799ac29fac9d1b874a4bde632c82283c116",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "arm": "route_off",
+      "request_sha256": "b159d62f9bdfd22839e445ff5b753799ac29fac9d1b874a4bde632c82283c116",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-61",
+      "arm": "coverage",
+      "request_sha256": "fde4d1c7b93a244eb64fc17065db81ab39dc27552eace6bd44da7b6dce0f555c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-61",
+      "arm": "route_off",
+      "request_sha256": "fde4d1c7b93a244eb64fc17065db81ab39dc27552eace6bd44da7b6dce0f555c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-62",
+      "arm": "coverage",
+      "request_sha256": "71858421536b41cfc5b43cb120cc39cd43277c3efbc4a148a4fadd04b6e22012",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-62",
+      "arm": "route_off",
+      "request_sha256": "71858421536b41cfc5b43cb120cc39cd43277c3efbc4a148a4fadd04b6e22012",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-63",
+      "arm": "coverage",
+      "request_sha256": "5433201fe436ea86a92a0604f30543aaa83c7dffee1a0d03ea794ee5faa69c24",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-63",
+      "arm": "route_off",
+      "request_sha256": "5433201fe436ea86a92a0604f30543aaa83c7dffee1a0d03ea794ee5faa69c24",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-64",
+      "arm": "coverage",
+      "request_sha256": "cd4db2817c22060f0b0a4a3bc76eb368ec92e12eadef20864d310e123b377013",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-64",
+      "arm": "route_off",
+      "request_sha256": "cd4db2817c22060f0b0a4a3bc76eb368ec92e12eadef20864d310e123b377013",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "arm": "coverage",
+      "request_sha256": "a12e853be9b931188e723e1e34e3b09538cdca18a7e2fc953e9f092c6685ea7f",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Zero Setup VSCode Intelligence - Replit Blog",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 40,
+              "end": 84
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 284,
+              "end": 328
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 127,
+              "end": 171
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 867
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "arm": "route_off",
+      "request_sha256": "a12e853be9b931188e723e1e34e3b09538cdca18a7e2fc953e9f092c6685ea7f",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Zero Setup VSCode Intelligence - Replit Blog",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 40,
+              "end": 84
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 284,
+              "end": 328
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 127,
+              "end": 171
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 867
+    },
+    {
+      "case": "Algorithm-Generated-66",
+      "arm": "coverage",
+      "request_sha256": "128b404e48a04be260f3b44ea71408e4f919654efcb577ae4b93ed863bc62ee2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-66",
+      "arm": "route_off",
+      "request_sha256": "128b404e48a04be260f3b44ea71408e4f919654efcb577ae4b93ed863bc62ee2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-67",
+      "arm": "coverage",
+      "request_sha256": "b971cfbcc2483bb7f4134b30790d495c1b0980918cc43e5c43a96ca70e538b60",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-67",
+      "arm": "route_off",
+      "request_sha256": "b971cfbcc2483bb7f4134b30790d495c1b0980918cc43e5c43a96ca70e538b60",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "arm": "coverage",
+      "request_sha256": "c6d7da6b690aecca9c8dbfef9fc29fa344f680b101721789c5a1f6b3180da038",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "arm": "route_off",
+      "request_sha256": "c6d7da6b690aecca9c8dbfef9fc29fa344f680b101721789c5a1f6b3180da038",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-69",
+      "arm": "coverage",
+      "request_sha256": "53ca616c162c8a340038c3c3103cf65c010cf82d5240add759d28c8fd12fba08",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-69",
+      "arm": "route_off",
+      "request_sha256": "53ca616c162c8a340038c3c3103cf65c010cf82d5240add759d28c8fd12fba08",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-70",
+      "arm": "coverage",
+      "request_sha256": "4e68161d569128969368c89ce3b5a71b999f16bedc06221379b464240e569d40",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-70",
+      "arm": "route_off",
+      "request_sha256": "d792f1fb5f2bacbe8cb9b524e7a5ac0356622b73c29da9485020cb20f9c6d3cd",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-72",
+      "arm": "coverage",
+      "request_sha256": "21546f2e409b5ee0b4eeacb44dda70fa0ddac71ecbe483bad43f8fa895a44934",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-72",
+      "arm": "route_off",
+      "request_sha256": "21546f2e409b5ee0b4eeacb44dda70fa0ddac71ecbe483bad43f8fa895a44934",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-73",
+      "arm": "coverage",
+      "request_sha256": "b320d9bce70a9bb281f57404ebdce36db7fe4b54e99c2f94f63f5f9830cf57c4",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-73",
+      "arm": "route_off",
+      "request_sha256": "b320d9bce70a9bb281f57404ebdce36db7fe4b54e99c2f94f63f5f9830cf57c4",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "arm": "coverage",
+      "request_sha256": "84fdcdfc346afa019f8339b308863c281e400d4e9e7ae33883ad3f187c3d6133",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "arm": "route_off",
+      "request_sha256": "84fdcdfc346afa019f8339b308863c281e400d4e9e7ae33883ad3f187c3d6133",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "arm": "coverage",
+      "request_sha256": "3efb72298b7a7eba2086f4be68511872584b6a021324e823ec89b7f3f6c17611",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "arm": "route_off",
+      "request_sha256": "3efb72298b7a7eba2086f4be68511872584b6a021324e823ec89b7f3f6c17611",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-76",
+      "arm": "coverage",
+      "request_sha256": "19968a6b27015d8b4ddefebe6152806e51f3ae1229a2410139d91b24f37458b6",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-76",
+      "arm": "route_off",
+      "request_sha256": "19968a6b27015d8b4ddefebe6152806e51f3ae1229a2410139d91b24f37458b6",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "arm": "coverage",
+      "request_sha256": "35f8ec8b0ddbc2ca3d785558ad17c7974b511abb0c879dffec2e70c278115a55",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "arm": "route_off",
+      "request_sha256": "35f8ec8b0ddbc2ca3d785558ad17c7974b511abb0c879dffec2e70c278115a55",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-78",
+      "arm": "coverage",
+      "request_sha256": "41ba8ecd703f4bc3201d644e23b75c07f3f70abf6bdb97bdcfbba675d10cfb68",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-78",
+      "arm": "route_off",
+      "request_sha256": "41ba8ecd703f4bc3201d644e23b75c07f3f70abf6bdb97bdcfbba675d10cfb68",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-79",
+      "arm": "coverage",
+      "request_sha256": "9202fbbab4aef886c408091bda9a143304db176afec42135949cc764a43595a2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-79",
+      "arm": "route_off",
+      "request_sha256": "9202fbbab4aef886c408091bda9a143304db176afec42135949cc764a43595a2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "arm": "coverage",
+      "request_sha256": "025d9574d6743c7cfee0bbf6e120d94158bdff4a673fe0e116e70bd520e91d23",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "arm": "route_off",
+      "request_sha256": "4320d87feba9bc1e2e83f665b3755d6565a02ab8798989819fae636291eb4550",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Nowak 2160",
+          "reader_fields": [
+            "consumer",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 290,
+              "end": 300
+            },
+            {
+              "source_id": "0a",
+              "step": 0,
+              "start": 260,
+              "end": 270
+            },
+            {
+              "source_id": "0a",
+              "step": 0,
+              "start": 490,
+              "end": 500
+            },
+            {
+              "source_id": "0b",
+              "step": 0,
+              "start": 472,
+              "end": 482
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 206,
+              "end": 216
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 523,
+              "end": 533
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1021
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "arm": "coverage",
+      "request_sha256": "c394424d95e83a611c1993d79661fe00d0ec6a3eb17cb49ac6e549bed6fc4134",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "arm": "route_off",
+      "request_sha256": "c394424d95e83a611c1993d79661fe00d0ec6a3eb17cb49ac6e549bed6fc4134",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "arm": "coverage",
+      "request_sha256": "1726ac6f3d3474ce5cb5ae4f905cf0f0094efaab4b151fe8484796016b59058d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "arm": "route_off",
+      "request_sha256": "1726ac6f3d3474ce5cb5ae4f905cf0f0094efaab4b151fe8484796016b59058d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-84",
+      "arm": "coverage",
+      "request_sha256": "2c393196be841a742d9ad314b6c52328fafc7b8d6f84aae14bd32c24afbc071d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-84",
+      "arm": "route_off",
+      "request_sha256": "2c393196be841a742d9ad314b6c52328fafc7b8d6f84aae14bd32c24afbc071d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "arm": "coverage",
+      "request_sha256": "569e22e2ea58b5021db62ea79cb84f59ed2a1011903e35c6feb2b2be29946752",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "So it may not be beaucoup too late to save Crème Brulee from beyond the grave",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 33,
+              "end": 110
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 303,
+              "end": 380
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "3b",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 164,
+              "end": 241
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 434,
+              "end": 511
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1093
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "arm": "route_off",
+      "request_sha256": "569e22e2ea58b5021db62ea79cb84f59ed2a1011903e35c6feb2b2be29946752",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "So it may not be beaucoup too late to save Crème Brulee from beyond the grave",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 33,
+              "end": 110
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 303,
+              "end": 380
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "3b",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 164,
+              "end": 241
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 434,
+              "end": 511
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1093
+    },
+    {
+      "case": "Algorithm-Generated-86",
+      "arm": "coverage",
+      "request_sha256": "f53d266d8d9b83337e70349dbfee60fb2b96ca4744e2e54c8293bd030dff84a1",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-86",
+      "arm": "route_off",
+      "request_sha256": "f53d266d8d9b83337e70349dbfee60fb2b96ca4744e2e54c8293bd030dff84a1",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "arm": "coverage",
+      "request_sha256": "18db3a788f80c1cd9628dda3dee1c78899fd66bb6e5f3e23c01526b9317c73aa",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "arm": "route_off",
+      "request_sha256": "18db3a788f80c1cd9628dda3dee1c78899fd66bb6e5f3e23c01526b9317c73aa",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "arm": "coverage",
+      "request_sha256": "962b961b91cdd7170434f1ba1709c86265328cf56cd9bda6bcc9478cd181495f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "arm": "route_off",
+      "request_sha256": "962b961b91cdd7170434f1ba1709c86265328cf56cd9bda6bcc9478cd181495f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-89",
+      "arm": "coverage",
+      "request_sha256": "e28f0cd2731e5e5271a3920e0eac4c78dcffe2ad3dcbaa5dfb15e76373effe63",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-89",
+      "arm": "route_off",
+      "request_sha256": "e28f0cd2731e5e5271a3920e0eac4c78dcffe2ad3dcbaa5dfb15e76373effe63",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-90",
+      "arm": "coverage",
+      "request_sha256": "55c7830dab2aab57bd40fe5248b1e35fea3a960b364f0ceb23abba86e05df1e7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-90",
+      "arm": "route_off",
+      "request_sha256": "55c7830dab2aab57bd40fe5248b1e35fea3a960b364f0ceb23abba86e05df1e7",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "arm": "coverage",
+      "request_sha256": "378e6b376312477be0e80b4b443f7c3bd35d1bcd24b32e32726f2d409257ffb9",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "pd.read_excel(file_path, skiprows=2)",
+          "reader_fields": [
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 141
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 105,
+              "end": 141
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 838
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "arm": "route_off",
+      "request_sha256": "378e6b376312477be0e80b4b443f7c3bd35d1bcd24b32e32726f2d409257ffb9",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "pd.read_excel(file_path, skiprows=2)",
+          "reader_fields": [
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 141
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 105,
+              "end": 141
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 838
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "arm": "coverage",
+      "request_sha256": "3bd9b1cb952d34cfd70910e90691e95651f797e6535514288b2dd98149e47a98",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "arm": "route_off",
+      "request_sha256": "3bd9b1cb952d34cfd70910e90691e95651f797e6535514288b2dd98149e47a98",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "arm": "coverage",
+      "request_sha256": "654c0c97d2ede6a9b54f7505cff3f126ce48146c554694fbd40c85449a1f447e",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "arm": "route_off",
+      "request_sha256": "654c0c97d2ede6a9b54f7505cff3f126ce48146c554694fbd40c85449a1f447e",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "arm": "coverage",
+      "request_sha256": "84b776d7b8615cf56cde034bd60cf7cc126be5d6af4b7c306bae1c5bb287cdd3",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "arm": "route_off",
+      "request_sha256": "84b776d7b8615cf56cde034bd60cf7cc126be5d6af4b7c306bae1c5bb287cdd3",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-95",
+      "arm": "coverage",
+      "request_sha256": "955ceb923b59ada7caf005fb5d633feea108240e0bc69d80f874d4e7263b00e3",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-95",
+      "arm": "route_off",
+      "request_sha256": "955ceb923b59ada7caf005fb5d633feea108240e0bc69d80f874d4e7263b00e3",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-96",
+      "arm": "coverage",
+      "request_sha256": "04ba365f1797f80859167a3b759a9235a5fcde9ae1b266a04f774b133c924e6d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-96",
+      "arm": "route_off",
+      "request_sha256": "04ba365f1797f80859167a3b759a9235a5fcde9ae1b266a04f774b133c924e6d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "arm": "coverage",
+      "request_sha256": "d4134c9199a5267c4fd0909cfe018ab4c1cb244860faeeb79eac541f3bb2e67c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "arm": "route_off",
+      "request_sha256": "d4134c9199a5267c4fd0909cfe018ab4c1cb244860faeeb79eac541f3bb2e67c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-98",
+      "arm": "coverage",
+      "request_sha256": "754127f34f37182b35b687dbc76e2a303559101790342aa2652a9ca681f0557b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-98",
+      "arm": "route_off",
+      "request_sha256": "754127f34f37182b35b687dbc76e2a303559101790342aa2652a9ca681f0557b",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "arm": "coverage",
+      "request_sha256": "42d61b5fe5d9701d2f3fb3f8dfe9fd682b1d713922a6baf89de95acb020510a0",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "arm": "route_off",
+      "request_sha256": "42d61b5fe5d9701d2f3fb3f8dfe9fd682b1d713922a6baf89de95acb020510a0",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "arm": "coverage",
+      "request_sha256": "ff0b47691a48228b6d0c6477ec15ea2dd85e3dacd18dcc7844345c1d92616869",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "arm": "route_off",
+      "request_sha256": "ff0b47691a48228b6d0c6477ec15ea2dd85e3dacd18dcc7844345c1d92616869",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "arm": "coverage",
+      "request_sha256": "980d7ab57a63c9c5ccd84c11aa38b21ebee2a5eb81e27610b00ae8f769479ca1",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "arm": "route_off",
+      "request_sha256": "980d7ab57a63c9c5ccd84c11aa38b21ebee2a5eb81e27610b00ae8f769479ca1",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-102",
+      "arm": "coverage",
+      "request_sha256": "51c10f9a5e5483113d08379ecb33cbf38843e5f4fbf7389b6c50a081f2ad61b2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-102",
+      "arm": "route_off",
+      "request_sha256": "51c10f9a5e5483113d08379ecb33cbf38843e5f4fbf7389b6c50a081f2ad61b2",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "arm": "coverage",
+      "request_sha256": "244dcea1ca179eb1e971dcabc80a06452c698843a4bcc292532bd0cf4034ac65",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "results = perform_web_search(query, count=1)",
+          "reader_fields": [
+            "handoff.basis",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t7",
+              "step": 7,
+              "start": 104,
+              "end": 148
+            },
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 4,
+              "end": 48
+            },
+            {
+              "source_id": "r1",
+              "step": 3,
+              "start": 28,
+              "end": 72
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        },
+        {
+          "quote": "if closing_time in result:",
+          "reader_fields": [
+            "consumer",
+            "handoff.choice"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t7",
+              "step": 7,
+              "start": 229,
+              "end": 255
+            },
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 129,
+              "end": 155
+            },
+            {
+              "source_id": "r1",
+              "step": 3,
+              "start": 108,
+              "end": 134
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1279
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "arm": "route_off",
+      "request_sha256": "447e3699b9fe7849841eaf77d7ac57fbecdd9323302b5a08932a75534ca6bc8c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "arm": "coverage",
+      "request_sha256": "6bb5a2160b643a863e4c8bc165529503c8e5d7af1d527daac2171e4078195aff",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "1. **Blink Fitness**:",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 84,
+              "end": 105
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        },
+        {
+          "quote": "3. **East Side Athletic Club**:",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 36,
+              "end": 67
+            },
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 496,
+              "end": 527
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 345,
+              "end": 376
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 68,
+              "end": 99
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1259
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "arm": "route_off",
+      "request_sha256": "6bb5a2160b643a863e4c8bc165529503c8e5d7af1d527daac2171e4078195aff",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "1. **Blink Fitness**:",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 84,
+              "end": 105
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        },
+        {
+          "quote": "3. **East Side Athletic Club**:",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 36,
+              "end": 67
+            },
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 496,
+              "end": 527
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 345,
+              "end": 376
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 68,
+              "end": 99
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1259
+    },
+    {
+      "case": "Algorithm-Generated-106",
+      "arm": "coverage",
+      "request_sha256": "30621c402dcb772cc252cd33d07a3bc8c6deaaa5348eead5773fdeba9c0bda3f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-106",
+      "arm": "route_off",
+      "request_sha256": "30621c402dcb772cc252cd33d07a3bc8c6deaaa5348eead5773fdeba9c0bda3f",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "arm": "coverage",
+      "request_sha256": "432a6f917b12ae0410afd31441802f44cefb7b25db2978df6c231716cd437433",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Dog Genome Assembly - Lindblad-Toh Lab",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 277,
+              "end": 315
+            },
+            {
+              "source_id": "6b",
+              "step": 6,
+              "start": 177,
+              "end": 215
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 462,
+              "end": 500
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 863
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "arm": "route_off",
+      "request_sha256": "432a6f917b12ae0410afd31441802f44cefb7b25db2978df6c231716cd437433",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Dog Genome Assembly - Lindblad-Toh Lab",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 277,
+              "end": 315
+            },
+            {
+              "source_id": "6b",
+              "step": 6,
+              "start": 177,
+              "end": 215
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 462,
+              "end": 500
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 863
+    },
+    {
+      "case": "Algorithm-Generated-108",
+      "arm": "coverage",
+      "request_sha256": "a3525427b8c8b2b111a3b4016b76e303fd747dea5297b3efcd08c9436a298bae",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-108",
+      "arm": "route_off",
+      "request_sha256": "a3525427b8c8b2b111a3b4016b76e303fd747dea5297b3efcd08c9436a298bae",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-109",
+      "arm": "coverage",
+      "request_sha256": "865f3ad4d0cb22f3363ce5eaeb1f240137c395b86bd45e736a9a19ee354e26d0",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-109",
+      "arm": "route_off",
+      "request_sha256": "865f3ad4d0cb22f3363ce5eaeb1f240137c395b86bd45e736a9a19ee354e26d0",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-110",
+      "arm": "coverage",
+      "request_sha256": "875755459616a5c855897ab0997522fef255e7851553a7f451a2308ceea89a09",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-110",
+      "arm": "route_off",
+      "request_sha256": "875755459616a5c855897ab0997522fef255e7851553a7f451a2308ceea89a09",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-112",
+      "arm": "coverage",
+      "request_sha256": "03724adf66c4478df8d270644e1f401dfb34c49ade474fb7abdd413270f80019",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-112",
+      "arm": "route_off",
+      "request_sha256": "03724adf66c4478df8d270644e1f401dfb34c49ade474fb7abdd413270f80019",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-113",
+      "arm": "coverage",
+      "request_sha256": "7870807d98d5fedf0e2286e908e3be02e3f0d221f0d1279db3933063a53d8d45",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-113",
+      "arm": "route_off",
+      "request_sha256": "7870807d98d5fedf0e2286e908e3be02e3f0d221f0d1279db3933063a53d8d45",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-114",
+      "arm": "coverage",
+      "request_sha256": "ff15729a154b53fa6931772844593dc8b592009c4d49a8d81b3c7c780aaa4523",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-114",
+      "arm": "route_off",
+      "request_sha256": "ff15729a154b53fa6931772844593dc8b592009c4d49a8d81b3c7c780aaa4523",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "arm": "coverage",
+      "request_sha256": "f67eff78a622f294617f0d13097b6006abd60d0ee5a2cfc8d0f3dc4310212b6c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "arm": "route_off",
+      "request_sha256": "f67eff78a622f294617f0d13097b6006abd60d0ee5a2cfc8d0f3dc4310212b6c",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "arm": "coverage",
+      "request_sha256": "22fb624b88f9328331e50911a0a74bee31335402cbe3021e96232d9f1c8fe1b8",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "arm": "route_off",
+      "request_sha256": "22fb624b88f9328331e50911a0a74bee31335402cbe3021e96232d9f1c8fe1b8",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-117",
+      "arm": "coverage",
+      "request_sha256": "16c2756ac406095d77c7434b0e2789731054d00027ddd7b259b7cfe8e0818135",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-117",
+      "arm": "route_off",
+      "request_sha256": "16c2756ac406095d77c7434b0e2789731054d00027ddd7b259b7cfe8e0818135",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "arm": "coverage",
+      "request_sha256": "0fb1fe070acb7156842a5e4de36c0d09bb3efc2bc6ecf39fc52a8b4cf14af1a1",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "arm": "route_off",
+      "request_sha256": "0fb1fe070acb7156842a5e4de36c0d09bb3efc2bc6ecf39fc52a8b4cf14af1a1",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-119",
+      "arm": "coverage",
+      "request_sha256": "4d5eaa9f7388f91f50468c2f795bccfd50eb13f06039db23e494dd6243291515",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-119",
+      "arm": "route_off",
+      "request_sha256": "4d5eaa9f7388f91f50468c2f795bccfd50eb13f06039db23e494dd6243291515",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-120",
+      "arm": "coverage",
+      "request_sha256": "2045d3ade487f8f9563a8edb9f724ff1c33f63cee946c0b6bed2f8ff325caf98",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-120",
+      "arm": "route_off",
+      "request_sha256": "2045d3ade487f8f9563a8edb9f724ff1c33f63cee946c0b6bed2f8ff325caf98",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-121",
+      "arm": "coverage",
+      "request_sha256": "3e3f3dee89baffd460f9abb0a4874ed72b532a7f1256b9a89b3e5dfa9d7ef2ce",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-121",
+      "arm": "route_off",
+      "request_sha256": "3e3f3dee89baffd460f9abb0a4874ed72b532a7f1256b9a89b3e5dfa9d7ef2ce",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-122",
+      "arm": "coverage",
+      "request_sha256": "c58649e16b6ac96ca08edf0c5601eadb47f0635293c22db9377a58a661e71bb3",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-122",
+      "arm": "route_off",
+      "request_sha256": "c58649e16b6ac96ca08edf0c5601eadb47f0635293c22db9377a58a661e71bb3",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-123",
+      "arm": "coverage",
+      "request_sha256": "74486dd3de1cf508febfc1d9b7e7901504b0f5a9e524f34a93b73c6d646a9e99",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-123",
+      "arm": "route_off",
+      "request_sha256": "74486dd3de1cf508febfc1d9b7e7901504b0f5a9e524f34a93b73c6d646a9e99",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-124",
+      "arm": "coverage",
+      "request_sha256": "559d5ef5899e4715e7289402a6792822a2b43b84224e127c54ff3ed5e68c4d6d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-124",
+      "arm": "route_off",
+      "request_sha256": "559d5ef5899e4715e7289402a6792822a2b43b84224e127c54ff3ed5e68c4d6d",
+      "changed": false
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "arm": "coverage",
+      "request_sha256": "4eaf2b1beb8f750f9766fd3818f5f2c14e05162452eb1384972d8559efe39116",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Anderson’s Martial Arts Academy",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 371,
+              "end": 402
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 858
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "arm": "route_off",
+      "request_sha256": "4eaf2b1beb8f750f9766fd3818f5f2c14e05162452eb1384972d8559efe39116",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Anderson’s Martial Arts Academy",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 371,
+              "end": 402
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 858
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "arm": "coverage",
+      "request_sha256": "79670e47e85e4dda0fd492a9eadffa3eafe603d6c034552fe9aecfd3a92806d8",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Oren Stern (CMO) - Not listed during IPO",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 111,
+              "end": 151
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 73,
+              "end": 113
+            },
+            {
+              "source_id": "5b",
+              "step": 5,
+              "start": 11,
+              "end": 51
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 145
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 103,
+              "end": 143
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 978
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "arm": "route_off",
+      "request_sha256": "79670e47e85e4dda0fd492a9eadffa3eafe603d6c034552fe9aecfd3a92806d8",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Oren Stern (CMO) - Not listed during IPO",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 111,
+              "end": 151
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 73,
+              "end": 113
+            },
+            {
+              "source_id": "5b",
+              "step": 5,
+              "start": 11,
+              "end": 51
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 145
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 103,
+              "end": 143
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 978
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "arm": "coverage",
+      "request_sha256": "aea1d3fefb6bfe57e0ece603fe2f071c97aa76bd33334226cb5b33561d053b11",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "arm": "route_off",
+      "request_sha256": "aea1d3fefb6bfe57e0ece603fe2f071c97aa76bd33334226cb5b33561d053b11",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "arm": "coverage",
+      "request_sha256": "37c02480462483066e476274f0110009dc4411a77366b3f406af172c1229680d",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "arm": "route_off",
+      "request_sha256": "37c02480462483066e476274f0110009dc4411a77366b3f406af172c1229680d",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "arm": "coverage",
+      "request_sha256": "e1b5ee44cb2db42ff4052bab194eb20ebe46c383c3640150d8bb75951cc49f86",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "arm": "route_off",
+      "request_sha256": "e1b5ee44cb2db42ff4052bab194eb20ebe46c383c3640150d8bb75951cc49f86",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "arm": "coverage",
+      "request_sha256": "3e4b275863119e1d04cab128b809456191e0a18499d502550d09ec9247881348",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "arm": "route_off",
+      "request_sha256": "3e4b275863119e1d04cab128b809456191e0a18499d502550d09ec9247881348",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "arm": "coverage",
+      "request_sha256": "b63bca5a9568f4f6eecd69cab4ea5fe1cf1c7b7df2e1975fc51b527f661d81cc",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "arm": "route_off",
+      "request_sha256": "b63bca5a9568f4f6eecd69cab4ea5fe1cf1c7b7df2e1975fc51b527f661d81cc",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "arm": "coverage",
+      "request_sha256": "79a4a9072761e4ce7e648d543c2ebd73f27c0eb2e0783497f0600f7a3680457f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "arm": "route_off",
+      "request_sha256": "79a4a9072761e4ce7e648d543c2ebd73f27c0eb2e0783497f0600f7a3680457f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-7",
+      "arm": "coverage",
+      "request_sha256": "9ce8b50107b852c4b79d0233b3d14924d433540a9035c642db4bc8cbeb9ae39d",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-7",
+      "arm": "route_off",
+      "request_sha256": "9ce8b50107b852c4b79d0233b3d14924d433540a9035c642db4bc8cbeb9ae39d",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "arm": "coverage",
+      "request_sha256": "e9f50940325aff10cd23e692b688420c380f19e8fd7946579c7221ca039d3bcb",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "arm": "route_off",
+      "request_sha256": "e9f50940325aff10cd23e692b688420c380f19e8fd7946579c7221ca039d3bcb",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-9",
+      "arm": "coverage",
+      "request_sha256": "82d6fc3acbd59904433b47aef5acdaee9884e587de672e4edcc57bcad39ef766",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-9",
+      "arm": "route_off",
+      "request_sha256": "82d6fc3acbd59904433b47aef5acdaee9884e587de672e4edcc57bcad39ef766",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "arm": "coverage",
+      "request_sha256": "1217b3ed9dc86c275ca3b27a5a605f46683af7c130180032e9be9512f071cbb1",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "arm": "route_off",
+      "request_sha256": "1217b3ed9dc86c275ca3b27a5a605f46683af7c130180032e9be9512f071cbb1",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "arm": "coverage",
+      "request_sha256": "db980113a8a842f3ca2de84e259cd9b4539f0aa389fea52b0e107dc50eccd375",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "arm": "route_off",
+      "request_sha256": "db980113a8a842f3ca2de84e259cd9b4539f0aa389fea52b0e107dc50eccd375",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-12",
+      "arm": "coverage",
+      "request_sha256": "b6b341cea132066ae2370d762d9fb47f04b90fcc2c1db2234f81bde42df1e27b",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-12",
+      "arm": "route_off",
+      "request_sha256": "b6b341cea132066ae2370d762d9fb47f04b90fcc2c1db2234f81bde42df1e27b",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-13",
+      "arm": "coverage",
+      "request_sha256": "b30fd4544179ff47cb46e753dbbd5e17d6f2f3ccdba83ab09174ac5cb03dfaa7",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-13",
+      "arm": "route_off",
+      "request_sha256": "b30fd4544179ff47cb46e753dbbd5e17d6f2f3ccdba83ab09174ac5cb03dfaa7",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-14",
+      "arm": "coverage",
+      "request_sha256": "071e67ebb634059474794dfbe885b7a0d94619eb3c855ff3ef5c657834eb46d5",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-14",
+      "arm": "route_off",
+      "request_sha256": "071e67ebb634059474794dfbe885b7a0d94619eb3c855ff3ef5c657834eb46d5",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "arm": "coverage",
+      "request_sha256": "e7b42c727193c42e3caf5be2eb1ddd2da6c1f0fd340a79b1b2cfc43fefd9c3be",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "arm": "route_off",
+      "request_sha256": "e7b42c727193c42e3caf5be2eb1ddd2da6c1f0fd340a79b1b2cfc43fefd9c3be",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-16",
+      "arm": "coverage",
+      "request_sha256": "9bf935c88bc114b03714e4e921eb21337ea9930ab08a2e61fbbda5842e4a935f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-16",
+      "arm": "route_off",
+      "request_sha256": "9bf935c88bc114b03714e4e921eb21337ea9930ab08a2e61fbbda5842e4a935f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-17",
+      "arm": "coverage",
+      "request_sha256": "27cbd70b68b5ae76f38e96d19a9cbe6d981186e1ad771c1bdd5d843b5e2de7be",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-17",
+      "arm": "route_off",
+      "request_sha256": "27cbd70b68b5ae76f38e96d19a9cbe6d981186e1ad771c1bdd5d843b5e2de7be",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "arm": "coverage",
+      "request_sha256": "974b9ec0893ee154b6ef914397ac4a55b4961e92e2185c22171f6484bf6dceea",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "arm": "route_off",
+      "request_sha256": "974b9ec0893ee154b6ef914397ac4a55b4961e92e2185c22171f6484bf6dceea",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-20",
+      "arm": "coverage",
+      "request_sha256": "0c7d0193efb0db03b33e0ffef3e6850da89465d388657e8966c82836a2f61d21",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-20",
+      "arm": "route_off",
+      "request_sha256": "0c7d0193efb0db03b33e0ffef3e6850da89465d388657e8966c82836a2f61d21",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "arm": "coverage",
+      "request_sha256": "417479d6d5caf07ec10f77739ff67c88de48b0fcde6420f7587f4bb4bf9baddc",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "arm": "route_off",
+      "request_sha256": "417479d6d5caf07ec10f77739ff67c88de48b0fcde6420f7587f4bb4bf9baddc",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-22",
+      "arm": "coverage",
+      "request_sha256": "fc5da398d6d47e39aaa7747716bf8fdaae20bcffa6982ff2b47ffa31c3846aad",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-22",
+      "arm": "route_off",
+      "request_sha256": "d784bec9b1420b4aa01314eece9c853c6eeb7c99406c05cc45b980b43f47de99",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-23",
+      "arm": "coverage",
+      "request_sha256": "72e77de40563ae206bab4122cfb302d90287c87a0c3d3915c2894bddaf226097",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-23",
+      "arm": "route_off",
+      "request_sha256": "72e77de40563ae206bab4122cfb302d90287c87a0c3d3915c2894bddaf226097",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "arm": "coverage",
+      "request_sha256": "242d3c904713f35c1149644e9c3501363e32b0b85f310955592c5382c6a2d8ea",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "arm": "route_off",
+      "request_sha256": "242d3c904713f35c1149644e9c3501363e32b0b85f310955592c5382c6a2d8ea",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-25",
+      "arm": "coverage",
+      "request_sha256": "7884a788c92d9989cfd3ef67f3c34525f51a1734b057e448e6ac92c7acd52b58",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-25",
+      "arm": "route_off",
+      "request_sha256": "7884a788c92d9989cfd3ef67f3c34525f51a1734b057e448e6ac92c7acd52b58",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-26",
+      "arm": "coverage",
+      "request_sha256": "c3d061c794b2d54739518c65bd2708e5cf021fa64eba8d05c0face83cf2401f6",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-26",
+      "arm": "route_off",
+      "request_sha256": "c3d061c794b2d54739518c65bd2708e5cf021fa64eba8d05c0face83cf2401f6",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-27",
+      "arm": "coverage",
+      "request_sha256": "1c9b9abe1cb24daddf28ae5a0e30f02b6e0a571cf52ab694f1350edff9c9179c",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-27",
+      "arm": "route_off",
+      "request_sha256": "1c9b9abe1cb24daddf28ae5a0e30f02b6e0a571cf52ab694f1350edff9c9179c",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-28",
+      "arm": "coverage",
+      "request_sha256": "7921851d4738546abac52cd3b9a9d0e42f88ac4a4ba9abd5a3aca3cc3dbb22b0",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-28",
+      "arm": "route_off",
+      "request_sha256": "7921851d4738546abac52cd3b9a9d0e42f88ac4a4ba9abd5a3aca3cc3dbb22b0",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-29",
+      "arm": "coverage",
+      "request_sha256": "e8bd21b5969614f89d108ad4290fe169e561ead9c3639fc855e5d901fa7ab56c",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-29",
+      "arm": "route_off",
+      "request_sha256": "e8bd21b5969614f89d108ad4290fe169e561ead9c3639fc855e5d901fa7ab56c",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "arm": "coverage",
+      "request_sha256": "249ef36c67fbec1260d60fd09488fd17d4ad9232d049aa00477d37602dbdb424",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "arm": "route_off",
+      "request_sha256": "249ef36c67fbec1260d60fd09488fd17d4ad9232d049aa00477d37602dbdb424",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-31",
+      "arm": "coverage",
+      "request_sha256": "d9140f49dd5e95920df8c1978f8ce1673bd1935750d0287c70c5f66c1d6e663b",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-31",
+      "arm": "route_off",
+      "request_sha256": "d9140f49dd5e95920df8c1978f8ce1673bd1935750d0287c70c5f66c1d6e663b",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "arm": "coverage",
+      "request_sha256": "52d0a8918057d35de94ac36d255f6c42b5f129ceb03268f43cfb0da7ec512d61",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Ensembl genome browser 113",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 280,
+              "end": 306
+            },
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 484,
+              "end": 510
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 180,
+              "end": 206
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 384,
+              "end": 410
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 426,
+              "end": 452
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1202
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "arm": "route_off",
+      "request_sha256": "52d0a8918057d35de94ac36d255f6c42b5f129ceb03268f43cfb0da7ec512d61",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Ensembl genome browser 113",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 280,
+              "end": 306
+            },
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 484,
+              "end": 510
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 180,
+              "end": 206
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 384,
+              "end": 410
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 426,
+              "end": 452
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1202
+    },
+    {
+      "case": "Hand-Crafted-33",
+      "arm": "coverage",
+      "request_sha256": "9dcbc0fa77f9689a7cb618d2b90fa35b12f330c6b999108eb4bae7dcd5b23698",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-33",
+      "arm": "route_off",
+      "request_sha256": "9dcbc0fa77f9689a7cb618d2b90fa35b12f330c6b999108eb4bae7dcd5b23698",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-34",
+      "arm": "coverage",
+      "request_sha256": "47c54b110ec4d5ac1461e41c9c2013fb830fd505be92a93e1236469fa8d3f191",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-34",
+      "arm": "route_off",
+      "request_sha256": "47c54b110ec4d5ac1461e41c9c2013fb830fd505be92a93e1236469fa8d3f191",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "arm": "coverage",
+      "request_sha256": "27c3d09fd584966c96d5c897847c80ac433df2d8ee2f720201750c305c2f165f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "arm": "route_off",
+      "request_sha256": "27c3d09fd584966c96d5c897847c80ac433df2d8ee2f720201750c305c2f165f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-36",
+      "arm": "coverage",
+      "request_sha256": "1102c64f85e3a51cdc55ab792eace6c1bbf393590e3e55f25366bcac44dff426",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-36",
+      "arm": "route_off",
+      "request_sha256": "1102c64f85e3a51cdc55ab792eace6c1bbf393590e3e55f25366bcac44dff426",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "arm": "coverage",
+      "request_sha256": "22f2707fea25c088766894d38cf437333eb576f016f3277107c58032aa3f7092",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "arm": "route_off",
+      "request_sha256": "22f2707fea25c088766894d38cf437333eb576f016f3277107c58032aa3f7092",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-38",
+      "arm": "coverage",
+      "request_sha256": "dabb6ac85af7de4ebecaae0b2a965e02a5edd110124c86af87f9b181351c3201",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-38",
+      "arm": "route_off",
+      "request_sha256": "dabb6ac85af7de4ebecaae0b2a965e02a5edd110124c86af87f9b181351c3201",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "arm": "coverage",
+      "request_sha256": "e4a829eacf6c39e2672b0e7b624d6942b48d077e67db45536ea572d6e86aaa60",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "arm": "route_off",
+      "request_sha256": "e4a829eacf6c39e2672b0e7b624d6942b48d077e67db45536ea572d6e86aaa60",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "arm": "coverage",
+      "request_sha256": "34fdce8dca31ac289d2c19993a9f2d3a9bf26497d6b64c73b026d14c7bd08ab1",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "arm": "route_off",
+      "request_sha256": "34fdce8dca31ac289d2c19993a9f2d3a9bf26497d6b64c73b026d14c7bd08ab1",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-43",
+      "arm": "coverage",
+      "request_sha256": "77dd9493e9db331dd2651921524a44087a166ad3d0848cb99939e0efc1c335b3",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-43",
+      "arm": "route_off",
+      "request_sha256": "77dd9493e9db331dd2651921524a44087a166ad3d0848cb99939e0efc1c335b3",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-44",
+      "arm": "coverage",
+      "request_sha256": "ce7717a40c5610655742471d348fdb868f85b004af16bff985114fee83867c23",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-44",
+      "arm": "route_off",
+      "request_sha256": "ce7717a40c5610655742471d348fdb868f85b004af16bff985114fee83867c23",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "arm": "coverage",
+      "request_sha256": "60c8884d8c00232295301dcc160186266d6bff85937cd84f91663b8957b81c15",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "arm": "route_off",
+      "request_sha256": "60c8884d8c00232295301dcc160186266d6bff85937cd84f91663b8957b81c15",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "arm": "coverage",
+      "request_sha256": "fedc03b6300e69adb8c8288eb403cb99c82c376be28177892571d988ed854ed6",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "arm": "route_off",
+      "request_sha256": "fedc03b6300e69adb8c8288eb403cb99c82c376be28177892571d988ed854ed6",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "arm": "coverage",
+      "request_sha256": "a07fb5d3d8dadb1249808e2648a2b450c612d32292a68c762f1282cc1cc26751",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "arm": "route_off",
+      "request_sha256": "a07fb5d3d8dadb1249808e2648a2b450c612d32292a68c762f1282cc1cc26751",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "arm": "coverage",
+      "request_sha256": "931917e318aff31ec89c55ec8ec871bfc07845b03d54c889eedd27ab51cab6cb",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "arm": "route_off",
+      "request_sha256": "931917e318aff31ec89c55ec8ec871bfc07845b03d54c889eedd27ab51cab6cb",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-50",
+      "arm": "coverage",
+      "request_sha256": "ce30d763e5b6993bb835f416cc956d1ba61d80f0e580628b5b6dd816983aabee",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-50",
+      "arm": "route_off",
+      "request_sha256": "ce30d763e5b6993bb835f416cc956d1ba61d80f0e580628b5b6dd816983aabee",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "arm": "coverage",
+      "request_sha256": "5cec997252ca0107e8d1f545df435e2b759ba6379bc070a6b4b5d03b87e3bca7",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "arm": "route_off",
+      "request_sha256": "5cec997252ca0107e8d1f545df435e2b759ba6379bc070a6b4b5d03b87e3bca7",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "arm": "coverage",
+      "request_sha256": "19ebf006d6d99fd7938a2fe3245a800f7b451c20c9aa13884bab8fd01e754a66",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "arm": "route_off",
+      "request_sha256": "19ebf006d6d99fd7938a2fe3245a800f7b451c20c9aa13884bab8fd01e754a66",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-53",
+      "arm": "coverage",
+      "request_sha256": "93e28b8635db192aa48a3024c06b80d7d285dd355723f5a9870b2e3fc40d1626",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-53",
+      "arm": "route_off",
+      "request_sha256": "93e28b8635db192aa48a3024c06b80d7d285dd355723f5a9870b2e3fc40d1626",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-54",
+      "arm": "coverage",
+      "request_sha256": "72c365f7e5f59b610f7741504dcd11fbd2f74cbd229aa71e3f7d5d18e8fd8d02",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-54",
+      "arm": "route_off",
+      "request_sha256": "72c365f7e5f59b610f7741504dcd11fbd2f74cbd229aa71e3f7d5d18e8fd8d02",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-55",
+      "arm": "coverage",
+      "request_sha256": "d55d26af924aad70e8e05802fafe558dec66ef2d49f3e05f543563d164b3e8ee",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-55",
+      "arm": "route_off",
+      "request_sha256": "d55d26af924aad70e8e05802fafe558dec66ef2d49f3e05f543563d164b3e8ee",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-56",
+      "arm": "coverage",
+      "request_sha256": "2cdf48105ce63c60be29ac128b21a77b10060ef99157bcb96c0a2dcff8ed682e",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-56",
+      "arm": "route_off",
+      "request_sha256": "2cdf48105ce63c60be29ac128b21a77b10060ef99157bcb96c0a2dcff8ed682e",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "arm": "coverage",
+      "request_sha256": "25cf5f1f85c241543294aa7d36091e6d5cf7b4bbddfd913911f957aa4df53b5a",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "arm": "route_off",
+      "request_sha256": "25cf5f1f85c241543294aa7d36091e6d5cf7b4bbddfd913911f957aa4df53b5a",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "arm": "coverage",
+      "request_sha256": "3529ff395180c8df6d175de61beac888d0d33b4a8f76adf8719369a9abd43e7f",
+      "changed": false
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "arm": "route_off",
+      "request_sha256": "3529ff395180c8df6d175de61beac888d0d33b4a8f76adf8719369a9abd43e7f",
+      "changed": false
+    }
+  ],
+  "new_calls": 0,
+  "new_tokens": 0,
+  "changed": [
+    {
+      "case": "Algorithm-Generated-6",
+      "arm": "coverage",
+      "request_sha256": "f788b398cbce07236ef145d88ef4f664a272da857902e1f3e4704b9b5dccca76",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "is \"clichéd.\"",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            },
+            {
+              "source_id": "0b",
+              "step": 0,
+              "start": 536,
+              "end": 549
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 846
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "arm": "route_off",
+      "request_sha256": "f788b398cbce07236ef145d88ef4f664a272da857902e1f3e4704b9b5dccca76",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "is \"clichéd.\"",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            },
+            {
+              "source_id": "0b",
+              "step": 0,
+              "start": 536,
+              "end": 549
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 363,
+              "end": 376
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 846
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "arm": "coverage",
+      "request_sha256": "c32711af6c983fd26cdcc713ff68118689c938431d14c094eca8935157a82a3b",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "The longest word found is: ",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 412,
+              "end": 439
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 398,
+              "end": 425
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 811
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "arm": "route_off",
+      "request_sha256": "c32711af6c983fd26cdcc713ff68118689c938431d14c094eca8935157a82a3b",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "The longest word found is: ",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 412,
+              "end": 439
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 398,
+              "end": 425
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 811
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "arm": "coverage",
+      "request_sha256": "ffe511cf617d253f673f8360a028da373906e8f905e77997e6a5c055f9d3afaf",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "page_url = \"https://emuseum.mfah.org/people/8856/carl-nebel\"",
+          "reader_fields": [
+            "consumer",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 100,
+              "end": 160
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 100,
+              "end": 160
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 876
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "arm": "route_off",
+      "request_sha256": "ffe511cf617d253f673f8360a028da373906e8f905e77997e6a5c055f9d3afaf",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "page_url = \"https://emuseum.mfah.org/people/8856/carl-nebel\"",
+          "reader_fields": [
+            "consumer",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 100,
+              "end": 160
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 100,
+              "end": 160
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 876
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "arm": "coverage",
+      "request_sha256": "ce788a679175d2fe2cb1060308a51ec4f664d6d9b53097c4827902382bf28066",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Find the correct accusative form of 'apples'",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "1a",
+              "step": 1,
+              "start": 410,
+              "end": 454
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 216,
+              "end": 260
+            },
+            {
+              "source_id": "r1",
+              "step": 1,
+              "start": 3,
+              "end": 47
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 866
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "arm": "route_off",
+      "request_sha256": "ce788a679175d2fe2cb1060308a51ec4f664d6d9b53097c4827902382bf28066",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Find the correct accusative form of 'apples'",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "1a",
+              "step": 1,
+              "start": 410,
+              "end": 454
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 216,
+              "end": 260
+            },
+            {
+              "source_id": "r1",
+              "step": 1,
+              "start": 3,
+              "end": 47
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 866
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "arm": "coverage",
+      "request_sha256": "346a3582df1e6c562d5b6127a9297985d9eec87c50cde16a8d7e4943d17b97b5",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "check_digit_value = total_sum % 11",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 396,
+              "end": 430
+            },
+            {
+              "source_id": "r1",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 923
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "arm": "route_off",
+      "request_sha256": "346a3582df1e6c562d5b6127a9297985d9eec87c50cde16a8d7e4943d17b97b5",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "check_digit_value = total_sum % 11",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "4b",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            },
+            {
+              "source_id": "r0",
+              "step": 0,
+              "start": 396,
+              "end": 430
+            },
+            {
+              "source_id": "r1",
+              "step": 4,
+              "start": 331,
+              "end": 365
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 923
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "arm": "coverage",
+      "request_sha256": "08109d79ea0a4099d16656e937c48183b46cd0208673c1ae237684eb08db7289",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "**\"BaseBagging\"**",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 397,
+              "end": 414
+            },
+            {
+              "source_id": "1b",
+              "step": 1,
+              "start": 300,
+              "end": 317
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 347,
+              "end": 364
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 849
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "arm": "route_off",
+      "request_sha256": "08109d79ea0a4099d16656e937c48183b46cd0208673c1ae237684eb08db7289",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "**\"BaseBagging\"**",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 397,
+              "end": 414
+            },
+            {
+              "source_id": "1b",
+              "step": 1,
+              "start": 300,
+              "end": 317
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 347,
+              "end": 364
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 849
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "arm": "coverage",
+      "request_sha256": "a12e853be9b931188e723e1e34e3b09538cdca18a7e2fc953e9f092c6685ea7f",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Zero Setup VSCode Intelligence - Replit Blog",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 40,
+              "end": 84
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 284,
+              "end": 328
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 127,
+              "end": 171
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 867
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "arm": "route_off",
+      "request_sha256": "a12e853be9b931188e723e1e34e3b09538cdca18a7e2fc953e9f092c6685ea7f",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Zero Setup VSCode Intelligence - Replit Blog",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t3",
+              "step": 3,
+              "start": 40,
+              "end": 84
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 284,
+              "end": 328
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 127,
+              "end": 171
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 867
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "arm": "route_off",
+      "request_sha256": "4320d87feba9bc1e2e83f665b3755d6565a02ab8798989819fae636291eb4550",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Nowak 2160",
+          "reader_fields": [
+            "consumer",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 290,
+              "end": 300
+            },
+            {
+              "source_id": "0a",
+              "step": 0,
+              "start": 260,
+              "end": 270
+            },
+            {
+              "source_id": "0a",
+              "step": 0,
+              "start": 490,
+              "end": 500
+            },
+            {
+              "source_id": "0b",
+              "step": 0,
+              "start": 472,
+              "end": 482
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 206,
+              "end": 216
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 523,
+              "end": 533
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1021
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "arm": "coverage",
+      "request_sha256": "569e22e2ea58b5021db62ea79cb84f59ed2a1011903e35c6feb2b2be29946752",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "So it may not be beaucoup too late to save Crème Brulee from beyond the grave",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 33,
+              "end": 110
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 303,
+              "end": 380
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "3b",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 164,
+              "end": 241
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 434,
+              "end": 511
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1093
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "arm": "route_off",
+      "request_sha256": "569e22e2ea58b5021db62ea79cb84f59ed2a1011903e35c6feb2b2be29946752",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "So it may not be beaucoup too late to save Crème Brulee from beyond the grave",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 33,
+              "end": 110
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 303,
+              "end": 380
+            },
+            {
+              "source_id": "3a",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "3b",
+              "step": 3,
+              "start": 134,
+              "end": 211
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 164,
+              "end": 241
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 434,
+              "end": 511
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1093
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "arm": "coverage",
+      "request_sha256": "378e6b376312477be0e80b4b443f7c3bd35d1bcd24b32e32726f2d409257ffb9",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "pd.read_excel(file_path, skiprows=2)",
+          "reader_fields": [
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 141
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 105,
+              "end": 141
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 838
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "arm": "route_off",
+      "request_sha256": "378e6b376312477be0e80b4b443f7c3bd35d1bcd24b32e32726f2d409257ffb9",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "pd.read_excel(file_path, skiprows=2)",
+          "reader_fields": [
+            "handoff.choice",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 141
+            },
+            {
+              "source_id": "r1",
+              "step": 8,
+              "start": 105,
+              "end": 141
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 838
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "arm": "coverage",
+      "request_sha256": "244dcea1ca179eb1e971dcabc80a06452c698843a4bcc292532bd0cf4034ac65",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "results = perform_web_search(query, count=1)",
+          "reader_fields": [
+            "handoff.basis",
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t7",
+              "step": 7,
+              "start": 104,
+              "end": 148
+            },
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 4,
+              "end": 48
+            },
+            {
+              "source_id": "r1",
+              "step": 3,
+              "start": 28,
+              "end": 72
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        },
+        {
+          "quote": "if closing_time in result:",
+          "reader_fields": [
+            "consumer",
+            "handoff.choice"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t7",
+              "step": 7,
+              "start": 229,
+              "end": 255
+            },
+            {
+              "source_id": "r0",
+              "step": 7,
+              "start": 129,
+              "end": 155
+            },
+            {
+              "source_id": "r1",
+              "step": 3,
+              "start": 108,
+              "end": 134
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1279
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "arm": "coverage",
+      "request_sha256": "6bb5a2160b643a863e4c8bc165529503c8e5d7af1d527daac2171e4078195aff",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "1. **Blink Fitness**:",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 84,
+              "end": 105
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        },
+        {
+          "quote": "3. **East Side Athletic Club**:",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 36,
+              "end": 67
+            },
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 496,
+              "end": 527
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 345,
+              "end": 376
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 68,
+              "end": 99
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1259
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "arm": "route_off",
+      "request_sha256": "6bb5a2160b643a863e4c8bc165529503c8e5d7af1d527daac2171e4078195aff",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "1. **Blink Fitness**:",
+          "reader_fields": [
+            "handoff.prior",
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 84,
+              "end": 105
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 18,
+              "end": 39
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        },
+        {
+          "quote": "3. **East Side Athletic Club**:",
+          "reader_fields": [
+            "consumer",
+            "handoff.basis",
+            "handoff.choice"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 36,
+              "end": 67
+            },
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 496,
+              "end": 527
+            },
+            {
+              "source_id": "r0",
+              "step": 3,
+              "start": 345,
+              "end": 376
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 68,
+              "end": 99
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1259
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "arm": "coverage",
+      "request_sha256": "432a6f917b12ae0410afd31441802f44cefb7b25db2978df6c231716cd437433",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Dog Genome Assembly - Lindblad-Toh Lab",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 277,
+              "end": 315
+            },
+            {
+              "source_id": "6b",
+              "step": 6,
+              "start": 177,
+              "end": 215
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 462,
+              "end": 500
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 863
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "arm": "route_off",
+      "request_sha256": "432a6f917b12ae0410afd31441802f44cefb7b25db2978df6c231716cd437433",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Dog Genome Assembly - Lindblad-Toh Lab",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 277,
+              "end": 315
+            },
+            {
+              "source_id": "6b",
+              "step": 6,
+              "start": 177,
+              "end": 215
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 462,
+              "end": 500
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 863
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "arm": "coverage",
+      "request_sha256": "4eaf2b1beb8f750f9766fd3818f5f2c14e05162452eb1384972d8559efe39116",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Anderson’s Martial Arts Academy",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 371,
+              "end": 402
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 858
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "arm": "route_off",
+      "request_sha256": "4eaf2b1beb8f750f9766fd3818f5f2c14e05162452eb1384972d8559efe39116",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Anderson’s Martial Arts Academy",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "5a",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            },
+            {
+              "source_id": "r0",
+              "step": 2,
+              "start": 371,
+              "end": 402
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 101,
+              "end": 132
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 858
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "arm": "coverage",
+      "request_sha256": "79670e47e85e4dda0fd492a9eadffa3eafe603d6c034552fe9aecfd3a92806d8",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Oren Stern (CMO) - Not listed during IPO",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 111,
+              "end": 151
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 73,
+              "end": 113
+            },
+            {
+              "source_id": "5b",
+              "step": 5,
+              "start": 11,
+              "end": 51
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 145
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 103,
+              "end": 143
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 978
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "arm": "route_off",
+      "request_sha256": "79670e47e85e4dda0fd492a9eadffa3eafe603d6c034552fe9aecfd3a92806d8",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Oren Stern (CMO) - Not listed during IPO",
+          "reader_fields": [
+            "producer"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t5",
+              "step": 5,
+              "start": 111,
+              "end": 151
+            },
+            {
+              "source_id": "t6",
+              "step": 6,
+              "start": 73,
+              "end": 113
+            },
+            {
+              "source_id": "5b",
+              "step": 5,
+              "start": 11,
+              "end": 51
+            },
+            {
+              "source_id": "r0",
+              "step": 6,
+              "start": 105,
+              "end": 145
+            },
+            {
+              "source_id": "r1",
+              "step": 5,
+              "start": 103,
+              "end": 143
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 978
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "arm": "coverage",
+      "request_sha256": "52d0a8918057d35de94ac36d255f6c42b5f129ceb03268f43cfb0da7ec512d61",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Ensembl genome browser 113",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 280,
+              "end": 306
+            },
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 484,
+              "end": 510
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 180,
+              "end": 206
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 384,
+              "end": 410
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 426,
+              "end": 452
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1202
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "arm": "route_off",
+      "request_sha256": "52d0a8918057d35de94ac36d255f6c42b5f129ceb03268f43cfb0da7ec512d61",
+      "changed": true,
+      "entries": [
+        {
+          "quote": "Ensembl genome browser 113",
+          "reader_fields": [
+            "handoff.prior"
+          ],
+          "occurrences": [
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 280,
+              "end": 306
+            },
+            {
+              "source_id": "t9",
+              "step": 9,
+              "start": 484,
+              "end": 510
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "9a",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 180,
+              "end": 206
+            },
+            {
+              "source_id": "9b",
+              "step": 9,
+              "start": 384,
+              "end": 410
+            },
+            {
+              "source_id": "r0",
+              "step": 5,
+              "start": 426,
+              "end": 452
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 79,
+              "end": 105
+            },
+            {
+              "source_id": "r1",
+              "step": 9,
+              "start": 431,
+              "end": 457
+            }
+          ],
+          "fact": "Exact text occurs at both candidate steps; no unique origin or causal relation inferred."
+        }
+      ],
+      "additional_utf8_bytes": 1202
+    }
+  ],
+  "next": "Freeze label-free trigger and same-parent control on all184 before any paid calls. Apply only to final judge with all original fields unchanged; cache only exact unchanged paths. Distinguish coverage-parent ablation from comparison to the retained72 original route. Do not infer gain from the known103 diagnostic."
+}

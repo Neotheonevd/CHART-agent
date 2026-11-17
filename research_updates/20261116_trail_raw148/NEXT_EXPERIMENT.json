@@ -6,12 +6,15 @@
     59212,
     22025,
     27483,
-    35135
+    35135,
+    2464,
+    86974,
+    22840
   ],
   "current_run": "runs\\tau2_full_ceri114_compat_20261117_01",
-  "completed_pairs": 16,
+  "completed_pairs": 32,
   "scheduled_pairs": 114,
-  "remaining_pairs": 98,
+  "remaining_pairs": 82,
   "source": "93 exact Git-blob collaborator files; explicit same-both-arm native text API compatibility",
   "first_pair_offline_checkpoint_recovery": {
     "passed": true,
@@ -36,33 +39,48 @@
   ],
   "next_command": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/study_full.py batch --out runs/tau2_full_ceri114_compat_20261117_01 --limit 8",
   "next_audit": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/audit_full.py runs/tau2_full_ceri114_compat_20261117_01",
+  "who_next": {
+    "prepared": "runs/who_quote_occurrence_preflight184_20261117_01",
+    "source": "src/who_quote_occurrences_20261117",
+    "unique_new_requests": 16,
+    "new_calls": 0,
+    "status": "Label-free all184 trigger frozen. Exact source execution/replay adapter required before any new paid call; no accuracy result yet."
+  },
   "next": "Continue the next never-attempted contiguous task; all114 remain fixed. Use current typed checkpoint entrypoint, not original compatibility script. Prior stopped markers are retained and resolved by pinned offline recovery. Any new STOPPED_AFTER_AMENDMENT or unfinished batch forbids new dispatch until review. Do not restart terminal sessions.",
   "arms": {
     "full_learning": {
       "scheduled": 114,
-      "scored": 16,
-      "solved": 16,
-      "logical_calls": 341,
-      "logical_tokens": 2045970
+      "scored": 32,
+      "solved": 32,
+      "logical_calls": 832,
+      "logical_tokens": 5081368
     },
     "frozen_learning": {
       "scheduled": 114,
-      "scored": 16,
-      "solved": 16,
-      "logical_calls": 341,
-      "logical_tokens": 2045970
+      "scored": 32,
+      "solved": 32,
+      "logical_calls": 832,
+      "logical_tokens": 5081368
     }
   },
   "source_policy_updates": 1,
-  "cache_equivalent_paths": 16,
-  "total_paid_calls": 341,
-  "known_tokens": 2045970,
+  "cache_equivalent_paths": 32,
+  "total_paid_calls": 832,
+  "known_tokens": 5081368,
   "unknown": 0,
   "actual_cost_cny": null,
+  "delta_since_published16": {
+    "compared_to_completed_pairs": 16,
+    "new_pairs": 16,
+    "new_calls": 491,
+    "known_tokens": 3035398,
+    "unknown": 0,
+    "actual_cost_cny": null
+  },
   "claim": "No established advantage over full collaborator baseline. This is its learning-removal study, not a new method or fresh hidden test.",
   "exposure_correction": "At least22 distinct prior local native tasks before this study, not26: earlier repair cases overlapped. The single initial compatibility-error task adds one recorded exposure, so the final frozen protocol lists23. No fresh/hidden-test claim.",
   "publication": {
-    "parent": "dd91d214b8549fb856bde9aac797692403771f43",
+    "parent": "7c1abead7fe7d3ea8ebb30d52f4252e60fac5bbf",
     "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1",
     "main_last_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62"
   }
