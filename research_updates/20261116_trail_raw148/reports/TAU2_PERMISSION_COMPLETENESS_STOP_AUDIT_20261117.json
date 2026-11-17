@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "n": 114,
+  "completed_successes": 100,
+  "completed_native_paths": 100,
+  "newly_replayed_completed_paths": 19,
+  "unchanged_paths_verified_in_frozen_impact": 81,
+  "known_budget_failures": 1,
+  "never_attempted_changed_cases": 13,
+  "full_cohort_score": null,
+  "success_upper_bound_under_frozen_budget": 113,
+  "parent_successes": 113,
+  "new_calls": 322,
+  "new_tokens": 2202452,
+  "unknown_api_requests": 0,
+  "actual_cost_cny": null,
+  "stopped_case": {
+    "passed": true,
+    "case": "task_6d464a8d9c99158b",
+    "replayed_model_calls": 71,
+    "new_calls": 39,
+    "new_tokens": 257002,
+    "roles": {
+      "user": 60,
+      "agent": 11
+    },
+    "exact_budget_stop": true,
+    "blocked_body_sha256": "429454fecdba737789e65dcd005c47a16cc4313ae246f322b0f5ea8e574e7f6e",
+    "environment_component_reward": 0.0,
+    "repeated_bound_permission_questions": 21,
+    "question_turns": [
+      34,
+      36,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      62,
+      64,
+      66,
+      68,
+      70,
+      72,
+      74
+    ],
+    "full_official_completed_score": null,
+    "unknown_api_requests": 0
+  },
+  "completed_cases": [
+    {
+      "case": "task_8f25add485c2ce3d",
+      "reward": 1.0,
+      "calls": 27
+    },
+    {
+      "case": "task_7059ac148306e422",
+      "reward": 1.0,
+      "calls": 36
+    },
+    {
+      "case": "task_d84279db5ce09539",
+      "reward": 1.0,
+      "calls": 37
+    },
+    {
+      "case": "task_8d0711e23c540602",
+      "reward": 1.0,
+      "calls": 28
+    },
+    {
+      "case": "task_655551db4bbbd720",
+      "reward": 1.0,
+      "calls": 28
+    },
+    {
+      "case": "task_941ff6baaa1aeefb",
+      "reward": 1.0,
+      "calls": 30
+    },
+    {
+      "case": "task_d9c7ca300a94fcf5",
+      "reward": 1.0,
+      "calls": 61
+    },
+    {
+      "case": "task_5566ab2efadbfb72",
+      "reward": 1.0,
+      "calls": 44
+    },
+    {
+      "case": "task_037e5ed2662417be",
+      "reward": 1.0,
+      "calls": 45
+    },
+    {
+      "case": "task_c30ba31e9f81cb2a",
+      "reward": 1.0,
+      "calls": 45
+    },
+    {
+      "case": "task_c5a3dca0f0e82fd0",
+      "reward": 1.0,
+      "calls": 29
+    },
+    {
+      "case": "task_bb2cfe7d30f22324",
+      "reward": 1.0,
+      "calls": 58
+    },
+    {
+      "case": "task_668d215607c22155",
+      "reward": 1.0,
+      "calls": 48
+    },
+    {
+      "case": "task_562fcd6904837f53",
+      "reward": 1.0,
+      "calls": 47
+    },
+    {
+      "case": "task_b5db3a3318c2086e",
+      "reward": 1.0,
+      "calls": 52
+    },
+    {
+      "case": "task_fa5b932dedf52877",
+      "reward": 1.0,
+      "calls": 41
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "reward": 1.0,
+      "calls": 56
+    },
+    {
+      "case": "task_e59ba563b2d5b3a3",
+      "reward": 1.0,
+      "calls": 53
+    },
+    {
+      "case": "task_89681c70f58cce60",
+      "reward": 1.0,
+      "calls": 55
+    }
+  ],
+  "source_protocol_sha256": "a060d181034a36573a16a8918227ce657b04246dc79f406e80cd0a2829aead79",
+  "summary_sha256": "42149ed370467f09ff5a0cd4a6e5bd4dd81f316b262310c14b8fd71ea1f5ce92",
+  "impact_sha256": "591d1e495fcc30a972a01cda7cf026430b480c64fd75bed26bbcbd926fa3a080",
+  "code_sha256": "39f79d691c63e33b9afb26cef0c968e4a1721b2f508f8221918f7b0caf2bed4f",
+  "decision": "Reject as a complete accuracy improvement: the known budget failure means even13 remaining successes cannot exceed113. Preserve all13 unrun outcomes as unknown; never report100/100 or an invented complete113/114.",
+  "next": "Fix action-identity mismatch: canonical permissions question is rewritten to an app-bound alias, so the exact-text one-check guard misses it. Keep unknown permissions unknown; do not conceal the loop by marking unobserved SMS clear or denied."
+}

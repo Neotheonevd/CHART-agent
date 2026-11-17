@@ -1,0 +1,22 @@
+{
+  "n": 114,
+  "variants": [
+    "permission_only",
+    "permission_and_followup"
+  ],
+  "source": {
+    "src\\tau2_permission_completeness_v2_20261117\\integration.py": "6027943d9d53a6602bd47f060b62dbc0979c07abdc1dfaf9d9b75d6bbb5e6ebc",
+    "src\\tau2_permission_completeness_v2_20261117\\permissions.py": "645069c7f4a0811177f9eefa548c457f569ada336333c5391684e4b03cb7c558",
+    "src\\tau2_permission_completeness_v2_20261117\\probe.py": "d4b82e343ee23930d1332b742d6361d2992023dd09e0df8cc427d1974bdd1a08",
+    "src\\tau2_permission_completeness_v2_20261117\\test_permissions.py": "8038d31072e901bfba9333311f19674432d6c7958b8262246833c7926793c49a",
+    "src\\tau2_unanswered_check_20261117\\bounded_followup.py": "f91a0ba1b869b94e345a6363fd27fe94f1671a252f1e8fc63b39a8f8a2b8ba91"
+  },
+  "parent_audit_sha256": "07efb278dfaf342fc87b97030acb2e6ec9e7e40528e50080379df9b07759b502",
+  "parent_pairs_sha256": "f8294d9c8b6402d1512500ac1d2ba919d25ff8f5ad9848ff013eaff9ec643ee9",
+  "parent_cohort_sha256": "6d677397192bc734ff03c210e9518a9f1ae1df1b4e551593b9d91fc3ed0afa42",
+  "max_model_calls": 0,
+  "intervention": "Per-permission explicit observation state. Both SMS and storage must be granted to clear; not listed/unconfirmed remains partial; later explicit reports update each permission independently. Second variant additionally permits the previously tested single focused unanswered-check follow-up.",
+  "selection": "All fixed114 original cases, in original order. Original full-learning before-task state for every variant. Replay exact original model responses/native actions only until first divergence; no live fallback or reward-based selection.",
+  "feedback": "Changed feedback/after-state on an exact native path is recorded separately. No child feedback is propagated across cases.",
+  "limitations": "No new accuracy. Diverged native paths have unknown candidate scores. Public development data and motivating regressions already exposed. Conservative English parser may miss unsupported phrasing; this is a hand-coded prerequisite correction, not RSI."
+}
