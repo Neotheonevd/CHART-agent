@@ -1,33 +1,40 @@
 {
-  "status": "Full collaborator-source learning removal: audited fixed-cohort prefix",
+  "status": "Audited native prefix and rejected full184 origin-transfer candidate",
   "goal_active": true,
   "no_live_job": true,
   "terminal_sessions_do_not_restart": [
     2464,
     4467,
+    14739,
     17228,
     22025,
     22840,
+    23229,
     27483,
     27517,
     28674,
     30500,
+    31693,
     35135,
+    35945,
     38424,
+    40883,
     45704,
     47021,
     56340,
     59212,
     65758,
+    72317,
     77165,
     80498,
+    83200,
     86974,
     96724
   ],
   "current_run": "runs\\tau2_full_ceri114_compat_20261117_01",
-  "completed_pairs": 56,
+  "completed_pairs": 72,
   "scheduled_pairs": 114,
-  "remaining_pairs": 58,
+  "remaining_pairs": 42,
   "source": "93 exact Git-blob collaborator files; explicit same-both-arm native text API compatibility",
   "first_pair_offline_checkpoint_recovery": {
     "passed": true,
@@ -53,8 +60,8 @@
   "next_command": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/study_full.py batch --out runs/tau2_full_ceri114_compat_20261117_01 --limit 8",
   "next_audit": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/audit_full.py runs/tau2_full_ceri114_compat_20261117_01",
   "who_next": {
-    "status": "Full184 audited, graph rejected; original72 retained",
-    "run": "runs\\who_basis_graph184_20261117_01",
+    "status": "Full184 origin transfer audited, rejected; original72 retained",
+    "run": "runs\\who_origin_transfer184_20261117_01",
     "scores": {
       "route_parent": {
         "agent": 111,
@@ -62,11 +69,11 @@
         "joint": 72,
         "parsed": 181
       },
-      "route_graph": {
-        "agent": 107,
-        "step": 70,
+      "route_origin": {
+        "agent": 106,
+        "step": 73,
         "joint": 68,
-        "parsed": 174
+        "parsed": 181
       },
       "coverage_parent": {
         "agent": 111,
@@ -74,89 +81,93 @@
         "joint": 72,
         "parsed": 181
       },
-      "coverage_graph": {
-        "agent": 108,
-        "step": 71,
-        "joint": 69,
-        "parsed": 174
+      "coverage_origin": {
+        "agent": 106,
+        "step": 73,
+        "joint": 68,
+        "parsed": 181
       }
     },
     "paired": {
       "route": {
         "wins": [
-          "Hand-Crafted-12"
+          "Algorithm-Generated-52",
+          "Algorithm-Generated-92",
+          "Algorithm-Generated-119"
         ],
         "losses": [
-          "Algorithm-Generated-10",
-          "Algorithm-Generated-87",
-          "Algorithm-Generated-98",
-          "Algorithm-Generated-117",
-          "Hand-Crafted-43"
+          "Algorithm-Generated-28",
+          "Algorithm-Generated-34",
+          "Algorithm-Generated-41",
+          "Algorithm-Generated-72",
+          "Algorithm-Generated-115",
+          "Algorithm-Generated-125",
+          "Hand-Crafted-6"
         ],
-        "ties": 178
+        "ties": 174
       },
       "coverage": {
         "wins": [
-          "Algorithm-Generated-103",
-          "Hand-Crafted-12"
+          "Algorithm-Generated-52",
+          "Algorithm-Generated-92",
+          "Algorithm-Generated-119"
         ],
         "losses": [
-          "Algorithm-Generated-10",
-          "Algorithm-Generated-87",
-          "Algorithm-Generated-98",
-          "Algorithm-Generated-117",
-          "Hand-Crafted-43"
+          "Algorithm-Generated-28",
+          "Algorithm-Generated-34",
+          "Algorithm-Generated-41",
+          "Algorithm-Generated-72",
+          "Algorithm-Generated-115",
+          "Algorithm-Generated-125",
+          "Hand-Crafted-6"
         ],
-        "ties": 177
+        "ties": 174
       }
     },
-    "new_calls": 209,
-    "new_tokens": 841847,
+    "new_calls": 24,
+    "new_tokens": 129330,
     "unknown": 0,
-    "diagnostic": "reports/WHO_BASIS_GRAPH184_DIAGNOSIS_20261117.json",
-    "next": "Inspect the25 missed correct proposed alternatives and four non-format regressions only as posthoc development evidence. Do not use labels as runtime gates or prefer earlier steps by default. Keep both parent comparisons. Prior graph and quote-index versions are not promoted. Syntax failures remain failures in primary scores; no silent repair/retry."
+    "diagnostic": "reports/WHO_ORIGIN_TRANSFER184_DIAGNOSIS_20261117.json",
+    "next": "Separate factual origin from consequential verification/acceptance duty using direct trajectory evidence. Retain all positive and negative cases. Restart research from72 parent, not rejected68. No earliest-step rule, gold-conditioned eligibility or selection of only three wins."
   },
   "next": "Continue the next never-attempted contiguous task; all114 remain fixed. Use current typed checkpoint entrypoint, not original compatibility script. Prior stopped markers are retained and resolved by pinned offline recovery. Any new STOPPED_AFTER_AMENDMENT or unfinished batch forbids new dispatch until review. Do not restart terminal sessions.",
   "arms": {
     "full_learning": {
       "scheduled": 114,
-      "scored": 56,
-      "solved": 56,
-      "logical_calls": 1427,
-      "logical_tokens": 8975036
+      "scored": 72,
+      "solved": 72,
+      "logical_calls": 1787,
+      "logical_tokens": 11234047
     },
     "frozen_learning": {
       "scheduled": 114,
-      "scored": 56,
-      "solved": 56,
-      "logical_calls": 1427,
-      "logical_tokens": 8975036
+      "scored": 72,
+      "solved": 72,
+      "logical_calls": 1787,
+      "logical_tokens": 11234047
     }
   },
   "source_policy_updates": 1,
-  "cache_equivalent_paths": 56,
-  "total_paid_calls": 1427,
-  "known_tokens": 8975036,
+  "cache_equivalent_paths": 72,
+  "total_paid_calls": 1787,
+  "known_tokens": 11234047,
   "unknown": 0,
   "actual_cost_cny": null,
   "claim": "No established advantage over full collaborator baseline. This is its learning-removal study, not a new method or fresh hidden test.",
   "exposure_correction": "At least22 distinct prior local native tasks before this study, not26: earlier repair cases overlapped. The single initial compatibility-error task adds one recorded exposure, so the final frozen protocol lists23. No fresh/hidden-test claim.",
   "publication": {
-    "parent": "e0e0f29b8fe507d8e2ee956d10641271b818aca5",
+    "prepared_from_commit": "1484650893ad90219d82cc989da52cd773956cff",
     "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1",
     "main_last_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
-    "commit": "e0e0f29b8fe507d8e2ee956d10641271b818aca5",
-    "verified_files": 276,
-    "verified_commit": "e0e0f29b8fe507d8e2ee956d10641271b818aca5",
-    "verification": "reports\\github_updates\\TAU2_WHO_PROGRESS3_UPLOAD_VERIFIED_20261117.json"
+    "revision_note": "The GitHub commit containing this file identifies this package. A separate local post-upload verification records its resulting SHA."
   },
-  "latest_audited_pairs": 56,
+  "latest_audited_pairs": 72,
   "live_handles": [],
-  "delta_since_published40": {
-    "compared_to_completed_pairs": 40,
+  "delta_since_published56": {
+    "compared_to_completed_pairs": 56,
     "new_pairs": 16,
-    "new_calls": 394,
-    "known_tokens": 2653998,
+    "new_calls": 360,
+    "known_tokens": 2259011,
     "unknown": 0,
     "actual_cost_cny": null
   }
