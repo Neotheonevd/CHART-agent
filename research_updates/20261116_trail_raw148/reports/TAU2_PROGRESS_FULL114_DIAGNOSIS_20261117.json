@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "n": 114,
+  "candidate_solved": 113,
+  "parent_solved": 113,
+  "paired": {
+    "wins": [
+      "task_d9c7ca300a94fcf5"
+    ],
+    "losses": [
+      "task_97ff8a8c6c8b577d"
+    ],
+    "ties": 112
+  },
+  "new_calls": 302,
+  "new_tokens": 2198656,
+  "logical_calls": 3764,
+  "logical_tokens": 23921181,
+  "decision": "reject_as_accuracy_improvement; retain original full-learning reference",
+  "losses": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "index": 109,
+      "reward": 0,
+      "termination": "user_stop",
+      "permission_reports": [
+        {
+          "public_turn": 32,
+          "native_turn": 44,
+          "text": "The messaging app has storage and phone permissions granted. I don’t see SMS permission listed.",
+          "observations": [
+            {
+              "permission": "storage",
+              "state": "granted",
+              "quote": "storage and phone permissions granted",
+              "clause": "The messaging app has storage and phone permissions granted."
+            },
+            {
+              "permission": "sms",
+              "state": "unknown",
+              "quote": "don't see SMS permission",
+              "clause": "I don't see SMS permission listed."
+            }
+          ]
+        },
+        {
+          "public_turn": 34,
+          "native_turn": 48,
+          "text": "I checked again: the messaging app has storage and phone permissions granted. SMS permission is not listed.",
+          "observations": [
+            {
+              "permission": "storage",
+              "state": "granted",
+              "quote": "storage and phone permissions granted",
+              "clause": "I checked again: the messaging app has storage and phone permissions granted."
+            },
+            {
+              "permission": "sms",
+              "state": "unknown",
+              "quote": "SMS permission is not listed",
+              "clause": "SMS permission is not listed."
+            }
+          ]
+        }
+      ],
+      "public_permission_fact": [
+        34,
+        "partial"
+      ],
+      "semantic_progress": {
+        "question_turn": 33,
+        "observed_turn": 34,
+        "states_at_question": {
+          "storage": "granted",
+          "sms": "unknown"
+        },
+        "current_states": {
+          "storage": "granted",
+          "sms": "unknown"
+        },
+        "information_changed": false,
+        "stalled": true
+      },
+      "proposed_probe": null,
+      "revision_hint": null,
+      "planner_decision": null,
+      "next_check": null,
+      "final_action": "transfer_to_human_agents",
+      "posthoc_only_failed_action_matches": [
+        "grant_app_permission"
+      ],
+      "posthoc_only_environment_goal_met": false,
+      "source_trajectory_sha256": "b6a985ca449ef67b5c19d1199c087ac59bdadba431a2e36e0b23cd937dabb0a0",
+      "source_case_summary_sha256": "7395eee4293a756deabeece4220b5537a614468a345679dd4947d5bf3a600412",
+      "diagnosis": "Public facts correctly retain SMS unknown/storage granted. After no-information repeated reads, both selectors defer and produce no unresolved-prerequisite hint. The model later asserts all prerequisites are met and escalates. Loop prevention alone does not establish the required permission."
+    }
+  ],
+  "source_audit_sha256": "869f5f5d60ae423e3cea8db35929f7dd325613ca6168a2a6eac8e37d42641c2e",
+  "native_parent_audit_sha256": "07efb278dfaf342fc87b97030acb2e6ec9e7e40528e50080379df9b07759b502",
+  "next_hypothesis": "When a required prerequisite remains explicitly unconfirmed after a no-progress check, preserve the uncertainty in the actual next action request. Use a bounded single-permission verification or supported user-assisted action, then retest; never invent a denied/clear observation or repeat the same broad probe.",
+  "acceptance": "Before any new cohort claim, test both known regressions and near-miss cases: granted, denied, unavailable, intention only, explicit transfer, and success. Freeze one policy across all114 and retain every regression. Separate source-level selector repair from online RSI claims.",
+  "limitations": "Post-seal diagnosis. Hidden simulator action checks are used only to diagnose this finished experiment, not consumed by an inference rule. The actual candidate needs only agent-visible messages and the public task policy. No new API calls or new score in this report."
+}
