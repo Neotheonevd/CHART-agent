@@ -1,0 +1,50 @@
+{
+  "status": "bound_source_rejected; source_region_pilot16_preview_ready",
+  "best_reference": "runs/trail_pair_schema117_20261117_01",
+  "rejected": "runs/trail_bound_source117_20261117_01",
+  "best_joint": 0.223899580950863,
+  "rejected_joint": 0.22176282881411083,
+  "hypothesis": "Field provenance can distinguish received context from emitted output without deleting evidence or asserting causality.",
+  "preview": "F:\\projects\\asi\\ceri-research\\runs\\trail_source_region_preview117_20261117_01",
+  "preview_manifest_sha256": "c4b3d837fb8daca74030bbd776762bdcf8f5bca2f02fa545de00419376624812",
+  "candidate": "src/trail_source_regions_20261117/region_candidate.py",
+  "pilot_n": 16,
+  "pilot_cases": [
+    "9e67afe0ff4eca1558073c2e5cfbf876",
+    "62df2a06b647ca730391602dbf62f843",
+    "d7f2f823ff4d4d8bbec1039c6c302a06",
+    "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+    "14be0e98b825d2da5665e2e10f6cc927",
+    "5e5dc94e090341c564d582f551a0cddb",
+    "18efa24e637b9423f34180d1f2041d3e",
+    "9cd6dc7c0af658a87f603b488950f409",
+    "4514626d62ed350ee7878c03f51bbe68",
+    "6f0ede30602ae3fe2ced3f9fabb008a6",
+    "75121379e11c550f3ca58e17c972266b",
+    "ae345023ab5e1c09d49c2b2c6e311877",
+    "3205fa0cb2135fe671bf7cd0e5a26151",
+    "387546b0d3e81503bd8d392c6f1b6b25",
+    "dcb89b6b049d424caf4c3e5fcd22c84c",
+    "d277cf50c742ad43ddf128587f59b363"
+  ],
+  "selection_seed": "source-region-context16-v1",
+  "max_new_calls": 16,
+  "actual_new_model_calls": 0,
+  "all_quotes_and_existing_fields_unchanged": true,
+  "comparison": "Conditional one-step finaldecision from schema-fixed parent; same frozen currentpolicy,Reader and6callprefix. Reuse parent final forcontrol, charge full7logicalbudget perarm. No dynamic onlinepolicy/RSIclaim.",
+  "per_case": {
+    "logical_call_budget": 7,
+    "known_plus_reserved_token_cap": 360000,
+    "output_token_cap": 4096
+  },
+  "expansion_rule": "Expand only if pilot has net jointgain, no lost parent jointpairs, valid sourceproofs and no material F1/precision degradation. Otherwise preserve negative and change the evidence-driven hypothesis rather than repeat until success.",
+  "next_steps": [
+    "Do not rerun completed117studies or promote bound-source candidate.",
+    "Use the existing frozen16selection/requests; implement bounded final-only executor and exact original editor semantics, including old-handle rebind if originalcontract permits.",
+    "Freeze fullruntime/source prefixes/oldresponse and metadata hashes before any paidcall; prove unchanged-original response replay reproduces oldprediction.",
+    "At most16newfinalrequests; record eachphysicalresponse and prefix6logicalcost percase; stop onfirstunknown/rejection/overrun/IOfault, no retry.",
+    "Freeze predictions then officialscore all16. Publishpositive/negative, do not change selection afterseeing scores.",
+    "After bounded metadataassay, revisit strongWho implementation and nativeRSI mechanisms; three-dataset goal not complete."
+  ],
+  "limitations": "Allpublicdevelopment-exposed. Provenance metadata alone is not semantic/casual proof. No freshcandidate accuracy result yet. CNYunknown."
+}

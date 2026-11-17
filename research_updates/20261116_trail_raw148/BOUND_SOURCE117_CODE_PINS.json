@@ -1,0 +1,77 @@
+{
+  "files": {
+    "src/trail_bound_source117_20261117/analyze_bound.py": {
+      "local_sha256": "c339904e31134c106918ad4b3084a14477118bae1b24dc2f98422d12ebdfb405",
+      "uploaded_sha256": "c339904e31134c106918ad4b3084a14477118bae1b24dc2f98422d12ebdfb405",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_bound_source117_20261117/audit_bound.py": {
+      "local_sha256": "2ab1228b70abc6c57185ee2c54a383bf7ce08b9a4a601f6724dc7fb8137c703c",
+      "uploaded_sha256": "2ab1228b70abc6c57185ee2c54a383bf7ce08b9a4a601f6724dc7fb8137c703c",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_bound_source117_20261117/bound_source_candidate.py": {
+      "local_sha256": "da469e4cb5736079d4a8e0533d117ce891a27cb6aca610e5f0e1045423658277",
+      "uploaded_sha256": "da469e4cb5736079d4a8e0533d117ce891a27cb6aca610e5f0e1045423658277",
+      "validation": "live_inference"
+    },
+    "src/trail_bound_source117_20261117/diagnose_bound.py": {
+      "local_sha256": "9e2fbe392fa1490d6234953abbcf1047d24e88896aaebe62e4249837d710f44d",
+      "uploaded_sha256": "9e2fbe392fa1490d6234953abbcf1047d24e88896aaebe62e4249837d710f44d",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_bound_source117_20261117/replay_bound.py": {
+      "local_sha256": "a9ae31ea5d2cecce41ebdea5e7b92d690d13397635ac711ba051eb41365f780b",
+      "uploaded_sha256": "a9ae31ea5d2cecce41ebdea5e7b92d690d13397635ac711ba051eb41365f780b",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_bound_source117_20261117/study_bound.py": {
+      "local_sha256": "0462f7d50144e5ed9681661bc17cbb00fb92eb83ead194471ecc362756ff62a2",
+      "uploaded_sha256": "0462f7d50144e5ed9681661bc17cbb00fb92eb83ead194471ecc362756ff62a2",
+      "validation": "live_inference"
+    },
+    "src/trail_bound_source117_20261117/test_bound_source.py": {
+      "local_sha256": "ad14ac43d3a712dbf9a5d2390cd43814b07e6ebf7ccf05b5bd5c2a6422ab3984",
+      "uploaded_sha256": "ad14ac43d3a712dbf9a5d2390cd43814b07e6ebf7ccf05b5bd5c2a6422ab3984",
+      "validation": "offline_boundary_test"
+    },
+    "src/trail_bound_source117_20261117/test_execution_boundaries.py": {
+      "local_sha256": "b882a88e642f72c83a87358f87a4db737d6de4f181aa00573cc6e368fb5936d3",
+      "uploaded_sha256": "b882a88e642f72c83a87358f87a4db737d6de4f181aa00573cc6e368fb5936d3",
+      "validation": "offline_boundary_test"
+    },
+    "src/trail_source_regions_20261117/audit_regions.py": {
+      "local_sha256": "343bf2aa721da27cd59c3e0c142211e5212260d54f9ccbf7777b2fafd279cd44",
+      "uploaded_sha256": "343bf2aa721da27cd59c3e0c142211e5212260d54f9ccbf7777b2fafd279cd44",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_source_regions_20261117/preview_candidate.py": {
+      "local_sha256": "239ba168b400d164bfe3bcc4b536b0572a568cc3cb2385b5843a3a55e4a0cf14",
+      "uploaded_sha256": "239ba168b400d164bfe3bcc4b536b0572a568cc3cb2385b5843a3a55e4a0cf14",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_source_regions_20261117/region_candidate.py": {
+      "local_sha256": "c8ff108ff56bc9d1beb64e12b0663913ccec2fbd259188edac18d990ca96cbc5",
+      "uploaded_sha256": "c8ff108ff56bc9d1beb64e12b0663913ccec2fbd259188edac18d990ca96cbc5",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_source_regions_20261117/source_regions.py": {
+      "local_sha256": "2b199297b628afb0816e8aa7e1bdfb381c4ed69c868ab3e0a937863d438e7f7f",
+      "uploaded_sha256": "2b199297b628afb0816e8aa7e1bdfb381c4ed69c868ab3e0a937863d438e7f7f",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_source_regions_20261117/test_candidate.py": {
+      "local_sha256": "8bc2ac2b60fd94a49a62c00944eee608f2d15ecc0a63ff2ae7865d8c5780065f",
+      "uploaded_sha256": "8bc2ac2b60fd94a49a62c00944eee608f2d15ecc0a63ff2ae7865d8c5780065f",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_source_regions_20261117/test_regions.py": {
+      "local_sha256": "2ba6e3120b6f7ac1855a2f60b0fb155aa0ed0470c24a35563b80dd38e55d337d",
+      "uploaded_sha256": "2ba6e3120b6f7ac1855a2f60b0fb155aa0ed0470c24a35563b80dd38e55d337d",
+      "validation": "offline_only_not_live_evaluated"
+    }
+  },
+  "dependency": "Requires earlier pinned main source/runtime/helpers/official data and complete parent response caches. No raw requests/responses in this handoff; not a one-command standalone reproduction bundle.",
+  "evidence": "Bound-source completed117realcalls and regressed; notpromoted. Source-region is an inputonly audit and5offline-tests candidate preview,0livecalls.",
+  "best_reference": "PAIR_SCHEMA117_RESULTS.json"
+}
