@@ -1,49 +1,41 @@
 {
-  "status": "Two bounded native batches completed and audited; next entity-bound evidence/planning",
+  "status": "entity planning diagnostic completed; flat3/4 selected as simpler development reference; adjacency unproven",
   "goal_active": true,
-  "latest_native_run": "runs\\tau2_probe_repair4_20261117_01",
-  "skill_rejected": "runs\\tau2_entity_skill_admission16_20261117_01",
-  "current_results": {
-    "native_probe": {
-      "network_probe": {
-        "scheduled": 4,
-        "scored": 4,
-        "solved": 1
-      },
-      "status_recap": {
-        "scheduled": 4,
-        "scored": 4,
-        "solved": 0
-      }
+  "current_run": "runs\\tau2_entity_graph4_20261117_04",
+  "scores": {
+    "entity_graph": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 3
     },
-    "paired": {
-      "wins": [
-        "task_97ff8a8c6c8b577d"
-      ],
-      "losses": [],
-      "ties": 3
-    },
-    "new_skill_facts": "13/16",
-    "new_skill_actions": "15/16",
-    "skill_deployed": false
+    "flat_facts": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 3
+    }
   },
-  "next_implementation": "An entity-bound observation table/graph over original agent tool-call/result pairs: customer phone, line, plan, data usage, state-changing actions and their actual success. No global account claims across unrelated entities.",
-  "development": [
-    "Wrong observed line relative to user phone in task94; explicit account-line mapping is required.",
-    "Missing observed plan limit for15.1GB usage in two cases is uncertainty; obtain actual permitted tool result before concluding remaining data.",
-    "Retain the previous97 device-check success, but never treat all other failures as roaming-off."
+  "paired": {
+    "wins": [],
+    "losses": [],
+    "ties": 4
+  },
+  "parent_probe_only": "1/4",
+  "current_candidate": "flat_facts planning with source/entity/state tables; optional graph citation audit is nonblocking, factual sources/native permissions still checked",
+  "next": "Bind planner subject constraints to actual native tool arguments, beginning with a bounded read-only line resolver; do not silently rewrite state-changing calls.",
+  "failure_evidence": "94 plans identified wrong line but graph executor queried oldL1001 and flat executor transferred. Exact tool-name match is insufficient; subject argument and resulting state must be checked.",
+  "development_cohort": "All4 fixed exposed native prefixes from this run; preserve3 current successes and the failure. No label selection or private task-state access.",
+  "implementation_constraints": [
+    "Only candidate line IDs from an observed authorized customer lookup; match observed line phone to user-provided lookup number. Missing/ambiguous remains unresolved.",
+    "Resolution may use permitted read-only native tools. Declare extra tool queries and keep caps matched. Never execute hidden reference repairs, arbitrary IDs, or bypass native consent for mutations.",
+    "Independent subject-switch/surface/missing/ambiguous/stale/side-effect fixtures, then freeze before live. All output, actual action and terminal evidence must be recorded.",
+    "A model-proposed executable skill needs separate admission and different prospective tasks before claiming cross-task RSI; no previously rejected candidate is deployed."
   ],
-  "required_tests": [
-    "Independent multiple-line subjects and IDs, wrong-line success, stale-state overwrite, missing plan, and matched-line observation/action effects.",
-    "Freeze same4 exposed cases and a matched same-fact removal control before any live comparison. No test-label steering or exclusions.",
-    "Actual native execution and outcome verification, all-request replay, token cost including inherited prefix, failed candidates and rollback."
-  ],
-  "source_access": "Only actor-visible history/policy; neither task private initialization nor evaluator assertions are exposed to planner or rule proposer.",
-  "retained_who": "72/184 source state-flow; coverage candidate rejected after1win1loss",
-  "retained_trail": "22.389958%117GAIA relation-schema candidate; no stable SOTA claim",
   "no_live_job": true,
   "terminal_handles_do_not_restart": [
-    66750,
-    71148
-  ]
+    35534,
+    17741,
+    73147,
+    12999
+  ],
+  "goal_limit": "Three datasets, original-protocol SOTA and independent component/RSI gains remain unfinished; no goal completion."
 }

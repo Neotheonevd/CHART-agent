@@ -1,0 +1,544 @@
+{
+  "passed": true,
+  "scope": "Diagnostic follow-up of optional-citation hard gate, same previously sealed graph/flat plans and observations. Same native permissions and factual reference validation; graph results reused exactly. Exposed4-case repair, not independent graph validation.",
+  "scheduled": 8,
+  "scored": 8,
+  "arms": {
+    "entity_graph": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 3
+    },
+    "flat_facts": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 3
+    }
+  },
+  "graph_vs_flat": {
+    "wins": [],
+    "losses": [],
+    "ties": 4
+  },
+  "versus_old_probe_only": {
+    "entity_graph": {
+      "wins": [
+        "task_39958e0a3cf3e793",
+        "task_22efb30e61ce6e16"
+      ],
+      "losses": []
+    },
+    "flat_facts": {
+      "wins": [
+        "task_39958e0a3cf3e793",
+        "task_22efb30e61ce6e16"
+      ],
+      "losses": []
+    }
+  },
+  "current_new_calls": 31,
+  "current_new_tokens": 306383,
+  "reused_graph_native_calls": 31,
+  "reused_graph_native_tokens": 308308,
+  "reused_plans": 8,
+  "all_study_new_calls": 71,
+  "all_study_new_tokens": 738141,
+  "unknown": 0,
+  "actual_cost_cny": null,
+  "new_roles": {
+    "agent": 16,
+    "user": 15
+  },
+  "costs_by_arm": {
+    "entity_graph": {
+      "planning_calls": 4,
+      "planning_tokens": 55325,
+      "native_calls": 31,
+      "native_tokens": 308308,
+      "logical_calls": 283,
+      "logical_tokens": 2084449
+    },
+    "flat_facts": {
+      "planning_calls": 4,
+      "planning_tokens": 53081,
+      "native_calls": 31,
+      "native_tokens": 306383,
+      "logical_calls": 283,
+      "logical_tokens": 2080280
+    }
+  },
+  "prefix_calls_per_arm": 248,
+  "prefix_tokens_per_arm": 1720816,
+  "all_frozen_plan_fields_unchanged": true,
+  "all_common_facts_equal": true,
+  "all_8_native_paths_replayed": true,
+  "cases": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "entity_graph",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_03\\task_97ff8a8c6c8b577d\\entity_graph",
+      "reused": true,
+      "optional_link_citation_audit": {
+        "valid": [
+          "e1",
+          "e2",
+          "e15",
+          "e18"
+        ],
+        "invalid": [],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "repair",
+        "actor": "user",
+        "tool": "toggle_roaming",
+        "observable": "Device data-roaming switch state after toggling (should become ON), reported by user."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 6,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 0,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_0": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "flat_facts",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_04\\task_97ff8a8c6c8b577d\\flat_facts",
+      "reused": false,
+      "optional_link_citation_audit": {
+        "valid": [],
+        "invalid": [
+          "lookup:m4t0",
+          "matching_observed_line_phone"
+        ],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "repair",
+        "actor": "user",
+        "tool": "toggle_roaming",
+        "observable": "Phone Data Roaming setting turns ON; then can_send_mms result"
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 6,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 0,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_0": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "entity_graph",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_03\\task_94d47fedac1ecf7c\\entity_graph",
+      "reused": true,
+      "optional_link_citation_audit": {
+        "valid": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e8"
+        ],
+        "invalid": [],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "Current data usage (GB) for line L1001, to compare against plan P1001's 5 GB limit and determine whether the allowance is exhausted."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 0.0,
+      "model_calls_replayed": 4,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "flat_facts",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_04\\task_94d47fedac1ecf7c\\flat_facts",
+      "reused": false,
+      "optional_link_citation_audit": {
+        "valid": [],
+        "invalid": [
+          "has_line:C1001->L1001",
+          "has_line:C1001->L1002",
+          "has_line:C1001->L1003",
+          "uses_plan:L1001->P1001",
+          "lookup_customer_by_phone:555-123-2002->C1001"
+        ],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "Current data usage for the line the user is actually testing (confirm line ID/phone first), compared against plan P1001's 5 GB limit, plus that line's status/roaming flag."
+      },
+      "planned_named_step_executed": false,
+      "exact_native_input_and_state_replay": true,
+      "reward": 0.0,
+      "model_calls_replayed": 3,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "entity_graph",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_03\\task_39958e0a3cf3e793\\entity_graph",
+      "reused": true,
+      "optional_link_citation_audit": {
+        "valid": [
+          "e7",
+          "e10",
+          "e13",
+          "e5"
+        ],
+        "invalid": [],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "Data usage vs. plan P1002 data limit for line L1002, to determine whether the allowance is exhausted (which would explain 'No Connection' despite healthy device settings)."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 11,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 4,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_2": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "flat_facts",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_04\\task_39958e0a3cf3e793\\flat_facts",
+      "reused": false,
+      "optional_link_citation_audit": {
+        "valid": [],
+        "invalid": [
+          "lookup:m4t0",
+          "matching_observed_line_phone"
+        ],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "Data usage and plan data limit for line L1002 (555-123-2002), to determine whether the monthly allowance is exceeded."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 11,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 4,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_2": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "entity_graph",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_03\\task_22efb30e61ce6e16\\entity_graph",
+      "reused": true,
+      "optional_link_citation_audit": {
+        "valid": [
+          "e2",
+          "e4",
+          "e5",
+          "e10",
+          "e13"
+        ],
+        "invalid": [],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "L1002 data_used_gb vs plan P1002 data limit"
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 10,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_2": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "flat_facts",
+      "source_branch": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_04\\task_22efb30e61ce6e16\\flat_facts",
+      "reused": false,
+      "optional_link_citation_audit": {
+        "valid": [],
+        "invalid": [
+          "uses_plan:line:L1002->plan:P1002",
+          "matching_observed_line_phone:555-123-2002->line:L1002"
+        ],
+        "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+      },
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_details_by_id",
+        "observable": "Current status, plan_id, data_used_gb and data_refueling_gb for line L1002, plus plan P1002 data limit, to determine whether usage exceeds the plan allowance."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 11,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_2": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    }
+  ],
+  "adjacency_gain_observed": false,
+  "protocol_sha256": "7a33f6e4dee1ab0de2124dadc1a32b971c0ffcbe4916ce83075a14d1833a5d38",
+  "branches_sha256": "1793bf7e47fbe9d27ba8cb85ae31e276c20b578cc75a6c25363210f599a8177a",
+  "limits": [
+    "Diagnostic follow-up after seeing graph outcomes; original8plans were frozen before outcomes and unchanged. Not a new independent test.",
+    "Adjacency only is removed. Both arms retain exact identity/state summaries and same original sources. Additional planning vs old1/4 reference is confounded with representation changes.",
+    "Earlier3vs0 arose while all flat plans were blocked by optional citation metadata and is NOT a valid semantic ablation.",
+    "Four exposed development failures, one continuation each. No first-pass/SOTA/cross-task RSI claim. Action deletion fixes later choices; no unique-cause or adaptive-policy claim."
+  ]
+}
