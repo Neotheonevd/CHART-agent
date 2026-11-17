@@ -1,0 +1,3234 @@
+{
+  "n": 117,
+  "scores": {
+    "full": {
+      "n": 117,
+      "weighted_category_f1": 0.4549482887373421,
+      "location_accuracy": 0.5603683353683354,
+      "location_category_joint": 0.22176282881411083,
+      "per_category": {
+        "Language-only": {
+          "f1": 0.5806451612903226,
+          "support": 40,
+          "tp": 36,
+          "fp": 48,
+          "fn": 4
+        },
+        "Tool-related": {
+          "f1": 0.4935064935064935,
+          "support": 36,
+          "tp": 19,
+          "fp": 22,
+          "fn": 17
+        },
+        "Poor Information Retrieval": {
+          "f1": 0.5538461538461539,
+          "support": 21,
+          "tp": 18,
+          "fp": 26,
+          "fn": 3
+        },
+        "Incorrect Memory Usage": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Tool Output Misinterpretation": {
+          "f1": 0.29411764705882354,
+          "support": 13,
+          "tp": 10,
+          "fp": 45,
+          "fn": 3
+        },
+        "Incorrect Problem Identification": {
+          "f1": 0.16666666666666666,
+          "support": 14,
+          "tp": 3,
+          "fp": 19,
+          "fn": 11
+        },
+        "Tool Selection Errors": {
+          "f1": 0.3582089552238806,
+          "support": 37,
+          "tp": 12,
+          "fp": 18,
+          "fn": 25
+        },
+        "Formatting Errors": {
+          "f1": 0.6363636363636364,
+          "support": 47,
+          "tp": 28,
+          "fp": 13,
+          "fn": 19
+        },
+        "Instruction Non-compliance": {
+          "f1": 0.5,
+          "support": 52,
+          "tp": 25,
+          "fp": 23,
+          "fn": 27
+        },
+        "Tool Definition Issues": {
+          "f1": 0.0,
+          "support": 3,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "Environment Setup Errors": {
+          "f1": 0.0,
+          "support": 9,
+          "tp": 0,
+          "fp": 1,
+          "fn": 9
+        },
+        "Rate Limiting": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Authentication Errors": {
+          "f1": 0.0,
+          "support": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "Service Errors": {
+          "f1": 0.5,
+          "support": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "Resource Not Found": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 4,
+          "fn": 4
+        },
+        "Resource Exhaustion": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Timeout Issues": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Context Handling Failures": {
+          "f1": 0.08333333333333333,
+          "support": 21,
+          "tp": 1,
+          "fp": 2,
+          "fn": 20
+        },
+        "Resource Abuse": {
+          "f1": 0.6436781609195402,
+          "support": 29,
+          "tp": 28,
+          "fp": 30,
+          "fn": 1
+        },
+        "Goal Deviation": {
+          "f1": 0.7019867549668874,
+          "support": 62,
+          "tp": 53,
+          "fp": 36,
+          "fn": 9
+        },
+        "Task Orchestration": {
+          "f1": 0.13043478260869565,
+          "support": 35,
+          "tp": 3,
+          "fp": 8,
+          "fn": 32
+        }
+      }
+    },
+    "full_owner": {
+      "n": 117,
+      "weighted_category_f1": 0.4549482887373421,
+      "location_accuracy": 0.5603683353683354,
+      "location_category_joint": 0.22176282881411083,
+      "per_category": {
+        "Language-only": {
+          "f1": 0.5806451612903226,
+          "support": 40,
+          "tp": 36,
+          "fp": 48,
+          "fn": 4
+        },
+        "Tool-related": {
+          "f1": 0.4935064935064935,
+          "support": 36,
+          "tp": 19,
+          "fp": 22,
+          "fn": 17
+        },
+        "Poor Information Retrieval": {
+          "f1": 0.5538461538461539,
+          "support": 21,
+          "tp": 18,
+          "fp": 26,
+          "fn": 3
+        },
+        "Incorrect Memory Usage": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Tool Output Misinterpretation": {
+          "f1": 0.29411764705882354,
+          "support": 13,
+          "tp": 10,
+          "fp": 45,
+          "fn": 3
+        },
+        "Incorrect Problem Identification": {
+          "f1": 0.16666666666666666,
+          "support": 14,
+          "tp": 3,
+          "fp": 19,
+          "fn": 11
+        },
+        "Tool Selection Errors": {
+          "f1": 0.3582089552238806,
+          "support": 37,
+          "tp": 12,
+          "fp": 18,
+          "fn": 25
+        },
+        "Formatting Errors": {
+          "f1": 0.6363636363636364,
+          "support": 47,
+          "tp": 28,
+          "fp": 13,
+          "fn": 19
+        },
+        "Instruction Non-compliance": {
+          "f1": 0.5,
+          "support": 52,
+          "tp": 25,
+          "fp": 23,
+          "fn": 27
+        },
+        "Tool Definition Issues": {
+          "f1": 0.0,
+          "support": 3,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "Environment Setup Errors": {
+          "f1": 0.0,
+          "support": 9,
+          "tp": 0,
+          "fp": 1,
+          "fn": 9
+        },
+        "Rate Limiting": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Authentication Errors": {
+          "f1": 0.0,
+          "support": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "Service Errors": {
+          "f1": 0.5,
+          "support": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "Resource Not Found": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 4,
+          "fn": 4
+        },
+        "Resource Exhaustion": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Timeout Issues": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Context Handling Failures": {
+          "f1": 0.08333333333333333,
+          "support": 21,
+          "tp": 1,
+          "fp": 2,
+          "fn": 20
+        },
+        "Resource Abuse": {
+          "f1": 0.6436781609195402,
+          "support": 29,
+          "tp": 28,
+          "fp": 30,
+          "fn": 1
+        },
+        "Goal Deviation": {
+          "f1": 0.7019867549668874,
+          "support": 62,
+          "tp": 53,
+          "fp": 36,
+          "fn": 9
+        },
+        "Task Orchestration": {
+          "f1": 0.13043478260869565,
+          "support": 35,
+          "tp": 3,
+          "fp": 8,
+          "fn": 32
+        }
+      }
+    },
+    "local_control": {
+      "n": 117,
+      "weighted_category_f1": 0.45861625615115575,
+      "location_accuracy": 0.5620777370777371,
+      "location_category_joint": 0.22176282881411083,
+      "per_category": {
+        "Language-only": {
+          "f1": 0.5806451612903226,
+          "support": 40,
+          "tp": 36,
+          "fp": 48,
+          "fn": 4
+        },
+        "Tool-related": {
+          "f1": 0.5128205128205128,
+          "support": 36,
+          "tp": 20,
+          "fp": 22,
+          "fn": 16
+        },
+        "Poor Information Retrieval": {
+          "f1": 0.5538461538461539,
+          "support": 21,
+          "tp": 18,
+          "fp": 26,
+          "fn": 3
+        },
+        "Incorrect Memory Usage": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Tool Output Misinterpretation": {
+          "f1": 0.3076923076923077,
+          "support": 13,
+          "tp": 10,
+          "fp": 42,
+          "fn": 3
+        },
+        "Incorrect Problem Identification": {
+          "f1": 0.16666666666666666,
+          "support": 14,
+          "tp": 3,
+          "fp": 19,
+          "fn": 11
+        },
+        "Tool Selection Errors": {
+          "f1": 0.3582089552238806,
+          "support": 37,
+          "tp": 12,
+          "fp": 18,
+          "fn": 25
+        },
+        "Formatting Errors": {
+          "f1": 0.651685393258427,
+          "support": 47,
+          "tp": 29,
+          "fp": 13,
+          "fn": 18
+        },
+        "Instruction Non-compliance": {
+          "f1": 0.5,
+          "support": 52,
+          "tp": 25,
+          "fp": 23,
+          "fn": 27
+        },
+        "Tool Definition Issues": {
+          "f1": 0.0,
+          "support": 3,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "Environment Setup Errors": {
+          "f1": 0.0,
+          "support": 9,
+          "tp": 0,
+          "fp": 1,
+          "fn": 9
+        },
+        "Rate Limiting": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Authentication Errors": {
+          "f1": 0.0,
+          "support": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "Service Errors": {
+          "f1": 0.5,
+          "support": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "Resource Not Found": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 4,
+          "fn": 4
+        },
+        "Resource Exhaustion": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Timeout Issues": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Context Handling Failures": {
+          "f1": 0.08333333333333333,
+          "support": 21,
+          "tp": 1,
+          "fp": 2,
+          "fn": 20
+        },
+        "Resource Abuse": {
+          "f1": 0.6436781609195402,
+          "support": 29,
+          "tp": 28,
+          "fp": 30,
+          "fn": 1
+        },
+        "Goal Deviation": {
+          "f1": 0.7019867549668874,
+          "support": 62,
+          "tp": 53,
+          "fp": 36,
+          "fn": 9
+        },
+        "Task Orchestration": {
+          "f1": 0.13043478260869565,
+          "support": 35,
+          "tp": 3,
+          "fp": 8,
+          "fn": 32
+        }
+      }
+    },
+    "local_control_owner": {
+      "n": 117,
+      "weighted_category_f1": 0.45861625615115575,
+      "location_accuracy": 0.5620777370777371,
+      "location_category_joint": 0.22176282881411083,
+      "per_category": {
+        "Language-only": {
+          "f1": 0.5806451612903226,
+          "support": 40,
+          "tp": 36,
+          "fp": 48,
+          "fn": 4
+        },
+        "Tool-related": {
+          "f1": 0.5128205128205128,
+          "support": 36,
+          "tp": 20,
+          "fp": 22,
+          "fn": 16
+        },
+        "Poor Information Retrieval": {
+          "f1": 0.5538461538461539,
+          "support": 21,
+          "tp": 18,
+          "fp": 26,
+          "fn": 3
+        },
+        "Incorrect Memory Usage": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Tool Output Misinterpretation": {
+          "f1": 0.3076923076923077,
+          "support": 13,
+          "tp": 10,
+          "fp": 42,
+          "fn": 3
+        },
+        "Incorrect Problem Identification": {
+          "f1": 0.16666666666666666,
+          "support": 14,
+          "tp": 3,
+          "fp": 19,
+          "fn": 11
+        },
+        "Tool Selection Errors": {
+          "f1": 0.3582089552238806,
+          "support": 37,
+          "tp": 12,
+          "fp": 18,
+          "fn": 25
+        },
+        "Formatting Errors": {
+          "f1": 0.651685393258427,
+          "support": 47,
+          "tp": 29,
+          "fp": 13,
+          "fn": 18
+        },
+        "Instruction Non-compliance": {
+          "f1": 0.5,
+          "support": 52,
+          "tp": 25,
+          "fp": 23,
+          "fn": 27
+        },
+        "Tool Definition Issues": {
+          "f1": 0.0,
+          "support": 3,
+          "tp": 0,
+          "fp": 1,
+          "fn": 3
+        },
+        "Environment Setup Errors": {
+          "f1": 0.0,
+          "support": 9,
+          "tp": 0,
+          "fp": 1,
+          "fn": 9
+        },
+        "Rate Limiting": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Authentication Errors": {
+          "f1": 0.0,
+          "support": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 5
+        },
+        "Service Errors": {
+          "f1": 0.5,
+          "support": 2,
+          "tp": 1,
+          "fp": 1,
+          "fn": 1
+        },
+        "Resource Not Found": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 4,
+          "fn": 4
+        },
+        "Resource Exhaustion": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Timeout Issues": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Context Handling Failures": {
+          "f1": 0.08333333333333333,
+          "support": 21,
+          "tp": 1,
+          "fp": 2,
+          "fn": 20
+        },
+        "Resource Abuse": {
+          "f1": 0.6436781609195402,
+          "support": 29,
+          "tp": 28,
+          "fp": 30,
+          "fn": 1
+        },
+        "Goal Deviation": {
+          "f1": 0.7019867549668874,
+          "support": 62,
+          "tp": 53,
+          "fp": 36,
+          "fn": 9
+        },
+        "Task Orchestration": {
+          "f1": 0.13043478260869565,
+          "support": 35,
+          "tp": 3,
+          "fp": 8,
+          "fn": 32
+        }
+      }
+    }
+  },
+  "paired": {
+    "full": {
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 117,
+      "mean_delta": 0.0
+    },
+    "local_control": {
+      "improved": 0,
+      "worsened": 0,
+      "unchanged": 117,
+      "mean_delta": 0.0
+    }
+  },
+  "activation": {
+    "changes": {
+      "full_errors": 1,
+      "full_cases": 1,
+      "local_control_errors": 1,
+      "local_control_cases": 1
+    },
+    "abstentions": {
+      "no_own_output_witness_at_least32chars": 357
+    },
+    "new_model_calls": 0,
+    "all_source_quotes_verified": true
+  },
+  "new_model_calls": 0,
+  "per_case": [
+    {
+      "case": "88c63c780aba1f23c3c5345aa340d7e2",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "9e67afe0ff4eca1558073c2e5cfbf876",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b810534e7915119254ea6977a72493ae",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "672d36d8ecc4816738433c75136eb99d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "59365b27641e501d105b0e8f5e7c5af7",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.07692307692307693,
+        "location": 0.2
+      },
+      "full_owner": {
+        "joint": 0.07692307692307693,
+        "location": 0.2
+      },
+      "local_control": {
+        "joint": 0.07692307692307693,
+        "location": 0.2
+      },
+      "local_control_owner": {
+        "joint": 0.07692307692307693,
+        "location": 0.2
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "512475a321c616e45337da3575f6a185",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "aa76e85e274bb7187a186c5ed9c90b43",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "915d2c66879657f694f88e0ed6f02cf5",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.08333333333333333,
+        "location": 0.1
+      },
+      "full_owner": {
+        "joint": 0.08333333333333333,
+        "location": 0.1
+      },
+      "local_control": {
+        "joint": 0.08333333333333333,
+        "location": 0.1
+      },
+      "local_control_owner": {
+        "joint": 0.08333333333333333,
+        "location": 0.1
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "fcdcb46c7df316b571138b53bd3c822a",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "3f05ba33cd4ae18ccba6db9a5749c16f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "3637c5845140adbf29c565923c20e94d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5dc4cf8d5175f2782f46265456998d39",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.25
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.25
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.25
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.25
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "bc9c8f8dc13a51d0cd6762bd325ab17e",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.75
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.75
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.75
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.75
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "41b597524173272503073a0799ac523c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f2de3b74884dc2312bb0fbf7c9867a9c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "0035f455b3ff2295167a844f04d85d34",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "860f9d45f2e50bfecb190bb26eff1f32",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f04b425c107f7b972209528a46c407d9",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "dbc070b918d4a052c0b686081408fb52",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b1f9b9baefa4c69d1d848e35c130e29d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.07142857142857142,
+        "location": 0.08333333333333333
+      },
+      "full_owner": {
+        "joint": 0.07142857142857142,
+        "location": 0.08333333333333333
+      },
+      "local_control": {
+        "joint": 0.07142857142857142,
+        "location": 0.08333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.07142857142857142,
+        "location": 0.08333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "21f0c6c8d76ac61f4388f36ddffe1c38",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.16666666666666666
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.16666666666666666
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.16666666666666666
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.16666666666666666
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 0.5714285714285714
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 0.5714285714285714
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 0.5714285714285714
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 0.5714285714285714
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "3215fc75e81bdb73706a4fb37b66427f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "ee939c276d2bdab808593f5121c52faf",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.4444444444444444,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.4444444444444444,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.4444444444444444,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.4444444444444444,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f84e4dfe98f92d8d39a1e00115cd77df",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3,
+        "location": 0.7142857142857143
+      },
+      "full_owner": {
+        "joint": 0.3,
+        "location": 0.7142857142857143
+      },
+      "local_control": {
+        "joint": 0.3,
+        "location": 0.7142857142857143
+      },
+      "local_control_owner": {
+        "joint": 0.3,
+        "location": 0.7142857142857143
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5b5a35053775cbf29701c171e6675853",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a041b8d88e3fedcc7d387da328f8a3b4",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f39aec9b8a61fd2aaed5849cc00bc165",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "08be1639c58e086cf0bb8c269039973d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "4c79c8ba0cf1e8fcb1c408d53016c560",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "d277cf50c742ad43ddf128587f59b363",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.6666666666666666
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.6666666666666666
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.6666666666666666
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.6666666666666666
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "7bf0addde339e4cac9dd3b772232a7e0",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.75
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.75
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.75
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.75
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5bbd1534b199c57861f55b58be9949a0",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.38461538461538464,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.38461538461538464,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.38461538461538464,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.38461538461538464,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "63ac9e03bf750e58eecbc5b148d8d215",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b93b2145c5e2022c56bc2a50d5e94d8a",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.16666666666666666,
+        "location": 0.4
+      },
+      "full_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.4
+      },
+      "local_control": {
+        "joint": 0.16666666666666666,
+        "location": 0.4
+      },
+      "local_control_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.4
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "2713fa0aa73f0c5a8b480f026c21a547",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.4,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.4,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.4,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.4,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "cbefff615c15f4de61bd0ffd1ce97d2e",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "85c14ced5177cdad83f1f1f898a1c6c7",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.16666666666666666,
+        "location": 0.25
+      },
+      "full_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.25
+      },
+      "local_control": {
+        "joint": 0.16666666666666666,
+        "location": 0.25
+      },
+      "local_control_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.25
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a5c2947f441d65edf60131463fb79999",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 0.6666666666666666
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 0.6666666666666666
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 0.6666666666666666
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 0.6666666666666666
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "25c8275651013fe8398ef0f735eb0912",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.25,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.25,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.25,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.25,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "01c5727165fc43899b3b594b9bef5f19",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.25,
+        "location": 0.25
+      },
+      "full_owner": {
+        "joint": 0.25,
+        "location": 0.25
+      },
+      "local_control": {
+        "joint": 0.25,
+        "location": 0.25
+      },
+      "local_control_owner": {
+        "joint": 0.25,
+        "location": 0.25
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "0adc4f3b99d9564d32811e913cc9d248",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "d9a8dff7edce2d1b15ed4769886d9a2a",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.4
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.4
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.6
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.6
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "53dba4241b22d5039c9c119871c7c8b4",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "4a8d094e92433f1ba1da21f602c417d9",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "041b7f9c8c76c2ca1a8e67c6769267c3",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "ea313eef484bb042ddb079771359c8e6",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f5a297c9b9bc74ca0b1060b1c4c99c0f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a99faf782e8ad4d5f1ccdfcb7e143b9a",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.09090909090909091,
+        "location": 0.2
+      },
+      "full_owner": {
+        "joint": 0.09090909090909091,
+        "location": 0.2
+      },
+      "local_control": {
+        "joint": 0.09090909090909091,
+        "location": 0.2
+      },
+      "local_control_owner": {
+        "joint": 0.09090909090909091,
+        "location": 0.2
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.4
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.4
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.4
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.4
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "6d5b91f06e5a7377d4798be65fe46e97",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.2,
+        "location": 0.6666666666666666
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 0.6666666666666666
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 0.6666666666666666
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 0.6666666666666666
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f75d18151ad96809e922a80ebe2a171e",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "d857dc7d137db732306e97c3820652bd",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5a6c51d59f870513c68745e2e0f9269f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.16666666666666666,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.16666666666666666,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "62df2a06b647ca730391602dbf62f843",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "75121379e11c550f3ca58e17c972266b",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "18efa24e637b9423f34180d1f2041d3e",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a4af6c6d200e6d19d7f24e1d1d688188",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "c60ad8608dd94271a6c6805eedfa26a8",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.2,
+        "location": 0.25
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 0.25
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 0.25
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 0.25
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "6f0ede30602ae3fe2ced3f9fabb008a6",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "ee9335fbe7329b273a8d922bd3f73b84",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.2,
+        "location": 0.2
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 0.2
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 0.2
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 0.2
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "772605f0794b0fa96bc942a8a7736571",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "0242ca2533fac5b8b604a9060b3e15d6",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "396b6aa1ab86eb2e20d27582eb5eebd9",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 0.6
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 0.6
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 0.6
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 0.6
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "387546b0d3e81503bd8d392c6f1b6b25",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.2
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.2
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.2
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.2
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "27a6c5ebc3311542156fdde857a0035f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "3acaa3150977e199eddb95c64f2ada2e",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.14285714285714285,
+        "location": 0.2
+      },
+      "full_owner": {
+        "joint": 0.14285714285714285,
+        "location": 0.2
+      },
+      "local_control": {
+        "joint": 0.14285714285714285,
+        "location": 0.2
+      },
+      "local_control_owner": {
+        "joint": 0.14285714285714285,
+        "location": 0.2
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "2cb6924caac94b32d2bf4b40bdf4ab51",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.625
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.625
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.625
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.625
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "0140b3f657eddf76ca82f72c49ac8e58",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.25,
+        "location": 0.2857142857142857
+      },
+      "full_owner": {
+        "joint": 0.25,
+        "location": 0.2857142857142857
+      },
+      "local_control": {
+        "joint": 0.25,
+        "location": 0.2857142857142857
+      },
+      "local_control_owner": {
+        "joint": 0.25,
+        "location": 0.2857142857142857
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "6cc6dc35a28bbed6cfd873756094bc16",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a96c6811716c0473b86a23321db79c34",
+      "syntax_normalized": true,
+      "full": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a32806e19bac45a34d3712ccc433ec9d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.2,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "e7d5dd0d36db95a40a4fbe258edd0aba",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.4,
+        "location": 0.4
+      },
+      "full_owner": {
+        "joint": 0.4,
+        "location": 0.4
+      },
+      "local_control": {
+        "joint": 0.4,
+        "location": 0.4
+      },
+      "local_control_owner": {
+        "joint": 0.4,
+        "location": 0.4
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "cac8b6b2d84841d9a5177e399f0595b4",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "4514626d62ed350ee7878c03f51bbe68",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "d2868d12880a41ad5ed1fb3bb39159d5",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0,
+        "location": 0
+      },
+      "full_owner": {
+        "joint": 0,
+        "location": 0
+      },
+      "local_control": {
+        "joint": 0,
+        "location": 0
+      },
+      "local_control_owner": {
+        "joint": 0,
+        "location": 0
+      },
+      "full_changed_errors": 1,
+      "local_control_changed_errors": 1
+    },
+    {
+      "case": "6e64c2e543327a7c2f2ce3d26ced94d1",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "911e853f02d03e976dbf0c16f653ab57",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "4ae16319f0de44a7d1e84595b41ae08d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "2c77a8feec544cc61a00a387ad792a13",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "9cd6dc7c0af658a87f603b488950f409",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "d7f2f823ff4d4d8bbec1039c6c302a06",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.16666666666666666,
+        "location": 0.2
+      },
+      "full_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.2
+      },
+      "local_control": {
+        "joint": 0.16666666666666666,
+        "location": 0.2
+      },
+      "local_control_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.2
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b69bcf49516121f03e5809cbd776c21f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "41bbc898aa7de0f31d2382ff57700a76",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.25
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.25
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.25
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.25
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "e491d73ca2fd8a2a6f8984feb1c408a3",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "2209204b631e26f4cee4dc3dd995608c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "e6ca28af6722fc00fc7294d1b291bea4",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 1.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5f3a0a7fc572f49630c069e4e5a64ae3",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3076923076923077,
+        "location": 0.4
+      },
+      "full_owner": {
+        "joint": 0.3076923076923077,
+        "location": 0.4
+      },
+      "local_control": {
+        "joint": 0.3076923076923077,
+        "location": 0.4
+      },
+      "local_control_owner": {
+        "joint": 0.3076923076923077,
+        "location": 0.4
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "1dd91d388cb4889e6c1f5ea5ca06bce6",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "bcaad76af172d10d2c7e4c257bf20d27",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "a7017f40866dd77c6c0c0e98bad17f69",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.3333333333333333,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "331aece579d942bb4c345a86c86efb83",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "ef0207e4427fe22aeb1c2105932b74d7",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.8,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.8,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.8,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.8,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "33cedc57294f33839f1acc3ee5182788",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.14285714285714285,
+        "location": 0.3333333333333333
+      },
+      "full_owner": {
+        "joint": 0.14285714285714285,
+        "location": 0.3333333333333333
+      },
+      "local_control": {
+        "joint": 0.14285714285714285,
+        "location": 0.3333333333333333
+      },
+      "local_control_owner": {
+        "joint": 0.14285714285714285,
+        "location": 0.3333333333333333
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5ec1cd43eb8ae4094e93a4892ff0f06f",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "eb42da715add1437eced9e494b0f62f7",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.125,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.125,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.125,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.125,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b5576ffca7ad7cce0fc34b5aad7fc543",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.8
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.8
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.8
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.8
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "fa31e4af04a2469c88d6e8845e8aac69",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0,
+        "location": 0
+      },
+      "full_owner": {
+        "joint": 0,
+        "location": 0
+      },
+      "local_control": {
+        "joint": 0,
+        "location": 0
+      },
+      "local_control_owner": {
+        "joint": 0,
+        "location": 0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "1427b326e21963a1228647ad8dff2bf4",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.75,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.75,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.75,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.75,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "88e4ce6a659df42a4146331fff36417c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.14285714285714285,
+        "location": 0.25
+      },
+      "full_owner": {
+        "joint": 0.14285714285714285,
+        "location": 0.25
+      },
+      "local_control": {
+        "joint": 0.14285714285714285,
+        "location": 0.25
+      },
+      "local_control_owner": {
+        "joint": 0.14285714285714285,
+        "location": 0.25
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "72877db591837666d500b459fb3cf29d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b159cbc7eb989d874a0337cbee8a373c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.6666666666666666
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "d67a8ae853c0b8ed0e55f7fafe4e2f64",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "fb3333ca30eb8af56d4f31839ca9e317",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.25,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "7c98d39b2699d41fa913f8fbe60c04ed",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.6666666666666666,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "5e5dc94e090341c564d582f551a0cddb",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b7f8fcd484777f9d330f24a2ff30dd25",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "96be1bf61f2915e52ec59173b9bd9828",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.4,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "876eb108c8650d4ada63a8d39aa1e96c",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.1,
+        "location": 0.75
+      },
+      "full_owner": {
+        "joint": 0.1,
+        "location": 0.75
+      },
+      "local_control": {
+        "joint": 0.1,
+        "location": 0.75
+      },
+      "local_control_owner": {
+        "joint": 0.1,
+        "location": 0.75
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "9ec7d4a8ab8c74ab56361ef29d1b1660",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.16666666666666666,
+        "location": 0.5
+      },
+      "full_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.5
+      },
+      "local_control": {
+        "joint": 0.16666666666666666,
+        "location": 0.5
+      },
+      "local_control_owner": {
+        "joint": 0.16666666666666666,
+        "location": 0.5
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "ae345023ab5e1c09d49c2b2c6e311877",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "local_control_owner": {
+        "joint": 0.5,
+        "location": 1.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "b241cb7deedf9646f01fa15095ed96d2",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "0ebe673d64647ec44c370638b82d3c78",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "99f6b447779ba86b3cff2caede832d59",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "local_control_owner": {
+        "joint": 0.0,
+        "location": 0.0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    },
+    {
+      "case": "f510c80d120dc75e4259704184ee802d",
+      "syntax_normalized": false,
+      "full": {
+        "joint": 0,
+        "location": 0
+      },
+      "full_owner": {
+        "joint": 0,
+        "location": 0
+      },
+      "local_control": {
+        "joint": 0,
+        "location": 0
+      },
+      "local_control_owner": {
+        "joint": 0,
+        "location": 0
+      },
+      "full_changed_errors": 0,
+      "local_control_changed_errors": 0
+    }
+  ],
+  "deployed": false,
+  "primary": "full_owner minus full on exact same frozen model outputs and all117 denominator",
+  "limits": "Own-output quotation supports provenance, not category entailment or terminal causality. Postprocessing does not alter upstream policy updates. All117 previouslydevelopment-exposed, no newholdout orSOTA claim.",
+  "candidate_protocol_sha256": "82da0c53fc873df65f378aae59b6cc5c180e1b3e19aed7cd1166f7fde1d4047d",
+  "candidate_predictions_sha256": "fd22452cb5803999c1f695a87b70bf48c7d8eb79301f100819ff2115a4176e8c"
+}
