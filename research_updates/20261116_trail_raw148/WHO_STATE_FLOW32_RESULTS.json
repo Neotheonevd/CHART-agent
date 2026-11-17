@@ -1,0 +1,805 @@
+{
+  "n": 32,
+  "scores": {
+    "full": {
+      "n": 32,
+      "agent": 18,
+      "step": 12,
+      "joint": 11,
+      "parsed": 32
+    },
+    "no_local_competition": {
+      "n": 32,
+      "agent": 18,
+      "step": 10,
+      "joint": 10,
+      "parsed": 32
+    },
+    "seed": {
+      "n": 32,
+      "agent": 18,
+      "step": 10,
+      "joint": 10,
+      "parsed": 32
+    }
+  },
+  "groups": {
+    "Algorithm-Generated": {
+      "full": {
+        "n": 24,
+        "agent": 12,
+        "step": 8,
+        "joint": 7,
+        "parsed": 24
+      },
+      "no_local_competition": {
+        "n": 24,
+        "agent": 13,
+        "step": 7,
+        "joint": 7,
+        "parsed": 24
+      },
+      "seed": {
+        "n": 24,
+        "agent": 13,
+        "step": 7,
+        "joint": 7,
+        "parsed": 24
+      }
+    },
+    "Hand-Crafted": {
+      "full": {
+        "n": 8,
+        "agent": 6,
+        "step": 4,
+        "joint": 4,
+        "parsed": 8
+      },
+      "no_local_competition": {
+        "n": 8,
+        "agent": 5,
+        "step": 3,
+        "joint": 3,
+        "parsed": 8
+      },
+      "seed": {
+        "n": 8,
+        "agent": 5,
+        "step": 3,
+        "joint": 3,
+        "parsed": 8
+      }
+    }
+  },
+  "paired": {
+    "seed": {
+      "improved": 1,
+      "worsened": 0,
+      "unchanged": 31,
+      "wins": [
+        "Hand-Crafted-43"
+      ],
+      "losses": []
+    },
+    "no_local_competition": {
+      "improved": 1,
+      "worsened": 0,
+      "unchanged": 31,
+      "wins": [
+        "Hand-Crafted-43"
+      ],
+      "losses": []
+    }
+  },
+  "expand": true,
+  "per_case": [
+    {
+      "case": "Algorithm-Generated-3",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": true,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-17",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-21",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-39",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-47",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-48",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-50",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-57",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-60",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-86",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-95",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-98",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-111",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-114",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "group": "Algorithm-Generated",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-43",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      },
+      "seed": {
+        "agent": true,
+        "step": true,
+        "joint": true,
+        "parsed": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "group": "Hand-Crafted",
+      "full": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "no_local_competition": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      },
+      "seed": {
+        "agent": false,
+        "step": false,
+        "joint": false,
+        "parsed": true
+      }
+    }
+  ],
+  "original_scorer_sha256": "4dcf3d651dbc6246d0a2ad07fdcb59f37b1b28f46164b51f1cd8b3a8de8656ea",
+  "prediction_sha256": "8b202f90ca12f872c767794e50ad2a899def6cf3051160a7dce0ce9138d5dd66",
+  "audit_sha256": "67ea23628c4c1ae84614b76673e321d8ef3f0b65d36fe6d09bbead148b0d6061",
+  "scope": "32 fixed previously development-exposed cases, source-based bootstrap, no historical79 reproduction, no unseen generalization or RSI claim."
+}

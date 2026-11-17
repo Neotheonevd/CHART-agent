@@ -1,0 +1,36 @@
+{
+  "case": "Algorithm-Generated-2",
+  "scored_joint_regression": true,
+  "source_public_sha256": "6f0e08166b3ff41d0fbd73439762025ae971605615241780eefe15f9a301dd69",
+  "incumbent_step": 2,
+  "chosen_step": 3,
+  "chosen_recorded_actor": "Computer_terminal",
+  "reader_relation": "changed_input",
+  "judgment": "premise_refuted",
+  "search_term": "1928_olympics_athletes.csv",
+  "visible_incumbent_handles": [
+    "2a",
+    "2b"
+  ],
+  "authorship_signal_coverage": [
+    {
+      "signal": "data = {",
+      "original_offset": 1189,
+      "shown_in_incumbent_windows": false
+    },
+    {
+      "signal": "'Athletes': [200",
+      "original_offset": 1289,
+      "shown_in_incumbent_windows": false
+    },
+    {
+      "signal": "df.to_csv(",
+      "original_offset": 1371,
+      "shown_in_incumbent_windows": false
+    }
+  ],
+  "diagnosis": "The original incumbent authored the explicit fabricated data and CSV write. Candidate step3 is stdout from that code. Final Judger incorrectly treated emitted output as a new origin and refuted the incumbent authorship. End excerpts omitted the concrete data-definition and file-write lines; quote binding alone did not establish refutation.",
+  "hypothesis": "Before refuting authorship, obtain the incumbent source window containing the disputed definition/operation and distinguish execution/output from independent input authorship. Reallocate evidence routes under the same read budget; do not ban tool actors categorically.",
+  "status": "Post-freeze diagnostic, not a tested fix; no new calls, no claimed recovered accuracy.",
+  "new_calls": 0
+}
