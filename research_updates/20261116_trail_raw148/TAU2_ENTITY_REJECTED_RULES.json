@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "when": {
+        "need": [
+          "mms",
+          "data"
+        ],
+        "abroad": [
+          "yes"
+        ],
+        "account": [
+          "enabled"
+        ],
+        "capability": [
+          "failing"
+        ],
+        "device": [
+          "disabled"
+        ],
+        "fresh": [
+          "yes"
+        ]
+      },
+      "action": "enable_device",
+      "sources": [
+        "m9c0",
+        "m76c0",
+        "m77c0",
+        "m84c0",
+        "m85c0"
+      ]
+    },
+    {
+      "when": {
+        "need": [
+          "mms",
+          "data"
+        ],
+        "abroad": [
+          "yes"
+        ],
+        "account": [
+          "enabled"
+        ],
+        "capability": [
+          "failing"
+        ],
+        "device": [
+          "unknown"
+        ]
+      },
+      "action": "inspect_device",
+      "sources": [
+        "m9c0",
+        "m73c0",
+        "m76c0"
+      ]
+    },
+    {
+      "when": {
+        "need": [
+          "mms",
+          "data"
+        ],
+        "abroad": [
+          "yes"
+        ],
+        "account": [
+          "enabled"
+        ],
+        "capability": [
+          "failing"
+        ],
+        "device": [
+          "disabled"
+        ],
+        "fresh": [
+          "no"
+        ]
+      },
+      "action": "inspect_device",
+      "sources": [
+        "m9c0",
+        "m73c0",
+        "m76c0"
+      ]
+    },
+    {
+      "when": {
+        "need": [
+          "mms",
+          "data"
+        ],
+        "abroad": [
+          "yes"
+        ],
+        "account": [
+          "enabled"
+        ],
+        "capability": [
+          "failing"
+        ],
+        "device": [
+          "enabled"
+        ],
+        "fresh": [
+          "no"
+        ]
+      },
+      "action": "inspect_device",
+      "sources": [
+        "m9c0",
+        "m73c0",
+        "m76c0"
+      ]
+    }
+  ],
+  "default": "defer",
+  "meaning": "First matching rule; no hidden state, arbitrary execution or privilege escalation"
+}

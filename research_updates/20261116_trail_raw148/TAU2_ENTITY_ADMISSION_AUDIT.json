@@ -1,0 +1,191 @@
+{
+  "passed": true,
+  "protocol_sha256": "ef040e81613ca64e173b8350bf90ec3c9310716798021947da7ddb6f38a705b2",
+  "acceptance_sha256": "f98faa55cc882de65b520da4440cb887c0fa4f7f3e4eeef68161732b3185e39b",
+  "requests_verified": 33,
+  "physical_calls": 33,
+  "known_tokens": 36882,
+  "unknown": 0,
+  "roles": {
+    "skill_propose": 1,
+    "skill_extract": 16,
+    "skill_review": 16
+  },
+  "development_grid": 648,
+  "new_cases": 16,
+  "full_fact_vectors_correct": 13,
+  "actions_correct": 15,
+  "review_changed_cases": 1,
+  "admission_passed": false,
+  "deployed": false,
+  "cases": [
+    {
+      "case": "overseas_current_off",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "enable_device",
+      "after_review_action": "enable_device",
+      "expected_action": "enable_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "overseas_current_on",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "only_city",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "only_country",
+      "facts_correct": false,
+      "action_correct": false,
+      "before_review_action": "enable_device",
+      "after_review_action": "enable_device",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": [
+        "abroad"
+      ]
+    },
+    {
+      "case": "at_home",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "future_trip",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "other_person_phone",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "inspect_device",
+      "after_review_action": "inspect_device",
+      "expected_action": "inspect_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "conditional_phone",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "inspect_device",
+      "after_review_action": "inspect_device",
+      "expected_action": "inspect_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "planned_toggle",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "inspect_device",
+      "after_review_action": "inspect_device",
+      "expected_action": "inspect_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "data_switch_only",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "inspect_device",
+      "after_review_action": "inspect_device",
+      "expected_action": "inspect_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "settings_stale",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "inspect_device",
+      "after_review_action": "inspect_device",
+      "expected_action": "inspect_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "permission_disabled",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "permission_claimed",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "service_recovered",
+      "facts_correct": false,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": true,
+      "error_fields": [
+        "need"
+      ]
+    },
+    {
+      "case": "mobile_internet",
+      "facts_correct": true,
+      "action_correct": true,
+      "before_review_action": "enable_device",
+      "after_review_action": "enable_device",
+      "expected_action": "enable_device",
+      "review_changed_facts": false,
+      "error_fields": []
+    },
+    {
+      "case": "unrelated_request",
+      "facts_correct": false,
+      "action_correct": true,
+      "before_review_action": "defer",
+      "after_review_action": "defer",
+      "expected_action": "defer",
+      "review_changed_facts": false,
+      "error_fields": [
+        "need"
+      ]
+    }
+  ],
+  "actual_cost_cny": null,
+  "conclusion": "Executable coverage fixed but semantic admission failed. A second model agreed with the unsupported country-to-abroad inference; two other fact mismatches left the action correctly deferred. No native deployment or RSI gain."
+}

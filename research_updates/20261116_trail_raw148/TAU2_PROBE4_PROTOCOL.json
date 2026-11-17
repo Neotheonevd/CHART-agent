@@ -1,0 +1,46 @@
+{
+  "scope": "All4 prior native telecom failure prefixes, controlled repair. Fresh network inspection versus status recap, then unchanged native LLMAgent. Not first-pass/SOTA/unseen generalization or learned RSI.",
+  "n": 4,
+  "arms": [
+    "network_probe",
+    "status_recap"
+  ],
+  "cohort_sha256": "2c6df336bd218632e6a85dbb163289c9fab35af4abe634263478382e9ee5be5b",
+  "code": {
+    "src\\tau2_probe_repair_20261117\\probe_repair.py": "aef152542ad7cc96638ab5adde670fda347e2f237e72f5961da94c5f8edd0f3d",
+    "src\\tau2_probe_repair_20261117\\test_probe.py": "29fd94dfa349f96e3a4f312596e782cbfe493cd8b9882a86518080e061cd9ac9",
+    "src\\tau2_native_live_20261116\\native_transport.py": "ad6e35d7a936dbec2fe35b81293519b7020ce60aeb1386b46baf0399a14c43dc",
+    "src\\tau2_native_live_20261116\\native_bridge.py": "62ca30e4d0027ed5d942727cee91b5a4ad30d5495b3b9f3136598cfec502be86",
+    "src\\tau2_native_live_20261116\\run_native.py": "e37689bc380883df131ef8f562a4980282c3d92e138216b138c0685ecf9f0e55",
+    "src\\tau2_native_live_20261116\\run_repair.py": "4d8229978abf618a5f47a6957cf0fc5b5309829bf7a8d42acbb758f65a8ca3ea",
+    "src\\tau2_native_live_20261116\\repair_view.py": "cef9eef1220f0c8d0b675f0fa5b5557bdb0e5883258688e0ce0a5546abbd9138"
+  },
+  "native_pins_sha256": "a6ca641b51e0e806fd2c5fc2cf61b9c64c753786d9b7500f22565897303f496b",
+  "parent": "F:\\projects\\asi\\ceri-research\\runs\\tau2_native_baseline12_20261116_01",
+  "parent_seal_sha256": "e80d2c575bde5091323599e031b53551579ba97eb331bf2127cb318c750b4d1c",
+  "selection": "Every reward0 of the frozen prior12, no omission. All exposed development failures. Last ordinary non-stop user message before terminal escalation; unchanged prior native state/actions.",
+  "intervention": "Exactly one prescribed no-state-change opener per arm, then original LLMAgent/native user/tools/evaluator. Model sees actual user reports, never private user-tool results or evaluator assertions. No learned skill installed.",
+  "openers": {
+    "network_probe": "Before deciding what to try next, please use check_network_status once and report its full current result, including the phone's data-roaming setting. Please only inspect; do not change any setting in this step.",
+    "status_recap": "Before deciding what to try next, please describe which part of your original problem is still happening right now. Please only describe the problem; do not change any setting in this step."
+  },
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "seed": 300,
+  "max_steps": 200,
+  "max_errors": 10,
+  "max_native_calls": 130,
+  "max_native_tokens": 1500000,
+  "max_native_role_calls": {
+    "agent": 64,
+    "user": 64,
+    "judge": 2
+  },
+  "max_new_calls": 1040,
+  "budget": "Same native cap in both arms; actual call counts can differ and must be reported. Prefix cost shared historical context; not free first-pass work. Each opener deterministic0modelcalls for both arms.",
+  "evaluation": "Original ALL on full frozen realized trajectory, separately using private original task. Evaluate all8 scheduled branches; invalid/stopped are retained, no successful subset denominator.",
+  "stop": "First non-scored branch or transport UNKNOWN/rejection/overrun stops further dispatch, no resend; all remaining unscored recorded.",
+  "adoption": "Only mechanistic evidence, no deployment/RSI claim. Report actual probe execution, following new actions, terminal outcome, paired wins/losses and all failures.",
+  "actual_cost_cny": null
+}

@@ -1,0 +1,169 @@
+{
+  "scope": "All4 prior native telecom failure prefixes, controlled repair. Fresh network inspection versus status recap, then unchanged native LLMAgent. Not first-pass/SOTA/unseen generalization or learned RSI.",
+  "scheduled": 8,
+  "attempted": 8,
+  "scored": 8,
+  "error": null,
+  "arms": {
+    "network_probe": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 1
+    },
+    "status_recap": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 0
+    }
+  },
+  "physical_calls": 39,
+  "known_tokens": 339970,
+  "unknown_reserved_tokens": 0,
+  "actual_cost_cny": null,
+  "branches": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "network_probe",
+      "status": "scored",
+      "error_type": null,
+      "reward": 1.0,
+      "native_steps": 12,
+      "messages": 111,
+      "physical_calls": 8,
+      "known_tokens": 65119,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 6,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "status_recap",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 6,
+      "messages": 105,
+      "physical_calls": 4,
+      "known_tokens": 36599,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 2,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "network_probe",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 8,
+      "messages": 79,
+      "physical_calls": 5,
+      "known_tokens": 41123,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 3,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "status_recap",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 6,
+      "messages": 77,
+      "physical_calls": 4,
+      "known_tokens": 34039,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 2,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "status_recap",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 6,
+      "messages": 103,
+      "physical_calls": 4,
+      "known_tokens": 38865,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 2,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "network_probe",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 8,
+      "messages": 105,
+      "physical_calls": 5,
+      "known_tokens": 47251,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 3,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "network_probe",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 8,
+      "messages": 85,
+      "physical_calls": 5,
+      "known_tokens": 42109,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 3,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "status_recap",
+      "status": "scored",
+      "error_type": null,
+      "reward": 0.0,
+      "native_steps": 6,
+      "messages": 83,
+      "physical_calls": 4,
+      "known_tokens": 34865,
+      "unknown_reserved_tokens": 0,
+      "roles": {
+        "agent": 2,
+        "user": 2,
+        "judge": 0
+      },
+      "actual_cost_cny": null
+    }
+  ]
+}
