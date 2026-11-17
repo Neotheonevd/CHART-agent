@@ -3,18 +3,24 @@
   "goal_active": true,
   "no_live_job": true,
   "terminal_sessions_do_not_restart": [
-    59212,
-    22025,
-    27483,
-    35135,
     2464,
+    4467,
+    22025,
+    22840,
+    27483,
+    30500,
+    35135,
+    56340,
+    59212,
+    65758,
+    77165,
     86974,
-    22840
+    96724
   ],
   "current_run": "runs\\tau2_full_ceri114_compat_20261117_01",
-  "completed_pairs": 32,
+  "completed_pairs": 40,
   "scheduled_pairs": 114,
-  "remaining_pairs": 82,
+  "remaining_pairs": 74,
   "source": "93 exact Git-blob collaborator files; explicit same-both-arm native text API compatibility",
   "first_pair_offline_checkpoint_recovery": {
     "passed": true,
@@ -40,48 +46,91 @@
   "next_command": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/study_full.py batch --out runs/tau2_full_ceri114_compat_20261117_01 --limit 8",
   "next_audit": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/audit_full.py runs/tau2_full_ceri114_compat_20261117_01",
   "who_next": {
-    "prepared": "runs/who_quote_occurrence_preflight184_20261117_01",
-    "source": "src/who_quote_occurrences_20261117",
-    "unique_new_requests": 16,
-    "new_calls": 0,
-    "status": "Label-free all184 trigger frozen. Exact source execution/replay adapter required before any new paid call; no accuracy result yet."
+    "run": "runs\\who_quote_index184_20261117_01",
+    "source": "src/who_quote_execution_20261117",
+    "status": "All184 completed and exact original algorithms replayed; both predeclared paired comparisons reported.",
+    "scores": {
+      "route_parent": {
+        "agent": 111,
+        "step": 77,
+        "joint": 72,
+        "parsed": 181
+      },
+      "route_indexed": {
+        "agent": 111,
+        "step": 77,
+        "joint": 72,
+        "parsed": 181
+      },
+      "coverage_parent": {
+        "agent": 111,
+        "step": 77,
+        "joint": 72,
+        "parsed": 181
+      },
+      "coverage_indexed": {
+        "agent": 111,
+        "step": 77,
+        "joint": 72,
+        "parsed": 181
+      }
+    },
+    "paired": {
+      "route": {
+        "wins": [],
+        "losses": [],
+        "ties": 184
+      },
+      "coverage": {
+        "wins": [],
+        "losses": [],
+        "ties": 184
+      }
+    },
+    "new_calls": 16,
+    "new_tokens": 80716,
+    "unknown": 0,
+    "disposition": "Do not promote this annotation as an effective optimization: both predeclared comparisons are72/184 with no final prediction changes.",
+    "next": "Inspect whether the Reader handoff classification and final responsibility rules distinguish executing inherited logic from independently choosing a new basis. Require observed decision/use evidence; repeated text alone cannot settle responsibility. Do not rerun this frozen study or promote the annotation as effective."
   },
   "next": "Continue the next never-attempted contiguous task; all114 remain fixed. Use current typed checkpoint entrypoint, not original compatibility script. Prior stopped markers are retained and resolved by pinned offline recovery. Any new STOPPED_AFTER_AMENDMENT or unfinished batch forbids new dispatch until review. Do not restart terminal sessions.",
   "arms": {
     "full_learning": {
       "scheduled": 114,
-      "scored": 32,
-      "solved": 32,
-      "logical_calls": 832,
-      "logical_tokens": 5081368
+      "scored": 40,
+      "solved": 40,
+      "logical_calls": 1033,
+      "logical_tokens": 6321038
     },
     "frozen_learning": {
       "scheduled": 114,
-      "scored": 32,
-      "solved": 32,
-      "logical_calls": 832,
-      "logical_tokens": 5081368
+      "scored": 40,
+      "solved": 40,
+      "logical_calls": 1033,
+      "logical_tokens": 6321038
     }
   },
   "source_policy_updates": 1,
-  "cache_equivalent_paths": 32,
-  "total_paid_calls": 832,
-  "known_tokens": 5081368,
+  "cache_equivalent_paths": 40,
+  "total_paid_calls": 1033,
+  "known_tokens": 6321038,
   "unknown": 0,
   "actual_cost_cny": null,
-  "delta_since_published16": {
-    "compared_to_completed_pairs": 16,
-    "new_pairs": 16,
-    "new_calls": 491,
-    "known_tokens": 3035398,
-    "unknown": 0,
-    "actual_cost_cny": null
-  },
   "claim": "No established advantage over full collaborator baseline. This is its learning-removal study, not a new method or fresh hidden test.",
   "exposure_correction": "At least22 distinct prior local native tasks before this study, not26: earlier repair cases overlapped. The single initial compatibility-error task adds one recorded exposure, so the final frozen protocol lists23. No fresh/hidden-test claim.",
   "publication": {
-    "parent": "7c1abead7fe7d3ea8ebb30d52f4252e60fac5bbf",
+    "parent": "944a75b58f7b594520a464d0638862bb230a7e99",
     "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1",
-    "main_last_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62"
+    "main_last_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+    "commit": "944a75b58f7b594520a464d0638862bb230a7e99",
+    "verified_files": 261
+  },
+  "delta_since_published32": {
+    "compared_to_completed_pairs": 32,
+    "new_pairs": 8,
+    "new_calls": 201,
+    "known_tokens": 1239670,
+    "unknown": 0,
+    "actual_cost_cny": null
   }
 }
