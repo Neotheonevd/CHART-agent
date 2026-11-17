@@ -1,34 +1,69 @@
 {
-  "status": "Fresh8-case first-pass study audited: candidate8/8 vs original6/8; upstream already has analogous automatic missing-line reads",
+  "status": "Full collaborator-source learning removal: audited fixed-cohort prefix",
   "goal_active": true,
   "no_live_job": true,
   "terminal_sessions_do_not_restart": [
-    21040,
-    78834,
-    90899,
-    97971,
-    88998
+    59212,
+    22025,
+    27483,
+    35135
   ],
-  "current_run": "runs\\tau2_online_resolver8_20261117_01",
-  "new_calls_this_study": 504,
-  "known_tokens_this_study": 3355483,
+  "current_run": "runs\\tau2_full_ceri114_compat_20261117_01",
+  "completed_pairs": 16,
+  "scheduled_pairs": 114,
+  "remaining_pairs": 98,
+  "source": "93 exact Git-blob collaborator files; explicit same-both-arm native text API compatibility",
+  "first_pair_offline_checkpoint_recovery": {
+    "passed": true,
+    "resolved_stop_sha256": "849735e6a5333b79d84ac60ae855abcdac094c6b6ee36716729dfba4bf4aa66b",
+    "original_protocol_sha256": "e4adb15caffc61f2fed8498933ad081b7c5b3bd5e0c49ae6a3ae3ff7d2c3c8e7",
+    "amendment_sha256": "36ab72add4321c69fd873dafc91832cf5ad7033692fffcc10b708f9f88c09b2f",
+    "new_calls": 0,
+    "existing_calls_replayed": 18,
+    "existing_known_tokens": 102247,
+    "change": "Serialize native tuple/list distinctions explicitly; compare JSON-visible legacy checkpoint exactly. Live model/tool/environment/learning decisions unchanged. Original checkpoint and stop retained.",
+    "native_paths_replayed": 3,
+    "first_pair": {
+      "full": 1,
+      "frozen": 1
+    },
+    "next_never_attempted_index": 1
+  },
+  "current_code": "src/tau2_full_ceri_types_20261117",
+  "immutable_previous_code": [
+    "src/tau2_full_ceri_20261117",
+    "src/tau2_full_ceri_compat_20261117"
+  ],
+  "next_command": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/study_full.py batch --out runs/tau2_full_ceri114_compat_20261117_01 --limit 8",
+  "next_audit": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/audit_full.py runs/tau2_full_ceri114_compat_20261117_01",
+  "next": "Continue the next never-attempted contiguous task; all114 remain fixed. Use current typed checkpoint entrypoint, not original compatibility script. Prior stopped markers are retained and resolved by pinned offline recovery. Any new STOPPED_AFTER_AMENDMENT or unfinished batch forbids new dispatch until review. Do not restart terminal sessions.",
+  "arms": {
+    "full_learning": {
+      "scheduled": 114,
+      "scored": 16,
+      "solved": 16,
+      "logical_calls": 341,
+      "logical_tokens": 2045970
+    },
+    "frozen_learning": {
+      "scheduled": 114,
+      "scored": 16,
+      "solved": 16,
+      "logical_calls": 341,
+      "logical_tokens": 2045970
+    }
+  },
+  "source_policy_updates": 1,
+  "cache_equivalent_paths": 16,
+  "total_paid_calls": 341,
+  "known_tokens": 2045970,
   "unknown": 0,
   "actual_cost_cny": null,
-  "current_development_exposure": "All earlier18 native tasks plus these8 are now local development exposure. Current4-case repair gain4/4vs3/4 is separate.",
-  "next": "Implement a source-preserving adapter for current collaborator full native CarrierExecutionAgent + PlannerExperience; validate actual dispatch, chronological feedback and policy lineage before further paid experiments. Then compare complete collaborator directly rather than treating its existing acquisition capability as new.",
-  "code_entrypoints": [
-    "src/upstream_3166604/v28_upgrade/run_tau2_carrier_full.py",
-    "src/upstream_3166604/v28_upgrade/run_tau2_feedback_comparison.py",
-    "src/upstream_3166604/v28_upgrade/v28_rsi/tau2_carrier_execution.py",
-    "src/upstream_3166604/v28_upgrade/v28_rsi/tau2_graph_gap_rsi.py"
-  ],
-  "integration": "Original native inference boundary already installed; source uses stream=PlannerExperience(ceri_graph_abc), stream.current_graphs.clear(), with stream.dispatch(): native run; after finished public trajectory final_feedback then stream.observe(index,feedback). Preserve per-arm separate streams and later-task-only effects. Save steps/policy_before/after/lineage and exact replay. Never alter original source or publish keys.",
-  "upstream_offline_proof": "reports/TAU2_UPSTREAM_ENTITY_ACQUISITION_GAP_20261117.json: full original CarrierExecutionAgent with empty stream requests missingL1002,L1003 at94 prefix without any model. No claim our resolver exceeds it.",
-  "candidate_hypothesis": "Only after full-source failure evidence, test goal postconditions distinguishing request/consent/real execution/observed effect/capability. Billing-SIM win was not identity-only; avoid asserting unique mechanism.",
-  "priorities": [
-    "Full-source strongest native baseline and actual executable RSI, then same-budget incremental ablation.",
-    "Retain Who72/184 vs local-off70, below unreplicated collaborator79. Do not rerun whole184 without a concrete new source-bound hypothesis.",
-    "Retain TRAIL117 relation-schema22.389958%; prior representation candidates negative. No stable outperformance of paper22.33 claimed."
-  ],
-  "finish_limit": "Three datasets original-protocol comparable SOTA and independently demonstrated modules/RSI remain unfinished. Keep goal active."
+  "claim": "No established advantage over full collaborator baseline. This is its learning-removal study, not a new method or fresh hidden test.",
+  "exposure_correction": "At least22 distinct prior local native tasks before this study, not26: earlier repair cases overlapped. The single initial compatibility-error task adds one recorded exposure, so the final frozen protocol lists23. No fresh/hidden-test claim.",
+  "publication": {
+    "parent": "dd91d214b8549fb856bde9aac797692403771f43",
+    "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1",
+    "main_last_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62"
+  }
 }

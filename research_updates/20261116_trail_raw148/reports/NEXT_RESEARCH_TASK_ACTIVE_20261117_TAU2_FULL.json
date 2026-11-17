@@ -1,0 +1,69 @@
+{
+  "status": "Full collaborator-source learning removal: audited fixed-cohort prefix",
+  "goal_active": true,
+  "no_live_job": true,
+  "terminal_sessions_do_not_restart": [
+    59212,
+    22025,
+    27483,
+    35135
+  ],
+  "current_run": "runs\\tau2_full_ceri114_compat_20261117_01",
+  "completed_pairs": 16,
+  "scheduled_pairs": 114,
+  "remaining_pairs": 98,
+  "source": "93 exact Git-blob collaborator files; explicit same-both-arm native text API compatibility",
+  "first_pair_offline_checkpoint_recovery": {
+    "passed": true,
+    "resolved_stop_sha256": "849735e6a5333b79d84ac60ae855abcdac094c6b6ee36716729dfba4bf4aa66b",
+    "original_protocol_sha256": "e4adb15caffc61f2fed8498933ad081b7c5b3bd5e0c49ae6a3ae3ff7d2c3c8e7",
+    "amendment_sha256": "36ab72add4321c69fd873dafc91832cf5ad7033692fffcc10b708f9f88c09b2f",
+    "new_calls": 0,
+    "existing_calls_replayed": 18,
+    "existing_known_tokens": 102247,
+    "change": "Serialize native tuple/list distinctions explicitly; compare JSON-visible legacy checkpoint exactly. Live model/tool/environment/learning decisions unchanged. Original checkpoint and stop retained.",
+    "native_paths_replayed": 3,
+    "first_pair": {
+      "full": 1,
+      "frozen": 1
+    },
+    "next_never_attempted_index": 1
+  },
+  "current_code": "src/tau2_full_ceri_types_20261117",
+  "immutable_previous_code": [
+    "src/tau2_full_ceri_20261117",
+    "src/tau2_full_ceri_compat_20261117"
+  ],
+  "next_command": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/study_full.py batch --out runs/tau2_full_ceri114_compat_20261117_01 --limit 8",
+  "next_audit": "E:/Anaconda/envs/common_env/python.exe src/tau2_full_ceri_types_20261117/audit_full.py runs/tau2_full_ceri114_compat_20261117_01",
+  "next": "Continue the next never-attempted contiguous task; all114 remain fixed. Use current typed checkpoint entrypoint, not original compatibility script. Prior stopped markers are retained and resolved by pinned offline recovery. Any new STOPPED_AFTER_AMENDMENT or unfinished batch forbids new dispatch until review. Do not restart terminal sessions.",
+  "arms": {
+    "full_learning": {
+      "scheduled": 114,
+      "scored": 16,
+      "solved": 16,
+      "logical_calls": 341,
+      "logical_tokens": 2045970
+    },
+    "frozen_learning": {
+      "scheduled": 114,
+      "scored": 16,
+      "solved": 16,
+      "logical_calls": 341,
+      "logical_tokens": 2045970
+    }
+  },
+  "source_policy_updates": 1,
+  "cache_equivalent_paths": 16,
+  "total_paid_calls": 341,
+  "known_tokens": 2045970,
+  "unknown": 0,
+  "actual_cost_cny": null,
+  "claim": "No established advantage over full collaborator baseline. This is its learning-removal study, not a new method or fresh hidden test.",
+  "exposure_correction": "At least22 distinct prior local native tasks before this study, not26: earlier repair cases overlapped. The single initial compatibility-error task adds one recorded exposure, so the final frozen protocol lists23. No fresh/hidden-test claim.",
+  "publication": {
+    "parent": "dd91d214b8549fb856bde9aac797692403771f43",
+    "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1",
+    "main_last_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62"
+  }
+}
