@@ -1,21 +1,20 @@
 {
-  "status": "Who184 complete; diagnose source-bound changed decisions and resume native tau2 repair skill research",
+  "status": "coverage184 completed; candidate not promoted; resume native tau2 skill research",
   "goal_active": true,
-  "best_who_candidate": true,
-  "who_run": "runs\\who_state_flow_full184_20261117_02",
-  "who_scores": {
-    "full": {
+  "run": "runs\\who_coverage_full184_20261117_01",
+  "scores": {
+    "coverage": {
       "n": 184,
       "agent": 111,
       "step": 77,
       "joint": 72,
       "parsed": 181
     },
-    "no_local_competition": {
+    "route_off": {
       "n": 184,
-      "agent": 110,
-      "step": 74,
-      "joint": 70,
+      "agent": 111,
+      "step": 77,
+      "joint": 72,
       "parsed": 181
     },
     "seed": {
@@ -26,7 +25,7 @@
       "parsed": 183
     }
   },
-  "who_paired": {
+  "paired": {
     "seed": {
       "improved": 3,
       "worsened": 1,
@@ -37,29 +36,28 @@
         "Hand-Crafted-43"
       ],
       "losses": [
-        "Algorithm-Generated-2"
+        "Algorithm-Generated-103"
       ]
     },
-    "no_local_competition": {
-      "improved": 3,
+    "route_off": {
+      "improved": 1,
       "worsened": 1,
-      "unchanged": 180,
+      "unchanged": 182,
       "wins": [
-        "Algorithm-Generated-10",
-        "Algorithm-Generated-124",
-        "Hand-Crafted-43"
+        "Algorithm-Generated-2"
       ],
       "losses": [
-        "Algorithm-Generated-2"
+        "Algorithm-Generated-103"
       ]
     }
   },
-  "scope": "All184 previously benchmark-exposed cases;32 frozen pilot reuses and152 remaining reported separately. Source-based new bootstrap, no historical79 reproduction, no unseen generalization or RSI claim.",
-  "no_live_job": true,
+  "retain_as_reference": false,
   "next": [
-    "Test incumbent-definition coverage and execution-versus-authorship with independently specified mechanism cases, then freeze an equal-read-budget route candidate. Unique observed loss is a diagnosis, not proof of recovery.",
-    "Investigate native tau2 known failure97ff...: carrier roaming enabled does not imply phone data roaming enabled. Test explicit user-authorized phone action through native environment; no label-driven attribution.",
-    "Independent skill admission and rollback before any cross-task RSI claim. Preserve all completed TRAIL and Who runs."
+    "Native tau2 entity-specific, observation-before-action skill; one action per user turn, fresh state and no blind toggles.",
+    "Separate fixed development diagnostics from new semantic/behavioral acceptance. No deployment of rejected skills.",
+    "Actual native controlled continuations with matched skill-off control, action use and terminal evaluation; do not call exposed repair accuracy first-pass SOTA.",
+    "Future Who: verify source actor/step ownership and substantive decision replacement, not merely exact quoted strings."
   ],
-  "tau_state": "reports/NEXT_RESEARCH_TASK_ACTIVE_20261116_RSI.json"
+  "retained_who": "runs/who_state_flow_full184_20261117_02",
+  "retained_trail": "runs/trail_pair_schema117_20261117_01"
 }

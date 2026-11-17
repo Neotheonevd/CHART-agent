@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "n": 184,
+  "all_cases_retained": true,
+  "exact_requests_checked": 1046,
+  "exact_case_arm_replays": 366,
+  "invalid_seed_retained": 1,
+  "all184_removal_control_outcomes_equal_parent": true,
+  "unchanged_cases_equal_parent": 179,
+  "shared_proposal_requests_verified": 183,
+  "route_changed_cases": 5,
+  "all_prior_directed_evidence_retained_cases": 5,
+  "actual_new_calls": 10,
+  "actual_new_tokens": 35716,
+  "unknown_requests": 0,
+  "unique_frozen_prefix_responses": 523,
+  "unique_frozen_prefix_tokens": 2008195,
+  "invalid_response_arm_failures": {
+    "coverage": 2,
+    "route_off": 2
+  },
+  "actual_cost_cny": null,
+  "seed_calls_reused": 184,
+  "seed_known_tokens": 1504829,
+  "logical_calls": {
+    "coverage": 707,
+    "route_off": 707
+  },
+  "logical_tokens": {
+    "coverage": 3513694,
+    "route_off": 3513024
+  },
+  "activity": {
+    "coverage": {
+      "statuses": {
+        "judger_retained": 111,
+        "reader_did_not_support_switch": 14,
+        "completed_invalid": 2,
+        "committed": 6,
+        "handoff_unverified": 26,
+        "no_candidate": 11,
+        "unbound_judgment": 2,
+        "incumbent_constraint_preserved": 10,
+        "frozen_invalid_seed": 1,
+        "invalid_probe": 1
+      },
+      "reader_statuses": {
+        "verified": 129,
+        "unresolved": 27,
+        "no_candidate_or_invalid_seed": 15,
+        "invalid": 13
+      }
+    },
+    "route_off": {
+      "statuses": {
+        "judger_retained": 110,
+        "committed": 6,
+        "reader_did_not_support_switch": 15,
+        "completed_invalid": 2,
+        "handoff_unverified": 26,
+        "no_candidate": 11,
+        "unbound_judgment": 2,
+        "incumbent_constraint_preserved": 10,
+        "frozen_invalid_seed": 1,
+        "invalid_probe": 1
+      },
+      "reader_statuses": {
+        "verified": 127,
+        "unresolved": 30,
+        "no_candidate_or_invalid_seed": 15,
+        "invalid": 12
+      }
+    }
+  },
+  "protocol_sha256": "e117dbd1c50437946e5bfe96da7265819f5ee4f42335f04b1ac0b5940723f029",
+  "prediction_sha256": "94d5229833293f70b2a9bb8eec5f439023c306cf9cec215014ed8d211992732d",
+  "no_api_in_audit": true,
+  "scope": "Conditional two-window coverage-route change on exposed184. No historical79 replication, independent generalization or RSI."
+}
