@@ -1,25 +1,59 @@
 {
+  "completed_pairs": 114,
   "activations": [
     {
-      "completed_task_index": 9,
+      "index": 9,
       "case": "task_b78e5544a4e4869d",
-      "route": "resolve_carrier_roaming_scope",
-      "distinct_completed_witnesses": [
-        {
-          "index": 8,
-          "case": "task_779212b045f0d9cb"
-        },
-        {
-          "index": 9,
-          "case": "task_b78e5544a4e4869d"
-        }
-      ],
-      "eligible_only_from_next_task_index": 10,
-      "source_checkpoint_sha256": "f08a5b6cdb460e2615f34744d1d808249aa0cd3193e590359ed42f40303898eb"
+      "before": "febcd5616b6e0e1d255db51a72ace2c6745d3f28cfaaaa17619d2804b5c96610",
+      "after": "e35825858bb9185d7ca735c6b0e22322628cef00cd741fc1723c12c9d8fceb0e",
+      "decision_counts": {
+        "verify_line": 1,
+        "goal_resolved": 4
+      },
+      "lineage_sha256": "c69c95711413728313cbbedcf7868ce25f72487d5e9578f2e4944e20fd366cac"
+    },
+    {
+      "index": 76,
+      "case": "task_3b8b904996e86846",
+      "before": "e35825858bb9185d7ca735c6b0e22322628cef00cd741fc1723c12c9d8fceb0e",
+      "after": "2178482ba307e1a3cfeaf4d17b1054c911e2ac76933262a3ebec0eceb4500b22",
+      "decision_counts": {
+        "verify_line": 1,
+        "residual_probe": 3,
+        "quota_supported": 4,
+        "residual_checks_complete": 1
+      },
+      "lineage_sha256": "c69c95711413728313cbbedcf7868ce25f72487d5e9578f2e4944e20fd366cac"
+    },
+    {
+      "index": 77,
+      "case": "task_b75254b84e96d106",
+      "before": "2178482ba307e1a3cfeaf4d17b1054c911e2ac76933262a3ebec0eceb4500b22",
+      "after": "6e76dce574bbc03827ed762be529edfe983980a6457a0f8f202153ad6a3e3ed7",
+      "decision_counts": {
+        "verify_line": 1,
+        "residual_probe": 2,
+        "residual_checks_complete": 2
+      },
+      "lineage_sha256": "c69c95711413728313cbbedcf7868ce25f72487d5e9578f2e4944e20fd366cac"
+    },
+    {
+      "index": 109,
+      "case": "task_97ff8a8c6c8b577d",
+      "before": "6e76dce574bbc03827ed762be529edfe983980a6457a0f8f202153ad6a3e3ed7",
+      "after": "0fa9587d84e7d4d129994a9891d420b6c6d76599902e8422ed0f6c7630301375",
+      "decision_counts": {
+        "verify_line": 1,
+        "residual_probe": 3,
+        "reuse_account_evidence": 1,
+        "phone_supported": 9,
+        "revision_probe": 5,
+        "act_on_supported_cause": 3,
+        "goal_resolved": 1
+      },
+      "lineage_sha256": "c69c95711413728313cbbedcf7868ce25f72487d5e9578f2e4944e20fd366cac"
     }
   ],
-  "completed_pairs": 72,
-  "changed_native_paths": 0,
-  "meaning": "Activation from distinct completed public witnesses is verified, but it alone is not a demonstrated change in later action or score.",
-  "matched_native_actions_and_learning_replayed": true
+  "changed_native_paths": 23,
+  "audit_sha256": "07efb278dfaf342fc87b97030acb2e6ec9e7e40528e50080379df9b07759b502"
 }

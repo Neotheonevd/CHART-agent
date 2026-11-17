@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "model_calls": 0,
+  "rewards": {
+    "full_learning": 1.0,
+    "frozen_learning": 0.0,
+    "full_delete_roaming": 0.0,
+    "frozen_add_roaming": 1.0
+  },
+  "original_tool_responses_exactly_replayed": {
+    "full_learning": 28,
+    "frozen_learning": 30
+  },
+  "protocol_sha256": "3f1374cba335cf6be322c76a9687614b8637c8fb8973c95594a8744d1b5cf995",
+  "limitation": "Environment dependency only; this does not establish that learning uniquely generated the action or that a fresh model continuation would perform it. The two original paths were not prefix-coupled.",
+  "files": {
+    "frozen_add_roaming.json": "06aefcefd3a7d4c11271f6fdb4e78b12de6ffeaec28653101a3ac447f18da6c0",
+    "frozen_learning.json": "27552728cf86b6f3bc68dab62f4af04634cc704eac0ed116db0ee5a44ec96e06",
+    "full_delete_roaming.json": "413542a4ee9f94dee5940b56d424cef7c8867a568abc230928e0c9c027c4e094",
+    "full_learning.json": "b8052096bb85dce28f3703086cfd5d4fdac60e7dba532f91eace50cfdb1330df",
+    "PROTOCOL.json": "3f1374cba335cf6be322c76a9687614b8637c8fb8973c95594a8744d1b5cf995"
+  }
+}

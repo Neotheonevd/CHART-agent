@@ -1,34 +1,38 @@
 {
   "scope": "Full114 original-source CERI cross-task learning removal; running denominator stays114 perarm",
   "scheduled_pairs": 114,
-  "completed_pairs": 72,
-  "remaining_pairs": 42,
+  "completed_pairs": 114,
+  "remaining_pairs": 0,
   "error": null,
   "arms": {
     "full_learning": {
       "scheduled": 114,
-      "scored": 72,
-      "solved": 72,
-      "logical_calls": 1787,
-      "logical_tokens": 11234047
+      "scored": 114,
+      "solved": 113,
+      "logical_calls": 3749,
+      "logical_tokens": 23867336
     },
     "frozen_learning": {
       "scheduled": 114,
-      "scored": 72,
-      "solved": 72,
-      "logical_calls": 1787,
-      "logical_tokens": 11234047
+      "scored": 114,
+      "solved": 113,
+      "logical_calls": 3792,
+      "logical_tokens": 24475447
     }
   },
   "paired_complete": {
-    "wins": [],
-    "losses": [],
-    "ties": 72
+    "wins": [
+      "task_6857410b2bbd61cd"
+    ],
+    "losses": [
+      "task_d9c7ca300a94fcf5"
+    ],
+    "ties": 112
   },
-  "cache_equivalent_frozen_paths": 72,
-  "source_policy_updates": 1,
-  "physical_calls": 1786,
-  "known_tokens": 11230387,
+  "cache_equivalent_frozen_paths": 91,
+  "source_policy_updates": 4,
+  "physical_calls": 5083,
+  "known_tokens": 32933588,
   "unknown_reserved_tokens": 0,
   "inherited_completed_prefix": {
     "calls": 1,
@@ -36,7 +40,7 @@
     "prior_run": "tau2_full_ceri114_20261117_06",
     "unscored_local_interface_error": true
   },
-  "total_paid_calls_including_prefix": 1787,
-  "total_known_tokens_including_prefix": 11234047,
+  "total_paid_calls_including_prefix": 5084,
+  "total_known_tokens_including_prefix": 32937248,
   "actual_cost_cny": null
 }
