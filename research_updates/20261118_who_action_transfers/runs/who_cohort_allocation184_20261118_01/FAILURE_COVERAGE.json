@@ -1,0 +1,867 @@
+{
+  "after_grading": true,
+  "reference": "allocation/online",
+  "n": 184,
+  "errors": 102,
+  "error_types": {
+    "both": 61,
+    "step_only": 38,
+    "actor_only": 3
+  },
+  "prior_proposal_coverage": {
+    "presented_to_final": 24,
+    "absent_from_proposals": 78
+  },
+  "final_output_union": {
+    "allocation": {
+      "oracle_joint": 82,
+      "beyond_primary": []
+    },
+    "allocation+frontier": {
+      "oracle_joint": 82,
+      "beyond_primary": []
+    },
+    "allocation+frontier+previous_reopens+earlier_proposals": {
+      "oracle_joint": 84,
+      "beyond_primary": [
+        "Algorithm-Generated-66",
+        "Algorithm-Generated-87"
+      ]
+    }
+  },
+  "per_case": {
+    "Algorithm-Generated-5": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-6": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-7": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-10": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-11": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-13": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-14": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-15": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "actor_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-16": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-17": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-21": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-27": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-29": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-30": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-32": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-33": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-35": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-39": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-44": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-48": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-49": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-50": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-55": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-56": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-57": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-59": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-60": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-61": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-62": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-65": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-66": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {
+        "earlier_proposals": [
+          "unconditional_windows"
+        ]
+      },
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-69": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-71": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-74": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-76": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-77": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-78": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-79": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-82": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-85": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-87": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {
+        "earlier_proposals": [
+          "unconditional_windows"
+        ]
+      },
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-88": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-89": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-90": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-91": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "actor_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-92": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-94": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-96": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-97": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-99": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-105": {
+      "phase": "calibration",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-109": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-111": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-112": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-114": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Algorithm-Generated-118": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-119": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-121": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Algorithm-Generated-122": {
+      "phase": "evaluation",
+      "group": "Algorithm-Generated",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-1": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-2": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-3": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-4": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-9": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-10": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-11": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-12": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-13": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-14": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-15": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-16": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-17": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-18": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-19": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-20": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-21": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-22": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-23": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-25": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-26": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-27": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-28": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-29": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-30": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-33": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-35": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-36": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-37": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-38": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-39": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-40": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-41": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-44": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "step_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-45": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-46": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-47": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-49": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "actor_only",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-52": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": true,
+      "correct_reached_earlier_final": true
+    },
+    "Hand-Crafted-55": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-56": {
+      "phase": "evaluation",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-57": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    },
+    "Hand-Crafted-58": {
+      "phase": "calibration",
+      "group": "Hand-Crafted",
+      "error": "both",
+      "final_correct_in": {},
+      "correct_proposed_in_earlier_pool": false,
+      "correct_reached_earlier_final": false
+    }
+  },
+  "scores_sha256": {
+    "who_cohort_allocation184_20261118_01": "3cfa0554f757e8f12e20bd981c44cb3479b4972477eae78e105c69510136d149",
+    "who_budget_frontier184_20261118_01": "d4e2ff725d2d271ceab37410a3dfee9c23e496dc729f42313714ccfd95d20ef9",
+    "who_reopened_review184_20261118_01": "43edceb8d8fcb8edc5aa3da5ffe3bc30e2eef3305828f6d64118283b28abf2ec",
+    "who_proposal_recall184_20261118_01": "9d08c6a3838d6b3a6b526439dfa201c4a6cd72b4b443a7602b317ca1bf39d1d8"
+  },
+  "earlier_coverage_sha256": "42dc26020934aa57147b8464f28fd3a0ff123c757fc3f6e5f0d2e9f7ee93b640",
+  "script_sha256": "90eefc6875cd863f557b79ff2d2997f4fd56912cedfe6aab1bf8fe2d6780829f",
+  "scope": "Oracle unions use labels post hoc and include only emitted predictions in the stated studies. Earlier proposal coverage combines seven historical arms; absence does not certify impossibility for a new proposal."
+}
