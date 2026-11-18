@@ -1,0 +1,101 @@
+{
+  "n": 184,
+  "passed": true,
+  "exact_parent_ledgers": 184,
+  "separate_case_arms": 1288,
+  "predictions_sha256": "ccc2dea25c6cf3b7312198f688893f1873e5169bf095f7bafe038ac99dff0eef",
+  "protocol_sha256": "eaccd2d7a93274aa6ce434052f1c8e5f0f0d7ccf1aeca007d33a4aa905d79e1c",
+  "resources": {
+    "source_guided": {
+      "calls": 568,
+      "tokens": 3381304,
+      "proposal_routes": {
+        "default": 145,
+        "expanded": 39
+      },
+      "reopened": 17,
+      "source_admissions": 0,
+      "changed": 1
+    },
+    "learned": {
+      "calls": 568,
+      "tokens": 3381304,
+      "proposal_routes": {
+        "default": 145,
+        "expanded": 39
+      },
+      "reopened": 17,
+      "source_admissions": 0,
+      "changed": 1
+    },
+    "without_extra_windows": {
+      "calls": 564,
+      "tokens": 2987881,
+      "proposal_routes": {
+        "default": 145,
+        "compact": 39
+      },
+      "reopened": 17,
+      "source_admissions": 0,
+      "changed": 2
+    },
+    "without_reopening": {
+      "calls": 517,
+      "tokens": 2951609,
+      "proposal_routes": {
+        "default": 162,
+        "expanded": 22
+      },
+      "reopened": 0,
+      "source_admissions": 0,
+      "changed": 1
+    },
+    "without_source_admission": {
+      "calls": 568,
+      "tokens": 3381304,
+      "proposal_routes": {
+        "default": 145,
+        "expanded": 39
+      },
+      "reopened": 17,
+      "source_admissions": 0,
+      "changed": 1
+    },
+    "unconditional_windows": {
+      "calls": 719,
+      "tokens": 4459138,
+      "proposal_routes": {
+        "expanded": 182,
+        "default": 2
+      },
+      "reopened": 69,
+      "source_admissions": 0,
+      "changed": 18
+    },
+    "retained80": {
+      "calls": 515,
+      "tokens": 2725222,
+      "proposal_routes": {
+        "default": 184
+      },
+      "reopened": 0,
+      "source_admissions": 0,
+      "changed": 0
+    }
+  },
+  "physical_body_registry": 1943,
+  "context_request_references": 1056,
+  "physical_context_receipts": 1053,
+  "control_equal_to_retained": true,
+  "reconstructed_http_bodies": 568,
+  "network_sockets": 0,
+  "physical_new_calls": 0,
+  "new_cost_cny": 0,
+  "historical_billed_cny": null,
+  "training": {
+    "unique_calls": 144,
+    "tokens": 1343211,
+    "additional_to_warmup": 60,
+    "additional_tokens": 430586
+  }
+}

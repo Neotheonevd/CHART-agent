@@ -1,0 +1,31 @@
+{
+  "code": {
+    "scripts/who_proposal_recall_20261118/original_windows.py": "b3a1b46d20ccbc6b359d5c9197dea0e8b14ecee34fb8e3c14b03c22333cadb37",
+    "scripts/who_proposal_recall_20261118/physical_proposals.py": "5090389e0cb0cd3dcdbe70baed3fdd47ed05b9734ae4cfacaa0f447e26cbb84d",
+    "scripts/who_proposal_recall_20261118/proposal_entry.py": "4df0ea4b26aeb2cca743e5750e87ab08542b7a1da893b341866d0b7616e916e6",
+    "scripts/who_proposal_recall_20261118/recall_study.py": "7f81e2d3e69d165fb2bbd9dfee4d5c811f3c39f19474971326b4246541b6db5c",
+    "scripts/who_proposal_recall_20261118/test_recall.py": "51bf028bb39378cf4eed23933e3cb6de9fd51d843b1f267fc51bdebe6fc13005",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_omitted_evidence.py": "c4a5c49e7d2c082a98a5ab66d8db920e6c251905ce1acc76cd7f65ab6bc69a3a"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "prior": "8c62f3198a36aeae556484b0d491f3ab21d6a89896a1909ac6eaf711b68812c5",
+  "prior_audit": "e34d9b833562f24b1cd467f68a614dea33edbabb598c3ef517d00a81f0e661df",
+  "physical_audit": "c959a354c06a813368643eb96f2d416edc842e5c747b6fcdcd1c145b22228eb8",
+  "n": 184,
+  "arms": [
+    "source_guided",
+    "learned",
+    "without_extra_windows",
+    "without_reopening",
+    "without_source_admission",
+    "unconditional_windows",
+    "retained80"
+  ],
+  "hypothesis": "An attribution reason or a later correction can point to original evidence at a rival step that the compressed proposer never saw at that step. Reopen or expand only when this original material can actually enter the prompt.",
+  "primary": "source_guided against retained80. Use a location that is unique in the relevant earlier trajectory and absent from that event's visible excerpts, excluding task/reference language. A correction must occur later than its source. Register an extra switch only with a validated Reader direction and exact overlapping source quote.",
+  "model": "deepseek-flash, no thinking; original 1024-token initial query; at most three post-seed calls, 2048-token native slots, 200000 post-seed used plus reserved token limit, 100000-token per expanded proposal reservation limit.",
+  "contrasts": "Keep route and final facts reviewer but suppress additional windows; disallow reopening; remove source admission; expand every eligible proposal; train routing from independently source-supported nominations. Untriggered cases use the same retained policy. On triggered paths both compact and expanded conditions use the original fact-based final reviewer.",
+  "learning": "48 predesignated calibration cases compare two observed nomination contracts with original-source marks. One vote per case if exactly one differs in its source agreement. Use compact only at a two-vote net advantage; freeze before remaining 136. Source-guided prior throughout calibration. Record supplemental calibration charges.",
+  "exposure": "All 184 public cases have previously been used for research. The prior after-score diagnostic counted 13 final pairs containing the answer among 104 joint misses. No official correctness is used to select cases, routes, candidates, thresholds or witnesses. Freeze all predictions before computing any new official scores or coverage.",
+  "accounting": "Resolve by full request hash, physical receipt identity and response bytes; report actual usage, no new paid calls. A missing archived reply is an unsupported evaluation, never a substitute reply or a zero-scored exclusion."
+}

@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "n": 184,
+  "exact_parent_ledgers": 184,
+  "protocol_sha256": "cfc64485ad7d418ed9639213feb1c30ac46b68cd1725d37dde1a5facc1373f69",
+  "predictions_sha256": "bc75a8c5ceaf27971daf3c1fe741ce38749b83eab511cee4e59ab16aa30a8260",
+  "resources": {
+    "reopen_expanded": {
+      "calls": 716,
+      "tokens": 4001985,
+      "pending": 0,
+      "routes": {
+        "expanded": 69,
+        "default": 115
+      },
+      "heads": {
+        "facts": 66
+      },
+      "changed": 4
+    },
+    "reopen_compact": {
+      "calls": 710,
+      "tokens": 3555229,
+      "pending": 0,
+      "routes": {
+        "compact": 69,
+        "default": 115
+      },
+      "heads": {
+        "facts": 62
+      },
+      "changed": 3
+    },
+    "reopen_compact_routed": {
+      "calls": 710,
+      "tokens": 3553451,
+      "pending": 0,
+      "routes": {
+        "compact": 69,
+        "default": 115
+      },
+      "heads": {
+        "direct": 16,
+        "facts": 46
+      },
+      "changed": 6
+    },
+    "reopen_linked": {
+      "calls": 566,
+      "tokens": 3154917,
+      "pending": 0,
+      "routes": {
+        "default": 167,
+        "expanded": 17
+      },
+      "heads": {
+        "facts": 17
+      },
+      "changed": 0
+    },
+    "learned": {
+      "calls": 708,
+      "tokens": 3697711,
+      "pending": 0,
+      "routes": {
+        "compact": 51,
+        "default": 115,
+        "expanded": 18
+      },
+      "heads": {
+        "facts": 62
+      },
+      "changed": 3
+    },
+    "retained80": {
+      "calls": 515,
+      "tokens": 2725222,
+      "pending": 0,
+      "routes": {
+        "default": 184
+      },
+      "heads": {},
+      "changed": 0
+    },
+    "reopen_expanded_routed": {
+      "calls": 703,
+      "tokens": 3934043,
+      "pending": 13,
+      "routes": {
+        "expanded": 69,
+        "default": 115
+      },
+      "heads": {
+        "direct": 13,
+        "facts": 53
+      },
+      "changed": 2
+    }
+  },
+  "eligible": 69,
+  "training": {
+    "unique_calls": 124,
+    "tokens": 987820,
+    "additional_to_regular_warmup": 54,
+    "additional_tokens": 281216
+  },
+  "physical_new_calls": 0,
+  "new_cost_cny": 0,
+  "historical_billed_cny": null
+}

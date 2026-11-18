@@ -1,0 +1,19 @@
+{
+  "code": {
+    "scripts/who_reopened_same_wire_20261118/matched.py": "4e5c91df21bacbfb590f5a7dcd416c5ceeb5073fcc75e5fd3fab7ea07a1b3a7a"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "prior_prediction_sha256": "bc75a8c5ceaf27971daf3c1fe741ce38749b83eab511cee4e59ab16aa30a8260",
+  "prior_score_sha256": "43edceb8d8fcb8edc5aa3da5ffe3bc30e2eef3305828f6d64118283b28abf2ec",
+  "arms": [
+    "strict81",
+    "without_preserved_veto",
+    "without_handoff_confirmation",
+    "without_both_vetoes",
+    "no_review_update"
+  ],
+  "n": 184,
+  "primary": "Strict reopening versus a control that consumes precisely the same 716 historical requests and then uses the original free answer on originally skipped cases. Separate surgical deletions of preserved-handoff veto and the positive displacement confirmation retain the registered Reader direction, incumbent claim, three original quotes and native commit.",
+  "exposure": "Pre-registered after observing the 81/184 condition, 2 wins and 1 loss versus the economical 80/184 reference, and examples in which a correct proposal was rejected at a handoff gate. This is a follow-up diagnostic on the same development stream.",
+  "accounting": "Each arm consumes the actual response and token usage for every identical wire body on the same case. The control with review updates disabled deliberately spends the same resources; its operational early-exit counterpart consumes fewer requests."
+}

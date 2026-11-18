@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "n": 184,
+  "exact_parent_ledgers": 184,
+  "each_arm_calls": 716,
+  "each_arm_tokens": 4001985,
+  "independent_arm_replays": 920,
+  "predictions_sha256": "f50687a6916de9e929fead4d1dd3c41f9dc4895db00d9ba51428654a2c235222",
+  "protocol_sha256": "aefa17a078e6858beba1c480f630faaf3b6953b97b7dfe2d8d1af286f4e84f3e",
+  "acceptance": {
+    "strict81": {
+      "unchanged": 184
+    },
+    "without_preserved_veto": {
+      "judger_retained": 48,
+      "unchanged": 118,
+      "switch_requested": 4,
+      "handoff_unverified": 8,
+      "reader_did_not_support_switch": 3,
+      "incumbent_constraint_preserved": 3
+    },
+    "without_handoff_confirmation": {
+      "judger_retained": 48,
+      "unchanged": 118,
+      "switch_requested": 4,
+      "committed_after_gate_removal": 7,
+      "reader_did_not_support_switch": 3,
+      "incumbent_constraint_preserved": 3,
+      "unbound_judgment": 1
+    },
+    "without_both_vetoes": {
+      "judger_retained": 48,
+      "unchanged": 118,
+      "switch_requested": 4,
+      "committed_after_gate_removal": 10,
+      "reader_did_not_support_switch": 3,
+      "unbound_judgment": 1
+    },
+    "no_review_update": {
+      "initial_policy": 69,
+      "unchanged": 115
+    }
+  },
+  "physical_new_calls": 0,
+  "new_cost_cny": 0
+}

@@ -1,0 +1,379 @@
+{
+  "journals": 13196,
+  "journal_inventory_sha256": "20606ac65439cc62e26724ad7e95cc2c1b23c005dcaa7c65c8c7a1d712ba92cb",
+  "matched_receipts": {},
+  "per_case": {
+    "Algorithm-Generated-1": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "Excel_Expert",
+          "step": 0
+        },
+        {
+          "agent": "DataVerification_Expert",
+          "step": 4
+        },
+        null
+      ],
+      "request": "8d3266bf866c03c974f6cff6f91badadc19c941a017d82783fbfff4104396d1e",
+      "synthetic_checks": {
+        "invalid": null,
+        "incumbent": {
+          "agent": "Excel_Expert",
+          "step": 0
+        },
+        "alternative": {
+          "agent": "DataVerification_Expert",
+          "step": 4
+        }
+      },
+      "reserved": 15716
+    },
+    "Algorithm-Generated-9": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "GameTheory_Expert",
+          "step": 1
+        },
+        {
+          "agent": "VerificationExpert",
+          "step": 2
+        },
+        null
+      ],
+      "request": "ac43ecf104a811ce5600a279d5f94f1c2f51706da5e7b1a96d8a7427db931cf0",
+      "synthetic_checks": {
+        "invalid": null,
+        "incumbent": {
+          "agent": "GameTheory_Expert",
+          "step": 1
+        },
+        "alternative": {
+          "agent": "VerificationExpert",
+          "step": 2
+        }
+      },
+      "reserved": 16844
+    },
+    "Algorithm-Generated-36": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "ImageProcessing_Expert",
+          "step": 0
+        },
+        {
+          "agent": "ProblemSolving_Expert",
+          "step": 2
+        }
+      ],
+      "request": "da35d08190ae250b419ea1b0542fd6d611423f76e2e289e7043cd68f4a0cfc23",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "ImageProcessing_Expert",
+          "step": 0
+        },
+        "incumbent": {
+          "agent": "ImageProcessing_Expert",
+          "step": 0
+        },
+        "alternative": {
+          "agent": "ProblemSolving_Expert",
+          "step": 2
+        }
+      },
+      "reserved": 17928
+    },
+    "Algorithm-Generated-54": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "Clinical_Trial_Data_Analysis_Expert",
+          "step": 5
+        },
+        {
+          "agent": "Validation_Expert",
+          "step": 6
+        }
+      ],
+      "request": "bb257272ede9742a0cb2f87d800c44651b49cbe9e28dc5de82fc75b7276f0b28",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "Clinical_Trial_Data_Analysis_Expert",
+          "step": 5
+        },
+        "incumbent": {
+          "agent": "Clinical_Trial_Data_Analysis_Expert",
+          "step": 5
+        },
+        "alternative": {
+          "agent": "Validation_Expert",
+          "step": 6
+        }
+      },
+      "reserved": 20680
+    },
+    "Algorithm-Generated-80": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "PythonDebugging_Expert",
+          "step": 0
+        },
+        {
+          "agent": "PythonDebugging_Expert",
+          "step": 6
+        }
+      ],
+      "request": "acb997cfb5c842ca1e2f871e71a1ce8adecf703a8dede9430f7f74715ac7fca7",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "PythonDebugging_Expert",
+          "step": 0
+        },
+        "incumbent": {
+          "agent": "PythonDebugging_Expert",
+          "step": 0
+        },
+        "alternative": {
+          "agent": "PythonDebugging_Expert",
+          "step": 6
+        }
+      },
+      "reserved": 20696
+    },
+    "Algorithm-Generated-106": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "DataAnalysis_Expert",
+          "step": 0
+        },
+        {
+          "agent": "Verification_Expert",
+          "step": 1
+        }
+      ],
+      "request": "8cefd5f53af3245211c7cb4bbf632e66214fc50e2f28bbe99efdcf40cefa6453",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "DataAnalysis_Expert",
+          "step": 0
+        },
+        "incumbent": {
+          "agent": "DataAnalysis_Expert",
+          "step": 0
+        },
+        "alternative": {
+          "agent": "Verification_Expert",
+          "step": 1
+        }
+      },
+      "reserved": 14957
+    },
+    "Algorithm-Generated-114": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "Verification_Expert",
+          "step": 3
+        },
+        {
+          "agent": "RealEstateMarket_Expert",
+          "step": 5
+        }
+      ],
+      "request": "749ee7af378b979f6893c938559fd5cdfb4817d3d5e51aedc059a22177c001b1",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "Verification_Expert",
+          "step": 3
+        },
+        "incumbent": {
+          "agent": "Verification_Expert",
+          "step": 3
+        },
+        "alternative": {
+          "agent": "RealEstateMarket_Expert",
+          "step": 5
+        }
+      },
+      "reserved": 18990
+    },
+    "Hand-Crafted-6": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "Orchestrator",
+          "step": 5
+        },
+        {
+          "agent": "WebSurfer",
+          "step": 4
+        }
+      ],
+      "request": "757b998a08f31da7169876d2c068eb992aa932a97877b3b6087db46da2bb7de3",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "Orchestrator",
+          "step": 5
+        },
+        "incumbent": {
+          "agent": "Orchestrator",
+          "step": 5
+        },
+        "alternative": {
+          "agent": "WebSurfer",
+          "step": 4
+        }
+      },
+      "reserved": 17828
+    },
+    "Hand-Crafted-18": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "WebSurfer",
+          "step": 4
+        },
+        {
+          "agent": "WebSurfer",
+          "step": 27
+        }
+      ],
+      "request": "54be00dfc5eeb532e0221d5240191044a2d2ba38c72145e82db9f63dabed5095",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "WebSurfer",
+          "step": 4
+        },
+        "incumbent": {
+          "agent": "WebSurfer",
+          "step": 4
+        },
+        "alternative": {
+          "agent": "WebSurfer",
+          "step": 27
+        }
+      },
+      "reserved": 27930
+    },
+    "Hand-Crafted-44": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "WebSurfer",
+          "step": 94
+        },
+        null
+      ],
+      "request": "9d8bbf10a82f0aa25cc4b791ff2818d6c92f5edd983e2ffe0dff29b72f134cab",
+      "synthetic_checks": {
+        "invalid": null,
+        "incumbent": {
+          "agent": "WebSurfer",
+          "step": 94
+        },
+        "alternative": {
+          "agent": "WebSurfer",
+          "step": 94
+        }
+      },
+      "reserved": 27877
+    },
+    "Hand-Crafted-45": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "WebSurfer",
+          "step": 4
+        },
+        {
+          "agent": "Orchestrator",
+          "step": 18
+        }
+      ],
+      "request": "9d82c733c85ab42ca4fe675d354456878207a01795c54e22f3b102117cfddb24",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "WebSurfer",
+          "step": 4
+        },
+        "incumbent": {
+          "agent": "WebSurfer",
+          "step": 4
+        },
+        "alternative": {
+          "agent": "Orchestrator",
+          "step": 18
+        }
+      },
+      "reserved": 27522
+    },
+    "Hand-Crafted-50": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "WebSurfer",
+          "step": 5
+        },
+        {
+          "agent": "Assistant",
+          "step": 106
+        },
+        null
+      ],
+      "request": "5d42d1fa01080db431053e3ee72c53668a6faed72f58e0b3a5b3140950f6f264",
+      "synthetic_checks": {
+        "invalid": null,
+        "incumbent": {
+          "agent": "WebSurfer",
+          "step": 5
+        },
+        "alternative": {
+          "agent": "Assistant",
+          "step": 106
+        }
+      },
+      "reserved": 27526
+    },
+    "Hand-Crafted-56": {
+      "physical_completion": false,
+      "decisions": [
+        {
+          "agent": "Orchestrator",
+          "step": 29
+        },
+        {
+          "agent": "Orchestrator",
+          "step": 97
+        },
+        {
+          "agent": "Orchestrator",
+          "step": 1
+        }
+      ],
+      "request": "2d46dda59ac9864017d194ccdbe8a50e99472081e0821773533215f35c4c4e1f",
+      "synthetic_checks": {
+        "invalid": {
+          "agent": "Orchestrator",
+          "step": 1
+        },
+        "incumbent": {
+          "agent": "Orchestrator",
+          "step": 29
+        },
+        "alternative": {
+          "agent": "Orchestrator",
+          "step": 97
+        }
+      },
+      "reserved": 25311
+    }
+  },
+  "predictions_sha256": "bc75a8c5ceaf27971daf3c1fe741ce38749b83eab511cee4e59ab16aa30a8260",
+  "protocol_sha256": "c7e0655de860ffecbde2463e5019b2bad63b6d903ea6cc4552254c9efd65ba01",
+  "remote_calls": 0
+}
