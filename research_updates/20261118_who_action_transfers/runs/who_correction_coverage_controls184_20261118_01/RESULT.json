@@ -1,0 +1,8443 @@
+{
+  "passed": true,
+  "scorer_sha256": "4dcf3d651dbc6246d0a2ad07fdcb59f37b1b28f46164b51f1cd8b3a8de8656ea",
+  "plans_sha256": "e574f6d90d130727c00df609fa2334cfc0a99453f65aac6707ac05730c101765",
+  "official_primary_ranks_verified": 184,
+  "summary": {
+    "all": {
+      "1": {
+        "n": 184,
+        "with_candidates": 53,
+        "observed": 7,
+        "nulls": {
+          "all_authors": {
+            "expected": 5.120898530516077,
+            "central_95": [
+              2,
+              9
+            ],
+            "p_at_least_observed": 0.19817380045893057
+          },
+          "same_actor": {
+            "expected": 5.007575757575758,
+            "central_95": [
+              3,
+              7
+            ],
+            "p_at_least_observed": 0.10474372632575757
+          },
+          "same_actor_time": {
+            "expected": 5.5,
+            "central_95": [
+              4,
+              7
+            ],
+            "p_at_least_observed": 0.125
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 7,
+            "graph_only": 2,
+            "simple_only": 2
+          },
+          "closest": {
+            "correct": 5,
+            "graph_only": 2,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 184,
+        "with_candidates": 53,
+        "observed": 9,
+        "nulls": {
+          "all_authors": {
+            "expected": 8.818349621041268,
+            "central_95": [
+              5,
+              13
+            ],
+            "p_at_least_observed": 0.5486839382949785
+          },
+          "same_actor": {
+            "expected": 7.631060606060606,
+            "central_95": [
+              5,
+              11
+            ],
+            "p_at_least_observed": 0.2753831906031985
+          },
+          "same_actor_time": {
+            "expected": 7.791666666666667,
+            "central_95": [
+              6,
+              10
+            ],
+            "p_at_least_observed": 0.28125
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 9,
+            "graph_only": 3,
+            "simple_only": 3
+          },
+          "closest": {
+            "correct": 8,
+            "graph_only": 2,
+            "simple_only": 1
+          }
+        }
+      }
+    },
+    "reference82_misses": {
+      "1": {
+        "n": 102,
+        "with_candidates": 37,
+        "observed": 4,
+        "nulls": {
+          "all_authors": {
+            "expected": 2.790212652926174,
+            "central_95": [
+              0,
+              6
+            ],
+            "p_at_least_observed": 0.28650507718160323
+          },
+          "same_actor": {
+            "expected": 2.757575757575758,
+            "central_95": [
+              1,
+              5
+            ],
+            "p_at_least_observed": 0.23703835227272727
+          },
+          "same_actor_time": {
+            "expected": 3.0,
+            "central_95": [
+              2,
+              4
+            ],
+            "p_at_least_observed": 0.25
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 4,
+            "graph_only": 2,
+            "simple_only": 2
+          },
+          "closest": {
+            "correct": 3,
+            "graph_only": 1,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 102,
+        "with_candidates": 37,
+        "observed": 5,
+        "nulls": {
+          "all_authors": {
+            "expected": 5.199996044792955,
+            "central_95": [
+              2,
+              9
+            ],
+            "p_at_least_observed": 0.645242393082836
+          },
+          "same_actor": {
+            "expected": 4.231060606060606,
+            "central_95": [
+              2,
+              7
+            ],
+            "p_at_least_observed": 0.4105267571034635
+          },
+          "same_actor_time": {
+            "expected": 4.291666666666667,
+            "central_95": [
+              2,
+              7
+            ],
+            "p_at_least_observed": 0.4184027777777778
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 5,
+            "graph_only": 3,
+            "simple_only": 3
+          },
+          "closest": {
+            "correct": 5,
+            "graph_only": 1,
+            "simple_only": 1
+          }
+        }
+      }
+    },
+    "earlier_uncovered": {
+      "1": {
+        "n": 78,
+        "with_candidates": 36,
+        "observed": 4,
+        "nulls": {
+          "all_authors": {
+            "expected": 2.290212652926174,
+            "central_95": [
+              0,
+              5
+            ],
+            "p_at_least_observed": 0.1648876689533601
+          },
+          "same_actor": {
+            "expected": 2.757575757575758,
+            "central_95": [
+              1,
+              5
+            ],
+            "p_at_least_observed": 0.23703835227272727
+          },
+          "same_actor_time": {
+            "expected": 3.0,
+            "central_95": [
+              2,
+              4
+            ],
+            "p_at_least_observed": 0.25
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 4,
+            "graph_only": 2,
+            "simple_only": 2
+          },
+          "closest": {
+            "correct": 3,
+            "graph_only": 1,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 78,
+        "with_candidates": 36,
+        "observed": 5,
+        "nulls": {
+          "all_authors": {
+            "expected": 4.699996044792955,
+            "central_95": [
+              2,
+              8
+            ],
+            "p_at_least_observed": 0.5285297133480839
+          },
+          "same_actor": {
+            "expected": 4.231060606060606,
+            "central_95": [
+              2,
+              7
+            ],
+            "p_at_least_observed": 0.4105267571034635
+          },
+          "same_actor_time": {
+            "expected": 4.291666666666667,
+            "central_95": [
+              2,
+              7
+            ],
+            "p_at_least_observed": 0.4184027777777778
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 5,
+            "graph_only": 3,
+            "simple_only": 3
+          },
+          "closest": {
+            "correct": 5,
+            "graph_only": 1,
+            "simple_only": 1
+          }
+        }
+      }
+    },
+    "earlier_covered": {
+      "1": {
+        "n": 24,
+        "with_candidates": 1,
+        "observed": 0,
+        "nulls": {
+          "all_authors": {
+            "expected": 0.5,
+            "central_95": [
+              0,
+              1
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor": {
+            "expected": 0.0,
+            "central_95": [
+              0,
+              0
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor_time": {
+            "expected": 0.0,
+            "central_95": [
+              0,
+              0
+            ],
+            "p_at_least_observed": 1.0
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          },
+          "closest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 24,
+        "with_candidates": 1,
+        "observed": 0,
+        "nulls": {
+          "all_authors": {
+            "expected": 0.5,
+            "central_95": [
+              0,
+              1
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor": {
+            "expected": 0.0,
+            "central_95": [
+              0,
+              0
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor_time": {
+            "expected": 0.0,
+            "central_95": [
+              0,
+              0
+            ],
+            "p_at_least_observed": 1.0
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          },
+          "closest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "1": {
+        "n": 136,
+        "with_candidates": 40,
+        "observed": 7,
+        "nulls": {
+          "all_authors": {
+            "expected": 4.371990484539065,
+            "central_95": [
+              2,
+              7
+            ],
+            "p_at_least_observed": 0.07637771188995092
+          },
+          "same_actor": {
+            "expected": 4.833333333333333,
+            "central_95": [
+              3,
+              7
+            ],
+            "p_at_least_observed": 0.0703125
+          },
+          "same_actor_time": {
+            "expected": 5.5,
+            "central_95": [
+              4,
+              7
+            ],
+            "p_at_least_observed": 0.125
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 6,
+            "graph_only": 2,
+            "simple_only": 1
+          },
+          "closest": {
+            "correct": 5,
+            "graph_only": 2,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 136,
+        "with_candidates": 40,
+        "observed": 9,
+        "nulls": {
+          "all_authors": {
+            "expected": 7.436807669345051,
+            "central_95": [
+              4,
+              11
+            ],
+            "p_at_least_observed": 0.25893342936121905
+          },
+          "same_actor": {
+            "expected": 7.163888888888889,
+            "central_95": [
+              5,
+              10
+            ],
+            "p_at_least_observed": 0.16675588348765433
+          },
+          "same_actor_time": {
+            "expected": 7.458333333333333,
+            "central_95": [
+              5,
+              10
+            ],
+            "p_at_least_observed": 0.18229166666666666
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 8,
+            "graph_only": 3,
+            "simple_only": 2
+          },
+          "closest": {
+            "correct": 8,
+            "graph_only": 2,
+            "simple_only": 1
+          }
+        }
+      }
+    },
+    "calibration": {
+      "1": {
+        "n": 48,
+        "with_candidates": 13,
+        "observed": 0,
+        "nulls": {
+          "all_authors": {
+            "expected": 0.7489080459770115,
+            "central_95": [
+              0,
+              2
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor": {
+            "expected": 0.17424242424242425,
+            "central_95": [
+              0,
+              1
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor_time": {
+            "expected": 0.0,
+            "central_95": [
+              0,
+              0
+            ],
+            "p_at_least_observed": 1.0
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 1,
+            "graph_only": 0,
+            "simple_only": 1
+          },
+          "closest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 48,
+        "with_candidates": 13,
+        "observed": 0,
+        "nulls": {
+          "all_authors": {
+            "expected": 1.3815419516962166,
+            "central_95": [
+              0,
+              4
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor": {
+            "expected": 0.4671717171717172,
+            "central_95": [
+              0,
+              2
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor_time": {
+            "expected": 0.3333333333333333,
+            "central_95": [
+              0,
+              1
+            ],
+            "p_at_least_observed": 1.0
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 1,
+            "graph_only": 0,
+            "simple_only": 1
+          },
+          "closest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          }
+        }
+      }
+    },
+    "Algorithm-Generated": {
+      "1": {
+        "n": 126,
+        "with_candidates": 29,
+        "observed": 7,
+        "nulls": {
+          "all_authors": {
+            "expected": 4.576190476190476,
+            "central_95": [
+              2,
+              8
+            ],
+            "p_at_least_observed": 0.10167274305555556
+          },
+          "same_actor": {
+            "expected": 4.833333333333333,
+            "central_95": [
+              3,
+              7
+            ],
+            "p_at_least_observed": 0.0703125
+          },
+          "same_actor_time": {
+            "expected": 5.5,
+            "central_95": [
+              4,
+              7
+            ],
+            "p_at_least_observed": 0.125
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 6,
+            "graph_only": 2,
+            "simple_only": 1
+          },
+          "closest": {
+            "correct": 5,
+            "graph_only": 2,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 126,
+        "with_candidates": 29,
+        "observed": 9,
+        "nulls": {
+          "all_authors": {
+            "expected": 6.915079365079365,
+            "central_95": [
+              4,
+              10
+            ],
+            "p_at_least_observed": 0.15519165196942974
+          },
+          "same_actor": {
+            "expected": 6.455555555555556,
+            "central_95": [
+              4,
+              9
+            ],
+            "p_at_least_observed": 0.0505787037037037
+          },
+          "same_actor_time": {
+            "expected": 6.833333333333333,
+            "central_95": [
+              5,
+              9
+            ],
+            "p_at_least_observed": 0.041666666666666664
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 7,
+            "graph_only": 3,
+            "simple_only": 1
+          },
+          "closest": {
+            "correct": 7,
+            "graph_only": 2,
+            "simple_only": 0
+          }
+        }
+      }
+    },
+    "Hand-Crafted": {
+      "1": {
+        "n": 58,
+        "with_candidates": 24,
+        "observed": 0,
+        "nulls": {
+          "all_authors": {
+            "expected": 0.5447080543256003,
+            "central_95": [
+              0,
+              2
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor": {
+            "expected": 0.17424242424242425,
+            "central_95": [
+              0,
+              1
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor_time": {
+            "expected": 0.0,
+            "central_95": [
+              0,
+              0
+            ],
+            "p_at_least_observed": 1.0
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 1,
+            "graph_only": 0,
+            "simple_only": 1
+          },
+          "closest": {
+            "correct": 0,
+            "graph_only": 0,
+            "simple_only": 0
+          }
+        }
+      },
+      "3": {
+        "n": 58,
+        "with_candidates": 24,
+        "observed": 0,
+        "nulls": {
+          "all_authors": {
+            "expected": 1.9032702559619032,
+            "central_95": [
+              0,
+              5
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor": {
+            "expected": 1.1755050505050506,
+            "central_95": [
+              0,
+              3
+            ],
+            "p_at_least_observed": 1.0
+          },
+          "same_actor_time": {
+            "expected": 0.9583333333333334,
+            "central_95": [
+              0,
+              2
+            ],
+            "p_at_least_observed": 1.0
+          }
+        },
+        "controls": {
+          "earliest": {
+            "correct": 2,
+            "graph_only": 0,
+            "simple_only": 2
+          },
+          "closest": {
+            "correct": 1,
+            "graph_only": 0,
+            "simple_only": 1
+          }
+        }
+      }
+    }
+  },
+  "per_case": {
+    "Algorithm-Generated-1": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-2": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-3": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-4": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-5": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-6": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            5
+          ],
+          "same_actor": [
+            1,
+            4
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            2,
+            5
+          ],
+          "same_actor": [
+            1,
+            2
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-7": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-8": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            5
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            5
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-9": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-10": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-11": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-12": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-13": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-14": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-15": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-16": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-17": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-18": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-19": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-20": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            4
+          ],
+          "same_actor": [
+            1,
+            4
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            3
+          ],
+          "same_actor": [
+            2,
+            5
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-21": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-22": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-23": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            4
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            4
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-24": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-25": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-26": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-27": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-28": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-29": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            6
+          ],
+          "same_actor": [
+            1,
+            4
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": true
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            3
+          ],
+          "same_actor": [
+            1,
+            4
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-30": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-31": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-32": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-33": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            7
+          ],
+          "same_actor": [
+            1,
+            4
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": true
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            7
+          ],
+          "same_actor": [
+            1,
+            4
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-34": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-35": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            2,
+            9
+          ],
+          "same_actor": [
+            2,
+            9
+          ],
+          "same_actor_time": [
+            1,
+            3
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-36": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-37": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-38": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-39": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-40": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-41": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-42": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-43": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-44": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-45": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            1
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-46": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-47": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-48": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-49": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            1
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-50": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-51": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-52": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-53": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-54": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-55": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-56": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-57": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-58": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-59": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-60": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-61": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-62": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-63": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-64": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-65": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-66": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-67": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-68": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-69": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-70": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            1
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            1
+          ],
+          "same_actor": [
+            1,
+            1
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": true
+      }
+    },
+    "Algorithm-Generated-71": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-72": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-73": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-74": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            6
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            3
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-75": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-76": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            5
+          ],
+          "same_actor": [
+            1,
+            3
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            5
+          ],
+          "same_actor": [
+            1,
+            3
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-77": {
+      "1": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            1,
+            2
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      },
+      "3": {
+        "hit": true,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            1,
+            2
+          ],
+          "same_actor_time": [
+            1,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-78": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-79": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-80": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-81": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-82": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-83": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-84": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-85": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-86": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-87": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-88": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-89": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-90": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-91": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-92": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-93": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-94": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-95": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-96": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-97": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-98": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-99": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-100": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-101": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-102": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-103": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-104": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-105": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-106": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-107": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-108": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-109": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-110": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-111": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-112": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-113": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-114": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-115": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-116": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-117": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-118": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-119": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            2
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-120": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-121": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-122": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-123": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-124": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-125": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Algorithm-Generated-126": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-1": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-2": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            30
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            15
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-3": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            25
+          ],
+          "same_actor": [
+            1,
+            11
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            25
+          ],
+          "same_actor": [
+            3,
+            11
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-4": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-5": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-6": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-7": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-8": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            19
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            19
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-9": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-10": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-11": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            56
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            56
+          ],
+          "same_actor": [
+            1,
+            24
+          ],
+          "same_actor_time": [
+            1,
+            8
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-12": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-13": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-14": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-15": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            47
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            47
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-16": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-17": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-18": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            2,
+            9
+          ],
+          "same_actor": [
+            1,
+            2
+          ],
+          "same_actor_time": [
+            1,
+            2
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": true
+      }
+    },
+    "Hand-Crafted-19": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-20": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-21": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-22": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-23": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-24": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-25": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-26": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-27": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            17
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            17
+          ],
+          "same_actor": [
+            1,
+            6
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-28": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-29": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-30": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            13
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-31": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-32": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-33": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-34": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-35": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-36": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-37": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-38": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            24
+          ],
+          "same_actor": [
+            1,
+            12
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            8
+          ],
+          "same_actor": [
+            1,
+            12
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": true,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-39": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            19
+          ],
+          "same_actor": [
+            1,
+            9
+          ],
+          "same_actor_time": [
+            1,
+            3
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-40": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-41": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            17
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            38
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-42": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-43": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-44": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-45": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-46": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            58
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            58
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-47": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-48": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-49": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-50": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            52
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            52
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-51": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            17
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            19
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-52": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-53": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-54": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-55": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-56": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            1,
+            8
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            3,
+            8
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-57": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": false,
+        "earliest": false,
+        "closest": false
+      }
+    },
+    "Hand-Crafted-58": {
+      "1": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      },
+      "3": {
+        "hit": false,
+        "probabilities": {
+          "all_authors": [
+            0,
+            1
+          ],
+          "same_actor": [
+            0,
+            1
+          ],
+          "same_actor_time": [
+            0,
+            1
+          ]
+        },
+        "eligible": true,
+        "earliest": false,
+        "closest": false
+      }
+    }
+  },
+  "remote_calls": 0
+}

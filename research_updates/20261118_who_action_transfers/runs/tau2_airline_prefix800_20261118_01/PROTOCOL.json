@@ -1,0 +1,10 @@
+{
+  "code": {
+    "scripts/verify_airline_prefix_guard.py": "979714001e0a3abb9b2b46e9ca0672cad96ceaae80877e0177ff593f0af7009a",
+    "scripts/airline_prefix_guard.py": "ea149cb3d3fe2efa5ea07c8fea63260f063ccc6c6cebae58baba76e81fa6a58b"
+  },
+  "base_audit_sha256": "f4309cb3b361519603ca8e76e45371a56f588e1fb0acd7794db87c135e1634bf",
+  "base_predictions_sha256": "5bca5d853f0800e702858472e37409661c695b05140fff2c03ccf92286522442",
+  "design": "Developmental follow-up after seeing retrospective leave-one-out results. At each proposed write before dispatch, use only earlier observed messages and the current call. Veto the first registered violation and allow all later writes. Verify restoration and idempotence on every intervention. Two frozen arms use all five rules or retain just itinerary, departure and eligibility. The earlier method selected the last flagged action after the complete trace.",
+  "grading": "Reuse a native outcome only on an exactly matching action coordinate, tool name and argument digest in that same trajectory; otherwise regenerate the intervention in the original native simulator. The independently audited fixed-text communication score carries across tool-only edits. Count distinct tasks, all gains and harms and changes to later tool feedback. No new dialogue."
+}

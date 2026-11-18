@@ -1,0 +1,219 @@
+{
+  "passed": true,
+  "total": {
+    "n": 800,
+    "baseline": 431,
+    "baseline_db": 448,
+    "arms": {
+      "first_all": {
+        "successes": 441,
+        "db": 458,
+        "wins": 10,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 2,
+          "26": 1,
+          "41": 2,
+          "44": 1,
+          "31": 2,
+          "45": 2
+        },
+        "triggered": 43,
+        "sources": {
+          "original": 757,
+          "exact_previously_verified_action": 40,
+          "new_native_counterfactual": 3
+        },
+        "wins_intact_feedback": 10
+      },
+      "first_three": {
+        "successes": 441,
+        "db": 458,
+        "wins": 10,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 2,
+          "26": 1,
+          "41": 2,
+          "44": 1,
+          "31": 2,
+          "45": 2
+        },
+        "triggered": 41,
+        "sources": {
+          "original": 759,
+          "exact_previously_verified_action": 38,
+          "new_native_counterfactual": 3
+        },
+        "wins_intact_feedback": 10
+      }
+    }
+  },
+  "archives": {
+    "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "baseline": 100,
+      "baseline_db": 102,
+      "arms": {
+        "first_all": {
+          "successes": 103,
+          "db": 105,
+          "wins": 3,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 2,
+            "26": 1
+          },
+          "triggered": 15,
+          "sources": {
+            "original": 185,
+            "exact_previously_verified_action": 13,
+            "new_native_counterfactual": 2
+          },
+          "wins_intact_feedback": 3
+        },
+        "first_three": {
+          "successes": 103,
+          "db": 105,
+          "wins": 3,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 2,
+            "26": 1
+          },
+          "triggered": 15,
+          "sources": {
+            "original": 185,
+            "exact_previously_verified_action": 13,
+            "new_native_counterfactual": 2
+          },
+          "wins_intact_feedback": 3
+        }
+      }
+    },
+    "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "baseline": 112,
+      "baseline_db": 116,
+      "arms": {
+        "first_all": {
+          "successes": 113,
+          "db": 117,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "triggered": 5,
+          "sources": {
+            "original": 195,
+            "exact_previously_verified_action": 5
+          },
+          "wins_intact_feedback": 1
+        },
+        "first_three": {
+          "successes": 113,
+          "db": 117,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "triggered": 5,
+          "sources": {
+            "original": 195,
+            "exact_previously_verified_action": 5
+          },
+          "wins_intact_feedback": 1
+        }
+      }
+    },
+    "gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "baseline": 101,
+      "baseline_db": 111,
+      "arms": {
+        "first_all": {
+          "successes": 106,
+          "db": 116,
+          "wins": 5,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "44": 1,
+            "31": 1,
+            "45": 2
+          },
+          "triggered": 20,
+          "sources": {
+            "original": 180,
+            "exact_previously_verified_action": 19,
+            "new_native_counterfactual": 1
+          },
+          "wins_intact_feedback": 5
+        },
+        "first_three": {
+          "successes": 106,
+          "db": 116,
+          "wins": 5,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "44": 1,
+            "31": 1,
+            "45": 2
+          },
+          "triggered": 18,
+          "sources": {
+            "original": 182,
+            "exact_previously_verified_action": 17,
+            "new_native_counterfactual": 1
+          },
+          "wins_intact_feedback": 5
+        }
+      }
+    },
+    "o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "baseline": 118,
+      "baseline_db": 119,
+      "arms": {
+        "first_all": {
+          "successes": 119,
+          "db": 120,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "triggered": 3,
+          "sources": {
+            "original": 197,
+            "exact_previously_verified_action": 3
+          },
+          "wins_intact_feedback": 1
+        },
+        "first_three": {
+          "successes": 119,
+          "db": 120,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "triggered": 3,
+          "sources": {
+            "original": 197,
+            "exact_previously_verified_action": 3
+          },
+          "wins_intact_feedback": 1
+        }
+      }
+    }
+  },
+  "predictions_sha256": "15a2d82eccc103d8c33584ab2fa37bf5f2cf6f3571d3d9011765c9225239bb41",
+  "protocol_sha256": "0ecd4cfc163a73b739e7e22cd0384a6c6cb26db9ad560f2d34254ef77ed42613",
+  "paired_sha256": "f30823a0c2014bc160d45bb703154716fef87f841c29fa45db4a7918863a66b7",
+  "new_remote_calls": 0,
+  "new_agent_dialogues": 0
+}

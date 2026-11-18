@@ -1,0 +1,46 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_blind_challenge_20261118/blind_trial.py": "67265679d60a838e364d0bb2cd7fffe209f48d0d255f71a1dcc4d69666411ca3",
+    "scripts/who_blind_challenge_20261118/challenge.py": "36b45d76bb8e59e778a548f3f0dfd979e1d67c88d44182d032add3d638d4abf4",
+    "scripts/who_blind_challenge_20261118/test_challenge.py": "d23bb3b6b7ab298d16b6069b5dfa87c9a4e88c45929bff568e56e6227be6bd54",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_blind_challenge.py": "082640051b0a02e342768b053111731a6b9047c4a65f03c69758efe919dbb533"
+  },
+  "conditions": [
+    "learned20",
+    "frozen20",
+    "indexed20",
+    "original20",
+    "indexed10",
+    "available82",
+    "economic80",
+    "supplement82"
+  ],
+  "matched_controls": {
+    "learned20_retain": "retain",
+    "learned20_origin_only": "origin_only",
+    "learned20_reporter_only": "reporter_only",
+    "learned20_without_grounding": "without_grounding",
+    "learned20_external": "external"
+  },
+  "reference": "639f621e6381da7f9aa5f8ec40822f67c6696361a7e4dd50130afed7e4168fb7",
+  "relative_protocol": "2cc8ae1ca6b82b38b0df208fb0f270466b07ed364567665db65f4bc21fb33332",
+  "relative_coverage": "8c522af8d52446104a275fbb542627a15a6bf14e0dd7420f8de129a0bc14c36c",
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "primary": "learned20 on the 184 public traces vs reference82. Reserve 20% of post-seed phase call slots and token allowance for an independent, generic full-dialogue diagnosis. Recompute native choices under the smaller operational allowance; all denied attempts keep registered fallback. Include every task, all training and both role/window costs.",
+  "inference": "Run original seeds first. Spend the reduced native allowance, then compare at most three retrospective source/feedback pairs with an independent true same-model global vote. Require its step and speaker to agree with the original event and its explanation to contain a bound verbatim witness. Abstain if the vote lies outside both roles. A whole-trace voter is not given the retrospective candidates. It only affects outputs after its own request has been funded.",
+  "allocation": "Exclude cases without a distinct competing step. Sort by witnessed challenge score divided by the smallest quoted reserve, then public order, with already paid matching views first. Respect the local 3-post-call and 200000 post-token checks and absolute phase caps at dispatch. Admit at most one additional blind diagnosis per dispute. When continuing a closed ledger, replay the same logical prefix and charges without dispatching twice.",
+  "learning": "On the completed views only, learn the rate of an action-supported challenge to the incumbent and the observed tokens per quoted reserve. Stratify by corrective statement, unresolved objection or typed plan stall. Initially sample each presentation twice when available; ties use indexed first. Compare frozen after 48, fixed indexed, fixed original. No attribution labels or unadmitted answer bytes enter learning.",
+  "variants": "Reserve 10% for indexed, accept only leftover capacity after the full 82 parent, or start from the proof-pruned non-reopened economical 80. supplement82 preserves the complete 82 native route but allows at most one extra call per case on average and twice the former cohort token ceiling; per-case bounds stay in force. Report supplemental resources separately. Five matched controls use each primary paid response but limit which party and evidence can change the decision.",
+  "exposure": "The earlier graph covered five previously missed coordinates and left final joint unchanged. Its aggregate gain/loss results and selected case identifiers in diagnostic output have been seen on this development set; no identity, outcome, score, or handpicked exception enters the policy. The independent voter and two view contracts predate this experiment.",
+  "audit": "All predictions, returned-byte hashes, funding chronology, paired candidates and memories sealed before opening official labels. Rebuild every route from a second index of raw returns inside a file boundary. Verify the original 82 decision and full fee prefix independently on every case and check completed restart. A missing genuine return stops the study. No new physical API usage."
+}

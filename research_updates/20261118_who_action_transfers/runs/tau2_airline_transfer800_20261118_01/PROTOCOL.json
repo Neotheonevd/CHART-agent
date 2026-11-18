@@ -1,0 +1,36 @@
+{
+  "native_commit": "40f46d3540dc95aca145ddecb0464fdd9a1e8c15",
+  "sources": {
+    "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json": "40a2c6a246eab27db5cdefda895fbe7f44be78a23d300817248534aa606d66de",
+    "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json": "31d19e79b8ddc5934a60701f913ff5fefb41dee5e68f7b813c26254ab2e2d5c8",
+    "gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json": "41788956547a100fb8e34baf159f36dd1f07f0765798a5fdaf917576c5dba9d0",
+    "o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json": "6a3a354c9bce42b52905af096e9cea6f555548acbb17b567fd403c356df7b4ec"
+  },
+  "code": {
+    "scripts/airline_transfer_20261118/candidates.py": "bbf652529ee895359451842d28cd62fb236372c7e5c0739f8a3af3e4133f690a",
+    "scripts/airline_transfer_20261118/run.py": "472dc72c9590228941dfd086b02f5ff5eb76b1ccb869b168eec021e5b607382a",
+    "scripts/airline_transfer_20261118/test_candidates.py": "8e60f792e34f793a4e937ba32ec166a1fc1da802ea4792f097439484812a9a78",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_rejected_claims.py": "3c5ee9fb1878eddb5db103abf7d1df47c420bfa398ac793e262312bf84cc71fa",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_retrospective_sources.py": "9fe67b9d4679b2f0539cee75f1cc990e2d5e8143594254f4194b16f3caf67cc5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/action_transfers.py": "eaa4c605dc8341ea5683c08f1e4713593e304779048ea446c2aff195d337717c"
+  },
+  "domain_files": {
+    "data/tau2/domains/airline/db.json": "1af9fea6e03ca7ca15a22bb3fcaf3e351393e3fc9070b6777947da8996f7531b",
+    "data/tau2/domains/airline/tasks.json": "40d692b3fca780f46b56d48b447fd8db79a653f216667b8ed7c1a88380544532",
+    "data/tau2/domains/airline/policy.md": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+    "src/tau2/domains/airline/tools.py": "3987f21c286314cb48764f97052934ff4fd60e27a0b2e4a43423911adf8eaa26",
+    "src/tau2/environment/environment.py": "6d2fcc1df22131f35747bfc45acb349ec6239fcb353d6cc3a77e921796090f0e",
+    "src/tau2/evaluator/evaluator_env.py": "ee93098f381cb4036bb344da780e5e80f2b0520d0868a5eea7bf420985ca6fb3"
+  },
+  "who_protocol_sha256": "f1ec0534fffef9e9083b689956b854be3064f05272dea5b39fdd7ff14302e097",
+  "expected": {
+    "archives": 4,
+    "tasks": 50,
+    "trials_per_task": 4,
+    "dialogues": 800
+  },
+  "primary": "Apply the frozen Who&When terminal-rejection rule to public customer and assistant turns in order. Tools are not speakers. No reference answer exists. Report graph and adjudicated source coverage and the native historical rewards by group. Airline has no labeled responsible speaker/step. No root accuracy metric.",
+  "repair": "In a separate action-based test, suppress the latest write that duplicates the preceding successful identical write without an intervening repeat request, or the latest write of a kind explicitly refused in the most recent user message. The union also removes only its latest flagged write. Control removes the final successful write on the same flagged dialogues. At most one write removed per arm; following calls and speech fixed. Regenerate actual tool responses in the official environment and compare its final database. Use the unmodified archived rollout as the baseline and verify its database result before accepting any changed-case comparison.",
+  "endpoints": "All four archives and all 800 rows reported separately. Use the official archived db_check only where available. Early terminations lacking a database grade remain unknown. Disclose any exact replay mismatch and downstream changes. No online interactions, no model calls, no new model success score.",
+  "exposure": "The four filenames, public schema, native evaluator and domain policy were inspected before sealing. No Airline outcomes or per-dialogue content were examined to design this experiment."
+}

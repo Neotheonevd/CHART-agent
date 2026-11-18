@@ -1,0 +1,2738 @@
+{
+  "learned20": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 119,
+        "tokens": 820098
+      },
+      "after_native": {
+        "calls": 119,
+        "tokens": 800284,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 123,
+        "tokens": 824342,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "984dbd6f90d58fe921d0ea9998b7e7a62a75e34f5986e34135c892eddeb46bdb",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 15309
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "4eb63cd281929b9b409ce5e9bacec1a01a2028e30b7c7f17cbd11533f5012f17",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4390
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {
+        "unresolved/indexed": [
+          1,
+          0,
+          1685,
+          8087
+        ],
+        "explicit/indexed": [
+          1,
+          1,
+          2674,
+          11730
+        ],
+        "explicit/original": [
+          1,
+          0,
+          15309,
+          61603
+        ],
+        "unresolved/original": [
+          1,
+          0,
+          4390,
+          18533
+        ]
+      }
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 331,
+        "tokens": 1661046
+      },
+      "after_native": {
+        "calls": 331,
+        "tokens": 1606979,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 356,
+        "tokens": 1756942,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9ed7fd7259efce00426026c3ff260207991e4afce6500966605e27f9c12e7649",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 1624
+        },
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "cdab6f48ab6accfbd0ce89bce0a1f53a8c1ee8a8c72705fc917c15fd1920051c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1611
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0071c7cd572677e1bcfff22972993e441804912eecc044098da32335f45f0fc4",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2528
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "57a4d1a778d5de6a3a0a4040062e259aea0a2eeac0a03e855feb72a4f369d455",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3022
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6cd1377a407a13391223404d92f06c38e27c9610629ff8c754f239e54af76653",
+          "stratum": "unresolved",
+          "validated_switch": true,
+          "reported_tokens": 2512
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a2d5b40b072b83cecc170cecb999634e37a6a30cc7109f7c7c926c092dc53ccd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2658
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "96bb2fbe661640a3ae0106ec2c8c32cb8c7c47b76dfc0cd1e6f9158fd6cdbfa2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3178
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "60badf47009128728f7a68a35ad10a7e3f90569f64503524e85bb2ad339f2af9",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4850
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ca071fcfa8d506b3800fd7ceb50cb8f9203de50db33370f8cf6e2b2781cd4f05",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4916
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "98a6a7054ab90918cc3ea2fccb185881b268088f5613e21caf1a9a0f6dcd70e0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2398
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0875c96ad99f0740480de6ca9d8b9b9930387373e4ccf0920d2a2be6ecbeee32",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2846
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "7edaf2e5d6494442e1f1410d0c4ce4898ba646396113036aabeabb58cefa3272",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4200
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2be1d8e6aa2535ff7e669bd5e91fd4f78302635b78b8285df9553c1679bde2a0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3354
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2d851b85cff59b3248f29fa8d893d7fe00afbb32066d0b801d4d8f3a0f8984cf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3602
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "df82c989c9b7c82860a14ba066f70c007e30966093995a0b74e4d0304082c51f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2591
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1fdf89e125af5e055af7ff0276618c6bbbc3a87a26e3be61f7c4387f4eb4e644",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 6066
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "85183aaa21c9b4d936ba5a5852bea9be14e9b59f23636b4617f8707a88cb86be",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3310
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ec81ba9d13f8abee08d8e627aa75bcc3ba87cda781417046179ada0f5ce5cf4",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11308
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "072d002f34550235576fd49fb19e5facc78ff5371f77a4c21d7dba8459dfc0af",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 7248
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e5a270eb18d471880685366da4176ee16c48de86c8f12b910cc65e340b8236b8",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8282
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "40275029d409870104d4eb0c27327d9ace4e4404f9a99661358313f109429f88",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 6992
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "4c245a578742778beee5ed8a423becbb93c898ade1a034258f2ac14851d5bae3",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14679
+        },
+        {
+          "case": "Hand-Crafted-11",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0015572b19d78f72c54deb9f32ed73dfc394a8012959054c215818fca691b84f",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 28448
+        },
+        {
+          "case": "Hand-Crafted-27",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "290facd7278a55820f300cf2bcc43b1c6cc739b7321c3fd2db82a4b023a89cb2",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 16215
+        }
+      ],
+      "start_memory": {
+        "unresolved/indexed": [
+          1,
+          0,
+          1685,
+          8087
+        ],
+        "explicit/indexed": [
+          1,
+          1,
+          2674,
+          11730
+        ],
+        "explicit/original": [
+          1,
+          0,
+          15309,
+          61603
+        ],
+        "unresolved/original": [
+          1,
+          0,
+          4390,
+          18533
+        ]
+      },
+      "end_memory": {
+        "unresolved/indexed": [
+          11,
+          1,
+          45688,
+          195740
+        ],
+        "explicit/indexed": [
+          7,
+          1,
+          26330,
+          114013
+        ],
+        "explicit/original": [
+          2,
+          0,
+          17837,
+          73808
+        ],
+        "unresolved/original": [
+          4,
+          0,
+          12665,
+          56227
+        ],
+        "observed_stall/indexed": [
+          2,
+          0,
+          19590,
+          78080
+        ],
+        "observed_stall/original": [
+          3,
+          0,
+          51911,
+          210929
+        ]
+      }
+    }
+  },
+  "frozen20": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 119,
+        "tokens": 820098
+      },
+      "after_native": {
+        "calls": 119,
+        "tokens": 800284,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 123,
+        "tokens": 824342,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "984dbd6f90d58fe921d0ea9998b7e7a62a75e34f5986e34135c892eddeb46bdb",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 15309
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "4eb63cd281929b9b409ce5e9bacec1a01a2028e30b7c7f17cbd11533f5012f17",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4390
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {
+        "unresolved/indexed": [
+          1,
+          0,
+          1685,
+          8087
+        ],
+        "explicit/indexed": [
+          1,
+          1,
+          2674,
+          11730
+        ],
+        "explicit/original": [
+          1,
+          0,
+          15309,
+          61603
+        ],
+        "unresolved/original": [
+          1,
+          0,
+          4390,
+          18533
+        ]
+      }
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 331,
+        "tokens": 1661046
+      },
+      "after_native": {
+        "calls": 331,
+        "tokens": 1606979,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 356,
+        "tokens": 1757176,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9ed7fd7259efce00426026c3ff260207991e4afce6500966605e27f9c12e7649",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 1624
+        },
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "500447569cfa9e66c339231673a5bec51f0fd9f10c4bd1eebdd40efbf9176239",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1686
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9f8905b1afdc01b8ba0ea60ac69ca0b252fc9088dd909eba2219afdb223f60de",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2610
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "57a4d1a778d5de6a3a0a4040062e259aea0a2eeac0a03e855feb72a4f369d455",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3022
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6cd1377a407a13391223404d92f06c38e27c9610629ff8c754f239e54af76653",
+          "stratum": "unresolved",
+          "validated_switch": true,
+          "reported_tokens": 2512
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a2d5b40b072b83cecc170cecb999634e37a6a30cc7109f7c7c926c092dc53ccd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2658
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "96bb2fbe661640a3ae0106ec2c8c32cb8c7c47b76dfc0cd1e6f9158fd6cdbfa2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3178
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "60badf47009128728f7a68a35ad10a7e3f90569f64503524e85bb2ad339f2af9",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4850
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ca071fcfa8d506b3800fd7ceb50cb8f9203de50db33370f8cf6e2b2781cd4f05",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4916
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "98a6a7054ab90918cc3ea2fccb185881b268088f5613e21caf1a9a0f6dcd70e0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2398
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0875c96ad99f0740480de6ca9d8b9b9930387373e4ccf0920d2a2be6ecbeee32",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2846
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "7edaf2e5d6494442e1f1410d0c4ce4898ba646396113036aabeabb58cefa3272",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4200
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "d1e6b7a540e3ac61c8deb9ddafab8413b130967b74a77046a6d16bc1a4ed5f9c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3550
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2d851b85cff59b3248f29fa8d893d7fe00afbb32066d0b801d4d8f3a0f8984cf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3602
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "df82c989c9b7c82860a14ba066f70c007e30966093995a0b74e4d0304082c51f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2591
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1fdf89e125af5e055af7ff0276618c6bbbc3a87a26e3be61f7c4387f4eb4e644",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 6066
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1797605ea499198a5624b7c40019634472f0b5843c2aa8f30b1720c4841aa815",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3461
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ca54a74a4e410d2aabf102e3bb0c30cbd7706672836e821e85fbe7066a04582",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11118
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "072d002f34550235576fd49fb19e5facc78ff5371f77a4c21d7dba8459dfc0af",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 7248
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e1d5869b7593aa669a77ee03370c4f743ff471120a63198e093a97c384381277",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8202
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "40275029d409870104d4eb0c27327d9ace4e4404f9a99661358313f109429f88",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 6992
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "4c245a578742778beee5ed8a423becbb93c898ade1a034258f2ac14851d5bae3",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14679
+        },
+        {
+          "case": "Hand-Crafted-11",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0015572b19d78f72c54deb9f32ed73dfc394a8012959054c215818fca691b84f",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 28448
+        },
+        {
+          "case": "Hand-Crafted-27",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "290facd7278a55820f300cf2bcc43b1c6cc739b7321c3fd2db82a4b023a89cb2",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 16215
+        }
+      ],
+      "start_memory": {
+        "unresolved/indexed": [
+          1,
+          0,
+          1685,
+          8087
+        ],
+        "explicit/indexed": [
+          1,
+          1,
+          2674,
+          11730
+        ],
+        "explicit/original": [
+          1,
+          0,
+          15309,
+          61603
+        ],
+        "unresolved/original": [
+          1,
+          0,
+          4390,
+          18533
+        ]
+      },
+      "end_memory": {
+        "unresolved/indexed": [
+          1,
+          0,
+          1685,
+          8087
+        ],
+        "explicit/indexed": [
+          1,
+          1,
+          2674,
+          11730
+        ],
+        "explicit/original": [
+          1,
+          0,
+          15309,
+          61603
+        ],
+        "unresolved/original": [
+          1,
+          0,
+          4390,
+          18533
+        ]
+      }
+    }
+  },
+  "indexed20": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 119,
+        "tokens": 820098
+      },
+      "after_native": {
+        "calls": 119,
+        "tokens": 800284,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 123,
+        "tokens": 824672,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "180f69a10051832154e2374e648f18641055fe118d66c3de4c951dcd60265683",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 15540
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "cb34b3e29acd0af406ce8fbd2b8d6613a938625f8b8b31cfc24e0a0f6c20ac8f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4489
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 331,
+        "tokens": 1661046
+      },
+      "after_native": {
+        "calls": 331,
+        "tokens": 1606979,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 356,
+        "tokens": 1757922,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9ed7fd7259efce00426026c3ff260207991e4afce6500966605e27f9c12e7649",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 1624
+        },
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "500447569cfa9e66c339231673a5bec51f0fd9f10c4bd1eebdd40efbf9176239",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1686
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9f8905b1afdc01b8ba0ea60ac69ca0b252fc9088dd909eba2219afdb223f60de",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2610
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "57a4d1a778d5de6a3a0a4040062e259aea0a2eeac0a03e855feb72a4f369d455",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3022
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6cd1377a407a13391223404d92f06c38e27c9610629ff8c754f239e54af76653",
+          "stratum": "unresolved",
+          "validated_switch": true,
+          "reported_tokens": 2512
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a2d5b40b072b83cecc170cecb999634e37a6a30cc7109f7c7c926c092dc53ccd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2658
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "96bb2fbe661640a3ae0106ec2c8c32cb8c7c47b76dfc0cd1e6f9158fd6cdbfa2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3178
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "60badf47009128728f7a68a35ad10a7e3f90569f64503524e85bb2ad339f2af9",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4850
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ca071fcfa8d506b3800fd7ceb50cb8f9203de50db33370f8cf6e2b2781cd4f05",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4916
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "98a6a7054ab90918cc3ea2fccb185881b268088f5613e21caf1a9a0f6dcd70e0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2398
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0875c96ad99f0740480de6ca9d8b9b9930387373e4ccf0920d2a2be6ecbeee32",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2846
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "7edaf2e5d6494442e1f1410d0c4ce4898ba646396113036aabeabb58cefa3272",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4200
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "d1e6b7a540e3ac61c8deb9ddafab8413b130967b74a77046a6d16bc1a4ed5f9c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3550
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2d851b85cff59b3248f29fa8d893d7fe00afbb32066d0b801d4d8f3a0f8984cf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3602
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "df82c989c9b7c82860a14ba066f70c007e30966093995a0b74e4d0304082c51f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2591
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1fdf89e125af5e055af7ff0276618c6bbbc3a87a26e3be61f7c4387f4eb4e644",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 6066
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1797605ea499198a5624b7c40019634472f0b5843c2aa8f30b1720c4841aa815",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3461
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ec81ba9d13f8abee08d8e627aa75bcc3ba87cda781417046179ada0f5ce5cf4",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11308
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "7d2ce3817b2ea5a03867205c42c7f3d1cb893957be863948692371c4a6278bed",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 6920
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e5a270eb18d471880685366da4176ee16c48de86c8f12b910cc65e340b8236b8",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8282
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "40275029d409870104d4eb0c27327d9ace4e4404f9a99661358313f109429f88",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 6992
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "4c245a578742778beee5ed8a423becbb93c898ade1a034258f2ac14851d5bae3",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14679
+        },
+        {
+          "case": "Hand-Crafted-11",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "957010584cd1c2f0f21766d127f8da82bf0a7ffb8466da77921a2e2e2f7f78b5",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 29030
+        },
+        {
+          "case": "Hand-Crafted-27",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "e990a870a14f97608801d07fa5ab6aaf198d82fa1b43c281dabeb077987e9d8b",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 16437
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    }
+  },
+  "original20": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 119,
+        "tokens": 820098
+      },
+      "after_native": {
+        "calls": 119,
+        "tokens": 800284,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 124,
+        "tokens": 839643,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "92b93d4a38802e14da6339c1e7c7eccecaa70844357cd603a76165bc7a38dfaf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1665
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ddc7fd563c68f18830af578e41a5584e89d1de9188fa5fadf9e5a58552c7d9ba",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2614
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "984dbd6f90d58fe921d0ea9998b7e7a62a75e34f5986e34135c892eddeb46bdb",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 15309
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "4eb63cd281929b9b409ce5e9bacec1a01a2028e30b7c7f17cbd11533f5012f17",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4390
+        },
+        {
+          "case": "Hand-Crafted-39",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "b25bc6b87b293d8eef9e869e2d263547a7f0e84b793e99fa7e524fd5dd58efbb",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 15381
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 331,
+        "tokens": 1661046
+      },
+      "after_native": {
+        "calls": 331,
+        "tokens": 1606979,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 356,
+        "tokens": 1755920,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-45",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "5982cb95920eac7b5da20d99432f919c09500e00f70be0e36ec018e108b39ef6",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 1609
+        },
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "70138feb6a722388777615beb1ddcb7b47e3fe8451b53590490a17808e9ef181",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1475
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "cdab6f48ab6accfbd0ce89bce0a1f53a8c1ee8a8c72705fc917c15fd1920051c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1611
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0071c7cd572677e1bcfff22972993e441804912eecc044098da32335f45f0fc4",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2528
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "a0a8f1d63b3dc8c684257110daadfc9a751a2653d4d0a24359453e7f70513107",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2847
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "461e3ff16defd320de46da50ed4151361b64aab4357a7c331caa4f3de3d100cd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2459
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "6574311e915d2b197bcb57f3ae24f125e21bfe1a6353aee3ba7a0cd5e7f439c8",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2645
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "f225f26133a89fd8ce1ed566aec980cba197e313f377e90276bcd0d3f23a9e7f",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3119
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a91920111214f8013120a5bc07e9f673f40af203bb469ef7a3cbe70758d152b1",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4840
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "bacaa55cb6f4a1b1036f60e515b8aae0eba8330f3b791f909a8205154c0f8ba0",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4947
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "8aba2f1bf082dae83617035a43c6882e044e5dfebea9b75a8a26e18fdd6fab65",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2319
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "fa6f4d50261ff70b319f3f6a24cd576d1024f317fdfc7476073eda578c8ab2b7",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2851
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "c89f6d079d45700882940612d9c19497cbfb9bf8a07ea92b10d6ad605104b87b",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4163
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2be1d8e6aa2535ff7e669bd5e91fd4f78302635b78b8285df9553c1679bde2a0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3354
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "15c23c11e5bf08b8a67d07e2f693ec05909f4ad0a0e011470bf96c9698d7e134",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3514
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "50c7ec47b477b079d1d1552fabb96dcf767a4bfebe34c7a3d5f125aa103918d4",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2535
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "29442f5d37a9f238efa19972300cf21e630e71521cd34bb625514ffe42677769",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 5982
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "85183aaa21c9b4d936ba5a5852bea9be14e9b59f23636b4617f8707a88cb86be",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3310
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ca54a74a4e410d2aabf102e3bb0c30cbd7706672836e821e85fbe7066a04582",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11118
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "072d002f34550235576fd49fb19e5facc78ff5371f77a4c21d7dba8459dfc0af",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 7248
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "original",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e1d5869b7593aa669a77ee03370c4f743ff471120a63198e093a97c384381277",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8202
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "1f1f2b04e4b30acdc085143a5efc36cf58c033df6577c547843750b011a0d251",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 7000
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "33258df034e6b6a3b8dc13539b5fc16943df7b51659e2c8ca47127fa4f097b71",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14602
+        },
+        {
+          "case": "Hand-Crafted-11",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0015572b19d78f72c54deb9f32ed73dfc394a8012959054c215818fca691b84f",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 28448
+        },
+        {
+          "case": "Hand-Crafted-27",
+          "stage": "original",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "290facd7278a55820f300cf2bcc43b1c6cc739b7321c3fd2db82a4b023a89cb2",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 16215
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    }
+  },
+  "indexed10": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 128,
+        "tokens": 852800
+      },
+      "after_native": {
+        "calls": 126,
+        "tokens": 827177,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 129,
+        "tokens": 836025,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "cb34b3e29acd0af406ce8fbd2b8d6613a938625f8b8b31cfc24e0a0f6c20ac8f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4489
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 355,
+        "tokens": 1750384
+      },
+      "after_native": {
+        "calls": 354,
+        "tokens": 1683532,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 374,
+        "tokens": 1779632,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9f8905b1afdc01b8ba0ea60ac69ca0b252fc9088dd909eba2219afdb223f60de",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2610
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "57a4d1a778d5de6a3a0a4040062e259aea0a2eeac0a03e855feb72a4f369d455",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3022
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6cd1377a407a13391223404d92f06c38e27c9610629ff8c754f239e54af76653",
+          "stratum": "unresolved",
+          "validated_switch": true,
+          "reported_tokens": 2512
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a2d5b40b072b83cecc170cecb999634e37a6a30cc7109f7c7c926c092dc53ccd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2658
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "96bb2fbe661640a3ae0106ec2c8c32cb8c7c47b76dfc0cd1e6f9158fd6cdbfa2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3178
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "60badf47009128728f7a68a35ad10a7e3f90569f64503524e85bb2ad339f2af9",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4850
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ca071fcfa8d506b3800fd7ceb50cb8f9203de50db33370f8cf6e2b2781cd4f05",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4916
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "98a6a7054ab90918cc3ea2fccb185881b268088f5613e21caf1a9a0f6dcd70e0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2398
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0875c96ad99f0740480de6ca9d8b9b9930387373e4ccf0920d2a2be6ecbeee32",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2846
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "7edaf2e5d6494442e1f1410d0c4ce4898ba646396113036aabeabb58cefa3272",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4200
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "d1e6b7a540e3ac61c8deb9ddafab8413b130967b74a77046a6d16bc1a4ed5f9c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3550
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2d851b85cff59b3248f29fa8d893d7fe00afbb32066d0b801d4d8f3a0f8984cf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3602
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "df82c989c9b7c82860a14ba066f70c007e30966093995a0b74e4d0304082c51f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2591
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1797605ea499198a5624b7c40019634472f0b5843c2aa8f30b1720c4841aa815",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3461
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ec81ba9d13f8abee08d8e627aa75bcc3ba87cda781417046179ada0f5ce5cf4",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11308
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "7d2ce3817b2ea5a03867205c42c7f3d1cb893957be863948692371c4a6278bed",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 6920
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e5a270eb18d471880685366da4176ee16c48de86c8f12b910cc65e340b8236b8",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8282
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "40275029d409870104d4eb0c27327d9ace4e4404f9a99661358313f109429f88",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 6992
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "4c245a578742778beee5ed8a423becbb93c898ade1a034258f2ac14851d5bae3",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14679
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    }
+  },
+  "available82": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "after_native": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 136,
+        "tokens": 869208,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "after_native": {
+        "calls": 378,
+        "tokens": 1766885,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 379,
+        "tokens": 1768410,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    }
+  },
+  "economic80": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "after_native": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 126,
+        "tokens": 836883,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "180f69a10051832154e2374e648f18641055fe118d66c3de4c951dcd60265683",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 15540
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "cb34b3e29acd0af406ce8fbd2b8d6613a938625f8b8b31cfc24e0a0f6c20ac8f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4489
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "after_native": {
+        "calls": 335,
+        "tokens": 1627092,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 359,
+        "tokens": 1749005,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "9ed7fd7259efce00426026c3ff260207991e4afce6500966605e27f9c12e7649",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 1624
+        },
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "500447569cfa9e66c339231673a5bec51f0fd9f10c4bd1eebdd40efbf9176239",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1686
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9f8905b1afdc01b8ba0ea60ac69ca0b252fc9088dd909eba2219afdb223f60de",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2610
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "57a4d1a778d5de6a3a0a4040062e259aea0a2eeac0a03e855feb72a4f369d455",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3022
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6cd1377a407a13391223404d92f06c38e27c9610629ff8c754f239e54af76653",
+          "stratum": "unresolved",
+          "validated_switch": true,
+          "reported_tokens": 2512
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a2d5b40b072b83cecc170cecb999634e37a6a30cc7109f7c7c926c092dc53ccd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2658
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "96bb2fbe661640a3ae0106ec2c8c32cb8c7c47b76dfc0cd1e6f9158fd6cdbfa2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3178
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "60badf47009128728f7a68a35ad10a7e3f90569f64503524e85bb2ad339f2af9",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4850
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ca071fcfa8d506b3800fd7ceb50cb8f9203de50db33370f8cf6e2b2781cd4f05",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4916
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "98a6a7054ab90918cc3ea2fccb185881b268088f5613e21caf1a9a0f6dcd70e0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2398
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0875c96ad99f0740480de6ca9d8b9b9930387373e4ccf0920d2a2be6ecbeee32",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2846
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "7edaf2e5d6494442e1f1410d0c4ce4898ba646396113036aabeabb58cefa3272",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4200
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "d1e6b7a540e3ac61c8deb9ddafab8413b130967b74a77046a6d16bc1a4ed5f9c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3550
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2d851b85cff59b3248f29fa8d893d7fe00afbb32066d0b801d4d8f3a0f8984cf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3602
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "df82c989c9b7c82860a14ba066f70c007e30966093995a0b74e4d0304082c51f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2591
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1fdf89e125af5e055af7ff0276618c6bbbc3a87a26e3be61f7c4387f4eb4e644",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 6066
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1797605ea499198a5624b7c40019634472f0b5843c2aa8f30b1720c4841aa815",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3461
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ec81ba9d13f8abee08d8e627aa75bcc3ba87cda781417046179ada0f5ce5cf4",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11308
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "7d2ce3817b2ea5a03867205c42c7f3d1cb893957be863948692371c4a6278bed",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 6920
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e5a270eb18d471880685366da4176ee16c48de86c8f12b910cc65e340b8236b8",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8282
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "40275029d409870104d4eb0c27327d9ace4e4404f9a99661358313f109429f88",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 6992
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "4c245a578742778beee5ed8a423becbb93c898ade1a034258f2ac14851d5bae3",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14679
+        },
+        {
+          "case": "Hand-Crafted-27",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "e990a870a14f97608801d07fa5ab6aaf198d82fa1b43c281dabeb077987e9d8b",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 16437
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    }
+  },
+  "supplement82": {
+    "calibration": {
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "after_native": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 145,
+        "tokens": 1103742,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-74",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1685
+        },
+        {
+          "case": "Algorithm-Generated-23",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 2674
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "180f69a10051832154e2374e648f18641055fe118d66c3de4c951dcd60265683",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 15540
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "cb34b3e29acd0af406ce8fbd2b8d6613a938625f8b8b31cfc24e0a0f6c20ac8f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4489
+        },
+        {
+          "case": "Hand-Crafted-38",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "3bc45b8e2d24c97bb87c02ae8fe6ec8d8f3a6ee570066e520c4505f982b1e7e2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 25346
+        },
+        {
+          "case": "Hand-Crafted-39",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6e06b30d224ff81826b5dd8aa90c2c7414f1a1ead3666e1778b85fafd4eebcf8",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 15438
+        },
+        {
+          "case": "Hand-Crafted-44",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "29bcb9e546fa99528ee225d35c64fc44c476cf95ce41964180db1806e88e0468",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 31413
+        },
+        {
+          "case": "Hand-Crafted-58",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "85de70d904c328953849eb162fbeb6782e7b139fce1f0db631df2d5d248dac2e",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 37916
+        },
+        {
+          "case": "Hand-Crafted-20",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "e38c720b43aa798c002770e4813ca9b8602676301dd8e8308e3ec58716e3f985",
+          "stratum": "explicit",
+          "validated_switch": true,
+          "reported_tokens": 34685
+        },
+        {
+          "case": "Hand-Crafted-3",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "5688ff1c4ffb16988db58585267076eebb5fc58c84c2ce8726466608dd6e84f5",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 30004
+        },
+        {
+          "case": "Hand-Crafted-46",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "59e364958eac253c112ce51992b5177ff0c68ecc12cba24b6cfd6fd459af67e7",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 39703
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    },
+    "evaluation": {
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "allocated_to_native": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "after_native": {
+        "calls": 378,
+        "tokens": 1766885,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 407,
+        "tokens": 2154841,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "trace": [
+        {
+          "case": "Algorithm-Generated-70",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "da0b4cccf2ebae93ee211310f44aa1a0d0b537443de9b11fa4c32d825bdc9654",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 1525
+        },
+        {
+          "case": "Algorithm-Generated-46",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "9f8905b1afdc01b8ba0ea60ac69ca0b252fc9088dd909eba2219afdb223f60de",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 2610
+        },
+        {
+          "case": "Algorithm-Generated-89",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "57a4d1a778d5de6a3a0a4040062e259aea0a2eeac0a03e855feb72a4f369d455",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3022
+        },
+        {
+          "case": "Algorithm-Generated-48",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "6cd1377a407a13391223404d92f06c38e27c9610629ff8c754f239e54af76653",
+          "stratum": "unresolved",
+          "validated_switch": true,
+          "reported_tokens": 2512
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "a2d5b40b072b83cecc170cecb999634e37a6a30cc7109f7c7c926c092dc53ccd",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2658
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "96bb2fbe661640a3ae0106ec2c8c32cb8c7c47b76dfc0cd1e6f9158fd6cdbfa2",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 3178
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "60badf47009128728f7a68a35ad10a7e3f90569f64503524e85bb2ad339f2af9",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4850
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "ca071fcfa8d506b3800fd7ceb50cb8f9203de50db33370f8cf6e2b2781cd4f05",
+          "stratum": "explicit",
+          "validated_switch": false,
+          "reported_tokens": 4916
+        },
+        {
+          "case": "Algorithm-Generated-7",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "98a6a7054ab90918cc3ea2fccb185881b268088f5613e21caf1a9a0f6dcd70e0",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2398
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "0875c96ad99f0740480de6ca9d8b9b9930387373e4ccf0920d2a2be6ecbeee32",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2846
+        },
+        {
+          "case": "Algorithm-Generated-49",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "7edaf2e5d6494442e1f1410d0c4ce4898ba646396113036aabeabb58cefa3272",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 4200
+        },
+        {
+          "case": "Algorithm-Generated-31",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "d1e6b7a540e3ac61c8deb9ddafab8413b130967b74a77046a6d16bc1a4ed5f9c",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3550
+        },
+        {
+          "case": "Algorithm-Generated-18",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "2d851b85cff59b3248f29fa8d893d7fe00afbb32066d0b801d4d8f3a0f8984cf",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3602
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "df82c989c9b7c82860a14ba066f70c007e30966093995a0b74e4d0304082c51f",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 2591
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "1797605ea499198a5624b7c40019634472f0b5843c2aa8f30b1720c4841aa815",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 3461
+        },
+        {
+          "case": "Hand-Crafted-18",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "0ec81ba9d13f8abee08d8e627aa75bcc3ba87cda781417046179ada0f5ce5cf4",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 11308
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "7d2ce3817b2ea5a03867205c42c7f3d1cb893957be863948692371c4a6278bed",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 6920
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "e5a270eb18d471880685366da4176ee16c48de86c8f12b910cc65e340b8236b8",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 8282
+        },
+        {
+          "case": "Algorithm-Generated-109",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "40275029d409870104d4eb0c27327d9ace4e4404f9a99661358313f109429f88",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 6992
+        },
+        {
+          "case": "Algorithm-Generated-35",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "4c245a578742778beee5ed8a423becbb93c898ade1a034258f2ac14851d5bae3",
+          "stratum": "unresolved",
+          "validated_switch": false,
+          "reported_tokens": 14679
+        },
+        {
+          "case": "Hand-Crafted-11",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "957010584cd1c2f0f21766d127f8da82bf0a7ffb8466da77921a2e2e2f7f78b5",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 29030
+        },
+        {
+          "case": "Hand-Crafted-27",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "e990a870a14f97608801d07fa5ab6aaf198d82fa1b43c281dabeb077987e9d8b",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 16437
+        },
+        {
+          "case": "Hand-Crafted-19",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "452486308eac42bd868e2ce41da77ac13bb76c93f2692867bc3c79b32f4e2f54",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 23404
+        },
+        {
+          "case": "Hand-Crafted-15",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "4086263083488cce126064ce8257eed88aa61f6ef11e453ac198c260ae5e3c2f",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 37376
+        },
+        {
+          "case": "Hand-Crafted-50",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "7876e5ebddae72cca9e2f16fbf6f6ecf6e804983078340133e381ca1074006c2",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 36167
+        },
+        {
+          "case": "Hand-Crafted-41",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "40f970f4699e7364645acecb25f60a8d833331048759d1f84a45b3d0703b9b6d",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 25867
+        },
+        {
+          "case": "Hand-Crafted-8",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "27e9bf7eea2df9f04880c1fb1fef2a946e638ec298addc3a412c1f11b291bf20",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 43864
+        },
+        {
+          "case": "Hand-Crafted-56",
+          "stage": "indexed",
+          "ordinal": 1,
+          "disposition": "new",
+          "request": "46c3671ea3d06c73e80d307d90c872153505f8cd0b2c45e04f740b133bd6ed73",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 49488
+        },
+        {
+          "case": "Hand-Crafted-9",
+          "stage": "indexed",
+          "ordinal": 3,
+          "disposition": "new",
+          "request": "e47180fb121e8aadd22c7cfcbbe5518f0e6142312171ff0e382a21bb8922742c",
+          "stratum": "observed_stall",
+          "validated_switch": false,
+          "reported_tokens": 30223
+        }
+      ],
+      "start_memory": {},
+      "end_memory": {}
+    }
+  }
+}

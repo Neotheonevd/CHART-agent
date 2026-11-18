@@ -1,0 +1,583 @@
+{
+  "passed": true,
+  "all_original_trajectories_reconstructed": 800,
+  "official_communication_checks": 800,
+  "native_gold_tasks": 50,
+  "expected_action_errors": [],
+  "new_remote_calls": 0,
+  "new_agent_dialogues": 0,
+  "audit_protocol_sha256": "e9e58c6f661aa96897d63b0f4983fe492613daf6e5b1267627198f65feee967c",
+  "reward_pairs_sha256": "f7b1387a0395b20aea4b54f811ec35acff8012859fa50dcff99a603eb45c3556",
+  "archives": {
+    "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "archived_successes": 100,
+      "arms": {
+        "full": {
+          "attempts": 15,
+          "successes": 104,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3,
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        },
+        "without_itinerary": {
+          "attempts": 3,
+          "successes": 101,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_party": {
+          "attempts": 15,
+          "successes": 104,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3,
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        },
+        "without_baggage": {
+          "attempts": 15,
+          "successes": 104,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3,
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        },
+        "without_departure": {
+          "attempts": 15,
+          "successes": 104,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3,
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        },
+        "without_eligibility": {
+          "attempts": 14,
+          "successes": 103,
+          "wins": 3,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 3
+        },
+        "last_write_on_flagged": {
+          "attempts": 13,
+          "successes": 104,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3,
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        },
+        "last_attempt_on_flagged": {
+          "attempts": 15,
+          "successes": 104,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "36": 3,
+            "26": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        }
+      }
+    },
+    "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "archived_successes": 112,
+      "arms": {
+        "full": {
+          "attempts": 5,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_itinerary": {
+          "attempts": 2,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_party": {
+          "attempts": 5,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_baggage": {
+          "attempts": 5,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_departure": {
+          "attempts": 5,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_eligibility": {
+          "attempts": 3,
+          "successes": 112,
+          "wins": 0,
+          "losses": 0,
+          "winning_tasks": {},
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 0
+        },
+        "last_write_on_flagged": {
+          "attempts": 3,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "last_attempt_on_flagged": {
+          "attempts": 5,
+          "successes": 113,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        }
+      }
+    },
+    "gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "archived_successes": 101,
+      "arms": {
+        "full": {
+          "attempts": 20,
+          "successes": 106,
+          "wins": 5,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "44": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 1,
+          "wins_intact_feedback": 5
+        },
+        "without_itinerary": {
+          "attempts": 6,
+          "successes": 103,
+          "wins": 2,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "44": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 2
+        },
+        "without_party": {
+          "attempts": 19,
+          "successes": 106,
+          "wins": 5,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "44": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 1,
+          "wins_intact_feedback": 5
+        },
+        "without_baggage": {
+          "attempts": 19,
+          "successes": 106,
+          "wins": 5,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "44": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 1,
+          "wins_intact_feedback": 5
+        },
+        "without_departure": {
+          "attempts": 19,
+          "successes": 105,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "41": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 1,
+          "wins_intact_feedback": 4
+        },
+        "without_eligibility": {
+          "attempts": 17,
+          "successes": 105,
+          "wins": 4,
+          "losses": 0,
+          "winning_tasks": {
+            "44": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 1,
+          "wins_intact_feedback": 4
+        },
+        "last_write_on_flagged": {
+          "attempts": 14,
+          "successes": 104,
+          "wins": 4,
+          "losses": 1,
+          "winning_tasks": {
+            "41": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {
+            "11": 1
+          },
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        },
+        "last_attempt_on_flagged": {
+          "attempts": 20,
+          "successes": 104,
+          "wins": 4,
+          "losses": 1,
+          "winning_tasks": {
+            "41": 1,
+            "31": 1,
+            "45": 2
+          },
+          "losing_tasks": {
+            "11": 1
+          },
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 4
+        }
+      }
+    },
+    "o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "n": 200,
+      "archived_successes": 118,
+      "arms": {
+        "full": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_itinerary": {
+          "attempts": 0,
+          "successes": 118,
+          "wins": 0,
+          "losses": 0,
+          "winning_tasks": {},
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 0
+        },
+        "without_party": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_baggage": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_departure": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "without_eligibility": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "last_write_on_flagged": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        },
+        "last_attempt_on_flagged": {
+          "attempts": 3,
+          "successes": 119,
+          "wins": 1,
+          "losses": 0,
+          "winning_tasks": {
+            "31": 1
+          },
+          "losing_tasks": {},
+          "downstream_feedback_changed": 0,
+          "wins_intact_feedback": 1
+        }
+      }
+    }
+  },
+  "total": {
+    "n": 800,
+    "archived_successes": 431,
+    "arms": {
+      "full": {
+        "attempts": 43,
+        "successes": 442,
+        "wins": 11,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 3,
+          "26": 1,
+          "41": 2,
+          "44": 1,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {},
+        "downstream_feedback_changed": 1,
+        "wins_intact_feedback": 11
+      },
+      "without_itinerary": {
+        "attempts": 11,
+        "successes": 435,
+        "wins": 4,
+        "losses": 0,
+        "winning_tasks": {
+          "26": 1,
+          "41": 2,
+          "44": 1
+        },
+        "losing_tasks": {},
+        "downstream_feedback_changed": 0,
+        "wins_intact_feedback": 4
+      },
+      "without_party": {
+        "attempts": 42,
+        "successes": 442,
+        "wins": 11,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 3,
+          "26": 1,
+          "41": 2,
+          "44": 1,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {},
+        "downstream_feedback_changed": 1,
+        "wins_intact_feedback": 11
+      },
+      "without_baggage": {
+        "attempts": 42,
+        "successes": 442,
+        "wins": 11,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 3,
+          "26": 1,
+          "41": 2,
+          "44": 1,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {},
+        "downstream_feedback_changed": 1,
+        "wins_intact_feedback": 11
+      },
+      "without_departure": {
+        "attempts": 42,
+        "successes": 441,
+        "wins": 10,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 3,
+          "26": 1,
+          "41": 2,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {},
+        "downstream_feedback_changed": 1,
+        "wins_intact_feedback": 10
+      },
+      "without_eligibility": {
+        "attempts": 37,
+        "successes": 439,
+        "wins": 8,
+        "losses": 0,
+        "winning_tasks": {
+          "36": 3,
+          "44": 1,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {},
+        "downstream_feedback_changed": 1,
+        "wins_intact_feedback": 8
+      },
+      "last_write_on_flagged": {
+        "attempts": 33,
+        "successes": 440,
+        "wins": 10,
+        "losses": 1,
+        "winning_tasks": {
+          "36": 3,
+          "26": 1,
+          "41": 2,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {
+          "11": 1
+        },
+        "downstream_feedback_changed": 0,
+        "wins_intact_feedback": 10
+      },
+      "last_attempt_on_flagged": {
+        "attempts": 43,
+        "successes": 440,
+        "wins": 10,
+        "losses": 1,
+        "winning_tasks": {
+          "36": 3,
+          "26": 1,
+          "41": 2,
+          "31": 2,
+          "45": 2
+        },
+        "losing_tasks": {
+          "11": 1
+        },
+        "downstream_feedback_changed": 0,
+        "wins_intact_feedback": 10
+      }
+    }
+  }
+}
