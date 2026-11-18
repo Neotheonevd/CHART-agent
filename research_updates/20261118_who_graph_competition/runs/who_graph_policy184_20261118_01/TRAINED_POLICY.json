@@ -1,0 +1,5533 @@
+{
+  "state": {
+    "routes": {
+      "repeated_state": {
+        "compact": {
+          "trials": 9,
+          "witnessed": 5,
+          "matched": 2
+        },
+        "graph": {
+          "trials": 9,
+          "witnessed": 5,
+          "matched": 0
+        }
+      },
+      "other": {
+        "compact": {
+          "trials": 15,
+          "witnessed": 10,
+          "matched": 6
+        },
+        "graph": {
+          "trials": 15,
+          "witnessed": 10,
+          "matched": 6
+        }
+      }
+    },
+    "proof": {
+      "changed_by_source_order": {
+        "supported": 0,
+        "contradicted": 0
+      },
+      "other_proof": {
+        "supported": 0,
+        "contradicted": 1
+      }
+    }
+  },
+  "calibration_n": 48,
+  "reviewed_training_ids": [
+    "Algorithm-Generated-74",
+    "Hand-Crafted-4",
+    "Hand-Crafted-21",
+    "Algorithm-Generated-110",
+    "Hand-Crafted-34",
+    "Hand-Crafted-32",
+    "Hand-Crafted-44",
+    "Hand-Crafted-35",
+    "Algorithm-Generated-126",
+    "Algorithm-Generated-80",
+    "Algorithm-Generated-73",
+    "Hand-Crafted-7",
+    "Algorithm-Generated-39",
+    "Algorithm-Generated-32",
+    "Algorithm-Generated-8",
+    "Algorithm-Generated-97",
+    "Algorithm-Generated-81",
+    "Algorithm-Generated-23",
+    "Algorithm-Generated-59",
+    "Algorithm-Generated-41",
+    "Algorithm-Generated-10",
+    "Algorithm-Generated-55",
+    "Hand-Crafted-46",
+    "Hand-Crafted-57",
+    "Algorithm-Generated-26",
+    "Algorithm-Generated-87",
+    "Algorithm-Generated-38",
+    "Algorithm-Generated-68",
+    "Hand-Crafted-30",
+    "Algorithm-Generated-16",
+    "Algorithm-Generated-88",
+    "Hand-Crafted-37",
+    "Algorithm-Generated-51",
+    "Algorithm-Generated-11",
+    "Algorithm-Generated-105",
+    "Hand-Crafted-2",
+    "Hand-Crafted-1",
+    "Hand-Crafted-49",
+    "Hand-Crafted-58",
+    "Hand-Crafted-3",
+    "Hand-Crafted-26",
+    "Hand-Crafted-39",
+    "Hand-Crafted-20",
+    "Hand-Crafted-24",
+    "Hand-Crafted-38",
+    "Hand-Crafted-42",
+    "Hand-Crafted-10",
+    "Hand-Crafted-33"
+  ],
+  "assignments": {
+    "Algorithm-Generated-37": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-62": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-120": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-20": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-115": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-46": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-103": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-24": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-56": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-43": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-47": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-12": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-72": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-36": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-7": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-91": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-85": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-96": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-50": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-41": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-28": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-43": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-84": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-21": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-52": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-116": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-54": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-60": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-114": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-70": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-109": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-35": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-113": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-25": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-25": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-27": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-45": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-119": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-8": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-14": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-18": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-77": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-19": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-19": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-93": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-100": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-15": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-51": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-54": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-29": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-2": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-98": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-48": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-5": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-47": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-36": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-104": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-101": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-118": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-69": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-76": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-18": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-11": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-57": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-79": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-55": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-86": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-48": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-12": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-17": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-33": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-53": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-117": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-44": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-31": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-6": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-40": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-61": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-22": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-49": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-56": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-99": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-58": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-92": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-83": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-111": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-82": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-94": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-89": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-17": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-28": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-107": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-9": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-53": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-66": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-75": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-29": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-106": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-50": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-122": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-78": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-121": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-6": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-13": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-27": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-3": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-67": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-123": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-4": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-108": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-9": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-31": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-23": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-63": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-14": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-71": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-112": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-102": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-15": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-45": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-52": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-22": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-42": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-30": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-65": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-95": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-5": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-90": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-125": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-16": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-124": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-34": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-13": {
+      "bucket": "other",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Hand-Crafted-40": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-64": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    },
+    "Algorithm-Generated-1": {
+      "bucket": "repeated_state",
+      "arms": {
+        "full": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": true
+        },
+        "without_planner": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": true
+        },
+        "without_component": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "without_local_competition": {
+          "engine": "compact",
+          "contrast": false,
+          "experience": true
+        },
+        "without_both": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_compact": {
+          "engine": "compact",
+          "contrast": true,
+          "experience": false
+        },
+        "fixed_graph": {
+          "engine": "graph",
+          "contrast": true,
+          "experience": false
+        }
+      }
+    }
+  }
+}

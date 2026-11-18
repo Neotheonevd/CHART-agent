@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-18",
+  "upstream_main": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "research_parent": "19fd3ef9a9ca75b49dc74714e14915e51c2f242d",
+  "graph_joint": 68,
+  "policy_joint": 72,
+  "deployment_joint": {"recover": 74, "static_graph": 75, "early_stop": 75, "without_within": 74, "without_local_competition": 69, "stop_at_trigger": 75, "compact": 73},
+  "retained_candidate": {"name": "stop_at_trigger", "entry": "scripts/who_selective_terminal_20261118/entry.py", "run": "runs/who_selective_terminal184_20261118_02", "joint": 75, "n": 184, "agent": 115, "step": 79, "logical_calls": 513, "logical_tokens": 2719205, "paired_wins_losses_vs_73": [2, 0], "development_only": true},
+  "studies": ["runs/who_graph_competition184_20261118_01", "runs/who_graph_policy184_20261118_01", "runs/who_graph_deployment184_20261118_01"],
+  "independent_paired_reader": {"known_joint": 62, "known_n": 147, "missing": 37, "conditional_bounds": [62, 78], "measured_full_joint": null},
+  "remaining_misses": {"total": 109, "correct_in_original_pair": 24, "correct_only_in_indexed": 10, "outside_three_candidates": 75, "right_actor_only_among_those_75": 47, "right_step_only": 2, "separate_actor_and_step": 1, "neither": 25},
+  "historical_collaborator": {"joint": 79, "n": 184, "case_aligned": false},
+  "next": "Generate new event coordinates for nominated actors across the complete public cohort; use original action and downstream dependency to distinguish a binding choice from the later use of its output. Compare against the single-entry 75/184 candidate with the same per-case budget. Do not select inference cases from the post-scoring failure list.",
+  "open_dependencies": "Collaborator frozen case material and historical invoice reconciliation, fresh full matched DeepSeek trials and independent evaluation remain open.",
+  "new_paid_calls": 0,
+  "new_api_cost_cny": 0,
+  "historical_billed_cny": null,
+  "pr_summary": "Who&When 公开 184 条的当前低成本候选为 75/184，原方法为 73/184，逐题 2 胜、0 负。单策略重放核对了全部 184 份请求账本，调用从 707 次降到 513 次，逻辑 token 减少 22.48%。解释图的同输入对照中，双向局部竞争为 68，单看挑战者为 60。学习规划为 72，未用于新候选。本轮复用历史 DeepSeek 回复，新增 API 调用为零。"
+}
