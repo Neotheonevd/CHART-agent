@@ -1,0 +1,2782 @@
+{
+  "n": 184,
+  "new_model_calls": 0,
+  "source_audit_sha256": "c959a354c06a813368643eb96f2d416edc842e5c747b6fcdcd1c145b22228eb8",
+  "source_validator_sha256": "98d51f5a8d96ec2b8709eed85c26e2ac3b6db7a9078844193ef1aa70ae818b73",
+  "summary": {
+    "parent": {
+      "missing_handoff_count": 94,
+      "reasons": {
+        "unbound_basis": 19,
+        "unbound_prior_choice": 26,
+        "unbound_prior": 20,
+        "unbound_prior_choice_basis": 15,
+        "no_supported_handoff_status": 11,
+        "unbound_choice": 2,
+        "unbound_choice_basis": 1
+      },
+      "same_step_alias_recoverable": 1,
+      "recovered_correct_alternatives_posthoc": 0,
+      "recovered_correct_seeds_posthoc": 0
+    },
+    "context": {
+      "missing_handoff_count": 86,
+      "reasons": {
+        "no_supported_handoff_status": 9,
+        "unbound_prior": 12,
+        "unbound_prior_choice_basis": 17,
+        "unbound_basis": 15,
+        "unbound_prior_choice": 27,
+        "unbound_prior_basis": 1,
+        "unbound_choice": 4,
+        "unbound_choice_basis": 1
+      },
+      "same_step_alias_recoverable": 1,
+      "recovered_correct_alternatives_posthoc": 0,
+      "recovered_correct_seeds_posthoc": 1
+    }
+  },
+  "per_case": [
+    {
+      "case": "Algorithm-Generated-2",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "committed",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-7",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-7",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-10",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "committed",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-11",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-13",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-13",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "arm": "context",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-18",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-18",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-20",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-25",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-27",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-27",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-29",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-34",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-34",
+      "arm": "context",
+      "group": "a",
+      "final_status": "committed",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-42",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-42",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-44",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-44",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-45",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-45",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-47",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-50",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-54",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-54",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-56",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "choice",
+        "basis"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-61",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-62",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-62",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-63",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-63",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-64",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-64",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-66",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-66",
+      "arm": "context",
+      "group": "a",
+      "final_status": "committed",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-67",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-69",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-72",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": true,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-79",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-79",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-84",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-84",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "arm": "context",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-90",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-90",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 2
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "choice"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-95",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 3
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "choice"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-108",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-108",
+      "arm": "context",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-110",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "reader_did_not_support_switch",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-112",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Algorithm-Generated-113",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-113",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 1
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": true,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "overwritten",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Algorithm-Generated-119",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Algorithm-Generated-120",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-122",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-122",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-123",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Algorithm-Generated-124",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 6
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 85
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 14
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "choice",
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Hand-Crafted-7",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 24
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 128
+    },
+    {
+      "case": "Hand-Crafted-9",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 88
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 8
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 129
+    },
+    {
+      "case": "Hand-Crafted-12",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-12",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-14",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 128
+    },
+    {
+      "case": "Hand-Crafted-16",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Hand-Crafted-16",
+      "arm": "context",
+      "group": "a",
+      "final_status": "committed",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 24
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 24
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 2
+    },
+    {
+      "case": "Hand-Crafted-27",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 49
+    },
+    {
+      "case": "Hand-Crafted-27",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 49
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 120
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 120
+    },
+    {
+      "case": "Hand-Crafted-31",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 9
+    },
+    {
+      "case": "Hand-Crafted-34",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 43
+    },
+    {
+      "case": "Hand-Crafted-36",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 88
+    },
+    {
+      "case": "Hand-Crafted-36",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 88
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "overwritten",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 45
+    },
+    {
+      "case": "Hand-Crafted-41",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 29
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 29
+    },
+    {
+      "case": "Hand-Crafted-43",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 12
+    },
+    {
+      "case": "Hand-Crafted-44",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "no_supported_handoff_status",
+      "raw_status": "unclear"
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 20
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 20
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 66
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 59
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 4
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 13
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "arm": "context",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "neutral_proposal",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 12
+    },
+    {
+      "case": "Hand-Crafted-50",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "judger_retained",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 7
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_basis",
+      "raw_status": "reselected",
+      "failed_roles": [
+        "basis"
+      ],
+      "basis_step": 122
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": true,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 5
+    },
+    {
+      "case": "Hand-Crafted-54",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-54",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": true,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-55",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 36
+    },
+    {
+      "case": "Hand-Crafted-55",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice"
+      ],
+      "basis_step": 36
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "arm": "parent",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior_choice_basis",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior",
+        "choice",
+        "basis"
+      ],
+      "basis_step": 16
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "arm": "context",
+      "group": "a",
+      "final_status": "handoff_unverified",
+      "alternative_correct_posthoc": false,
+      "seed_correct_posthoc": false,
+      "same_step_basis_alias_recoverable": false,
+      "reason": "unbound_prior",
+      "raw_status": "preserved",
+      "failed_roles": [
+        "prior"
+      ],
+      "basis_step": 102
+    }
+  ],
+  "limitations": "Diagnosis after all scores were sealed. No policy changes or new accuracy. A second window at the same consumer step is an address-equivalence hypothesis only; it does not prove a handoff or decisive responsibility. Posthoc correctness counts must never select runtime cases or answers."
+}

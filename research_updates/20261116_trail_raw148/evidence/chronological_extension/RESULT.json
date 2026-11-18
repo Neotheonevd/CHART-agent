@@ -1,0 +1,291 @@
+{
+  "passed": true,
+  "new_calls": 0,
+  "unknown_api_requests": 0,
+  "summary": {
+    "full_learning": {
+      "scored": 114,
+      "successes": 114,
+      "logical_calls": 3756,
+      "logical_tokens": 23850347,
+      "policy_updates": 6,
+      "remaining": 0
+    },
+    "frozen_learning": {
+      "scored": 97,
+      "successes": 97,
+      "logical_calls": 2793,
+      "logical_tokens": 17576386,
+      "policy_updates": 0,
+      "remaining": 17
+    }
+  },
+  "stopped": {
+    "frozen_learning": {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "reason": "offline_absent_response",
+      "request_sha256": "fc41ba8c113699d9d11a3a4af0d345c89e87f7120db10bfdcda05107848278e4",
+      "role": "agent",
+      "reservation": 40003,
+      "received_historical_calls": 22,
+      "dispatched": false
+    }
+  },
+  "matched_pairs": 97,
+  "additional": {
+    "full_learning": [
+      {
+        "index": 97,
+        "case": "task_39958e0a3cf3e793",
+        "reward": 1.0,
+        "after_hash": "2b5e9f22fa1ed509b4447c38284af8ebf1557f8361768dd96c06c23d374b08ee",
+        "before_hash": "983098cf1e087c5bd49c279c858753588b1b8a47466ea3b571d39fd17f63895b",
+        "policy_changed": false,
+        "calls": 56,
+        "tokens": 356957,
+        "roles": {
+          "user": 40,
+          "agent": 16
+        }
+      },
+      {
+        "index": 98,
+        "case": "task_e59ba563b2d5b3a3",
+        "reward": 1.0,
+        "after_hash": "bb198d1a0121f0dff7528b80690f3ecd7131b8f1808cc2bae9f8e6d4a4dbc5f1",
+        "before_hash": "2b5e9f22fa1ed509b4447c38284af8ebf1557f8361768dd96c06c23d374b08ee",
+        "policy_changed": false,
+        "calls": 53,
+        "tokens": 352786,
+        "roles": {
+          "user": 34,
+          "agent": 19
+        }
+      },
+      {
+        "index": 99,
+        "case": "task_89681c70f58cce60",
+        "reward": 1.0,
+        "after_hash": "4391a3147c5cb95b0af5f2255bf2b06d03a4f2f95f91a6afc4e26b4c33a66d65",
+        "before_hash": "bb198d1a0121f0dff7528b80690f3ecd7131b8f1808cc2bae9f8e6d4a4dbc5f1",
+        "policy_changed": false,
+        "calls": 55,
+        "tokens": 366635,
+        "roles": {
+          "user": 38,
+          "agent": 17
+        }
+      },
+      {
+        "index": 100,
+        "case": "task_6d464a8d9c99158b",
+        "reward": 1.0,
+        "after_hash": "3918df0299561994bde477fa0a7424f37aaf7f489b588294feadf7f3feb8dcea",
+        "before_hash": "4391a3147c5cb95b0af5f2255bf2b06d03a4f2f95f91a6afc4e26b4c33a66d65",
+        "policy_changed": false,
+        "calls": 45,
+        "tokens": 278578,
+        "roles": {
+          "user": 31,
+          "agent": 14
+        }
+      },
+      {
+        "index": 101,
+        "case": "task_0bf32c3e33f77f21",
+        "reward": 1.0,
+        "after_hash": "de31aaa94ed565184127a41d8ffa5d5fb27eddd87039feac39d1eb82ab7d566d",
+        "before_hash": "3918df0299561994bde477fa0a7424f37aaf7f489b588294feadf7f3feb8dcea",
+        "policy_changed": false,
+        "calls": 55,
+        "tokens": 351197,
+        "roles": {
+          "user": 42,
+          "agent": 13
+        }
+      },
+      {
+        "index": 102,
+        "case": "task_efbb79a212d8cbf7",
+        "reward": 1.0,
+        "after_hash": "bc70d6a19ad11bf73b6629685c5b5214dc9729bcc1648323bd4e05b48abea549",
+        "before_hash": "de31aaa94ed565184127a41d8ffa5d5fb27eddd87039feac39d1eb82ab7d566d",
+        "policy_changed": false,
+        "calls": 58,
+        "tokens": 363559,
+        "roles": {
+          "user": 40,
+          "agent": 18
+        }
+      },
+      {
+        "index": 103,
+        "case": "task_1bdd1fa6a67b0f5c",
+        "reward": 1.0,
+        "after_hash": "0f66c55bf4d9aceac43029c718dbc570f2169fef33affcb1c48d0a356708b76e",
+        "before_hash": "bc70d6a19ad11bf73b6629685c5b5214dc9729bcc1648323bd4e05b48abea549",
+        "policy_changed": false,
+        "calls": 61,
+        "tokens": 391118,
+        "roles": {
+          "user": 41,
+          "agent": 20
+        }
+      },
+      {
+        "index": 104,
+        "case": "task_25c3df65ab9de74f",
+        "reward": 1.0,
+        "after_hash": "f68b2d49b5200d2595c4eae60b689c3f49c82fdac2c0f5e5163b89444576779c",
+        "before_hash": "0f66c55bf4d9aceac43029c718dbc570f2169fef33affcb1c48d0a356708b76e",
+        "policy_changed": false,
+        "calls": 39,
+        "tokens": 268356,
+        "roles": {
+          "user": 23,
+          "agent": 16
+        }
+      },
+      {
+        "index": 105,
+        "case": "task_1960430951e453bd",
+        "reward": 1.0,
+        "after_hash": "67e22d47d27b811d7ff61831924078a4ae908d78f033548ec03c96746e99c359",
+        "before_hash": "f68b2d49b5200d2595c4eae60b689c3f49c82fdac2c0f5e5163b89444576779c",
+        "policy_changed": false,
+        "calls": 57,
+        "tokens": 380752,
+        "roles": {
+          "user": 40,
+          "agent": 17
+        }
+      },
+      {
+        "index": 106,
+        "case": "task_a6ede7a7dadecdf7",
+        "reward": 1.0,
+        "after_hash": "c635989dbddfc2687b22d0864a5c474a0f31c1e72465f60f065e3f35daf0ee05",
+        "before_hash": "67e22d47d27b811d7ff61831924078a4ae908d78f033548ec03c96746e99c359",
+        "policy_changed": true,
+        "calls": 56,
+        "tokens": 375341,
+        "roles": {
+          "user": 38,
+          "agent": 18
+        }
+      },
+      {
+        "index": 107,
+        "case": "task_8f0e7317eaa65689",
+        "reward": 1.0,
+        "after_hash": "5fef6d6b53c8fbc195d03c0b74cec68a02791a781f331e402465fdaca199b0d6",
+        "before_hash": "c635989dbddfc2687b22d0864a5c474a0f31c1e72465f60f065e3f35daf0ee05",
+        "policy_changed": false,
+        "calls": 53,
+        "tokens": 338541,
+        "roles": {
+          "user": 37,
+          "agent": 16
+        }
+      },
+      {
+        "index": 108,
+        "case": "task_6857410b2bbd61cd",
+        "reward": 1.0,
+        "after_hash": "5fcee075d1d0dc96d0b9c4f1322971be84a8079c78ffa5f98aae1eb43b335771",
+        "before_hash": "5fef6d6b53c8fbc195d03c0b74cec68a02791a781f331e402465fdaca199b0d6",
+        "policy_changed": false,
+        "calls": 51,
+        "tokens": 325599,
+        "roles": {
+          "user": 36,
+          "agent": 15
+        }
+      },
+      {
+        "index": 109,
+        "case": "task_97ff8a8c6c8b577d",
+        "reward": 1.0,
+        "after_hash": "2a2d9572e42a420d55cb19a7909f8d7bb0a48a152b410b11d5d5b791b0af19bc",
+        "before_hash": "5fcee075d1d0dc96d0b9c4f1322971be84a8079c78ffa5f98aae1eb43b335771",
+        "policy_changed": true,
+        "calls": 65,
+        "tokens": 410367,
+        "roles": {
+          "user": 47,
+          "agent": 18
+        }
+      },
+      {
+        "index": 110,
+        "case": "task_034c244c0cd288fe",
+        "reward": 1.0,
+        "after_hash": "19488c14b03210cf73552cc598f03cf66e0700155d1865818911857016187b0f",
+        "before_hash": "2a2d9572e42a420d55cb19a7909f8d7bb0a48a152b410b11d5d5b791b0af19bc",
+        "policy_changed": false,
+        "calls": 60,
+        "tokens": 407975,
+        "roles": {
+          "user": 44,
+          "agent": 16
+        }
+      },
+      {
+        "index": 111,
+        "case": "task_707f18ce1d836480",
+        "reward": 1.0,
+        "after_hash": "e7fd79a7e0aeb25b0e4b35c2070a9845923e40f858fc748da2df01c1886a3137",
+        "before_hash": "19488c14b03210cf73552cc598f03cf66e0700155d1865818911857016187b0f",
+        "policy_changed": false,
+        "calls": 67,
+        "tokens": 444241,
+        "roles": {
+          "user": 49,
+          "agent": 18
+        }
+      },
+      {
+        "index": 112,
+        "case": "task_22efb30e61ce6e16",
+        "reward": 1.0,
+        "after_hash": "6484cea7a32129ab850a50c24ba62e04d63da509a73c75553862bb9d51d2d4c7",
+        "before_hash": "e7fd79a7e0aeb25b0e4b35c2070a9845923e40f858fc748da2df01c1886a3137",
+        "policy_changed": false,
+        "calls": 65,
+        "tokens": 448583,
+        "roles": {
+          "user": 48,
+          "agent": 17
+        }
+      },
+      {
+        "index": 113,
+        "case": "task_571c52b01d6ba6b6",
+        "reward": 1.0,
+        "after_hash": "67d088c28b90959005516a2290820159d69a6ef9d18f107adcfb86942991a201",
+        "before_hash": "6484cea7a32129ab850a50c24ba62e04d63da509a73c75553862bb9d51d2d4c7",
+        "policy_changed": true,
+        "calls": 74,
+        "tokens": 518778,
+        "roles": {
+          "user": 47,
+          "agent": 27
+        }
+      }
+    ],
+    "frozen_learning": []
+  },
+  "full_vs_original": {
+    "wins": [
+      "task_d9c7ca300a94fcf5"
+    ],
+    "losses": [],
+    "ties": 113
+  },
+  "protocol_sha256": "11064ff4ab6ed92fd7837bd8d8d92ef5e6f7beb9da85333a1b197feb7a46b2ec",
+  "prefix_audit_sha256": "747f9d322546b8f6b7773ca355edb589ba6240d9696c1d7f23b88ce49a578b46",
+  "actual_cost_cny": null,
+  "shared_responses": true,
+  "independent_sampling": false
+}

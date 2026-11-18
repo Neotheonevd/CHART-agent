@@ -1,0 +1,250 @@
+{
+  "passed": true,
+  "n_pairs": 12,
+  "paths": 24,
+  "new_calls": 0,
+  "own_state_chain_verified": true,
+  "actual_learning_difference": true,
+  "code": {
+    "src\\tau2_permission_live_20261117\\study.py": "5bbee12ce80d9dead0adc2ce84ecdb607aefbda72ac34507bc9a184d6ae129bd",
+    "src\\tau2_permission_completeness_v2_20261117\\integration.py": "6027943d9d53a6602bd47f060b62dbc0979c07abdc1dfaf9d9b75d6bbb5e6ebc",
+    "src\\tau2_permission_completeness_v2_20261117\\permissions.py": "645069c7f4a0811177f9eefa548c457f569ada336333c5391684e4b03cb7c558",
+    "src\\tau2_permission_completeness_v2_20261117\\probe.py": "d4b82e343ee23930d1332b742d6361d2992023dd09e0df8cc427d1974bdd1a08",
+    "src\\tau2_permission_completeness_v2_20261117\\test_permissions.py": "8038d31072e901bfba9333311f19674432d6c7958b8262246833c7926793c49a",
+    "src\\tau2_unanswered_live_20261117\\coupled.py": "18e12ff7d824d7cde4fd6f23c32e8e8ccd5c67c3d420693af4f306f466fd5522",
+    "src\\tau2_unanswered_check_20261117\\bounded_followup.py": "f91a0ba1b869b94e345a6363fd27fe94f1671a252f1e8fc63b39a8f8a2b8ba91",
+    "src\\tau2_permission_progress_20261117\\progress.py": "cc9cc341884b82f82ffec115a97ebf82be10c56fdefb90d23bfe205d0bc75128",
+    "src\\tau2_permission_progress_20261117\\targeted_live.py": "17fa3d602bf3058b3ee8cf90b2cf2c66d8da56bc9a7bde56d649f305cfb60935",
+    "src\\tau2_permission_progress_20261117\\test_progress.py": "48656237b6e5de37f2c7da855920277a7b99935e2de25ea51adce3ffecb216bf",
+    "src\\tau2_progress_full114_20261117\\full_study.py": "ad7d5d0413de9485fe96dc67d6572e2ea8ed82c8446f4e3bf3aef45e8c9952ce",
+    "src\\tau2_progress_full114_20261117\\test_replay.py": "a5681a991e007efe450c4f34b35411d316e16f9c86122c29c18315da62be0516",
+    "src\\tau2_permission_obligation_20261117\\obligation.py": "f3b4abf9980b2901cc224fee14050c21cbaf08a5b37ebc1a4368e3d9706dec92",
+    "src\\tau2_permission_obligation_20261117\\study_obligation.py": "25f8e26ef161716bea2b6881761f4a29eb856b113842550fa73bac03155e2b7c",
+    "src\\tau2_permission_obligation_20261117\\test_obligation.py": "b78190226799d8d1f8e079a02b24c07c70997d8393f296aba58dcce0092614e4",
+    "src\\tau2_independent_ablation_20261117\\policies.py": "0f98b2412699607a4241fc4543bea0ec06935d898e00d2ab90a0a1ca0cf3b0f4",
+    "src\\tau2_independent_ablation_20261117\\test_policies.py": "6945f82705cf051d376165916a92e57009f318823d6fcf8b4560fce5002e2a87",
+    "src\\tau2_independent_ablation_20261117\\probe_ablations.py": "c6c5c68d6ddb3b47881613f091962fde5ce4b925d769903c0d354272578367c7",
+    "src\\tau2_independent_ablation_live_20261117\\run_ablations.py": "2cd4a07bd4336808ac0563e4c3307649d0e80d6805e032bc6078f608888a2bda",
+    "src\\tau2_independent_ablation_live_20261117\\capped_audit.py": "54bc6c097829d0619017a08bb8e52783b31f1dd91bf00b80e50c8a743248f64f",
+    "src\\tau2_chronological_20261117\\online_study.py": "e5a8ace87da27667becb3e518fb405d862f0096c373ae82d2b8554db64b2a36b",
+    "src\\tau2_chronological_20261117\\test_chronology.py": "7c17b075ec27ca8cf875611e2fc1d5f6a2d622f1ed80699befcc1e03f8fe2de4"
+  },
+  "checks": [
+    {
+      "index": 0,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "d3f80bfbce03b9adc41ef88f2ceb96f59729ac6030d211559bc20af8edcb0524",
+      "after_hash": "11151bea7d06ec485f4d1778d965852cf8a0a7238dfa0924b3d41d2090b0c30a"
+    },
+    {
+      "index": 0,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "d3f80bfbce03b9adc41ef88f2ceb96f59729ac6030d211559bc20af8edcb0524",
+      "after_hash": "8311f4e1136e39bf5b6615fb3b56c5ea40d0ef3bf57b6d8d1dfd0a951fca7955"
+    },
+    {
+      "index": 1,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "11151bea7d06ec485f4d1778d965852cf8a0a7238dfa0924b3d41d2090b0c30a",
+      "after_hash": "370cc8567ab1173dd484869017c89b439edae6a056bddeda21be992662e8d2d4"
+    },
+    {
+      "index": 1,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "8311f4e1136e39bf5b6615fb3b56c5ea40d0ef3bf57b6d8d1dfd0a951fca7955",
+      "after_hash": "c5b2fb9f68266c45a12449b2256b24cb2da12e13cf4bb2e24a2a737e10ac12ca"
+    },
+    {
+      "index": 2,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "370cc8567ab1173dd484869017c89b439edae6a056bddeda21be992662e8d2d4",
+      "after_hash": "242a16e77f314021b1ff8c9d8b61f1f168fbf6f6ca03d81fdac3c815ea223e86"
+    },
+    {
+      "index": 2,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "c5b2fb9f68266c45a12449b2256b24cb2da12e13cf4bb2e24a2a737e10ac12ca",
+      "after_hash": "46d4a9d505c17500ad9a1f298545f278a2f1bb35339fc91258894f506cf4fc2c"
+    },
+    {
+      "index": 3,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "242a16e77f314021b1ff8c9d8b61f1f168fbf6f6ca03d81fdac3c815ea223e86",
+      "after_hash": "5115de2e5c41800f1427e69902d869dad4cf8c027425ef88e04d64b24589c046"
+    },
+    {
+      "index": 3,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "46d4a9d505c17500ad9a1f298545f278a2f1bb35339fc91258894f506cf4fc2c",
+      "after_hash": "fca9d6fcdd00eb6e7429a5d342905275aafc12298ae344933e0e5b7394ceb841"
+    },
+    {
+      "index": 4,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "5115de2e5c41800f1427e69902d869dad4cf8c027425ef88e04d64b24589c046",
+      "after_hash": "07d35890aa7c68acce75d938124bd7c488b818d80e4577c34d80f7b4a9aa85b1"
+    },
+    {
+      "index": 4,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "fca9d6fcdd00eb6e7429a5d342905275aafc12298ae344933e0e5b7394ceb841",
+      "after_hash": "bee78b1830bb14efc5b389211434c1c49c25289a96259a3cf6efeaf2708bcfe8"
+    },
+    {
+      "index": 5,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "07d35890aa7c68acce75d938124bd7c488b818d80e4577c34d80f7b4a9aa85b1",
+      "after_hash": "94845aafa8bc501a794c04784a22e16b6ec3cc8d0f667710555753eb1b965a3f"
+    },
+    {
+      "index": 5,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "bee78b1830bb14efc5b389211434c1c49c25289a96259a3cf6efeaf2708bcfe8",
+      "after_hash": "99fb1855f307fae1addf643fc0ed42633036f17f40591008cf36dd4485231a40"
+    },
+    {
+      "index": 6,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "94845aafa8bc501a794c04784a22e16b6ec3cc8d0f667710555753eb1b965a3f",
+      "after_hash": "eb6412c9b457ccbc131c5a08edf322c9c882a1fa92e4fd744b018ffc73ffacb6"
+    },
+    {
+      "index": 6,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "99fb1855f307fae1addf643fc0ed42633036f17f40591008cf36dd4485231a40",
+      "after_hash": "32efb7eb73b813e2149c308073c9a9e6126c45f53a226ec3a875b1775f9a1cbe"
+    },
+    {
+      "index": 7,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "eb6412c9b457ccbc131c5a08edf322c9c882a1fa92e4fd744b018ffc73ffacb6",
+      "after_hash": "ba5c8999673c671535514324a8feb84742020e6c83a6f965f342752af22783a0"
+    },
+    {
+      "index": 7,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "32efb7eb73b813e2149c308073c9a9e6126c45f53a226ec3a875b1775f9a1cbe",
+      "after_hash": "953afdb0e2c91092677a9ee87d4f89bb7c2a58e459989b545ce59594c1b02029"
+    },
+    {
+      "index": 8,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "ba5c8999673c671535514324a8feb84742020e6c83a6f965f342752af22783a0",
+      "after_hash": "753fae4b52ca3b3266891f70d6f16bbf7a628078c3a211dfcf5ff0f3604860bd"
+    },
+    {
+      "index": 8,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "953afdb0e2c91092677a9ee87d4f89bb7c2a58e459989b545ce59594c1b02029",
+      "after_hash": "3881a655a6514a0166f7f2734e20d068d3f407c1824b7fc28476a7e863038a61"
+    },
+    {
+      "index": 9,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": true,
+      "before_hash": "753fae4b52ca3b3266891f70d6f16bbf7a628078c3a211dfcf5ff0f3604860bd",
+      "after_hash": "90f2587add13f19ebf023ac042200a6ace1c0923292823c2c002149e6860390f"
+    },
+    {
+      "index": 9,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "3881a655a6514a0166f7f2734e20d068d3f407c1824b7fc28476a7e863038a61",
+      "after_hash": "44f3bdfea9bfde0934790466b0e2475f8d0d9b578ea67d5bd8c0ffaab984eaff"
+    },
+    {
+      "index": 10,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "90f2587add13f19ebf023ac042200a6ace1c0923292823c2c002149e6860390f",
+      "after_hash": "c69fa4e59c3d45f6b1d0403ece372565163436ae48c79dd9f5774ce3d18491b2"
+    },
+    {
+      "index": 10,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "44f3bdfea9bfde0934790466b0e2475f8d0d9b578ea67d5bd8c0ffaab984eaff",
+      "after_hash": "3928e5ca8684e2b6c2b9d83b74b511a4c9af36a032f867d521f80642762f48f0"
+    },
+    {
+      "index": 11,
+      "arm": "full_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "c69fa4e59c3d45f6b1d0403ece372565163436ae48c79dd9f5774ce3d18491b2",
+      "after_hash": "71217a85305e51a483ac528ca92aeddc88ff3190324ab44045782e6411c2444d"
+    },
+    {
+      "index": 11,
+      "arm": "frozen_learning",
+      "exact_native": true,
+      "new_calls": 0,
+      "policy_changed": false,
+      "before_hash": "3928e5ca8684e2b6c2b9d83b74b511a4c9af36a032f867d521f80642762f48f0",
+      "after_hash": "98c11b003b1aab160a185881005ab19e6eb1267f3bfd9d966e793845a956b50a"
+    }
+  ]
+}

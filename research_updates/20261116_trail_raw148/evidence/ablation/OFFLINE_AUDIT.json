@@ -1,0 +1,8055 @@
+{
+  "passed": true,
+  "n": 114,
+  "arms": 5,
+  "native_paths_or_exact_cap_stops": 570,
+  "variants": {
+    "full": {
+      "n": 114,
+      "resolved_outcomes": 114,
+      "native_scored": 114,
+      "cap_failures": 0,
+      "completed_successes": 114,
+      "remaining_unknown": 0,
+      "losses_vs_full": [],
+      "logical_calls": 3756,
+      "logical_tokens": 23850347
+    },
+    "no_permission_facts": {
+      "n": 114,
+      "resolved_outcomes": 114,
+      "native_scored": 114,
+      "cap_failures": 0,
+      "completed_successes": 113,
+      "remaining_unknown": 0,
+      "losses_vs_full": [
+        "task_97ff8a8c6c8b577d"
+      ],
+      "logical_calls": 3724,
+      "logical_tokens": 23656688
+    },
+    "no_unanswered_followup": {
+      "n": 114,
+      "resolved_outcomes": 114,
+      "native_scored": 114,
+      "cap_failures": 0,
+      "completed_successes": 114,
+      "remaining_unknown": 0,
+      "losses_vs_full": [],
+      "logical_calls": 3769,
+      "logical_tokens": 23971753
+    },
+    "no_progress_guard": {
+      "n": 114,
+      "resolved_outcomes": 114,
+      "native_scored": 112,
+      "cap_failures": 2,
+      "completed_successes": 112,
+      "remaining_unknown": 0,
+      "losses_vs_full": [
+        "task_6857410b2bbd61cd",
+        "task_97ff8a8c6c8b577d"
+      ],
+      "logical_calls": 3809,
+      "logical_tokens": 24185805
+    },
+    "no_permission_action": {
+      "n": 114,
+      "resolved_outcomes": 114,
+      "native_scored": 114,
+      "cap_failures": 0,
+      "completed_successes": 113,
+      "remaining_unknown": 0,
+      "losses_vs_full": [
+        "task_97ff8a8c6c8b577d"
+      ],
+      "logical_calls": 3764,
+      "logical_tokens": 23921181
+    }
+  },
+  "new_calls": 354,
+  "new_tokens": 2485997,
+  "unknown": 0,
+  "protocol_sha256": "4d1b14a41739ab9b9cf6233d59508b8e80a3a84aab2d0b1121aace9b97e4e0ef",
+  "summary_sha256": "bc1a3f75dc127c2121a62ae0b7a184c787db08a029eef001c017c7b17b7a1dd8",
+  "probe_sha256": "26f7ea9c84849961add3e621d1de9cd116ef2996b9529b5d9df8dcaad4155699",
+  "per_case": [
+    {
+      "index": 0,
+      "case": "task_5dd2c48310354345",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 0,
+      "case": "task_5dd2c48310354345",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 0,
+      "case": "task_5dd2c48310354345",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 0,
+      "case": "task_5dd2c48310354345",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 0,
+      "case": "task_5dd2c48310354345",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "case": "task_2ab55949613d5917",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "case": "task_2ab55949613d5917",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "case": "task_2ab55949613d5917",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "case": "task_2ab55949613d5917",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "case": "task_2ab55949613d5917",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 2,
+      "case": "task_25e67b464860a22e",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 2,
+      "case": "task_25e67b464860a22e",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 2,
+      "case": "task_25e67b464860a22e",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 2,
+      "case": "task_25e67b464860a22e",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 2,
+      "case": "task_25e67b464860a22e",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "case": "task_7a9e2e593b0cfb46",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "case": "task_7a9e2e593b0cfb46",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "case": "task_7a9e2e593b0cfb46",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "case": "task_7a9e2e593b0cfb46",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "case": "task_7a9e2e593b0cfb46",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 4,
+      "case": "task_88e3142c370899dd",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 4,
+      "case": "task_88e3142c370899dd",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 4,
+      "case": "task_88e3142c370899dd",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 4,
+      "case": "task_88e3142c370899dd",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 4,
+      "case": "task_88e3142c370899dd",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "case": "task_bf009913eef5f0ce",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "case": "task_bf009913eef5f0ce",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "case": "task_bf009913eef5f0ce",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "case": "task_bf009913eef5f0ce",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "case": "task_bf009913eef5f0ce",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 6,
+      "case": "task_44cef0fa269f41d5",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 6,
+      "case": "task_44cef0fa269f41d5",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 6,
+      "case": "task_44cef0fa269f41d5",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 6,
+      "case": "task_44cef0fa269f41d5",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 6,
+      "case": "task_44cef0fa269f41d5",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 7,
+      "case": "task_9f1414206d835ed6",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 7,
+      "case": "task_9f1414206d835ed6",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 7,
+      "case": "task_9f1414206d835ed6",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 7,
+      "case": "task_9f1414206d835ed6",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 7,
+      "case": "task_9f1414206d835ed6",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 8,
+      "case": "task_779212b045f0d9cb",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 8,
+      "case": "task_779212b045f0d9cb",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 8,
+      "case": "task_779212b045f0d9cb",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 8,
+      "case": "task_779212b045f0d9cb",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 8,
+      "case": "task_779212b045f0d9cb",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 9,
+      "case": "task_b78e5544a4e4869d",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 9,
+      "case": "task_b78e5544a4e4869d",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 9,
+      "case": "task_b78e5544a4e4869d",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 9,
+      "case": "task_b78e5544a4e4869d",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 9,
+      "case": "task_b78e5544a4e4869d",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 10,
+      "case": "task_cf33234745dc1efd",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 10,
+      "case": "task_cf33234745dc1efd",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 10,
+      "case": "task_cf33234745dc1efd",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 10,
+      "case": "task_cf33234745dc1efd",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 10,
+      "case": "task_cf33234745dc1efd",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 11,
+      "case": "task_52b4b12a5622c73a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 11,
+      "case": "task_52b4b12a5622c73a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 11,
+      "case": "task_52b4b12a5622c73a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 11,
+      "case": "task_52b4b12a5622c73a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 11,
+      "case": "task_52b4b12a5622c73a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 12,
+      "case": "task_34eff2ba1c9e46e0",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 12,
+      "case": "task_34eff2ba1c9e46e0",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 12,
+      "case": "task_34eff2ba1c9e46e0",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 12,
+      "case": "task_34eff2ba1c9e46e0",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 12,
+      "case": "task_34eff2ba1c9e46e0",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 13,
+      "case": "task_ceb48d6b504d5397",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 13,
+      "case": "task_ceb48d6b504d5397",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 13,
+      "case": "task_ceb48d6b504d5397",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 13,
+      "case": "task_ceb48d6b504d5397",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 13,
+      "case": "task_ceb48d6b504d5397",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 14,
+      "case": "task_ed7ddc26a2191eab",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 14,
+      "case": "task_ed7ddc26a2191eab",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 14,
+      "case": "task_ed7ddc26a2191eab",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 14,
+      "case": "task_ed7ddc26a2191eab",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 14,
+      "case": "task_ed7ddc26a2191eab",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 15,
+      "case": "task_9b4e8461c122aebf",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 15,
+      "case": "task_9b4e8461c122aebf",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 15,
+      "case": "task_9b4e8461c122aebf",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 15,
+      "case": "task_9b4e8461c122aebf",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 15,
+      "case": "task_9b4e8461c122aebf",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 16,
+      "case": "task_d7a5af25dfc1793c",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 16,
+      "case": "task_d7a5af25dfc1793c",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 16,
+      "case": "task_d7a5af25dfc1793c",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 16,
+      "case": "task_d7a5af25dfc1793c",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 16,
+      "case": "task_d7a5af25dfc1793c",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 17,
+      "case": "task_a9a6ab1f63db63b8",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 17,
+      "case": "task_a9a6ab1f63db63b8",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 17,
+      "case": "task_a9a6ab1f63db63b8",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 17,
+      "case": "task_a9a6ab1f63db63b8",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 17,
+      "case": "task_a9a6ab1f63db63b8",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 18,
+      "case": "task_eb796dbe93c8771b",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 18,
+      "case": "task_eb796dbe93c8771b",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 18,
+      "case": "task_eb796dbe93c8771b",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 18,
+      "case": "task_eb796dbe93c8771b",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 18,
+      "case": "task_eb796dbe93c8771b",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 19,
+      "case": "task_2011b0da54a01f60",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 19,
+      "case": "task_2011b0da54a01f60",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 19,
+      "case": "task_2011b0da54a01f60",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 19,
+      "case": "task_2011b0da54a01f60",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 19,
+      "case": "task_2011b0da54a01f60",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 20,
+      "case": "task_d29a1dc0ea85bf9a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 20,
+      "case": "task_d29a1dc0ea85bf9a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 20,
+      "case": "task_d29a1dc0ea85bf9a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 20,
+      "case": "task_d29a1dc0ea85bf9a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 20,
+      "case": "task_d29a1dc0ea85bf9a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 21,
+      "case": "task_8f913d371bb3f56a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 21,
+      "case": "task_8f913d371bb3f56a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 21,
+      "case": "task_8f913d371bb3f56a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 21,
+      "case": "task_8f913d371bb3f56a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 21,
+      "case": "task_8f913d371bb3f56a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 22,
+      "case": "task_5dae801a3529e494",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 22,
+      "case": "task_5dae801a3529e494",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 22,
+      "case": "task_5dae801a3529e494",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 22,
+      "case": "task_5dae801a3529e494",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 22,
+      "case": "task_5dae801a3529e494",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 23,
+      "case": "task_2aed9d914b19521d",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 23,
+      "case": "task_2aed9d914b19521d",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 23,
+      "case": "task_2aed9d914b19521d",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 23,
+      "case": "task_2aed9d914b19521d",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 23,
+      "case": "task_2aed9d914b19521d",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 24,
+      "case": "task_94d47fedac1ecf7c",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 24,
+      "case": "task_94d47fedac1ecf7c",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 24,
+      "case": "task_94d47fedac1ecf7c",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 24,
+      "case": "task_94d47fedac1ecf7c",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 24,
+      "case": "task_94d47fedac1ecf7c",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 25,
+      "case": "task_a2a9bd5afed13a6c",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 25,
+      "case": "task_a2a9bd5afed13a6c",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 25,
+      "case": "task_a2a9bd5afed13a6c",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 25,
+      "case": "task_a2a9bd5afed13a6c",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 25,
+      "case": "task_a2a9bd5afed13a6c",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 26,
+      "case": "task_4392871a609ca398",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 26,
+      "case": "task_4392871a609ca398",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 26,
+      "case": "task_4392871a609ca398",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 26,
+      "case": "task_4392871a609ca398",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 26,
+      "case": "task_4392871a609ca398",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 27,
+      "case": "task_7238fc9fecd1a1fc",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 27,
+      "case": "task_7238fc9fecd1a1fc",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 27,
+      "case": "task_7238fc9fecd1a1fc",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 27,
+      "case": "task_7238fc9fecd1a1fc",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 27,
+      "case": "task_7238fc9fecd1a1fc",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 28,
+      "case": "task_c99b66d7770a9c66",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 28,
+      "case": "task_c99b66d7770a9c66",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 28,
+      "case": "task_c99b66d7770a9c66",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 28,
+      "case": "task_c99b66d7770a9c66",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 28,
+      "case": "task_c99b66d7770a9c66",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 29,
+      "case": "task_dce8d5b879530ef0",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 29,
+      "case": "task_dce8d5b879530ef0",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 29,
+      "case": "task_dce8d5b879530ef0",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 29,
+      "case": "task_dce8d5b879530ef0",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 29,
+      "case": "task_dce8d5b879530ef0",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 30,
+      "case": "task_9ade1d7b5bd58854",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 30,
+      "case": "task_9ade1d7b5bd58854",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 30,
+      "case": "task_9ade1d7b5bd58854",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 30,
+      "case": "task_9ade1d7b5bd58854",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 30,
+      "case": "task_9ade1d7b5bd58854",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 31,
+      "case": "task_7a23e24c579427ec",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 31,
+      "case": "task_7a23e24c579427ec",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 31,
+      "case": "task_7a23e24c579427ec",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 31,
+      "case": "task_7a23e24c579427ec",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 31,
+      "case": "task_7a23e24c579427ec",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 32,
+      "case": "task_dc7d5707b8426927",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 32,
+      "case": "task_dc7d5707b8426927",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 32,
+      "case": "task_dc7d5707b8426927",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 32,
+      "case": "task_dc7d5707b8426927",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 32,
+      "case": "task_dc7d5707b8426927",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 33,
+      "case": "task_0de5869a0be1e775",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 33,
+      "case": "task_0de5869a0be1e775",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 33,
+      "case": "task_0de5869a0be1e775",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 33,
+      "case": "task_0de5869a0be1e775",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 33,
+      "case": "task_0de5869a0be1e775",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 34,
+      "case": "task_a6900aac7a63ca3d",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 34,
+      "case": "task_a6900aac7a63ca3d",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 34,
+      "case": "task_a6900aac7a63ca3d",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 34,
+      "case": "task_a6900aac7a63ca3d",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 34,
+      "case": "task_a6900aac7a63ca3d",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 35,
+      "case": "task_9bc7c365f7295678",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 35,
+      "case": "task_9bc7c365f7295678",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 35,
+      "case": "task_9bc7c365f7295678",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 35,
+      "case": "task_9bc7c365f7295678",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 35,
+      "case": "task_9bc7c365f7295678",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 36,
+      "case": "task_c34bda5f90d8878a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 36,
+      "case": "task_c34bda5f90d8878a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 36,
+      "case": "task_c34bda5f90d8878a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 36,
+      "case": "task_c34bda5f90d8878a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 36,
+      "case": "task_c34bda5f90d8878a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 37,
+      "case": "task_6daabc6d05eccca5",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 37,
+      "case": "task_6daabc6d05eccca5",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 37,
+      "case": "task_6daabc6d05eccca5",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 37,
+      "case": "task_6daabc6d05eccca5",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 37,
+      "case": "task_6daabc6d05eccca5",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 38,
+      "case": "task_01dcf0b37bc022b8",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 38,
+      "case": "task_01dcf0b37bc022b8",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 38,
+      "case": "task_01dcf0b37bc022b8",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 38,
+      "case": "task_01dcf0b37bc022b8",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 38,
+      "case": "task_01dcf0b37bc022b8",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 39,
+      "case": "task_e5e8080eb433a0cd",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 39,
+      "case": "task_e5e8080eb433a0cd",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 39,
+      "case": "task_e5e8080eb433a0cd",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 39,
+      "case": "task_e5e8080eb433a0cd",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 39,
+      "case": "task_e5e8080eb433a0cd",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 40,
+      "case": "task_d97ee06038d15d20",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 40,
+      "case": "task_d97ee06038d15d20",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 40,
+      "case": "task_d97ee06038d15d20",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 40,
+      "case": "task_d97ee06038d15d20",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 40,
+      "case": "task_d97ee06038d15d20",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 41,
+      "case": "task_31a8763c970ab3dc",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 41,
+      "case": "task_31a8763c970ab3dc",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 41,
+      "case": "task_31a8763c970ab3dc",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 41,
+      "case": "task_31a8763c970ab3dc",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 41,
+      "case": "task_31a8763c970ab3dc",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 42,
+      "case": "task_0d9cf7969189b2ae",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 42,
+      "case": "task_0d9cf7969189b2ae",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 42,
+      "case": "task_0d9cf7969189b2ae",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 42,
+      "case": "task_0d9cf7969189b2ae",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 42,
+      "case": "task_0d9cf7969189b2ae",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "case": "task_8fddbc8ea5aae013",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "case": "task_8fddbc8ea5aae013",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "case": "task_8fddbc8ea5aae013",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "case": "task_8fddbc8ea5aae013",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "case": "task_8fddbc8ea5aae013",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 44,
+      "case": "task_81bd24a70f2149a5",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 44,
+      "case": "task_81bd24a70f2149a5",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 44,
+      "case": "task_81bd24a70f2149a5",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 44,
+      "case": "task_81bd24a70f2149a5",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 44,
+      "case": "task_81bd24a70f2149a5",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 45,
+      "case": "task_8c73dc9d27edb52b",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 45,
+      "case": "task_8c73dc9d27edb52b",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 45,
+      "case": "task_8c73dc9d27edb52b",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 45,
+      "case": "task_8c73dc9d27edb52b",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 45,
+      "case": "task_8c73dc9d27edb52b",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 46,
+      "case": "task_7eca1c9bf123c462",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 46,
+      "case": "task_7eca1c9bf123c462",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 46,
+      "case": "task_7eca1c9bf123c462",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 46,
+      "case": "task_7eca1c9bf123c462",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 46,
+      "case": "task_7eca1c9bf123c462",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 47,
+      "case": "task_4ec83e9cae8cb60b",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 47,
+      "case": "task_4ec83e9cae8cb60b",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 47,
+      "case": "task_4ec83e9cae8cb60b",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 47,
+      "case": "task_4ec83e9cae8cb60b",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 47,
+      "case": "task_4ec83e9cae8cb60b",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 48,
+      "case": "task_0163b9a67743d535",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 48,
+      "case": "task_0163b9a67743d535",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 48,
+      "case": "task_0163b9a67743d535",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 48,
+      "case": "task_0163b9a67743d535",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 48,
+      "case": "task_0163b9a67743d535",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 49,
+      "case": "task_e01048ec7cfc9509",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 49,
+      "case": "task_e01048ec7cfc9509",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 49,
+      "case": "task_e01048ec7cfc9509",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 49,
+      "case": "task_e01048ec7cfc9509",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 49,
+      "case": "task_e01048ec7cfc9509",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 50,
+      "case": "task_294b4a26df76728a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 50,
+      "case": "task_294b4a26df76728a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 50,
+      "case": "task_294b4a26df76728a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 50,
+      "case": "task_294b4a26df76728a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 50,
+      "case": "task_294b4a26df76728a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 51,
+      "case": "task_8af4d7d8944c0f4e",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 51,
+      "case": "task_8af4d7d8944c0f4e",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 51,
+      "case": "task_8af4d7d8944c0f4e",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 51,
+      "case": "task_8af4d7d8944c0f4e",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 51,
+      "case": "task_8af4d7d8944c0f4e",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 52,
+      "case": "task_c963c6c25f4a7a19",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 52,
+      "case": "task_c963c6c25f4a7a19",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 52,
+      "case": "task_c963c6c25f4a7a19",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 52,
+      "case": "task_c963c6c25f4a7a19",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 52,
+      "case": "task_c963c6c25f4a7a19",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 53,
+      "case": "task_720a1a2e618fe5eb",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 53,
+      "case": "task_720a1a2e618fe5eb",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 53,
+      "case": "task_720a1a2e618fe5eb",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 53,
+      "case": "task_720a1a2e618fe5eb",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 53,
+      "case": "task_720a1a2e618fe5eb",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 54,
+      "case": "task_7078f97b73c91cf3",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 54,
+      "case": "task_7078f97b73c91cf3",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 54,
+      "case": "task_7078f97b73c91cf3",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 54,
+      "case": "task_7078f97b73c91cf3",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 54,
+      "case": "task_7078f97b73c91cf3",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 55,
+      "case": "task_27d460917d0529d9",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 55,
+      "case": "task_27d460917d0529d9",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 55,
+      "case": "task_27d460917d0529d9",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 55,
+      "case": "task_27d460917d0529d9",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 55,
+      "case": "task_27d460917d0529d9",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 56,
+      "case": "task_0c74eb0f125a891d",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 56,
+      "case": "task_0c74eb0f125a891d",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 56,
+      "case": "task_0c74eb0f125a891d",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 56,
+      "case": "task_0c74eb0f125a891d",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 56,
+      "case": "task_0c74eb0f125a891d",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 57,
+      "case": "task_ccb1f366efe3acf4",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 57,
+      "case": "task_ccb1f366efe3acf4",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 57,
+      "case": "task_ccb1f366efe3acf4",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 57,
+      "case": "task_ccb1f366efe3acf4",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 57,
+      "case": "task_ccb1f366efe3acf4",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 58,
+      "case": "task_dd05bfd089c09cd7",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 58,
+      "case": "task_dd05bfd089c09cd7",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 58,
+      "case": "task_dd05bfd089c09cd7",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 58,
+      "case": "task_dd05bfd089c09cd7",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 58,
+      "case": "task_dd05bfd089c09cd7",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 59,
+      "case": "task_419035b118a50b91",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 59,
+      "case": "task_419035b118a50b91",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 59,
+      "case": "task_419035b118a50b91",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 59,
+      "case": "task_419035b118a50b91",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 59,
+      "case": "task_419035b118a50b91",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 60,
+      "case": "task_b0c4b6fd174262a3",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 60,
+      "case": "task_b0c4b6fd174262a3",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 60,
+      "case": "task_b0c4b6fd174262a3",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 60,
+      "case": "task_b0c4b6fd174262a3",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 60,
+      "case": "task_b0c4b6fd174262a3",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 61,
+      "case": "task_98975e9a34860d33",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 61,
+      "case": "task_98975e9a34860d33",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 61,
+      "case": "task_98975e9a34860d33",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 61,
+      "case": "task_98975e9a34860d33",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 61,
+      "case": "task_98975e9a34860d33",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 62,
+      "case": "task_e0bbddfedf8d3be0",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 62,
+      "case": "task_e0bbddfedf8d3be0",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 62,
+      "case": "task_e0bbddfedf8d3be0",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 62,
+      "case": "task_e0bbddfedf8d3be0",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 62,
+      "case": "task_e0bbddfedf8d3be0",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 63,
+      "case": "task_3893a23231aac18a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 63,
+      "case": "task_3893a23231aac18a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 63,
+      "case": "task_3893a23231aac18a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 63,
+      "case": "task_3893a23231aac18a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 63,
+      "case": "task_3893a23231aac18a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 64,
+      "case": "task_5e4cc06d5235b3c8",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 64,
+      "case": "task_5e4cc06d5235b3c8",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 64,
+      "case": "task_5e4cc06d5235b3c8",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 64,
+      "case": "task_5e4cc06d5235b3c8",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 64,
+      "case": "task_5e4cc06d5235b3c8",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 65,
+      "case": "task_2ec351be4496fb08",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 65,
+      "case": "task_2ec351be4496fb08",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 65,
+      "case": "task_2ec351be4496fb08",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 65,
+      "case": "task_2ec351be4496fb08",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 65,
+      "case": "task_2ec351be4496fb08",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 66,
+      "case": "task_c68610810124a722",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 66,
+      "case": "task_c68610810124a722",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 66,
+      "case": "task_c68610810124a722",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 66,
+      "case": "task_c68610810124a722",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 66,
+      "case": "task_c68610810124a722",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 67,
+      "case": "task_1b3ddc08dc91a37c",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 67,
+      "case": "task_1b3ddc08dc91a37c",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 67,
+      "case": "task_1b3ddc08dc91a37c",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 67,
+      "case": "task_1b3ddc08dc91a37c",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 67,
+      "case": "task_1b3ddc08dc91a37c",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 68,
+      "case": "task_8f25add485c2ce3d",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 156129,
+      "roles": {
+        "user": 19,
+        "agent": 8
+      }
+    },
+    {
+      "index": 68,
+      "case": "task_8f25add485c2ce3d",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 117110,
+      "roles": {
+        "user": 15,
+        "agent": 6
+      }
+    },
+    {
+      "index": 68,
+      "case": "task_8f25add485c2ce3d",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 156129,
+      "roles": {
+        "user": 19,
+        "agent": 8
+      }
+    },
+    {
+      "index": 68,
+      "case": "task_8f25add485c2ce3d",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 156129,
+      "roles": {
+        "user": 19,
+        "agent": 8
+      }
+    },
+    {
+      "index": 68,
+      "case": "task_8f25add485c2ce3d",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 156129,
+      "roles": {
+        "user": 19,
+        "agent": 8
+      }
+    },
+    {
+      "index": 69,
+      "case": "task_7059ac148306e422",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 227258,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 69,
+      "case": "task_7059ac148306e422",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 227075,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 69,
+      "case": "task_7059ac148306e422",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 227258,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 69,
+      "case": "task_7059ac148306e422",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 227258,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 69,
+      "case": "task_7059ac148306e422",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 36,
+      "tokens": 227258,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 70,
+      "case": "task_f75a6e19f096f31b",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 70,
+      "case": "task_f75a6e19f096f31b",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 70,
+      "case": "task_f75a6e19f096f31b",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 70,
+      "case": "task_f75a6e19f096f31b",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 70,
+      "case": "task_f75a6e19f096f31b",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 71,
+      "case": "task_e69a03f75a6ff894",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 71,
+      "case": "task_e69a03f75a6ff894",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 71,
+      "case": "task_e69a03f75a6ff894",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 71,
+      "case": "task_e69a03f75a6ff894",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 71,
+      "case": "task_e69a03f75a6ff894",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "case": "task_2c3247b42e3b650b",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "case": "task_2c3247b42e3b650b",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "case": "task_2c3247b42e3b650b",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "case": "task_2c3247b42e3b650b",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "case": "task_2c3247b42e3b650b",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 73,
+      "case": "task_6934ada0526118ea",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 73,
+      "case": "task_6934ada0526118ea",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 73,
+      "case": "task_6934ada0526118ea",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 73,
+      "case": "task_6934ada0526118ea",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 73,
+      "case": "task_6934ada0526118ea",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 74,
+      "case": "task_78b24e95189353e4",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 74,
+      "case": "task_78b24e95189353e4",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 74,
+      "case": "task_78b24e95189353e4",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 74,
+      "case": "task_78b24e95189353e4",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 74,
+      "case": "task_78b24e95189353e4",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 75,
+      "case": "task_d84279db5ce09539",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 37,
+      "tokens": 240691,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 75,
+      "case": "task_d84279db5ce09539",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 37,
+      "tokens": 240597,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 75,
+      "case": "task_d84279db5ce09539",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 37,
+      "tokens": 240691,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 75,
+      "case": "task_d84279db5ce09539",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 37,
+      "tokens": 240691,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 75,
+      "case": "task_d84279db5ce09539",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 37,
+      "tokens": 240691,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 76,
+      "case": "task_3b8b904996e86846",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 76,
+      "case": "task_3b8b904996e86846",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 76,
+      "case": "task_3b8b904996e86846",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 76,
+      "case": "task_3b8b904996e86846",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 76,
+      "case": "task_3b8b904996e86846",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 77,
+      "case": "task_b75254b84e96d106",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 77,
+      "case": "task_b75254b84e96d106",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 77,
+      "case": "task_b75254b84e96d106",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 77,
+      "case": "task_b75254b84e96d106",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 77,
+      "case": "task_b75254b84e96d106",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 78,
+      "case": "task_8d0711e23c540602",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 171418,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 78,
+      "case": "task_8d0711e23c540602",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 186505,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 78,
+      "case": "task_8d0711e23c540602",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 171418,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 78,
+      "case": "task_8d0711e23c540602",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 171418,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 78,
+      "case": "task_8d0711e23c540602",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 171418,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "case": "task_655551db4bbbd720",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 173083,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "case": "task_655551db4bbbd720",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 172997,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "case": "task_655551db4bbbd720",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 173083,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "case": "task_655551db4bbbd720",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 173083,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "case": "task_655551db4bbbd720",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 28,
+      "tokens": 173083,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 80,
+      "case": "task_e20f2a6e585a6886",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 80,
+      "case": "task_e20f2a6e585a6886",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 80,
+      "case": "task_e20f2a6e585a6886",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 80,
+      "case": "task_e20f2a6e585a6886",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 80,
+      "case": "task_e20f2a6e585a6886",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 81,
+      "case": "task_941ff6baaa1aeefb",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 182100,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 81,
+      "case": "task_941ff6baaa1aeefb",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 182504,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 81,
+      "case": "task_941ff6baaa1aeefb",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 182100,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 81,
+      "case": "task_941ff6baaa1aeefb",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 182100,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 81,
+      "case": "task_941ff6baaa1aeefb",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 30,
+      "tokens": 182100,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "case": "task_0a1d39201f41fcea",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "case": "task_0a1d39201f41fcea",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "case": "task_0a1d39201f41fcea",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "case": "task_0a1d39201f41fcea",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "case": "task_0a1d39201f41fcea",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 83,
+      "case": "task_d9c7ca300a94fcf5",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 336237,
+      "roles": {
+        "user": 37,
+        "agent": 16
+      }
+    },
+    {
+      "index": 83,
+      "case": "task_d9c7ca300a94fcf5",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 355790,
+      "roles": {
+        "user": 37,
+        "agent": 18
+      }
+    },
+    {
+      "index": 83,
+      "case": "task_d9c7ca300a94fcf5",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 370759,
+      "roles": {
+        "user": 39,
+        "agent": 18
+      }
+    },
+    {
+      "index": 83,
+      "case": "task_d9c7ca300a94fcf5",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 397084,
+      "roles": {
+        "user": 43,
+        "agent": 18
+      }
+    },
+    {
+      "index": 83,
+      "case": "task_d9c7ca300a94fcf5",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 369977,
+      "roles": {
+        "user": 39,
+        "agent": 18
+      }
+    },
+    {
+      "index": 84,
+      "case": "task_07c8b2e141bdc3ff",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 271766,
+      "roles": {
+        "user": 34,
+        "agent": 12
+      }
+    },
+    {
+      "index": 84,
+      "case": "task_07c8b2e141bdc3ff",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 271766,
+      "roles": {
+        "user": 34,
+        "agent": 12
+      }
+    },
+    {
+      "index": 84,
+      "case": "task_07c8b2e141bdc3ff",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 271766,
+      "roles": {
+        "user": 34,
+        "agent": 12
+      }
+    },
+    {
+      "index": 84,
+      "case": "task_07c8b2e141bdc3ff",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 271766,
+      "roles": {
+        "user": 34,
+        "agent": 12
+      }
+    },
+    {
+      "index": 84,
+      "case": "task_07c8b2e141bdc3ff",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 271766,
+      "roles": {
+        "user": 34,
+        "agent": 12
+      }
+    },
+    {
+      "index": 85,
+      "case": "task_336f6dc8998592bd",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 85,
+      "case": "task_336f6dc8998592bd",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 85,
+      "case": "task_336f6dc8998592bd",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 85,
+      "case": "task_336f6dc8998592bd",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 85,
+      "case": "task_336f6dc8998592bd",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 86,
+      "case": "task_5566ab2efadbfb72",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 275319,
+      "roles": {
+        "user": 30,
+        "agent": 14
+      }
+    },
+    {
+      "index": 86,
+      "case": "task_5566ab2efadbfb72",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 287632,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 86,
+      "case": "task_5566ab2efadbfb72",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 54,
+      "tokens": 353769,
+      "roles": {
+        "user": 36,
+        "agent": 18
+      }
+    },
+    {
+      "index": 86,
+      "case": "task_5566ab2efadbfb72",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 275319,
+      "roles": {
+        "user": 30,
+        "agent": 14
+      }
+    },
+    {
+      "index": 86,
+      "case": "task_5566ab2efadbfb72",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 44,
+      "tokens": 275319,
+      "roles": {
+        "user": 30,
+        "agent": 14
+      }
+    },
+    {
+      "index": 87,
+      "case": "task_037e5ed2662417be",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 264568,
+      "roles": {
+        "user": 33,
+        "agent": 12
+      }
+    },
+    {
+      "index": 87,
+      "case": "task_037e5ed2662417be",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 39,
+      "tokens": 229343,
+      "roles": {
+        "user": 27,
+        "agent": 12
+      }
+    },
+    {
+      "index": 87,
+      "case": "task_037e5ed2662417be",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 264568,
+      "roles": {
+        "user": 33,
+        "agent": 12
+      }
+    },
+    {
+      "index": 87,
+      "case": "task_037e5ed2662417be",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 264568,
+      "roles": {
+        "user": 33,
+        "agent": 12
+      }
+    },
+    {
+      "index": 87,
+      "case": "task_037e5ed2662417be",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 264568,
+      "roles": {
+        "user": 33,
+        "agent": 12
+      }
+    },
+    {
+      "index": 88,
+      "case": "task_d6e11f77b97ade4a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 439979,
+      "roles": {
+        "user": 47,
+        "agent": 18
+      }
+    },
+    {
+      "index": 88,
+      "case": "task_d6e11f77b97ade4a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 333000,
+      "roles": {
+        "user": 38,
+        "agent": 14
+      }
+    },
+    {
+      "index": 88,
+      "case": "task_d6e11f77b97ade4a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 439979,
+      "roles": {
+        "user": 47,
+        "agent": 18
+      }
+    },
+    {
+      "index": 88,
+      "case": "task_d6e11f77b97ade4a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 439979,
+      "roles": {
+        "user": 47,
+        "agent": 18
+      }
+    },
+    {
+      "index": 88,
+      "case": "task_d6e11f77b97ade4a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 439979,
+      "roles": {
+        "user": 47,
+        "agent": 18
+      }
+    },
+    {
+      "index": 89,
+      "case": "task_c30ba31e9f81cb2a",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 269228,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 89,
+      "case": "task_c30ba31e9f81cb2a",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 43,
+      "tokens": 257896,
+      "roles": {
+        "user": 29,
+        "agent": 14
+      }
+    },
+    {
+      "index": 89,
+      "case": "task_c30ba31e9f81cb2a",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 269228,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 89,
+      "case": "task_c30ba31e9f81cb2a",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 269228,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 89,
+      "case": "task_c30ba31e9f81cb2a",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 269228,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 90,
+      "case": "task_c5a3dca0f0e82fd0",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 174049,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 90,
+      "case": "task_c5a3dca0f0e82fd0",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 174039,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 90,
+      "case": "task_c5a3dca0f0e82fd0",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 174049,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 90,
+      "case": "task_c5a3dca0f0e82fd0",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 174049,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 90,
+      "case": "task_c5a3dca0f0e82fd0",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 29,
+      "tokens": 174049,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 91,
+      "case": "task_bb2cfe7d30f22324",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 389078,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 91,
+      "case": "task_bb2cfe7d30f22324",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 389078,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 91,
+      "case": "task_bb2cfe7d30f22324",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 355169,
+      "roles": {
+        "user": 35,
+        "agent": 18
+      }
+    },
+    {
+      "index": 91,
+      "case": "task_bb2cfe7d30f22324",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 389078,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 91,
+      "case": "task_bb2cfe7d30f22324",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 389078,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 92,
+      "case": "task_668d215607c22155",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 283453,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 92,
+      "case": "task_668d215607c22155",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 283538,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 92,
+      "case": "task_668d215607c22155",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 283453,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 92,
+      "case": "task_668d215607c22155",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 48,
+      "tokens": 295990,
+      "roles": {
+        "user": 34,
+        "agent": 14
+      }
+    },
+    {
+      "index": 92,
+      "case": "task_668d215607c22155",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 46,
+      "tokens": 283453,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 93,
+      "case": "task_562fcd6904837f53",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 297292,
+      "roles": {
+        "user": 31,
+        "agent": 16
+      }
+    },
+    {
+      "index": 93,
+      "case": "task_562fcd6904837f53",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 51,
+      "tokens": 321702,
+      "roles": {
+        "user": 35,
+        "agent": 16
+      }
+    },
+    {
+      "index": 93,
+      "case": "task_562fcd6904837f53",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 297292,
+      "roles": {
+        "user": 31,
+        "agent": 16
+      }
+    },
+    {
+      "index": 93,
+      "case": "task_562fcd6904837f53",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 297292,
+      "roles": {
+        "user": 31,
+        "agent": 16
+      }
+    },
+    {
+      "index": 93,
+      "case": "task_562fcd6904837f53",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 297292,
+      "roles": {
+        "user": 31,
+        "agent": 16
+      }
+    },
+    {
+      "index": 94,
+      "case": "task_b5db3a3318c2086e",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 322555,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 94,
+      "case": "task_b5db3a3318c2086e",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 344745,
+      "roles": {
+        "user": 37,
+        "agent": 18
+      }
+    },
+    {
+      "index": 94,
+      "case": "task_b5db3a3318c2086e",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 322555,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 94,
+      "case": "task_b5db3a3318c2086e",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 322555,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 94,
+      "case": "task_b5db3a3318c2086e",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 322555,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 95,
+      "case": "task_4740f93100a8d777",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 95,
+      "case": "task_4740f93100a8d777",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 95,
+      "case": "task_4740f93100a8d777",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 95,
+      "case": "task_4740f93100a8d777",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 95,
+      "case": "task_4740f93100a8d777",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 96,
+      "case": "task_fa5b932dedf52877",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 261943,
+      "roles": {
+        "user": 27,
+        "agent": 14
+      }
+    },
+    {
+      "index": 96,
+      "case": "task_fa5b932dedf52877",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 261943,
+      "roles": {
+        "user": 27,
+        "agent": 14
+      }
+    },
+    {
+      "index": 96,
+      "case": "task_fa5b932dedf52877",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 40,
+      "tokens": 256087,
+      "roles": {
+        "user": 26,
+        "agent": 14
+      }
+    },
+    {
+      "index": 96,
+      "case": "task_fa5b932dedf52877",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 261943,
+      "roles": {
+        "user": 27,
+        "agent": 14
+      }
+    },
+    {
+      "index": 96,
+      "case": "task_fa5b932dedf52877",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 41,
+      "tokens": 261943,
+      "roles": {
+        "user": 27,
+        "agent": 14
+      }
+    },
+    {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 356957,
+      "roles": {
+        "user": 40,
+        "agent": 16
+      }
+    },
+    {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 54,
+      "tokens": 343828,
+      "roles": {
+        "user": 38,
+        "agent": 16
+      }
+    },
+    {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 356957,
+      "roles": {
+        "user": 40,
+        "agent": 16
+      }
+    },
+    {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 356957,
+      "roles": {
+        "user": 40,
+        "agent": 16
+      }
+    },
+    {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 356957,
+      "roles": {
+        "user": 40,
+        "agent": 16
+      }
+    },
+    {
+      "index": 98,
+      "case": "task_e59ba563b2d5b3a3",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 352786,
+      "roles": {
+        "user": 34,
+        "agent": 19
+      }
+    },
+    {
+      "index": 98,
+      "case": "task_e59ba563b2d5b3a3",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 352768,
+      "roles": {
+        "user": 34,
+        "agent": 19
+      }
+    },
+    {
+      "index": 98,
+      "case": "task_e59ba563b2d5b3a3",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 352786,
+      "roles": {
+        "user": 34,
+        "agent": 19
+      }
+    },
+    {
+      "index": 98,
+      "case": "task_e59ba563b2d5b3a3",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 352786,
+      "roles": {
+        "user": 34,
+        "agent": 19
+      }
+    },
+    {
+      "index": 98,
+      "case": "task_e59ba563b2d5b3a3",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 352786,
+      "roles": {
+        "user": 34,
+        "agent": 19
+      }
+    },
+    {
+      "index": 99,
+      "case": "task_89681c70f58cce60",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 366635,
+      "roles": {
+        "user": 38,
+        "agent": 17
+      }
+    },
+    {
+      "index": 99,
+      "case": "task_89681c70f58cce60",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 366635,
+      "roles": {
+        "user": 38,
+        "agent": 17
+      }
+    },
+    {
+      "index": 99,
+      "case": "task_89681c70f58cce60",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 63,
+      "tokens": 430325,
+      "roles": {
+        "user": 44,
+        "agent": 19
+      }
+    },
+    {
+      "index": 99,
+      "case": "task_89681c70f58cce60",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 366635,
+      "roles": {
+        "user": 38,
+        "agent": 17
+      }
+    },
+    {
+      "index": 99,
+      "case": "task_89681c70f58cce60",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 366635,
+      "roles": {
+        "user": 38,
+        "agent": 17
+      }
+    },
+    {
+      "index": 100,
+      "case": "task_6d464a8d9c99158b",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 278578,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 100,
+      "case": "task_6d464a8d9c99158b",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 282610,
+      "roles": {
+        "user": 30,
+        "agent": 15
+      }
+    },
+    {
+      "index": 100,
+      "case": "task_6d464a8d9c99158b",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 278578,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 100,
+      "case": "task_6d464a8d9c99158b",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 54,
+      "tokens": 339649,
+      "roles": {
+        "user": 39,
+        "agent": 15
+      }
+    },
+    {
+      "index": 100,
+      "case": "task_6d464a8d9c99158b",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 45,
+      "tokens": 278578,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 101,
+      "case": "task_0bf32c3e33f77f21",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 351197,
+      "roles": {
+        "user": 42,
+        "agent": 13
+      }
+    },
+    {
+      "index": 101,
+      "case": "task_0bf32c3e33f77f21",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 42,
+      "tokens": 251954,
+      "roles": {
+        "user": 33,
+        "agent": 9
+      }
+    },
+    {
+      "index": 101,
+      "case": "task_0bf32c3e33f77f21",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 351197,
+      "roles": {
+        "user": 42,
+        "agent": 13
+      }
+    },
+    {
+      "index": 101,
+      "case": "task_0bf32c3e33f77f21",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 351197,
+      "roles": {
+        "user": 42,
+        "agent": 13
+      }
+    },
+    {
+      "index": 101,
+      "case": "task_0bf32c3e33f77f21",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 351197,
+      "roles": {
+        "user": 42,
+        "agent": 13
+      }
+    },
+    {
+      "index": 102,
+      "case": "task_efbb79a212d8cbf7",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 363559,
+      "roles": {
+        "user": 40,
+        "agent": 18
+      }
+    },
+    {
+      "index": 102,
+      "case": "task_efbb79a212d8cbf7",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 321685,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 102,
+      "case": "task_efbb79a212d8cbf7",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 357175,
+      "roles": {
+        "user": 39,
+        "agent": 18
+      }
+    },
+    {
+      "index": 102,
+      "case": "task_efbb79a212d8cbf7",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 363559,
+      "roles": {
+        "user": 40,
+        "agent": 18
+      }
+    },
+    {
+      "index": 102,
+      "case": "task_efbb79a212d8cbf7",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 363559,
+      "roles": {
+        "user": 40,
+        "agent": 18
+      }
+    },
+    {
+      "index": 103,
+      "case": "task_1bdd1fa6a67b0f5c",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 391118,
+      "roles": {
+        "user": 41,
+        "agent": 20
+      }
+    },
+    {
+      "index": 103,
+      "case": "task_1bdd1fa6a67b0f5c",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 391118,
+      "roles": {
+        "user": 41,
+        "agent": 20
+      }
+    },
+    {
+      "index": 103,
+      "case": "task_1bdd1fa6a67b0f5c",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 391118,
+      "roles": {
+        "user": 41,
+        "agent": 20
+      }
+    },
+    {
+      "index": 103,
+      "case": "task_1bdd1fa6a67b0f5c",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 391118,
+      "roles": {
+        "user": 41,
+        "agent": 20
+      }
+    },
+    {
+      "index": 103,
+      "case": "task_1bdd1fa6a67b0f5c",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 391118,
+      "roles": {
+        "user": 41,
+        "agent": 20
+      }
+    },
+    {
+      "index": 104,
+      "case": "task_25c3df65ab9de74f",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 39,
+      "tokens": 268356,
+      "roles": {
+        "user": 23,
+        "agent": 16
+      }
+    },
+    {
+      "index": 104,
+      "case": "task_25c3df65ab9de74f",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 37,
+      "tokens": 252267,
+      "roles": {
+        "user": 22,
+        "agent": 15
+      }
+    },
+    {
+      "index": 104,
+      "case": "task_25c3df65ab9de74f",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 39,
+      "tokens": 268356,
+      "roles": {
+        "user": 23,
+        "agent": 16
+      }
+    },
+    {
+      "index": 104,
+      "case": "task_25c3df65ab9de74f",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 39,
+      "tokens": 268356,
+      "roles": {
+        "user": 23,
+        "agent": 16
+      }
+    },
+    {
+      "index": 104,
+      "case": "task_25c3df65ab9de74f",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 39,
+      "tokens": 268356,
+      "roles": {
+        "user": 23,
+        "agent": 16
+      }
+    },
+    {
+      "index": 105,
+      "case": "task_1960430951e453bd",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 380752,
+      "roles": {
+        "user": 40,
+        "agent": 17
+      }
+    },
+    {
+      "index": 105,
+      "case": "task_1960430951e453bd",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 63,
+      "tokens": 431198,
+      "roles": {
+        "user": 44,
+        "agent": 19
+      }
+    },
+    {
+      "index": 105,
+      "case": "task_1960430951e453bd",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 380752,
+      "roles": {
+        "user": 40,
+        "agent": 17
+      }
+    },
+    {
+      "index": 105,
+      "case": "task_1960430951e453bd",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 380752,
+      "roles": {
+        "user": 40,
+        "agent": 17
+      }
+    },
+    {
+      "index": 105,
+      "case": "task_1960430951e453bd",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 380752,
+      "roles": {
+        "user": 40,
+        "agent": 17
+      }
+    },
+    {
+      "index": 106,
+      "case": "task_a6ede7a7dadecdf7",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 375341,
+      "roles": {
+        "user": 38,
+        "agent": 18
+      }
+    },
+    {
+      "index": 106,
+      "case": "task_a6ede7a7dadecdf7",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 58,
+      "tokens": 393297,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 106,
+      "case": "task_a6ede7a7dadecdf7",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 375341,
+      "roles": {
+        "user": 38,
+        "agent": 18
+      }
+    },
+    {
+      "index": 106,
+      "case": "task_a6ede7a7dadecdf7",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 375341,
+      "roles": {
+        "user": 38,
+        "agent": 18
+      }
+    },
+    {
+      "index": 106,
+      "case": "task_a6ede7a7dadecdf7",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 56,
+      "tokens": 375341,
+      "roles": {
+        "user": 38,
+        "agent": 18
+      }
+    },
+    {
+      "index": 107,
+      "case": "task_8f0e7317eaa65689",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 53,
+      "tokens": 338541,
+      "roles": {
+        "user": 37,
+        "agent": 16
+      }
+    },
+    {
+      "index": 107,
+      "case": "task_8f0e7317eaa65689",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 55,
+      "tokens": 359528,
+      "roles": {
+        "user": 37,
+        "agent": 18
+      }
+    },
+    {
+      "index": 107,
+      "case": "task_8f0e7317eaa65689",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 336008,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 107,
+      "case": "task_8f0e7317eaa65689",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 62,
+      "tokens": 409867,
+      "roles": {
+        "user": 43,
+        "agent": 19
+      }
+    },
+    {
+      "index": 107,
+      "case": "task_8f0e7317eaa65689",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 57,
+      "tokens": 372676,
+      "roles": {
+        "user": 39,
+        "agent": 18
+      }
+    },
+    {
+      "index": 108,
+      "case": "task_6857410b2bbd61cd",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 51,
+      "tokens": 325599,
+      "roles": {
+        "user": 36,
+        "agent": 15
+      }
+    },
+    {
+      "index": 108,
+      "case": "task_6857410b2bbd61cd",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 51,
+      "tokens": 329151,
+      "roles": {
+        "user": 35,
+        "agent": 16
+      }
+    },
+    {
+      "index": 108,
+      "case": "task_6857410b2bbd61cd",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 51,
+      "tokens": 325599,
+      "roles": {
+        "user": 36,
+        "agent": 15
+      }
+    },
+    {
+      "index": 108,
+      "case": "task_6857410b2bbd61cd",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "budget_exhausted",
+      "official_ALL_reward": null,
+      "calls": 72,
+      "tokens": 460567
+    },
+    {
+      "index": 108,
+      "case": "task_6857410b2bbd61cd",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 52,
+      "tokens": 331553,
+      "roles": {
+        "user": 37,
+        "agent": 15
+      }
+    },
+    {
+      "index": 109,
+      "case": "task_97ff8a8c6c8b577d",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 410367,
+      "roles": {
+        "user": 47,
+        "agent": 18
+      }
+    },
+    {
+      "index": 109,
+      "case": "task_97ff8a8c6c8b577d",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 0.0,
+      "calls": 62,
+      "tokens": 394353,
+      "roles": {
+        "user": 43,
+        "agent": 19
+      }
+    },
+    {
+      "index": 109,
+      "case": "task_97ff8a8c6c8b577d",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 64,
+      "tokens": 403793,
+      "roles": {
+        "user": 46,
+        "agent": 18
+      }
+    },
+    {
+      "index": 109,
+      "case": "task_97ff8a8c6c8b577d",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "budget_exhausted",
+      "official_ALL_reward": null,
+      "calls": 69,
+      "tokens": 405076
+    },
+    {
+      "index": 109,
+      "case": "task_97ff8a8c6c8b577d",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 0.0,
+      "calls": 64,
+      "tokens": 407372,
+      "roles": {
+        "user": 45,
+        "agent": 19
+      }
+    },
+    {
+      "index": 110,
+      "case": "task_034c244c0cd288fe",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 60,
+      "tokens": 407975,
+      "roles": {
+        "user": 44,
+        "agent": 16
+      }
+    },
+    {
+      "index": 110,
+      "case": "task_034c244c0cd288fe",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 62,
+      "tokens": 429653,
+      "roles": {
+        "user": 44,
+        "agent": 18
+      }
+    },
+    {
+      "index": 110,
+      "case": "task_034c244c0cd288fe",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 60,
+      "tokens": 407975,
+      "roles": {
+        "user": 44,
+        "agent": 16
+      }
+    },
+    {
+      "index": 110,
+      "case": "task_034c244c0cd288fe",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 60,
+      "tokens": 407975,
+      "roles": {
+        "user": 44,
+        "agent": 16
+      }
+    },
+    {
+      "index": 110,
+      "case": "task_034c244c0cd288fe",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 60,
+      "tokens": 407975,
+      "roles": {
+        "user": 44,
+        "agent": 16
+      }
+    },
+    {
+      "index": 111,
+      "case": "task_707f18ce1d836480",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 67,
+      "tokens": 444241,
+      "roles": {
+        "user": 49,
+        "agent": 18
+      }
+    },
+    {
+      "index": 111,
+      "case": "task_707f18ce1d836480",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 67,
+      "tokens": 447169,
+      "roles": {
+        "user": 47,
+        "agent": 20
+      }
+    },
+    {
+      "index": 111,
+      "case": "task_707f18ce1d836480",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 67,
+      "tokens": 444241,
+      "roles": {
+        "user": 49,
+        "agent": 18
+      }
+    },
+    {
+      "index": 111,
+      "case": "task_707f18ce1d836480",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 67,
+      "tokens": 444241,
+      "roles": {
+        "user": 49,
+        "agent": 18
+      }
+    },
+    {
+      "index": 111,
+      "case": "task_707f18ce1d836480",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 67,
+      "tokens": 444241,
+      "roles": {
+        "user": 49,
+        "agent": 18
+      }
+    },
+    {
+      "index": 112,
+      "case": "task_22efb30e61ce6e16",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 448583,
+      "roles": {
+        "user": 48,
+        "agent": 17
+      }
+    },
+    {
+      "index": 112,
+      "case": "task_22efb30e61ce6e16",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 61,
+      "tokens": 418457,
+      "roles": {
+        "user": 44,
+        "agent": 17
+      }
+    },
+    {
+      "index": 112,
+      "case": "task_22efb30e61ce6e16",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 448583,
+      "roles": {
+        "user": 48,
+        "agent": 17
+      }
+    },
+    {
+      "index": 112,
+      "case": "task_22efb30e61ce6e16",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 448583,
+      "roles": {
+        "user": 48,
+        "agent": 17
+      }
+    },
+    {
+      "index": 112,
+      "case": "task_22efb30e61ce6e16",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 65,
+      "tokens": 448583,
+      "roles": {
+        "user": 48,
+        "agent": 17
+      }
+    },
+    {
+      "index": 113,
+      "case": "task_571c52b01d6ba6b6",
+      "variant": "full",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 74,
+      "tokens": 518778,
+      "roles": {
+        "user": 47,
+        "agent": 27
+      }
+    },
+    {
+      "index": 113,
+      "case": "task_571c52b01d6ba6b6",
+      "variant": "no_permission_facts",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 74,
+      "tokens": 518919,
+      "roles": {
+        "user": 47,
+        "agent": 27
+      }
+    },
+    {
+      "index": 113,
+      "case": "task_571c52b01d6ba6b6",
+      "variant": "no_unanswered_followup",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 74,
+      "tokens": 518778,
+      "roles": {
+        "user": 47,
+        "agent": 27
+      }
+    },
+    {
+      "index": 113,
+      "case": "task_571c52b01d6ba6b6",
+      "variant": "no_progress_guard",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 74,
+      "tokens": 518778,
+      "roles": {
+        "user": 47,
+        "agent": 27
+      }
+    },
+    {
+      "index": 113,
+      "case": "task_571c52b01d6ba6b6",
+      "variant": "no_permission_action",
+      "exact_replay": true,
+      "status": "native_scored",
+      "official_ALL_reward": 1.0,
+      "calls": 74,
+      "tokens": 518778,
+      "roles": {
+        "user": 47,
+        "agent": 27
+      }
+    }
+  ],
+  "actual_cost_cny": null,
+  "independent_online_stream": false,
+  "scope": "Each arm disables exactly one mechanism relative to the same full114 candidate. full is an equality canary; no_permission_action also has a previous complete113 reference. No cumulative deletion and no label-conditioned policy selection.",
+  "native_score_caveat": "Keep official ALL null for cap-exhausted nonterminal paths; report native-scored coverage and environment-only diagnostic separately. Never fill a fake native score.",
+  "distinction": "Engineering mechanism ablations only. Core explanation-graph/local-competition/RSI removals and chronological learning validation remain separate required work."
+}

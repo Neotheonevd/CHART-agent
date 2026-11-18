@@ -1,0 +1,39 @@
+{
+  "n": 184,
+  "calibration_n": 48,
+  "evaluation_n": 136,
+  "arms": [
+    "compact",
+    "expanded",
+    "missing_step_only",
+    "learned",
+    "learning_removed"
+  ],
+  "code": {
+    "src/who_evidence_routing_20261118/policy.py": "7dd1af2fb24d2af2ba8372037a49a0073611e51d52b7f81f6e463a8f96492a5d",
+    "src/who_evidence_routing_20261118/scoring.py": "b9512b5e9e55d26cd70c9eaa5cbdafd871ad624bfd3233b1699b7773075f14b3",
+    "src/who_evidence_routing_20261118/study.py": "bf834ca54bc830c1eed2cbadcbdc25dd0399b51b29ca6a554abec0bdb02b8a68",
+    "src/who_evidence_routing_20261118/test_routing.py": "f447956ecb862baeb7c3aa13279a23d7c0ae02a02cdf2e6dd91c43b7ae009d35"
+  },
+  "source_protocol": "2e7ca5487ce2eeca251a64d85f5e46b53debb2efb1a6d3700d8f1899bdd61af4",
+  "source_audit": "c959a354c06a813368643eb96f2d416edc842e5c747b6fcdcd1c145b22228eb8",
+  "source_cohort": "886755e65f81b06c0f12ae457e19be0aa00dccb5dc501a93eac4881c301811a6",
+  "public_cohort": "edb467df32f2228aa0fef77c19e8333507e35c092caa1e007fde772eaee6127c",
+  "order": "Hash order fixed in code. Select 24 cases per source group for calibration. Remaining136 are untouched by this training path. All184 are previously exposed public development tasks.",
+  "feature": "Does at least one nonempty catalog step lack all original excerpt or terminal-window coverage in the frozen base proposer? Computed before current case responses.",
+  "feedback": "After selected path only: one point for a verified directed producer-consumer receipt, one for a source-bound handoff. No correctness labels, rewards, unchosen results or test-time updates.",
+  "policy": "Balance exploration by route within each coverage category on48 calibration tasks. Freeze the smoothed per-category evidence rates. For later cases choose the larger rate if both have at least two observations; ties/default use the compact proposer.",
+  "removal": "learning_removed uses the identical48 choices and observations. On136 evaluation tasks it ignores the estimated rates and always uses compact. The compact, expanded and missing_step_only static controls show absolute and compute effects.",
+  "cache": "Use only exact requests to the original frozen solver and completed, hash-verified native DeepSeek responses. An absent response or mismatched request fails the study. Invalid complete outputs retain their miss.",
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "post_seed_calls": 3,
+  "max_post_seed_logical_tokens": 200000,
+  "primary": "Paired Joint on136 evaluation tasks versus learning_removed, then versus compact. Also report individual Who and When, all184, calibration, paired wins/losses, logical calls/tokens including seeds. A tie is no observed accuracy gain.",
+  "no_selection": "The separate scorer opens truth after all predictions, route choices and trained state are sealed. No tuning or alternate split based on the reported score.",
+  "independent_sampling": false,
+  "new_api_calls": 0,
+  "actual_cost_cny": null
+}

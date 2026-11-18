@@ -1,0 +1,19 @@
+{
+  "n": 184,
+  "source_audit": "c959a354c06a813368643eb96f2d416edc842e5c747b6fcdcd1c145b22228eb8",
+  "code": {
+    "candidate.py": "d99d8249879108be543ab00bbf503a65a3f8748a12dabceaf8cd4f93e967c9fc",
+    "decision.py": "8f954fb5c1d6da1c97af32f02acf9759b71da92ca713d6552ac8ee5f0d151fbe",
+    "preflight.py": "a2ddc414f117502ff767d384e7dd7f02fbfbf2bda6b4813b725800aecfbd447a",
+    "test_decision.py": "37c94fb91e097bee1072b97f726f9d0250ea360804f88d3d57eba4cbda5b1013"
+  },
+  "stages": [
+    "unchanged archived proposer",
+    "symmetric Reader",
+    "symmetric Judger"
+  ],
+  "permissions": "Identical original trace windows and two directed reads. Drop role-revealing incumbent rationale and challenger hypothesis in both new prompts. Read-source visibility can still hint at original roles.",
+  "cases": "One invalid seed retains its original unresolved status; all executable cases included.",
+  "fixture": "Explicit unknown/unknown for new Reader/Judger slots, solely to test execution. No candidate scores or paid calls.",
+  "resource": "Three post-seed slots; output2048; 200000 per case. Both new requests always checked with the native provider. Future live Judges must be budget-checked again with their real Reader graphs."
+}

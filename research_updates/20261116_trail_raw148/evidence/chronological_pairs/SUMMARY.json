@@ -1,0 +1,46 @@
+{
+  "scheduled_pairs": 114,
+  "completed_pairs": 97,
+  "remaining_pairs": 17,
+  "error": null,
+  "arms": {
+    "full_learning": {
+      "n": 114,
+      "scored": 97,
+      "successes": 97,
+      "logical_calls": 2786,
+      "logical_tokens": 17470984,
+      "policy_updates": 3,
+      "before_differs_from_old": 28,
+      "all_prefix_reused": 97
+    },
+    "frozen_learning": {
+      "n": 114,
+      "scored": 97,
+      "successes": 97,
+      "logical_calls": 2793,
+      "logical_tokens": 17576386,
+      "policy_updates": 0,
+      "before_differs_from_old": 96,
+      "all_prefix_reused": 88
+    }
+  },
+  "learning_pair": {
+    "wins": [],
+    "losses": [],
+    "ties": 97
+  },
+  "original_pair": {
+    "wins": [
+      "task_d9c7ca300a94fcf5"
+    ],
+    "losses": [],
+    "ties": 96
+  },
+  "new_calls": 268,
+  "new_tokens": 1777309,
+  "unknown_reserved_tokens": 0,
+  "chronological_own_state": true,
+  "independently_sampled": false,
+  "actual_cost_cny": null
+}
