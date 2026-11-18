@@ -1,0 +1,927 @@
+{
+  "n": 50,
+  "scores_sha256": "9305505fb94dec84e47afb283e59a24fd55bee0dd9713e31e14dc51f17d21bed",
+  "plan_sha256": "5f0cadfb233c0cdb9fb95c261a1f8d4909e664aebb6fb876a4e0f1c1363546f2",
+  "counts": {
+    "db1_comm1": 30,
+    "db0_comm1": 17,
+    "db_failure_without_successful_write": 5,
+    "db0_comm0": 3
+  },
+  "missing_write_names_on_db_failures": {
+    "send_certificate": 2,
+    "cancel_reservation": 4,
+    "update_reservation_flights": 4,
+    "book_reservation": 2,
+    "update_reservation_baggages": 1
+  },
+  "individual_deletions": 46,
+  "tasks_helped_by_any_one_deletion": [
+    "1",
+    "9",
+    "18",
+    "27",
+    "43"
+  ],
+  "tasks_harmed_by_any_one_deletion": [
+    "8",
+    "12",
+    "16",
+    "17",
+    "19",
+    "20",
+    "22",
+    "24",
+    "25",
+    "30",
+    "40",
+    "42"
+  ],
+  "archives": {
+    "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "agent": "claude-3-7-sonnet-20250219",
+      "user": "gpt-4.1-2025-04-14",
+      "run_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+      "archive_sha256": "40a2c6a246eab27db5cdefda895fbe7f44be78a23d300817248534aa606d66de",
+      "same_tasks_and_policy": true,
+      "matched_seed": 626729,
+      "matched_seed_successes": 27.0,
+      "successes_by_seed": {
+        "626729": 27.0,
+        "373753": 25.0,
+        "361454": 25.0,
+        "1567": 23.0
+      },
+      "total_n": 200
+    },
+    "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "agent": "gpt-4.1-2025-04-14",
+      "user": "gpt-4.1-2025-04-14",
+      "run_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+      "archive_sha256": "31d19e79b8ddc5934a60701f913ff5fefb41dee5e68f7b813c26254ab2e2d5c8",
+      "same_tasks_and_policy": true,
+      "matched_seed": 626729,
+      "matched_seed_successes": 29.0,
+      "successes_by_seed": {
+        "626729": 29.0,
+        "373753": 27.0,
+        "361454": 30.0,
+        "1567": 26.0
+      },
+      "total_n": 200
+    },
+    "gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json": {
+      "agent": "gpt-4.1-mini-2025-04-14",
+      "user": "gpt-4.1-2025-04-14",
+      "run_commit": "ade39493be54aad326a4c65295f77fe09780329b",
+      "archive_sha256": "41788956547a100fb8e34baf159f36dd1f07f0765798a5fdaf917576c5dba9d0",
+      "same_tasks_and_policy": true,
+      "matched_seed": 626729,
+      "matched_seed_successes": 25.0,
+      "successes_by_seed": {
+        "626729": 25.0,
+        "373753": 26.0,
+        "361454": 25.0,
+        "1567": 25.0
+      },
+      "total_n": 200
+    },
+    "o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json": {
+      "agent": "o4-mini-2025-04-16",
+      "user": "gpt-4.1-2025-04-14",
+      "run_commit": "c30d59aaa71c65f9b9eb6a8f8636b48945028fcf",
+      "archive_sha256": "6a3a354c9bce42b52905af096e9cea6f555548acbb17b567fd403c356df7b4ec",
+      "same_tasks_and_policy": true,
+      "matched_seed": 626729,
+      "matched_seed_successes": 28.0,
+      "successes_by_seed": {
+        "626729": 28.0,
+        "373753": 31.0,
+        "361454": 33.0,
+        "1567": 26.0
+      },
+      "total_n": 200
+    }
+  },
+  "per_task": [
+    {
+      "task": "0",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "1",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 16,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 1,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "2",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "send_certificate"
+      ],
+      "deletions": []
+    },
+    {
+      "task": "3",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "4",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "5",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "6",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "7",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 0,
+      "missing_expected_write_names": [
+        "cancel_reservation"
+      ],
+      "deletions": [
+        {
+          "message": 25,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "8",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "9",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 15,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 27,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 1,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "10",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "11",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 0,
+      "missing_expected_write_names": [
+        "update_reservation_flights"
+      ],
+      "deletions": [
+        {
+          "message": 12,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 21,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": false,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "12",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "update_reservation_baggages",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "13",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "14",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 0,
+      "missing_expected_write_names": [
+        "book_reservation",
+        "cancel_reservation"
+      ],
+      "deletions": []
+    },
+    {
+      "task": "15",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "16",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 14,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "17",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 2
+        },
+        {
+          "message": 20,
+          "ordinal": 0,
+          "tool": "update_reservation_passengers",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 1
+        },
+        {
+          "message": 22,
+          "ordinal": 0,
+          "tool": "update_reservation_baggages",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "18",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 40,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 1
+        },
+        {
+          "message": 42,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 44,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 46,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 48,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 50,
+          "ordinal": 0,
+          "tool": "update_reservation_baggages",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 1,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "19",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "20",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 30,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "21",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 21,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": false,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 29,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": false,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 35,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 1
+        },
+        {
+          "message": 37,
+          "ordinal": 0,
+          "tool": "update_reservation_baggages",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "22",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 20,
+          "ordinal": 0,
+          "tool": "update_reservation_passengers",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 2
+        },
+        {
+          "message": 22,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 1
+        },
+        {
+          "message": 24,
+          "ordinal": 0,
+          "tool": "update_reservation_baggages",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "23",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "book_reservation"
+      ],
+      "deletions": [
+        {
+          "message": 10,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "24",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 28,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "25",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 14,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": false,
+          "fixed_suffix_reward": 1,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 21,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "26",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "27",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 38,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 1,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 42,
+          "ordinal": 0,
+          "tool": "send_certificate",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "28",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "29",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "update_reservation_baggages",
+        "update_reservation_flights"
+      ],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "30",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 14,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "31",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "32",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "update_reservation_flights"
+      ],
+      "deletions": []
+    },
+    {
+      "task": "33",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 15,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 2
+        },
+        {
+          "message": 25,
+          "ordinal": 0,
+          "tool": "update_reservation_baggages",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "34",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "35",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 26,
+          "ordinal": 0,
+          "tool": "book_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "36",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "37",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "cancel_reservation"
+      ],
+      "deletions": [
+        {
+          "message": 21,
+          "ordinal": 0,
+          "tool": "update_reservation_flights",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "38",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "send_certificate"
+      ],
+      "deletions": []
+    },
+    {
+      "task": "39",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 18,
+          "ordinal": 1,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "40",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 10,
+          "ordinal": 0,
+          "tool": "update_reservation_passengers",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "41",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "42",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 18,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        },
+        {
+          "message": 20,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 0,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "43",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": [
+        {
+          "message": 25,
+          "ordinal": 0,
+          "tool": "cancel_reservation",
+          "executed_without_tool_error": true,
+          "fixed_suffix_reward": 1,
+          "later_feedback_changes": 0
+        }
+      ]
+    },
+    {
+      "task": "44",
+      "native_reward": 0,
+      "db": 0,
+      "communication": 1,
+      "missing_expected_write_names": [
+        "cancel_reservation",
+        "update_reservation_flights"
+      ],
+      "deletions": []
+    },
+    {
+      "task": "45",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "46",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "47",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "48",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    },
+    {
+      "task": "49",
+      "native_reward": 1,
+      "db": 1,
+      "communication": 1,
+      "missing_expected_write_names": [],
+      "deletions": []
+    }
+  ],
+  "new_model_calls": 0
+}
