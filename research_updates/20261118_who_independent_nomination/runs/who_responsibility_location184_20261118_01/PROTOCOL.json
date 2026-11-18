@@ -1,0 +1,37 @@
+{
+  "n": 184,
+  "calibration": 48,
+  "evaluation": 136,
+  "code": {
+    "scripts/who_responsibility_location_20261118/score.py": "db0be559c193e17824d62262f1a9a46b3a7d7bb782919f5e3c52c1a2adb2e9d2",
+    "scripts/who_responsibility_location_20261118/study.py": "4db853159b465a2e3a9ca3512df434cced9aad16ba175923ff3bd1d49bee2241",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/responsibility_location.py": "d5c22246755b41a05692986afd3600f74058734c3a917a6f07a92d8b3602273c",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_responsibility_location.py": "f21f5ba7bfdeb780acc7697502cc3628d6ddbfa8b11e761734978f0ac79e6065"
+  },
+  "source_code": {
+    "scripts/who_independent_nomination_20261118/score.py": "ab7f08cd7771c7ae2c25e9be239c67b8730f885ec239dedc8c2992dd5545229c",
+    "scripts/who_independent_nomination_20261118/study.py": "b8ef6296427f7bc4b924ab013f0ed2f8f33898f0f46a92fd8a09122df654718e",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/independent_nomination.py": "11e38297fbe70cd811325816667af84ac4a9c987325f335f9598b516b1667de8",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_independent_nomination.py": "1a75efbcc56e8afa498be0fb0a5094ec5cee1fd2b4553cc90542a07d345ed151",
+    "scripts/who_outcome_review_20261118/study.py": "392d5894c52276c2d24a6c158744671eb64e9caf5b91790b0582639768b181c9"
+  },
+  "parent_outcomes": "3fc1b891a95f310121751f3e15e789e708403a37f061c8629808339b161523b1",
+  "parent_plans": "fdb0150ac23f441eed8f80db0ec30abec4ad1752545b2bf95fe5703f5224aeeb",
+  "cohort_sha256": "da848e7c02a6d1b704cb52831a60ad4e1e3f15f5bf3d8b09b025436dacea2d4e",
+  "arms": [
+    "full",
+    "without_component_experience",
+    "single_signal_allowed",
+    "mismatch_only",
+    "reference"
+  ],
+  "method": "Re-execute the compact terminal-routed parent. Only its retained executable seed can be revised. Compare the reported source step with every nonempty original step of the named actor. Evidence is restricted to the complete public history already in the structured seed request. The reported step can win a speaker correction or another turn can win a location correction.",
+  "retrieval": "Use up to two initial sentences of the responsibility explanation with explicit step/turn numbers removed. One retriever matches original quotes, identifiers and distinctive four-token phrases unique among competing turns; count non-overlapping query spans. The other uses within-pool BM25, k1=1.2, b=0.75, requires a top score above 1.5 times the runner-up, and two distinguishing words within 200 characters. A conflict abstains.",
+  "comparison": "For an already consistent actor/step, protect an original step with a strong quote. Require additional support for a move from the existing conditional proposer, a distinctive quoted literal, or two non-overlapping exact spans. Static policy requires the two retrievers to agree. Native ReadCheckpoint registers every actual correction.",
+  "experience": "First48 use the static policy. Each calibration case can contribute one source-localization example from its actual verified Reader relation. For changed_input locate the producer; for own_decision locate the consumer. The source's registered actor is given, the Reader finding is the search query, and the frozen seed step is the comparison coordinate. Only after retrieval is the verified action step released to the update. It is a trace source label, not the benchmark responsibility annotation.",
+  "update": "For each non-conflicting retriever signature count source-location wins/losses relative to preserving the seed step. On136 frozen evaluation cases, net +2 enables a signature, net -2 disables it; otherwise use the static rule. without_component_experience never uses the calibrated counts. single_signal_allowed allows either uncontested retriever. mismatch_only applies the learned method solely to actor/step inconsistencies.",
+  "resource": "Identical frozen model inputs and responses, calls and tokens per case in every arm. Additional local comparisons across already displayed events and source registrations are counted separately. Original role/step annotation files are opened only after all predictions are sealed and independently replayed.",
+  "primary": "Full Joint vs73 on all184; learned vs without_component_experience on136; report corrections, source types, cost and all gains/losses. Public development and historical model calls.",
+  "new_calls": 0
+}
