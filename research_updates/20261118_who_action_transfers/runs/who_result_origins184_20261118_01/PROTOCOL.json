@@ -1,0 +1,38 @@
+{
+  "code": {
+    "scripts/who_decision_delivery_20261118/trial.py": "083482e4f22f3ee3091a8a37983a3d58c1d239b190c28f2ff3a79e29ccb161b2",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/result_origins.py": "93da8be40ffca40ae1ac4be74dbaaebef77c80f570d369c40db62c14d188262d",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/arithmetic_evidence.py": "44262d39446192d02b7d48d9196acf5752a2987baa08b20a6f97ea782725a5d9",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/artifact_evidence.py": "77785e18535159145e495ec9e756ab77f177fbc169b38447df20e7e4d6698a46",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/material_provenance.py": "ca154fccc1a25bb8e071ddf6c14ec5c38631ce5fe5224e321f7b7811f8dad236",
+    "scripts/who_result_origins_20261118/interventions.py": "6f9e71531a5eb42660306d97029830ecd7c650ff6b027602af7123acc5677ed3",
+    "scripts/who_result_origins_20261118/result_trial.py": "3783cd9124bf7722591ebbaa38b8a86515d4abefa1c86bcef67a110c80b29693",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_result_origins.py": "1621b283cf45aabf55c28877218d618f9a9189ba7e255d6606336310058bd51f"
+  },
+  "inputs": {
+    "PROTOCOL.json": "38bcb1c7e9f49a57659cb27914b307de6e8af6d47c7ef9dda0dc65b692767895",
+    "PREDICTIONS.json": "a8e3b3b9c4204d6a18791ae2a3940eeb22224fa2d66a51155c0903e97c1ef4a6",
+    "PREDICTIONS_FROZEN.json": "07d59fbf72cc6a622f86d1c4f3229124934c9696992d5f18d9716a01a3e98335",
+    "AUDIT.json": "89a88c0b32ee6313e1c6f36dd7cac1b8c55ad2f1d7b1a0c55be1a0c88ad7192f",
+    "DONE.json": "b6522eb2d608e17bb28e935a78697c564c2f9b86656515efa8ec679f2d692f71"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "arms": [
+    "full",
+    "arithmetic_only",
+    "artifact_only",
+    "credit_calculation",
+    "credit_first_attempt",
+    "without_consumption",
+    "without_diagnosis",
+    "parent",
+    "frozen76"
+  ],
+  "n": 184,
+  "primary": "All 184 public trajectories. Compare full to the registered decision-and-dispatch 78/184 parent, plus paired conditions that individually remove a source family or alter the assignment of responsibility. Keep the 76/184 reference for the shared official scoring checks.",
+  "numeric": "Parse a bounded set of arithmetic, numeric-vector and statistics AST nodes without executing trace code. Match the entire original output line sequence, perturb a literal vector coordinate, require the displayed numeric value to change, compare earlier suppliers, final consumption, synthetic source admission and diagnosis.",
+  "artifact": "Follow trace-local literal CSV or table columns, an explicit successful top-level write and a later read of the same path, column selection, predicates and the terminal's observed scalar output. Overwrites invalidate prior contents. A generated random column is a structural dependence; its draws are not replayed. Compare the actual materializer, a preceding failed attempt, and the downstream reader/calculator.",
+  "controlled": "On every eligible successful real program with an admitted material origin and downstream result, counterfactually vary inputs, original supplying actor, task-provided values, intervening overwrite, read path, consistent rename or retraction of the final result, as applicable. Separately measure ownership or abstention. Raw execution of trajectory programs is never part of this experiment.",
+  "resource": "Replay precisely the same archived physical requests/responses and token counts for every case. Disable network. Freeze all conditions before grading and audit the production entry independently.",
+  "exposure": "This is the previously reused public development set. The original program structures and previous 78/184 score were examined. The official attribution labels, correctness flags, case IDs and score comparisons are excluded from nomination. No fresh provider inference took place."
+}

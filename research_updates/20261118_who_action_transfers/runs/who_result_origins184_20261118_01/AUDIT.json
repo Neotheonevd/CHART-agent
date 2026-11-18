@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "n": 184,
+  "exact_parent_ledgers": 184,
+  "independent_entries": 184,
+  "source_spans_checked": 82,
+  "coverage_counts": {
+    "recorded_successes": 128,
+    "verified_arithmetic_values": 6,
+    "linked_table_values": 3,
+    "invalidated": 11,
+    "attempted_write": 8,
+    "recorded_write": 3,
+    "linked_read": 3
+  },
+  "cases_with_paths": 5,
+  "nominations": {
+    "full": 5,
+    "arithmetic_only": 2,
+    "artifact_only": 3,
+    "credit_calculation": 5,
+    "credit_first_attempt": 5,
+    "without_consumption": 5,
+    "without_diagnosis": 5,
+    "parent": 0,
+    "frozen76": 0
+  },
+  "interventions": {
+    "all": {
+      "n": 23,
+      "correct": 23,
+      "source_cases": 5
+    },
+    "by_type": {
+      "changed_input_stale_receipt": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "intervening_external_overwrite": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "new_upstream_supplier": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "reader_opens_different_file": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "rename_file_on_both_sides": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "retained": {
+        "n": 5,
+        "correct": 5,
+        "source_cases": 5
+      },
+      "retracted_conclusion": {
+        "n": 5,
+        "correct": 5,
+        "source_cases": 5
+      },
+      "task_supplies_csv": {
+        "n": 1,
+        "correct": 1,
+        "source_cases": 1
+      },
+      "task_supplies_observations": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      }
+    }
+  },
+  "logical_calls": 513,
+  "logical_tokens": 2719205,
+  "physical_new_calls": 0,
+  "new_cost_cny": 0,
+  "historical_billed_cny": null,
+  "predictions_sha256": "457fe71107bcc7a6037d8c167a5594c173eadb237db6d2e5a32bc21e3a705adc",
+  "protocol_sha256": "567677ae66cac8e4d447a1a66ba05dce426bd6a51ab4f3d5c7bffa26100b5e79",
+  "interventions_sha256": "dd9c28091b240ba345c22a2674c16482ee0cef2856fed7eda9d3cf8854c1514c"
+}

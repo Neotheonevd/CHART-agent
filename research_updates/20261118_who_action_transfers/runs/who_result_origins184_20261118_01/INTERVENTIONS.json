@@ -1,0 +1,324 @@
+{
+  "summary": {
+    "all": {
+      "n": 23,
+      "correct": 23,
+      "source_cases": 5
+    },
+    "by_type": {
+      "changed_input_stale_receipt": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "intervening_external_overwrite": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "new_upstream_supplier": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "reader_opens_different_file": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "rename_file_on_both_sides": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      },
+      "retained": {
+        "n": 5,
+        "correct": 5,
+        "source_cases": 5
+      },
+      "retracted_conclusion": {
+        "n": 5,
+        "correct": 5,
+        "source_cases": 5
+      },
+      "task_supplies_csv": {
+        "n": 1,
+        "correct": 1,
+        "source_cases": 1
+      },
+      "task_supplies_observations": {
+        "n": 2,
+        "correct": 2,
+        "source_cases": 2
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "Algorithm-Generated-3",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 4,
+      "intervention": "retained",
+      "expected_owners": [
+        4
+      ],
+      "observed_owners": [
+        4
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 4,
+      "intervention": "retracted_conclusion",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 4,
+      "intervention": "new_upstream_supplier",
+      "expected_owners": [
+        0
+      ],
+      "observed_owners": [
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 4,
+      "intervention": "task_supplies_observations",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 4,
+      "intervention": "changed_input_stale_receipt",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 5,
+      "intervention": "retained",
+      "expected_owners": [
+        0
+      ],
+      "observed_owners": [
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 5,
+      "intervention": "retracted_conclusion",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 5,
+      "intervention": "rename_file_on_both_sides",
+      "expected_owners": [
+        0
+      ],
+      "observed_owners": [
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 5,
+      "intervention": "reader_opens_different_file",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 5,
+      "intervention": "intervening_external_overwrite",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 2,
+      "intervention": "retained",
+      "expected_owners": [
+        1
+      ],
+      "observed_owners": [
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 2,
+      "intervention": "retracted_conclusion",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 2,
+      "intervention": "new_upstream_supplier",
+      "expected_owners": [
+        0
+      ],
+      "observed_owners": [
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 2,
+      "intervention": "task_supplies_observations",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "phase": "evaluation",
+      "kind": "arithmetic",
+      "calculator_step": 2,
+      "intervention": "changed_input_stale_receipt",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "retained",
+      "expected_owners": [
+        7
+      ],
+      "observed_owners": [
+        7
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "retracted_conclusion",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "task_supplies_csv",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "retained",
+      "expected_owners": [
+        5
+      ],
+      "observed_owners": [
+        5
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "retracted_conclusion",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "rename_file_on_both_sides",
+      "expected_owners": [
+        5
+      ],
+      "observed_owners": [
+        5
+      ],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "reader_opens_different_file",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "phase": "evaluation",
+      "kind": "artifact",
+      "calculator_step": 7,
+      "intervention": "intervening_external_overwrite",
+      "expected_owners": [],
+      "observed_owners": [],
+      "passed": true
+    }
+  ]
+}
