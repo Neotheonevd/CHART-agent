@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-18",
+  "main": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "research_parent": "4d320bec066eca9bf9b220d43115e8c00df2ab02",
+  "previous_publication": "reports/github_updates/who_operation_recurrence_20261118",
+  "publication": "reports/github_updates/who_dynamic_wire_20261118",
+  "study": "runs/who_dynamic_wire184_20261118_02",
+  "report": "reports/WhoWhen_逐请求复现与解释对比消融_20261118.txt",
+  "all_joint": {
+    "learned": 80,
+    "without_planner_experience": 80,
+    "without_component_experience": 80,
+    "without_explanation_contrast": 75,
+    "retained80": 80,
+    "fixed_separate": 75,
+    "frozen76": 76
+  },
+  "additional_verified_files": {
+    "runs/who_dynamic_wire184_20261118_02/CALIBRATION.json": "ccc41381a8bd5c5fbccee5e297b75cdb62ad544a4cb25595002642ec5cb9926b",
+    "runs/who_dynamic_wire184_20261118_02/STATE_FROZEN.json": "24189845ec5b9fbcfcc792ccda562d101f18b0b04e89644675ca7bb8d8e85d7c",
+    "runs/who_dynamic_wire184_20261118_02/INTERVENTIONS.json": "52c6dd97461a03114eb5cba110c3c3c636d1b45bda3791d20c02cca3b78889b6",
+    "runs/who_dynamic_wire184_20261118_02/AUDITED_REHEARSAL.json": "0a0ac8f62a7c515617f635d6d17cdd0893304edfe38b70ce753f81424d60ce5e",
+    "runs/who_dynamic_wire184_20261118_02/CANDIDATE_COVERAGE.json": "f3175e9f76a512a125859daac8c7508f293dbaba4ba328f4c781488e5bca500c",
+    "runs/who_dynamic_wire184_20261118_02/HISTORICAL_TIMING.json": "e2df1f8560172ba1b589432c9a99ba5c87ae95d0008fae5fd0a99135494f05fd",
+    "scripts/diagnose_who_wire_candidates.py": "d36c3fdfc02bcd576fac1ab9bc36e6901e2d576241a728e091bc606af75895c9",
+    "scripts/summarize_who_wire_timing.py": "2ba49f20a7e05f7f0664d328572ce6bddecf7eb72bbdeb62e2c09dec1661093e"
+  },
+  "commit_title": "Reconstruct 515 Who&When requests and isolate explanation contrast on 184 archived cases",
+  "summary": "Who&When 从公开轨迹重新生成了 515 个历史请求，184 题逐条复现 80 个联合正确。后 136 题保留解释对比为 63，移除后为 58，配对 5 胜 0 负。两种经验模块均未改变最终预测。104 个错例中，只有 13 个的正确坐标进入了末轮候选。新增远程调用为 0。",
+  "next": "Test nomination and reopening a missing candidate using public evidence under the existing case budget. Freeze candidates before grading. Preserve the current 80/184 policy for the independent matched comparison."
+}
