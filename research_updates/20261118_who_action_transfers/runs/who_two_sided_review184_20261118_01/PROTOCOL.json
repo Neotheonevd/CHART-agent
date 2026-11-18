@@ -1,0 +1,34 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_adjudication_factors_20261118/two_sided.py": "c9f5e56ef97756a04706f20e37ec784bf63d43f81a03c132ea3620494ab98d4b",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_two_sided_review.py": "586fc839e42107d3eec97310d6421f3472590477339f5a4e3e99a065700ffb08",
+    "scripts/who_adjudication_factors_20261118/test_two_sided.py": "a7eddb9e9a98817f94319ce70e230498b5933161eea99caac9cb1fafc4a2b1d5",
+    "scripts/who_adjudication_factors_20261118/cohort.py": "2851a3635feda58092dbc7b3abc200bd21f8968ce0dde31e89c3c3859308de59",
+    "scripts/who_adjudication_factors_20261118/contracts.py": "1ffee0e12cb5c4cbca8d8633d021f9fc070158b5669275077cd7fa1f5448f1ea"
+  },
+  "parent": "02c67a88bbe9a77ac7cd0532b5e0cb8d070e7284bf0ed655edfc6a32bb8be51a",
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "arms": [
+    "reference83",
+    "paired_terminal",
+    "paired_bound",
+    "pair_only",
+    "terminal_only",
+    "any_verified",
+    "all_pairs"
+  ],
+  "prior_results": "752139beafcee52b8448e9025657bde81a2ccc9718011106337bc6f2f6081f0c",
+  "hypothesis": "The evidence Reader can favor the incumbent while both rivals participate in an observed transfer. If registered producer/consumer/boundary evidence physically contains both candidate steps and reaches a terminal event, allow the direct source-bound reviewer to consider either verdict. The Reader's direction is preserved verbatim. This changes compact review selection before asking for the final response; the original budget-aware reopening contract, scheduler, postprocessor and terminal correction stay active.",
+  "arms_tested": "Primary requires both competitors plus terminal continuity. Also test requiring the final judge to cite the Reader's pair excerpts, removing just the terminal requirement, removing just pair membership, allowing any verified relation, and routing every pair of quotable original steps. The default is the unmodified deployed policy. Every condition starts with the same original 48-case calibration.",
+  "exposure": "Built after the base 80 factorial exposed 17 correct alternatives among the 136 evaluation cases and 5 accepted in the native vote. None of their identities or attribution labels is an input. All 184 cases are public development data. Report actual promotions, gains and losses against the current baseline, including unchanged or negative findings."
+}

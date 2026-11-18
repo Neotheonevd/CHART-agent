@@ -1,0 +1,31 @@
+{
+  "n": 184,
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "arms": [
+    "reference83",
+    "paired_terminal",
+    "all_pairs"
+  ],
+  "partitions": [
+    "closest",
+    "hash_a",
+    "hash_b"
+  ],
+  "code": {
+    "scripts/who_adjudication_factors_20261118/group_check.py": "76fc1d506ec9c954aa1b9675d5dd5087f76dea3cd76369c360eab300aee03c7e"
+  },
+  "method": "14362256942db27214b23dddc620fb56cbd61128010f44e9c15ddbdc7ed9d1f5",
+  "assignments": "878ff179bb5e6c5dd667f9f3ae0cd019785cb34b777d541e726be3a7a361da9c",
+  "prior": "d22475f746973c434bcf5e132ac0f4b6d89ead9c20bd9a8b726b78a1a223d746",
+  "ids": "56d247ac2c8361f4ce9a4b98c80bc67fccdc10bfdbd716f5ad90724bfda161f9",
+  "design": "Before reading either candidate's full score on the original split, register three frozen upstream-question-disjoint splits. Each has 48 calibration and 136 evaluation trajectories with identical team quotas and original caps. Start each arm from a fresh ledger. The primary two-sided terminal route and always-direct-on-quotable-pairs control operate in evaluation only, with the stronger reference as their calibration and control. Score full and evaluation subsets individually, and compare by case. No new independent dataset is implied."
+}

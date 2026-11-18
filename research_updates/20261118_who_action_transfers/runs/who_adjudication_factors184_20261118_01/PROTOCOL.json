@@ -1,0 +1,71 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_adjudication_factors_20261118/fixed.py": "c2323aadd91ef76f426647858ea300f1615508602402ea404c5f088c428f1067",
+    "scripts/who_adjudication_factors_20261118/contracts.py": "1ffee0e12cb5c4cbca8d8633d021f9fc070158b5669275077cd7fa1f5448f1ea",
+    "scripts/who_adjudication_factors_20261118/test_contracts.py": "ae607cc2af2b7b54f376a789a9aef2cf50bec7beb3bea2b76475c44b97a8976a",
+    "scripts/who_dynamic_wire_20261118/retained_entry.py": "66cdfb74a4256c01fdfd284b64a30461a2ed9e9fa3ef6fc7f9c8a39818054706",
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693",
+    "scripts/who_clean_factorial_20261118/core_trial.py": "26c1c67b05dce3de62a4f9b600aadbe9f4db0eaea4edd2aecea6259574008fc7"
+  },
+  "upstream": {
+    "state_flow": "98d51f5a8d96ec2b8709eed85c26e2ac3b6db7a9078844193ef1aa70ae818b73",
+    "direct_choice": "d377d324cc0265cf7c0e507ffa9f453e1a0e646306a77b814bc965e5175b7479"
+  },
+  "previous_predictions": "83139829b5523853215ad97cc014697efb7fec7e1608bf8092f27090c09f45f7",
+  "identities": "56d247ac2c8361f4ce9a4b98c80bc67fccdc10bfdbd716f5ad90724bfda161f9",
+  "arms": [
+    {
+      "compare": true,
+      "route_direct": true,
+      "bypass_only": false,
+      "arm": "compare_routed_open"
+    },
+    {
+      "compare": true,
+      "route_direct": true,
+      "bypass_only": true,
+      "arm": "compare_routed_bypass"
+    },
+    {
+      "compare": true,
+      "route_direct": false,
+      "bypass_only": false,
+      "arm": "compare_facts_open"
+    },
+    {
+      "compare": true,
+      "route_direct": false,
+      "bypass_only": true,
+      "arm": "compare_facts_bypass"
+    },
+    {
+      "compare": false,
+      "route_direct": true,
+      "bypass_only": false,
+      "arm": "separate_routed_open"
+    },
+    {
+      "compare": false,
+      "route_direct": true,
+      "bypass_only": true,
+      "arm": "separate_routed_bypass"
+    },
+    {
+      "compare": false,
+      "route_direct": false,
+      "bypass_only": false,
+      "arm": "separate_facts_open"
+    },
+    {
+      "compare": false,
+      "route_direct": false,
+      "bypass_only": true,
+      "arm": "separate_facts_bypass"
+    }
+  ],
+  "design": "The previous 80 to 75 result bundled three changes. Independently change the facts model instructions and alternative hypothesis, terminal direct reviewer routing, and deterministic requirement of a bypassed-input Reader relation for switching. Keep ordinary evidence registration and every other decision rule unchanged. A direct-eligible terminal case uses the original direct contract regardless of the unused facts instruction setting. With the restriction enabled, apply the same relation veto to any direct switch.",
+  "sampling": "All 184 previously studied public trajectories; calibration 48 unchanged under the default implementation, eight prospectively specified interventions on the original 136 subsequent cases. No model-fitted labels, case lists or evaluation correctness guide the policy. Public examples are development observations.",
+  "resources": "Historical deepseek-flash responses matched by serialized request body, one initial and at most three subsequent requests with 200000 post-seed tokens. Distinct prompts require their own original responses. Seal unsupported requests, if any, without imputation.",
+  "verification": "Rebuild both historical composite endpoints, including each charged receipt. Independently instantiate the same program from raw provider bytes with network and filesystem guards. Compare paired decisions with official scoring, candidate availability before the verdict and success conditional on a correct alternative."
+}

@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "case": "Algorithm-Generated-25",
+  "stage": "after",
+  "request": "926fa5b305dfc102bf9b39732d9c4f8b235224fc3f74cf346404dff17f32f7d4",
+  "reserve": 24564,
+  "body_bytes": 22419,
+  "affected": [
+    "all_separate_facts_bypass",
+    "all_separate_facts_open",
+    "all_separate_routed_open"
+  ],
+  "source": "corex-rsi",
+  "model": "deepseek-flash",
+  "max_tokens": 2048,
+  "same_observed_prefix": true,
+  "verified_prefix": {
+    "calls": 337,
+    "tokens": 1639975,
+    "reserved": 0,
+    "blocked": 0
+  },
+  "scanned_journals": 17752,
+  "journals_containing_digest": 0,
+  "scanned_named_case_requests": 72,
+  "same_case_requests_with_identical_body": 0,
+  "provider_index_distinct_returns": 0,
+  "scope": [
+    "ceri-research/runs",
+    "corex-rsi/runs",
+    "corex-rsi/received",
+    "corex-rsi/worktrees"
+  ],
+  "known_original_request": "302b4c9dd4b29c20a4446c44dd748148cdc8e379eaf5456f7b347b4882a0f0f0",
+  "known_original_response": "661ceeccac2b9851b9c73b3d94189c34a5080bfb5df2ade5cc80fce3ab15fc0b",
+  "known_original_tokens": 5653,
+  "changed_common_payload_fields": [],
+  "removed_payload_fields": [
+    "hypothesis"
+  ],
+  "added_payload_fields": [],
+  "system_instruction_changed": true,
+  "original_relation": "changed_input",
+  "phase_digest": "bf9532afaa99fd2dc092c547f6dabf1b274f8257e20d35755367b600b07f3cf1",
+  "code_sha256": "6ef89b5352352814c4d49d5f2848e5bd43b022bc16ba2831ff6ea22f1d34b652",
+  "new_remote_calls": 0,
+  "new_cost_cny": 0
+}

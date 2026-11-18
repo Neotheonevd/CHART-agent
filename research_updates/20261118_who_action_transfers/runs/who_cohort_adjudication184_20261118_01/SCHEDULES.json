@@ -1,0 +1,3591 @@
+{
+  "compact_compare_routed_open": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1627092,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1766885,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 928741,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_compare_routed_bypass": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1627092,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1766885,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 928741,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_compare_facts_open": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1629435,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1769228,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 931084,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_compare_facts_bypass": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1629435,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1769228,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 931084,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_separate_routed_open": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1627018,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1766811,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 928667,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_separate_routed_bypass": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1627018,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1766811,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 928667,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_separate_facts_open": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1629216,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1769009,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 930865,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "compact_separate_facts_bypass": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 335,
+        "tokens": 1629216,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 378,
+        "tokens": 1769009,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 32
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 16412,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 7886,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 8131,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 9229,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11409,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11348,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 3,
+          "tokens": 11278,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 102,
+            "verified": 37
+          },
+          "bound_transfer": {
+            "seen": 31,
+            "verified": 10
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 930865,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 24,
+            "used": 183301,
+            "nominal": 256934
+          }
+        }
+      }
+    }
+  },
+  "all_separate_routed_open": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    }
+  },
+  "all_separate_facts_open": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    }
+  },
+  "all_separate_facts_bypass": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    }
+  },
+  "all_separate_proof_shortcut": {
+    "calibration": {
+      "caps": {
+        "calls": 136,
+        "tokens": 885501
+      },
+      "seeds": {
+        "calls": 48,
+        "tokens": 558483,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 122,
+        "tokens": 812495,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 134,
+        "tokens": 864849,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "token_cap": 4,
+        "fewer_than_three_calls": 8
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-23",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6521,
+          "stratum": "bound_single",
+          "before_reserve": 19487
+        },
+        {
+          "case": "Algorithm-Generated-26",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8161,
+          "stratum": "bound_single",
+          "before_reserve": 25301
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8176,
+          "stratum": "bound_single",
+          "before_reserve": 25548
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11641,
+          "stratum": "bound_single",
+          "before_reserve": 36435
+        },
+        {
+          "case": "Algorithm-Generated-59",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9009,
+          "stratum": "bound_transfer",
+          "before_reserve": 26812
+        },
+        {
+          "case": "Algorithm-Generated-8",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 8846,
+          "stratum": "bound_transfer",
+          "before_reserve": 27221
+        }
+      ],
+      "start_state": {
+        "groups": {},
+        "prices": {}
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      }
+    },
+    "evaluation": {
+      "caps": {
+        "calls": 379,
+        "tokens": 1839721
+      },
+      "seeds": {
+        "calls": 136,
+        "tokens": 946346,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "base": {
+        "calls": 301,
+        "tokens": 1461271,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "final": {
+        "calls": 377,
+        "tokens": 1761621,
+        "reserved": 0,
+        "blocked": 0
+      },
+      "unstarted": {
+        "fewer_than_three_calls": 12
+      },
+      "opening_order": [
+        {
+          "case": "Algorithm-Generated-25",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 10759,
+          "stratum": "unbound_transfer",
+          "before_reserve": 33869
+        },
+        {
+          "case": "Algorithm-Generated-47",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4550,
+          "stratum": "bound_single",
+          "before_reserve": 11275
+        },
+        {
+          "case": "Algorithm-Generated-42",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4451,
+          "stratum": "bound_transfer",
+          "before_reserve": 12078
+        },
+        {
+          "case": "Algorithm-Generated-106",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4489,
+          "stratum": "bound_transfer",
+          "before_reserve": 12118
+        },
+        {
+          "case": "Algorithm-Generated-2",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 3093,
+          "stratum": "bound_single",
+          "before_reserve": 14333
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4714,
+          "stratum": "bound_transfer",
+          "before_reserve": 12325
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 4771,
+          "stratum": "bound_transfer",
+          "before_reserve": 13288
+        },
+        {
+          "case": "Algorithm-Generated-1",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5036,
+          "stratum": "bound_transfer",
+          "before_reserve": 13473
+        },
+        {
+          "case": "Algorithm-Generated-43",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5485,
+          "stratum": "bound_transfer",
+          "before_reserve": 14782
+        },
+        {
+          "case": "Algorithm-Generated-71",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5219,
+          "stratum": "bound_single",
+          "before_reserve": 15716
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6761,
+          "stratum": "bound_single",
+          "before_reserve": 17384
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6116,
+          "stratum": "bound_transfer",
+          "before_reserve": 17141
+        },
+        {
+          "case": "Algorithm-Generated-3",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6839,
+          "stratum": "bound_single",
+          "before_reserve": 18390
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7012,
+          "stratum": "bound_single",
+          "before_reserve": 19206
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7079,
+          "stratum": "bound_single",
+          "before_reserve": 19207
+        },
+        {
+          "case": "Algorithm-Generated-83",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6993,
+          "stratum": "bound_single",
+          "before_reserve": 20288
+        },
+        {
+          "case": "Algorithm-Generated-9",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7145,
+          "stratum": "bound_transfer",
+          "before_reserve": 17612
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5953,
+          "stratum": "bound_transfer",
+          "before_reserve": 17618
+        },
+        {
+          "case": "Algorithm-Generated-82",
+          "route": "expanded",
+          "stage_calls": 1,
+          "tokens": 4083,
+          "stratum": "bound_transfer",
+          "before_reserve": 18014
+        },
+        {
+          "case": "Algorithm-Generated-114",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7240,
+          "stratum": "bound_single",
+          "before_reserve": 20819
+        },
+        {
+          "case": "Algorithm-Generated-54",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 5919,
+          "stratum": "bound_transfer",
+          "before_reserve": 18344
+        },
+        {
+          "case": "Algorithm-Generated-118",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7103,
+          "stratum": "bound_transfer",
+          "before_reserve": 19264
+        },
+        {
+          "case": "Algorithm-Generated-77",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 6681,
+          "stratum": "bound_transfer",
+          "before_reserve": 19756
+        },
+        {
+          "case": "Algorithm-Generated-78",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7420,
+          "stratum": "bound_single",
+          "before_reserve": 21504
+        },
+        {
+          "case": "Algorithm-Generated-27",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7200,
+          "stratum": "bound_transfer",
+          "before_reserve": 19784
+        },
+        {
+          "case": "Hand-Crafted-48",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7621,
+          "stratum": "bound_single",
+          "before_reserve": 21555
+        },
+        {
+          "case": "Algorithm-Generated-107",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7575,
+          "stratum": "bound_single",
+          "before_reserve": 22440
+        },
+        {
+          "case": "Algorithm-Generated-33",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7832,
+          "stratum": "bound_transfer",
+          "before_reserve": 23559
+        },
+        {
+          "case": "Algorithm-Generated-113",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9176,
+          "stratum": "bound_single",
+          "before_reserve": 28231
+        },
+        {
+          "case": "Algorithm-Generated-86",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 7693,
+          "stratum": "bound_transfer",
+          "before_reserve": 23719
+        },
+        {
+          "case": "Hand-Crafted-12",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11482,
+          "stratum": "bound_single",
+          "before_reserve": 31509
+        },
+        {
+          "case": "Hand-Crafted-29",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 10529,
+          "stratum": "bound_single",
+          "before_reserve": 32733
+        },
+        {
+          "case": "Algorithm-Generated-120",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 9926,
+          "stratum": "bound_transfer",
+          "before_reserve": 29799
+        },
+        {
+          "case": "Hand-Crafted-45",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 12560,
+          "stratum": "bound_single",
+          "before_reserve": 38104
+        },
+        {
+          "case": "Algorithm-Generated-122",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 12625,
+          "stratum": "bound_single",
+          "before_reserve": 38193
+        },
+        {
+          "case": "Algorithm-Generated-103",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 12373,
+          "stratum": "bound_single",
+          "before_reserve": 38689
+        },
+        {
+          "case": "Algorithm-Generated-64",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 11632,
+          "stratum": "bound_single",
+          "before_reserve": 40388
+        },
+        {
+          "case": "Hand-Crafted-25",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 13298,
+          "stratum": "bound_single",
+          "before_reserve": 41654
+        },
+        {
+          "case": "Hand-Crafted-53",
+          "route": "expanded",
+          "stage_calls": 2,
+          "tokens": 13917,
+          "stratum": "bound_single",
+          "before_reserve": 43796
+        }
+      ],
+      "start_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 29,
+            "verified": 13
+          },
+          "bound_transfer": {
+            "seen": 6,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 30,
+            "used": 254012,
+            "nominal": 313370
+          },
+          "expanded": {
+            "seen": 5,
+            "used": 43508,
+            "nominal": 63397
+          }
+        }
+      },
+      "end_state": {
+        "groups": {
+          "bound_single": {
+            "seen": 115,
+            "verified": 43
+          },
+          "bound_transfer": {
+            "seen": 38,
+            "verified": 12
+          },
+          "unbound_single": {
+            "seen": 3,
+            "verified": 1
+          },
+          "unbound_transfer": {
+            "seen": 2,
+            "verified": 1
+          }
+        },
+        "prices": {
+          "compact": {
+            "seen": 114,
+            "used": 762920,
+            "nominal": 1179606
+          },
+          "expanded": {
+            "seen": 44,
+            "used": 343858,
+            "nominal": 520399
+          }
+        }
+      }
+    }
+  }
+}
