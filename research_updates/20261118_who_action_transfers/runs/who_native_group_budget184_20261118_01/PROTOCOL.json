@@ -1,0 +1,25 @@
+{
+  "code": {
+    "scripts/who_native_task_ids_20261118/budget.py": "f18bf6a5ce2953dc2f07bffaf87c5b3241f69507d127e445aa597c825c4fe7d9",
+    "scripts/who_native_task_ids_20261118/metadata.py": "e48417775c5ef57c4e54ec0f3ae7766312b0387f8102c9f013c9e22aee69ee3c",
+    "scripts/who_grouped_budget_20261118/grouped_trial.py": "975b7545abc2345812bb10d310ccbc9da539a3d1ec76d65e8b5a43cdc09ae1db",
+    "scripts/who_grouped_budget_20261118/splits.py": "ff964b8f98a4693cbffbfa9984ea6dd49b32dc56d238ed53ea859d780ce96b7d",
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693"
+  },
+  "native_families": "56d247ac2c8361f4ce9a4b98c80bc67fccdc10bfdbd716f5ad90724bfda161f9",
+  "partitions_sha256": "878ff179bb5e6c5dd667f9f3ae0cd019785cb34b777d541e726be3a7a361da9c",
+  "comparison": "c682ab97167f7ce98907acd7780914a4c0ca5951415019ed57cacf241cf4c6d3",
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "n": 184,
+  "design": "Correct the previously text-grouped experiment using the exact upstream task identifier. Use the identical minimum-membership-change and two hash-based partition algorithms with the same salts, 24 calibration cases per team, and unchanged per-phase call/token ceilings; all 184 cases stay in every test. Validate that no official ID crosses any boundary. There are three additional ID pairs with wording differences.",
+  "outcomes": "Run all five native allocator interventions from independent clean states in each new partition and re-register the terminal-rejection rule. The original split is exactly the already reconstructed default reference. Score official actor, step, joint, held-out portion, equally weighted upstream tasks, and paired changes. Sealed before scoring the corrected partitions. Attribution labels are never provided to the allocator."
+}

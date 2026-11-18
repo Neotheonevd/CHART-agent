@@ -1,0 +1,33 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_task_family_20261118/family_run.py": "de7fe5a6bafe777c39a4cf81332ac8d85bb322691048f740917ee571bbf3630e",
+    "scripts/who_task_family_20261118/family_trial.py": "3b200303a546b480c6e6206e66bf31e46603c6065b44c4b42ede608784bfff46",
+    "scripts/who_task_family_20261118/test_family.py": "ae0474778e2d694831c92f95fd5a383c0d70e82da745dad89f355ec6c0d35f79",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_task_family_memory.py": "ce8a1caa6b18e1367abc8a75d01b94206cd1628e92290423f88a82e74d2b58f4",
+    "scripts/deploy_who_terminal_rejection.py": "6ee903fd3d789c18c8ed59e31ac607eb0b3106706f7a1fecb19a9e47261dbc4a"
+  },
+  "family_sha256": "d15863f3e6e1cd2aeb51e8fa1398d12f5ada99af422d301ffdf6ab29331e39fa",
+  "parent": "a91083be8da29d361fb8a613659bd3bb11a197a7db9085bb43b913c62ce236a3",
+  "arms": [
+    "reference82",
+    "reference83",
+    "frozen_same",
+    "chronological_same",
+    "source_only",
+    "top_source",
+    "keep_question_terms",
+    "wrong_source_step",
+    "matched_other",
+    "frozen_analogy",
+    "frozen_analogy_top",
+    "recipient_alone",
+    "recipient_within_actor"
+  ],
+  "primary": "frozen_same versus reference83. Only a completed diagnosis for the same byte-identical public question and task reference in the 48 calibration cases can enter the frozen memory. Rebind to a current authored operation. The earlier diagnosis is a model output, never a gold attribution.",
+  "scheduling": "Use the original 48/136 cohort allocation under both phase and per-case caps. Run all native 82/83 judgments and pay their normal receipts. Fold outputs in original in-phase order once the native judgments for that phase are available. Never expose a future case to a transfer decision. No extra model calls. The 184-case score is preserved. Extra donor material is explicitly reported as a memory-assisted experimental setting.",
+  "ablations": "Also allow chronological donors, remove the current diagnostic corroboration, always follow the top source, allow task wording to serve as evidence, or swap the nominated donor step for the first other authored step. A different prior question from the other team format matched by question-word Jaccard is the placebo on the same exposures. Test analogy from frozen calibration on all evaluation cases and a registration based solely on the current diagnosis with/without an actor restriction.",
+  "evidence": "Segment authored operations, bind original source and destination spans, mask any query or answer words, weight shared words by within-current-trace document frequency. A distinctive winner requires two uncommon terms or a typed/phrase anchor plus an uncommon term and a 1.20 score margin. Strict transfer also requires overlapping action types and independent retrieval of the identical target from the current seed explanation. Unresolved cases keep the native answer. Native registrar validates every alternative.",
+  "grading": "Score both official groups and all 184 traces. Separately give 19 evaluation traces with a calibration twin and 117 without one, family-weighted Joint, outcomes on both team traces of the 42 exact pairs, and top-three candidate coverage. These historical cases have been used for previous design; no subgroup is an independent blind replication. The presence of repeated questions does not establish label leakage.",
+  "exposure": "Only public group sizes and exact question/reference matching were inspected to design this comparison. The 83 baseline has a known design case. Current code, family accounting, and both source and recipient rules are sealed before scoring."
+}

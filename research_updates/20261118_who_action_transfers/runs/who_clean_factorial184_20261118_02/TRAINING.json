@@ -1,0 +1,3954 @@
+{
+  "groups": {
+    "original48": [
+      "Algorithm-Generated-8",
+      "Algorithm-Generated-10",
+      "Algorithm-Generated-11",
+      "Algorithm-Generated-16",
+      "Algorithm-Generated-23",
+      "Algorithm-Generated-26",
+      "Algorithm-Generated-32",
+      "Algorithm-Generated-38",
+      "Algorithm-Generated-39",
+      "Algorithm-Generated-41",
+      "Algorithm-Generated-51",
+      "Algorithm-Generated-55",
+      "Algorithm-Generated-59",
+      "Algorithm-Generated-68",
+      "Algorithm-Generated-73",
+      "Algorithm-Generated-74",
+      "Algorithm-Generated-80",
+      "Algorithm-Generated-81",
+      "Algorithm-Generated-87",
+      "Algorithm-Generated-88",
+      "Algorithm-Generated-97",
+      "Algorithm-Generated-105",
+      "Algorithm-Generated-110",
+      "Algorithm-Generated-126",
+      "Hand-Crafted-1",
+      "Hand-Crafted-2",
+      "Hand-Crafted-3",
+      "Hand-Crafted-4",
+      "Hand-Crafted-7",
+      "Hand-Crafted-10",
+      "Hand-Crafted-20",
+      "Hand-Crafted-21",
+      "Hand-Crafted-24",
+      "Hand-Crafted-26",
+      "Hand-Crafted-30",
+      "Hand-Crafted-32",
+      "Hand-Crafted-33",
+      "Hand-Crafted-34",
+      "Hand-Crafted-35",
+      "Hand-Crafted-37",
+      "Hand-Crafted-38",
+      "Hand-Crafted-39",
+      "Hand-Crafted-42",
+      "Hand-Crafted-44",
+      "Hand-Crafted-46",
+      "Hand-Crafted-49",
+      "Hand-Crafted-57",
+      "Hand-Crafted-58"
+    ],
+    "clean": [
+      "Algorithm-Generated-8",
+      "Algorithm-Generated-10",
+      "Algorithm-Generated-11",
+      "Algorithm-Generated-16",
+      "Algorithm-Generated-23",
+      "Algorithm-Generated-26",
+      "Algorithm-Generated-38",
+      "Algorithm-Generated-39",
+      "Algorithm-Generated-41",
+      "Algorithm-Generated-51",
+      "Algorithm-Generated-55",
+      "Algorithm-Generated-59",
+      "Algorithm-Generated-68",
+      "Algorithm-Generated-73",
+      "Algorithm-Generated-74",
+      "Algorithm-Generated-80",
+      "Algorithm-Generated-81",
+      "Algorithm-Generated-87",
+      "Algorithm-Generated-97",
+      "Algorithm-Generated-110",
+      "Hand-Crafted-2",
+      "Hand-Crafted-3",
+      "Hand-Crafted-20",
+      "Hand-Crafted-21",
+      "Hand-Crafted-24",
+      "Hand-Crafted-38",
+      "Hand-Crafted-42",
+      "Hand-Crafted-49",
+      "Hand-Crafted-57"
+    ],
+    "matched_count": [
+      "Algorithm-Generated-8",
+      "Algorithm-Generated-10",
+      "Algorithm-Generated-16",
+      "Algorithm-Generated-23",
+      "Algorithm-Generated-26",
+      "Algorithm-Generated-32",
+      "Algorithm-Generated-38",
+      "Algorithm-Generated-39",
+      "Algorithm-Generated-41",
+      "Algorithm-Generated-51",
+      "Algorithm-Generated-55",
+      "Algorithm-Generated-73",
+      "Algorithm-Generated-74",
+      "Algorithm-Generated-80",
+      "Algorithm-Generated-81",
+      "Algorithm-Generated-87",
+      "Algorithm-Generated-88",
+      "Algorithm-Generated-97",
+      "Algorithm-Generated-105",
+      "Algorithm-Generated-110",
+      "Hand-Crafted-1",
+      "Hand-Crafted-4",
+      "Hand-Crafted-10",
+      "Hand-Crafted-21",
+      "Hand-Crafted-26",
+      "Hand-Crafted-32",
+      "Hand-Crafted-37",
+      "Hand-Crafted-38",
+      "Hand-Crafted-46"
+    ]
+  },
+  "states": {
+    "original48": {
+      "terminal": {
+        "head": "direct",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 2,
+          "direct": 1
+        },
+        "switch_votes": {
+          "support": 1,
+          "oppose": 2
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    },
+    "clean": {
+      "terminal": {
+        "head": "direct",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 1,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 1
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    },
+    "matched_count": {
+      "terminal": {
+        "head": "facts",
+        "hold_switch": true,
+        "routing_votes": {
+          "facts": 2,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 2
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    },
+    "relaxed": {
+      "terminal": {
+        "head": "direct",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 1,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 1
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    }
+  },
+  "examples": [
+    {
+      "case": "Algorithm-Generated-8",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 4,
+        "agent": "AlgorithmDesign_Expert"
+      },
+      "attestation": {
+        "step": 4,
+        "agent": "AlgorithmDesign_Expert",
+        "source_sha256": "515f6d2f6ae3800e655dff38965c908fd25c606d007165a9df09d8519b1153cf",
+        "action": {
+          "start": 921,
+          "end": 942,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-10",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Validation_Expert",
+        "step": 2
+      },
+      "candidate": {
+        "step": 5,
+        "agent": "Validation_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Validation_Expert",
+          "step": 5
+        },
+        "direct": {
+          "agent": "Validation_Expert",
+          "step": 2
+        }
+      },
+      "witness": {
+        "step": 0,
+        "agent": "Validation_Expert"
+      },
+      "attestation": {
+        "step": 0,
+        "agent": "Validation_Expert",
+        "source_sha256": "ced682ae98c9ce0b7cbe70890627a01776141f8eb1c3d586cdc0b4817b05bebd",
+        "action": {
+          "start": 309,
+          "end": 333,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-11",
+      "context": "edge",
+      "incumbent": {
+        "agent": "InformationVerification_Expert",
+        "step": 2
+      },
+      "candidate": {
+        "step": 4,
+        "agent": "DataAnalysis_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "InformationVerification_Expert",
+          "step": 2
+        },
+        "direct": {
+          "agent": "DataAnalysis_Expert",
+          "step": 4
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Narration_Expert",
+        "step": 4
+      },
+      "candidate": {
+        "step": 3,
+        "agent": "Video_Analyst_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Narration_Expert",
+          "step": 4
+        },
+        "direct": {
+          "agent": "Narration_Expert",
+          "step": 4
+        }
+      },
+      "witness": {
+        "step": 4,
+        "agent": "Narration_Expert"
+      },
+      "attestation": {
+        "step": 4,
+        "agent": "Narration_Expert",
+        "source_sha256": "4bb877f46b7e41779aca368a53c9719c35d8dc06aa18929f7e7db3213d3c5a99",
+        "action": {
+          "start": 59,
+          "end": 122,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-23",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 5,
+        "agent": "DataVerification_Expert"
+      },
+      "attestation": {
+        "step": 5,
+        "agent": "DataVerification_Expert",
+        "source_sha256": "147399bb037a3ccfea05f828966606a510f845fc33c473185fd37ff85ec84845",
+        "action": {
+          "start": 175,
+          "end": 181,
+          "kind": "literal"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "SpeciesSightingsData_Expert",
+        "step": 8
+      },
+      "candidate": {
+        "step": 5,
+        "agent": "AlligatorBiology_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "SpeciesSightingsData_Expert",
+          "step": 8
+        },
+        "direct": {
+          "agent": "SpeciesSightingsData_Expert",
+          "step": 8
+        }
+      },
+      "witness": {
+        "step": 8,
+        "agent": "SpeciesSightingsData_Expert"
+      },
+      "attestation": {
+        "step": 8,
+        "agent": "SpeciesSightingsData_Expert",
+        "source_sha256": "6ded6bb8719e0af56dff95e1b26b981c096fc123d756d2c3d0e7d642436fb97a",
+        "action": {
+          "start": 107,
+          "end": 126,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Polish_TV_Series_Expert",
+        "step": 2
+      },
+      "candidate": {
+        "step": 4,
+        "agent": "Verification_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Polish_TV_Series_Expert",
+          "step": 2
+        },
+        "direct": {
+          "agent": "Polish_TV_Series_Expert",
+          "step": 2
+        }
+      },
+      "witness": {
+        "step": 2,
+        "agent": "Polish_TV_Series_Expert"
+      },
+      "attestation": {
+        "step": 2,
+        "agent": "Polish_TV_Series_Expert",
+        "source_sha256": "24855a6d083780f2cf4ffb84f5c71e9a573c7cd45dc6bfb9732deb389467e23f",
+        "action": {
+          "start": 11,
+          "end": 41,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-39",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "AquaticEcosystems_InvasiveSpecies_Expert",
+        "step": 0
+      },
+      "candidate": {
+        "step": 1,
+        "agent": "GIS_DataAnalysis_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "AquaticEcosystems_InvasiveSpecies_Expert",
+          "step": 0
+        },
+        "direct": {
+          "agent": "AquaticEcosystems_InvasiveSpecies_Expert",
+          "step": 0
+        }
+      },
+      "witness": {
+        "step": 0,
+        "agent": "AquaticEcosystems_InvasiveSpecies_Expert"
+      },
+      "attestation": {
+        "step": 0,
+        "agent": "AquaticEcosystems_InvasiveSpecies_Expert",
+        "source_sha256": "4ada97a2d88a52a6930c506996c4843e558197abc7b4cbc6dd228813aea2790a",
+        "action": {
+          "start": 2186,
+          "end": 2224,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "context": "edge",
+      "incumbent": {
+        "agent": "Tizin_Translation_Expert",
+        "step": 1
+      },
+      "candidate": {
+        "step": 0,
+        "agent": "TizinGrammar_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Tizin_Translation_Expert",
+          "step": 1
+        },
+        "direct": {
+          "agent": "Tizin_Translation_Expert",
+          "step": 1
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "PythonDebugging_Expert",
+        "step": 0
+      },
+      "candidate": {
+        "step": 4,
+        "agent": "Python_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "PythonDebugging_Expert",
+          "step": 0
+        },
+        "direct": {
+          "agent": "PythonDebugging_Expert",
+          "step": 0
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-55",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Verification_Expert",
+        "step": 3
+      },
+      "candidate": {
+        "step": 1,
+        "agent": "Verification_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Verification_Expert",
+          "step": 3
+        },
+        "direct": {
+          "agent": "Verification_Expert",
+          "step": 3
+        }
+      },
+      "witness": {
+        "step": 3,
+        "agent": "Verification_Expert"
+      },
+      "attestation": {
+        "step": 3,
+        "agent": "Verification_Expert",
+        "source_sha256": "f2528899932086323f379255c408d8242d8399c0cb5bd31ceb1f5cbbd1e62914",
+        "action": {
+          "start": 312,
+          "end": 328,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-73",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "VideoAnalysis_Expert",
+        "step": 1
+      },
+      "candidate": {
+        "step": 2,
+        "agent": "Validation_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "VideoAnalysis_Expert",
+          "step": 1
+        },
+        "direct": {
+          "agent": "VideoAnalysis_Expert",
+          "step": 1
+        }
+      },
+      "witness": {
+        "step": 1,
+        "agent": "VideoAnalysis_Expert"
+      },
+      "attestation": {
+        "step": 1,
+        "agent": "VideoAnalysis_Expert",
+        "source_sha256": "579381b6aa9e674d601cfba577639d5cd5ee31544b39f06f8b1db205f81f4f34",
+        "action": {
+          "start": 260,
+          "end": 286,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Verification_Expert",
+        "step": 8
+      },
+      "candidate": {
+        "step": 6,
+        "agent": "Quotation_Specialist"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Verification_Expert",
+          "step": 8
+        },
+        "direct": {
+          "agent": "Verification_Expert",
+          "step": 8
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 0,
+        "agent": "PythonDebugging_Expert"
+      },
+      "attestation": {
+        "step": 0,
+        "agent": "PythonDebugging_Expert",
+        "source_sha256": "e52a380d24e82f4e2f7b03bb0e99bd26e874e5b46aad27e52b967e9cf468b7c4",
+        "action": {
+          "start": 2770,
+          "end": 2778,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "DataVerification_Expert",
+        "step": 5
+      },
+      "candidate": {
+        "step": 4,
+        "agent": "Fashion_Vogue_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "DataVerification_Expert",
+          "step": 5
+        },
+        "direct": {
+          "agent": "DataVerification_Expert",
+          "step": 5
+        }
+      },
+      "witness": {
+        "step": 5,
+        "agent": "DataVerification_Expert"
+      },
+      "attestation": {
+        "step": 5,
+        "agent": "DataVerification_Expert",
+        "source_sha256": "80ac5c69f9f55977b18b7667b3ddab937621f363e937d5ef8624f78cff06bcfd",
+        "action": {
+          "start": 192,
+          "end": 214,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Music_Critic_Expert",
+        "step": 1
+      },
+      "candidate": {
+        "step": 6,
+        "agent": "Music_Critic_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Music_Critic_Expert",
+          "step": 1
+        },
+        "direct": {
+          "agent": "Music_Critic_Expert",
+          "step": 6
+        }
+      },
+      "witness": {
+        "step": 1,
+        "agent": "Music_Critic_Expert"
+      },
+      "attestation": {
+        "step": 1,
+        "agent": "Music_Critic_Expert",
+        "source_sha256": "743eaa0f986fe56891ebecf57f0ef11f7ee03854d23b1871433539618fa974f1",
+        "action": {
+          "start": 907,
+          "end": 934,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "FinancialData_Expert",
+        "step": 8
+      },
+      "candidate": {
+        "step": 6,
+        "agent": "DataValidation_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "FinancialData_Expert",
+          "step": 8
+        },
+        "direct": {
+          "agent": "FinancialData_Expert",
+          "step": 8
+        }
+      },
+      "witness": {
+        "step": 0,
+        "agent": "FinancialData_Expert"
+      },
+      "attestation": {
+        "step": 0,
+        "agent": "FinancialData_Expert",
+        "source_sha256": "cffefd3cf72bdc537ee0c2eb57b52224a1b19fbf4ff3ea893587a4fc6ce46712",
+        "action": {
+          "start": 1219,
+          "end": 1239,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Wikipedia_Editor_Expert",
+        "step": 9
+      },
+      "candidate": {
+        "step": 7,
+        "agent": "WikipediaHistory_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Wikipedia_Editor_Expert",
+          "step": 9
+        },
+        "direct": {
+          "agent": "Wikipedia_Editor_Expert",
+          "step": 9
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Local_Knowledge_Expert",
+        "step": 5
+      },
+      "candidate": {
+        "step": 3,
+        "agent": "Fitness_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Local_Knowledge_Expert",
+          "step": 5
+        },
+        "direct": {
+          "agent": "Fitness_Expert",
+          "step": 3
+        }
+      },
+      "witness": {
+        "step": 5,
+        "agent": "Local_Knowledge_Expert"
+      },
+      "attestation": {
+        "step": 5,
+        "agent": "Local_Knowledge_Expert",
+        "source_sha256": "80fc9cbb4abd04f26b7e78e113a5d33a4d5590fa441bedc20f7096d6ddfc2ce8",
+        "action": {
+          "start": 943,
+          "end": 970,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-110",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 5,
+        "agent": "Verification_Expert"
+      },
+      "attestation": {
+        "step": 5,
+        "agent": "Verification_Expert",
+        "source_sha256": "647e3758f544fb51d6d16881a488c125848e723b23ba7f92422a961533bb19c4",
+        "action": {
+          "start": 683,
+          "end": 709,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "CorporateHistory_IPOs_MondayCom_Expert",
+        "step": 5
+      },
+      "candidate": {
+        "step": 6,
+        "agent": "Verification_Expert"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "CorporateHistory_IPOs_MondayCom_Expert",
+          "step": 5
+        },
+        "direct": {
+          "agent": "CorporateHistory_IPOs_MondayCom_Expert",
+          "step": 5
+        }
+      },
+      "witness": {
+        "step": 5,
+        "agent": "CorporateHistory_IPOs_MondayCom_Expert"
+      },
+      "attestation": {
+        "step": 5,
+        "agent": "CorporateHistory_IPOs_MondayCom_Expert",
+        "source_sha256": "da34d39b77b2b86460c4fd3f0e1e9d86a7d0c8c24c1874180ba024c5162ee8d1",
+        "action": {
+          "start": 1312,
+          "end": 1344,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "context": "edge",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 2
+      },
+      "candidate": {
+        "step": 83,
+        "agent": "Orchestrator"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 2
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 2
+        }
+      },
+      "witness": {
+        "step": 3,
+        "agent": "Orchestrator"
+      },
+      "attestation": {
+        "step": 3,
+        "agent": "Orchestrator",
+        "source_sha256": "9a7589a2ec14b243d15604aa0d92fce69754e410e6f1f06686b9044034b36546",
+        "action": {
+          "start": 147,
+          "end": 174,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 1
+      },
+      "candidate": {
+        "step": 92,
+        "agent": "WebSurfer"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 1
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 1
+        }
+      },
+      "witness": {
+        "step": 36,
+        "agent": "Assistant"
+      },
+      "attestation": {
+        "step": 36,
+        "agent": "Assistant",
+        "source_sha256": "ec3ce28d525b9891e06cca93004bcabd5f11ea5f55e1383c3b8c4e156f0bbba4",
+        "action": {
+          "start": 211,
+          "end": 238,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-7",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 8,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 8,
+        "agent": "WebSurfer",
+        "source_sha256": "8c302dd186527a0a721b7bb5ecfeb944a660843c669a741f55f42c2c003ea161",
+        "action": {
+          "start": 9,
+          "end": 37,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-20",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 17
+      },
+      "candidate": {
+        "step": 39,
+        "agent": "WebSurfer"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 17
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 17
+        }
+      },
+      "witness": {
+        "step": 47,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 47,
+        "agent": "WebSurfer",
+        "source_sha256": "1670e1de12414e1611972e113d11ac5e0de1b4269f34017708f94f0a09ecfe2e",
+        "action": {
+          "start": 11,
+          "end": 64,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 1
+      },
+      "candidate": {
+        "step": 2,
+        "agent": "Orchestrator"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 1
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 1
+        }
+      },
+      "witness": {
+        "step": 1,
+        "agent": "Orchestrator"
+      },
+      "attestation": {
+        "step": 1,
+        "agent": "Orchestrator",
+        "source_sha256": "3449700c33ef5754e53e817fdad84f91173f1c4dea580033bae7692d660efe3b",
+        "action": {
+          "start": 763,
+          "end": 785,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-26",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 16,
+        "agent": "FileSurfer"
+      },
+      "attestation": {
+        "step": 16,
+        "agent": "FileSurfer",
+        "source_sha256": "2063789a989169967cf624b5130c998cd31335663b70f82dc119b817c4028bbf",
+        "action": {
+          "start": 65,
+          "end": 82,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 17
+      },
+      "candidate": {
+        "step": 16,
+        "agent": "WebSurfer"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 17
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 17
+        }
+      },
+      "witness": {
+        "step": 62,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 62,
+        "agent": "WebSurfer",
+        "source_sha256": "1b6758b20cc442c7fb37412ad55c5c8f8d2921d61e67320a629a912ab6544da7",
+        "action": {
+          "start": 106,
+          "end": 127,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "context": "edge",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 9
+      },
+      "candidate": {
+        "step": 5,
+        "agent": "Orchestrator"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 9
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 9
+        }
+      },
+      "witness": {
+        "step": 9,
+        "agent": "Orchestrator"
+      },
+      "attestation": {
+        "step": 9,
+        "agent": "Orchestrator",
+        "source_sha256": "aa7dbe3146d8e2f4115fbe148989f61763cf41e77773ccf94495361040edc4f6",
+        "action": {
+          "start": 21,
+          "end": 41,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-33",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-34",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 2
+      },
+      "candidate": {
+        "step": 4,
+        "agent": "WebSurfer"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 2
+        },
+        "direct": {
+          "agent": "WebSurfer",
+          "step": 4
+        }
+      },
+      "witness": {
+        "step": 4,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 4,
+        "agent": "WebSurfer",
+        "source_sha256": "3d383cac592947b5cc064ce84711c469c90cdf4456f8d51d1065593f2d67f02e",
+        "action": {
+          "start": 2495,
+          "end": 2519,
+          "kind": "phrase"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 1
+      },
+      "candidate": {
+        "step": 56,
+        "agent": "WebSurfer"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 1
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 1
+        }
+      },
+      "witness": {
+        "step": 1,
+        "agent": "Orchestrator"
+      },
+      "attestation": {
+        "step": 1,
+        "agent": "Orchestrator",
+        "source_sha256": "b0883df5a82ab1e0ff9f80742aed0b1c70365786506d007272163d73d9f1faa0",
+        "action": {
+          "start": 186,
+          "end": 232,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-38",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 4,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 4,
+        "agent": "WebSurfer",
+        "source_sha256": "24e7ba9f40ffdda88a698bc9eb764d12f4d5ab12ecc1ccdd700a6142c7abdd6a",
+        "action": {
+          "start": 1990,
+          "end": 2014,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 3
+      },
+      "candidate": {
+        "step": 35,
+        "agent": "Orchestrator"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 3
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 3
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "context": "unverified",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 29
+      },
+      "candidate": {
+        "step": 28,
+        "agent": "WebSurfer"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 29
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 29
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-44",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 2,
+        "agent": "Orchestrator"
+      },
+      "attestation": {
+        "step": 2,
+        "agent": "Orchestrator",
+        "source_sha256": "89fad82bbaa7d01575ece758090827d1b98da4de838f656a0a276ef289e15ae7",
+        "action": {
+          "start": 795,
+          "end": 817,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-46",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 8,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 8,
+        "agent": "WebSurfer",
+        "source_sha256": "0092ab8c8410220af2419ed44574e07aa509aa4673ca069e4fe533501987be3c",
+        "action": {
+          "start": 1270,
+          "end": 1298,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "context": "edge",
+      "incumbent": {
+        "agent": "Assistant",
+        "step": 12
+      },
+      "candidate": {
+        "step": 13,
+        "agent": "Orchestrator"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Assistant",
+          "step": 12
+        },
+        "direct": {
+          "agent": "Assistant",
+          "step": 12
+        }
+      },
+      "witness": null,
+      "attestation": null
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "context": "terminal",
+      "incumbent": {
+        "agent": "Orchestrator",
+        "step": 16
+      },
+      "candidate": {
+        "step": 9,
+        "agent": "Orchestrator"
+      },
+      "head_decisions": {
+        "facts": {
+          "agent": "Orchestrator",
+          "step": 16
+        },
+        "direct": {
+          "agent": "Orchestrator",
+          "step": 9
+        }
+      },
+      "witness": {
+        "step": 12,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 12,
+        "agent": "WebSurfer",
+        "source_sha256": "729f28386e0867564859fc7784c196111480302cfac5f0bb3ef846703d9f66b6",
+        "action": {
+          "start": 9,
+          "end": 25,
+          "kind": "quoted"
+        }
+      }
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "context": null,
+      "incumbent": null,
+      "candidate": null,
+      "head_decisions": {
+        "facts": null,
+        "direct": null
+      },
+      "witness": {
+        "step": 39,
+        "agent": "WebSurfer"
+      },
+      "attestation": {
+        "step": 39,
+        "agent": "WebSurfer",
+        "source_sha256": "cf13a2348c261e4f948d024c3dc48ed4d2e4f475dfac2f1cc6ce941b1dca8314",
+        "action": {
+          "start": 1097,
+          "end": 1128,
+          "kind": "quoted"
+        }
+      }
+    }
+  ],
+  "charges": {
+    "Algorithm-Generated-8": {
+      "facts": [
+        {
+          "request": "179a92f451c0bfad69ca462e94eebe304341aaee94573159888d316e9270b24c",
+          "response": "902e2ec9b817be73a03e02f8012cbe7d715f24dfb9e301261302f18050b48aa4",
+          "tokens": 4534
+        }
+      ],
+      "direct": [
+        {
+          "request": "179a92f451c0bfad69ca462e94eebe304341aaee94573159888d316e9270b24c",
+          "response": "902e2ec9b817be73a03e02f8012cbe7d715f24dfb9e301261302f18050b48aa4",
+          "tokens": 4534
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "cb34b3e29acd0af406ce8fbd2b8d6613a938625f8b8b31cfc24e0a0f6c20ac8f",
+          "response": "d4843a9aa5c0a426cc3c11194b6bd869201baf8d6a73e4bb5eabf30cdeb05c91",
+          "tokens": 4489,
+          "reserve": 18623
+        }
+      ]
+    },
+    "Algorithm-Generated-10": {
+      "facts": [
+        {
+          "request": "7e76d7e1baac2cd9d936880bf541c9a47de3ae26ec4e304271e9cf7acae92502",
+          "response": "0e52b88f95c2070ad32f8a5f0f77f199a140e6cc06477a03e2e144930d468ac2",
+          "tokens": 1886
+        },
+        {
+          "stage": "before",
+          "request": "04ef31e9ecc0182f9c06aed92b6a62c36cc7d026f696ee7822f41b80ee600f36",
+          "response": "a1920016ff7767f860a3fa04ed2d9193b34c9d189cfb5fc512f36e8b4feebc28",
+          "reserve": 16251,
+          "tokens": 3492
+        },
+        {
+          "stage": "judge",
+          "request": "7dc2d4f20341e827c796fedd765b935f8ee5a9e05d4861638ded60e52e746206",
+          "response": "4e667333d9e8f9e13383fdc43c5678c0b57cb23ba81434bfb9d9514bc95a2e9a",
+          "reserve": 10313,
+          "tokens": 2057
+        },
+        {
+          "stage": "after",
+          "request": "6bdae482149b04235e4b1ec8c6c40656e34e17ef563555934438a712616bf1eb",
+          "response": "67aea1379a23f7b016efa54b84087643f505ae2054c7937b9ae574db4ed9c626",
+          "reserve": 20115,
+          "tokens": 4498
+        }
+      ],
+      "direct": [
+        {
+          "request": "7e76d7e1baac2cd9d936880bf541c9a47de3ae26ec4e304271e9cf7acae92502",
+          "response": "0e52b88f95c2070ad32f8a5f0f77f199a140e6cc06477a03e2e144930d468ac2",
+          "tokens": 1886
+        },
+        {
+          "stage": "before",
+          "request": "04ef31e9ecc0182f9c06aed92b6a62c36cc7d026f696ee7822f41b80ee600f36",
+          "response": "a1920016ff7767f860a3fa04ed2d9193b34c9d189cfb5fc512f36e8b4feebc28",
+          "reserve": 16251,
+          "tokens": 3492
+        },
+        {
+          "stage": "judge",
+          "request": "7dc2d4f20341e827c796fedd765b935f8ee5a9e05d4861638ded60e52e746206",
+          "response": "4e667333d9e8f9e13383fdc43c5678c0b57cb23ba81434bfb9d9514bc95a2e9a",
+          "reserve": 10313,
+          "tokens": 2057
+        },
+        {
+          "stage": "after",
+          "request": "524aae666787e42635c36cd5caab484d0fe5cd9b264e7282b283b7d6c72e36ee",
+          "response": "eb3f4654d345ca312340fa20f66f7db32848c4ce989fdc7f0050bd77513c8891",
+          "reserve": 19787,
+          "tokens": 4352
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "ebc1a7bc686b4739dbd135b23625b64ad4cdd566f4295ddd6bc5b20b2e8487ef",
+          "response": "62b4ab95392f612b936e2655ffc0ce7c1a852fc2a79a42541b1703b4ac25f282",
+          "tokens": 1901,
+          "reserve": 9220
+        }
+      ]
+    },
+    "Algorithm-Generated-11": {
+      "facts": [
+        {
+          "request": "22c8e596b129bc006038135c39bfb1608d8ea7cc969cef3f25891618c1611e37",
+          "response": "0031d6b8c7174b0f7ebfe6641b5bd5675ba89fc67e58461f41342188d2c4af8f",
+          "tokens": 3310
+        },
+        {
+          "stage": "before",
+          "request": "723491e675aa0e066c73e1bbcd3a21e9556ddd1dddf265849ea10e13a617ca5a",
+          "response": "6539ab33b422f1b254145f300a860f9818429e4c77d48633d9e1faf69d888da4",
+          "reserve": 17065,
+          "tokens": 3766
+        },
+        {
+          "stage": "judge",
+          "request": "8d8c5f32820564c63bee675b3193d73d9909b15ec2e355a20bb5971723c02e67",
+          "response": "c474c9013f3c7b9ba864ef076ad0813b13348ffa56070868cdf6a73d5aa2cf07",
+          "reserve": 10802,
+          "tokens": 2262
+        },
+        {
+          "stage": "after",
+          "request": "01510abcadc77c0d6ce8d7f94153b6ad0d0d153607fc3a227f0d280561b05506",
+          "response": "70e1704498589cffcfef696fd580008489e1adb0297b4a82dd087efe4b749d2a",
+          "reserve": 21192,
+          "tokens": 4768
+        }
+      ],
+      "direct": [
+        {
+          "request": "22c8e596b129bc006038135c39bfb1608d8ea7cc969cef3f25891618c1611e37",
+          "response": "0031d6b8c7174b0f7ebfe6641b5bd5675ba89fc67e58461f41342188d2c4af8f",
+          "tokens": 3310
+        },
+        {
+          "stage": "before",
+          "request": "723491e675aa0e066c73e1bbcd3a21e9556ddd1dddf265849ea10e13a617ca5a",
+          "response": "6539ab33b422f1b254145f300a860f9818429e4c77d48633d9e1faf69d888da4",
+          "reserve": 17065,
+          "tokens": 3766
+        },
+        {
+          "stage": "judge",
+          "request": "8d8c5f32820564c63bee675b3193d73d9909b15ec2e355a20bb5971723c02e67",
+          "response": "c474c9013f3c7b9ba864ef076ad0813b13348ffa56070868cdf6a73d5aa2cf07",
+          "reserve": 10802,
+          "tokens": 2262
+        },
+        {
+          "stage": "after",
+          "request": "65aba4df87d996bffda12e4977aab00f8e4c540eb8e1cee9e11be9a8cde3815d",
+          "response": "02d7a5562ca7ac4a683f1afa3a45ce9c4a08496f9d328fb1e2a7fd5f754bd5de",
+          "reserve": 20864,
+          "tokens": 4676
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "b44e42100c53934470c51dc8aa977f9b737e2ec9debf72d0b2c186080eeb3e01",
+          "response": "46985e908c9545ba2a1bd03a4609f8ac4f481d99addaf4bf5514b3df86f6577e",
+          "tokens": 3293,
+          "reserve": 14717
+        }
+      ]
+    },
+    "Algorithm-Generated-16": {
+      "facts": [
+        {
+          "request": "b5db1f081795fd63acb73d2894b06f06c6933af0daa2319a5c77b941528ecd66",
+          "response": "dde4926ac8b382fa85bb9384d90eb8f613dcfe1600ad0c2281542d3e9b67354d",
+          "tokens": 2832
+        },
+        {
+          "stage": "before",
+          "request": "c39f1307ef52e4bd45b8c00161ef60027f057126064805cff4ac62ead4429d2a",
+          "response": "94fcb867780f269aeb498a1dc494a2c87100fa460442f6ee2f4da8f51cd94fe2",
+          "reserve": 16296,
+          "tokens": 3465
+        },
+        {
+          "stage": "judge",
+          "request": "835431e4f762df2b9ee0cf4986807cfe9e7f0803d1788434ffbb73e9552bcb66",
+          "response": "1ecc3a462d5736083d1b58a08a7cdd51dad0d87f2c8d3822750bab03315cb19d",
+          "reserve": 10365,
+          "tokens": 2118
+        },
+        {
+          "stage": "after",
+          "request": "1ae8638ab7523b0cda3798064aa6707bd0eb47ebdbb65b0a837cdaf3882fb78c",
+          "response": "3d583ad7e947d8e260f2813e93c40faab1908d8e3a701cb533883e454e8682b5",
+          "reserve": 20522,
+          "tokens": 4496
+        }
+      ],
+      "direct": [
+        {
+          "request": "b5db1f081795fd63acb73d2894b06f06c6933af0daa2319a5c77b941528ecd66",
+          "response": "dde4926ac8b382fa85bb9384d90eb8f613dcfe1600ad0c2281542d3e9b67354d",
+          "tokens": 2832
+        },
+        {
+          "stage": "before",
+          "request": "c39f1307ef52e4bd45b8c00161ef60027f057126064805cff4ac62ead4429d2a",
+          "response": "94fcb867780f269aeb498a1dc494a2c87100fa460442f6ee2f4da8f51cd94fe2",
+          "reserve": 16296,
+          "tokens": 3465
+        },
+        {
+          "stage": "judge",
+          "request": "835431e4f762df2b9ee0cf4986807cfe9e7f0803d1788434ffbb73e9552bcb66",
+          "response": "1ecc3a462d5736083d1b58a08a7cdd51dad0d87f2c8d3822750bab03315cb19d",
+          "reserve": 10365,
+          "tokens": 2118
+        },
+        {
+          "stage": "after",
+          "request": "f337b51becb14291d3d9c75695598480ff73265f625b04e0b5d419b757a1f415",
+          "response": "ae6264b047907b72069de62f573f87196ca97719617c1f36968ddeb9ff276877",
+          "reserve": 20194,
+          "tokens": 4372
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "9efcccf8849cd2ddc0c01f9059b3fecef9041c7db354dae6177e030ba99d499d",
+          "response": "ac0ebc8ae5113f2931d01cec91bc33e8ed64d0f1f836a92349a6e64faa4c4efd",
+          "tokens": 2890,
+          "reserve": 13734
+        }
+      ]
+    },
+    "Algorithm-Generated-23": {
+      "facts": [
+        {
+          "request": "40bc69dfcac1aa30af043730c7b27b379570d80b6dc05d6ed726cc673143fb65",
+          "response": "77ea4cc8ad206464360f4c4c16d5112d9bee2913663bf7cb45b64e4838985cf0",
+          "tokens": 2577
+        }
+      ],
+      "direct": [
+        {
+          "request": "40bc69dfcac1aa30af043730c7b27b379570d80b6dc05d6ed726cc673143fb65",
+          "response": "77ea4cc8ad206464360f4c4c16d5112d9bee2913663bf7cb45b64e4838985cf0",
+          "tokens": 2577
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "9c538d86ec7a0e20e36f1dd0bb12cd6d80b9b105340f83a45994e5f01e6529e5",
+          "response": "d35d1b39cfc2a7bed4fe123cc625941fc8c55153d7f297b61c617a5e9754bc3d",
+          "tokens": 2674,
+          "reserve": 11730
+        }
+      ]
+    },
+    "Algorithm-Generated-26": {
+      "facts": [
+        {
+          "request": "ddaafec759133a45eeaa9bf1512ad3255822568d61f85e267a54912fa4e8be3a",
+          "response": "4bb4d84aee2b4d352863c6f9e7d34c26f05aff37b6be3e0feed383e0eb94ab56",
+          "tokens": 3906
+        }
+      ],
+      "direct": [
+        {
+          "request": "ddaafec759133a45eeaa9bf1512ad3255822568d61f85e267a54912fa4e8be3a",
+          "response": "4bb4d84aee2b4d352863c6f9e7d34c26f05aff37b6be3e0feed383e0eb94ab56",
+          "tokens": 3906
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "3fd7f7234db5681f2c1d9092dda07b2cac96735e6539a1f9387f18cddd05a857",
+          "response": "d9d492025ed06cc6dbbcdace404764375da8a3cf4f71a216d3a5ecedc85a4e68",
+          "tokens": 3917,
+          "reserve": 17148
+        }
+      ]
+    },
+    "Algorithm-Generated-32": {
+      "facts": [
+        {
+          "request": "ab2c5119699cf849bffafd3a993149c500342d157d61e6e76ad2a413eca02c7e",
+          "response": "95b55d7e0f32f64623dae5927a3765eaeb8cb5522f431e0a654eece9b1e28976",
+          "tokens": 4071
+        },
+        {
+          "stage": "before",
+          "request": "ebfe4af5715319ee875574a5b6f5358ec3c69ae432486cbe2740ca4cf83e397d",
+          "response": "9b99199c9a46480f2bbad0678e5482950bae0782ccc8be16151f4bf6c2515024",
+          "reserve": 18265,
+          "tokens": 3958
+        },
+        {
+          "stage": "judge",
+          "request": "8c4cbd378a0ae10581ce0c57c477e614bc58f92ffe7f6ab76e28f01684be920f",
+          "response": "778a7bc9f52d3558260c6557654e9576587ae9b9fda906c7499cf26ff95efb89",
+          "reserve": 11207,
+          "tokens": 2275
+        },
+        {
+          "stage": "after",
+          "request": "8c9fc1008abffdd28b18c8cd46b80aff8a3732d47848336e804c45851b1c8a2f",
+          "response": "55dcebfa0a9e19a286c502065f1d10e06ed5aa1d00a893bddd0dc38164a27422",
+          "reserve": 22432,
+          "tokens": 4945
+        }
+      ],
+      "direct": [
+        {
+          "request": "ab2c5119699cf849bffafd3a993149c500342d157d61e6e76ad2a413eca02c7e",
+          "response": "95b55d7e0f32f64623dae5927a3765eaeb8cb5522f431e0a654eece9b1e28976",
+          "tokens": 4071
+        },
+        {
+          "stage": "before",
+          "request": "ebfe4af5715319ee875574a5b6f5358ec3c69ae432486cbe2740ca4cf83e397d",
+          "response": "9b99199c9a46480f2bbad0678e5482950bae0782ccc8be16151f4bf6c2515024",
+          "reserve": 18265,
+          "tokens": 3958
+        },
+        {
+          "stage": "judge",
+          "request": "8c4cbd378a0ae10581ce0c57c477e614bc58f92ffe7f6ab76e28f01684be920f",
+          "response": "778a7bc9f52d3558260c6557654e9576587ae9b9fda906c7499cf26ff95efb89",
+          "reserve": 11207,
+          "tokens": 2275
+        },
+        {
+          "stage": "after",
+          "request": "af8f97197e1f10016bee3c016ed2fc2d62de1fbe438462f1339ef9ba845912dd",
+          "response": "ca828c9ca6fbd5d4f66a1a3c60698927653b1ef8af9e538ea015b61c557d9764",
+          "reserve": 22104,
+          "tokens": 4841
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "2b952e85b5c37c8e34fa7e80240c0bed747bf465e8552a37dca8d217888de398",
+          "response": "40d158cf2d44264c40a99ea5925420a12db8c92e289b2dbfb1fcb232d76a08d9",
+          "tokens": 4023,
+          "reserve": 18075
+        }
+      ]
+    },
+    "Algorithm-Generated-38": {
+      "facts": [
+        {
+          "request": "99802a2b7a4c5135922435f806ced5df5c39892209d3737ad0dbb972e218f4b5",
+          "response": "b26b5ba2bc162dcc50f9ec8605285bcf3518fb9d65999fb5b66ff1509fa33a52",
+          "tokens": 1222
+        },
+        {
+          "stage": "before",
+          "request": "084c8542847de2532dc7caefb53310caa1caf85794140dcf34db08591ddd7ca8",
+          "response": "6a83f685dbf82915e4293e306d5e21cd29ce3b69fd831178b0a75440cff5136b",
+          "reserve": 10711,
+          "tokens": 2203
+        },
+        {
+          "stage": "judge",
+          "request": "7b60bc873c24bc0923c7a45a6adcadb0e2d20dba4916ccd774c60b4f11f1c04f",
+          "response": "a23713ab33fe7c949bfbd6b54618b29fb199f885a64ba539ff8ec421e64e6547",
+          "reserve": 9299,
+          "tokens": 1897
+        },
+        {
+          "stage": "after",
+          "request": "f423ca7eb03bdd1bc2aa27b5f2690f506030044a2a8cb07b184a648349cdae4b",
+          "response": "bf831a07e70c913d26eafbff4fd0737cb1bbbdbd64fc4c27d15402edd0352022",
+          "reserve": 14228,
+          "tokens": 3054
+        }
+      ],
+      "direct": [
+        {
+          "request": "99802a2b7a4c5135922435f806ced5df5c39892209d3737ad0dbb972e218f4b5",
+          "response": "b26b5ba2bc162dcc50f9ec8605285bcf3518fb9d65999fb5b66ff1509fa33a52",
+          "tokens": 1222
+        },
+        {
+          "stage": "before",
+          "request": "084c8542847de2532dc7caefb53310caa1caf85794140dcf34db08591ddd7ca8",
+          "response": "6a83f685dbf82915e4293e306d5e21cd29ce3b69fd831178b0a75440cff5136b",
+          "reserve": 10711,
+          "tokens": 2203
+        },
+        {
+          "stage": "judge",
+          "request": "7b60bc873c24bc0923c7a45a6adcadb0e2d20dba4916ccd774c60b4f11f1c04f",
+          "response": "a23713ab33fe7c949bfbd6b54618b29fb199f885a64ba539ff8ec421e64e6547",
+          "reserve": 9299,
+          "tokens": 1897
+        },
+        {
+          "stage": "after",
+          "request": "f11bb182a38797e21c38ead1285eabe77364b42ce2912a820e25a300c52560b1",
+          "response": "7b1ec56f343fc020b3ddbfd3c0e20aca18cfe06fbd26cdead2505f587673b2ea",
+          "reserve": 13900,
+          "tokens": 2959
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "45ee5ad0bd5c8e43678a83658ec312a835622992290dbd6fdebeaa88d9acaf42",
+          "response": "50d21c54feeffa60c26768367cd7334725d33103e38d732e92f728c22e318dd2",
+          "tokens": 1200,
+          "reserve": 6048
+        }
+      ]
+    },
+    "Algorithm-Generated-39": {
+      "facts": [
+        {
+          "request": "f015a72c4013e080ae50c516156c4c850cebf4c36b69f1c22d9c497b3fd6405e",
+          "response": "7409369f485010f88bccc418f3380e849d1633490724cca4b0f0141925c43a4c",
+          "tokens": 3062
+        },
+        {
+          "stage": "before",
+          "request": "30305c0aa36f6c69bd1e87927c5b48c75828450d244e86f6901b19beca36afce",
+          "response": "8a16023e61885fa004bfae33b77793eb1f4e175d135edfd9eb56c184e4ca419e",
+          "reserve": 17007,
+          "tokens": 3702
+        },
+        {
+          "stage": "judge",
+          "request": "d6bf304857fe0f5ed98f32134471bfb9a969ec3d359828f088f103dd14b4118b",
+          "response": "8edfee0ec92412a44aa63215f6b46315b587033d6df700b1088c4e1e24ff8823",
+          "reserve": 10622,
+          "tokens": 2173
+        },
+        {
+          "stage": "after",
+          "request": "8274013ff356b7137d26799de45ee6545a857c22254f6c2da7fef76e2dd5e33f",
+          "response": "873705d310e7d3038df57e6b3bc36c0e28294f716418c092983d450caeffe712",
+          "reserve": 20429,
+          "tokens": 4573
+        }
+      ],
+      "direct": [
+        {
+          "request": "f015a72c4013e080ae50c516156c4c850cebf4c36b69f1c22d9c497b3fd6405e",
+          "response": "7409369f485010f88bccc418f3380e849d1633490724cca4b0f0141925c43a4c",
+          "tokens": 3062
+        },
+        {
+          "stage": "before",
+          "request": "30305c0aa36f6c69bd1e87927c5b48c75828450d244e86f6901b19beca36afce",
+          "response": "8a16023e61885fa004bfae33b77793eb1f4e175d135edfd9eb56c184e4ca419e",
+          "reserve": 17007,
+          "tokens": 3702
+        },
+        {
+          "stage": "judge",
+          "request": "d6bf304857fe0f5ed98f32134471bfb9a969ec3d359828f088f103dd14b4118b",
+          "response": "8edfee0ec92412a44aa63215f6b46315b587033d6df700b1088c4e1e24ff8823",
+          "reserve": 10622,
+          "tokens": 2173
+        },
+        {
+          "stage": "after",
+          "request": "8d25fb7ae7fc956a04f97b8082e2a06e590e1ef79be1bce14733ff2ac08f6a71",
+          "response": "4f811e0a9f6e59438d12f1c11b78a0eaf0bdd6a77dfe89a237a6d4c1907654bb",
+          "reserve": 20101,
+          "tokens": 4435
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "a860351f1a03f1648da4d74d639ebcec8734de8ef59e3a2ea9862204ab4d0b0e",
+          "response": "ec008961040663bea9b9d801e33f0628af498a5a0a0175fba547d790e64e94fe",
+          "tokens": 3092,
+          "reserve": 14297
+        }
+      ]
+    },
+    "Algorithm-Generated-41": {
+      "facts": [
+        {
+          "request": "60bbf379a5e0141c308f857c7be5a1572788b8f7a71f116e899c46d0ceef92ee",
+          "response": "bae1271349f0c4730ebe94411f7edb26949f428f27624e96c0662752bd626fae",
+          "tokens": 1757
+        },
+        {
+          "stage": "before",
+          "request": "842eec451b5e8507564bb380aaf1f43a6fd42c1ac3b64e96ed93933a0e19554f",
+          "response": "61e7428df1bf07a7efc75c113ebe31843283ab6d592db810e98e1027ca4b0434",
+          "reserve": 11885,
+          "tokens": 2430
+        },
+        {
+          "stage": "judge",
+          "request": "4a2b9471e38651be6ead9ac7be9eb9adf4de0341b0cbdb4f8a10ac2c12785e6f",
+          "response": "4bbd9db0941302dc6e7e555b4407955f77cb169e157288c44fa8e7abe4a320f3",
+          "reserve": 11275,
+          "tokens": 2390
+        },
+        {
+          "stage": "after",
+          "request": "c9b05824a352995c552f9c69ede5936152b4b6f1e30771a2d3124d36cc20b2b1",
+          "response": "1cd39286c951a5a14c9bfe543477a8d56f6ea08d0d6fcf25f648c5172d7caa3e",
+          "reserve": 16335,
+          "tokens": 3590
+        }
+      ],
+      "direct": [
+        {
+          "request": "60bbf379a5e0141c308f857c7be5a1572788b8f7a71f116e899c46d0ceef92ee",
+          "response": "bae1271349f0c4730ebe94411f7edb26949f428f27624e96c0662752bd626fae",
+          "tokens": 1757
+        },
+        {
+          "stage": "before",
+          "request": "842eec451b5e8507564bb380aaf1f43a6fd42c1ac3b64e96ed93933a0e19554f",
+          "response": "61e7428df1bf07a7efc75c113ebe31843283ab6d592db810e98e1027ca4b0434",
+          "reserve": 11885,
+          "tokens": 2430
+        },
+        {
+          "stage": "judge",
+          "request": "4a2b9471e38651be6ead9ac7be9eb9adf4de0341b0cbdb4f8a10ac2c12785e6f",
+          "response": "4bbd9db0941302dc6e7e555b4407955f77cb169e157288c44fa8e7abe4a320f3",
+          "reserve": 11275,
+          "tokens": 2390
+        },
+        {
+          "stage": "after",
+          "request": "4a811eabe113241508e478360950439e24443cbe06770fdfb0be4169e459fdce",
+          "response": "cbac37954a08dcb10409dca887a3f00a807587c185da23cde9026a892deeafc9",
+          "reserve": 16007,
+          "tokens": 3470
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "a5db09871ad2fd40240c0024bc69171568e630fd7f347aa2f00ac414baf36e9c",
+          "response": "eee469303984833fc99a65c17e257aa737807f00bc2bb17b2d3f6efa69faf8c2",
+          "tokens": 1713,
+          "reserve": 8132
+        }
+      ]
+    },
+    "Algorithm-Generated-51": {
+      "facts": [
+        {
+          "request": "913de4481119f074521b60ea5177b9adf9db5d34970c768433acfacba6d49114",
+          "response": "e94dfabb97523072405302c044e4f6e74d9d97dada3d72ee057c0101ed059b0f",
+          "tokens": 1926
+        },
+        {
+          "stage": "before",
+          "request": "e8df1a8de1a09f07aa8a3b3b37252ff6f3439a8556430a23f4e4fe2a48e72b73",
+          "response": "93c51960ff40a2196c7d2fe925bc8d8ab2efd2b7cdb4b892249369e1eb4173ba",
+          "reserve": 11448,
+          "tokens": 2531
+        },
+        {
+          "stage": "judge",
+          "request": "8d46dbf2d247806574f967800684d8a549b10d3a21fdfc8250d21c1a15cae9fd",
+          "response": "bfc04ba10b4880218345a60eba762581c087540a2d0ed7c156c38f07997c0e07",
+          "reserve": 10370,
+          "tokens": 2118
+        },
+        {
+          "stage": "after",
+          "request": "eb299e9d0e9721a3401548c43d12fe0ed1df10b5dbf3e0101dcbbfb69993146c",
+          "response": "64dae327037b38b561c8a357a4e5b16302ebf9204f0265a799332263ff0026b2",
+          "reserve": 15366,
+          "tokens": 3557
+        }
+      ],
+      "direct": [
+        {
+          "request": "913de4481119f074521b60ea5177b9adf9db5d34970c768433acfacba6d49114",
+          "response": "e94dfabb97523072405302c044e4f6e74d9d97dada3d72ee057c0101ed059b0f",
+          "tokens": 1926
+        },
+        {
+          "stage": "before",
+          "request": "e8df1a8de1a09f07aa8a3b3b37252ff6f3439a8556430a23f4e4fe2a48e72b73",
+          "response": "93c51960ff40a2196c7d2fe925bc8d8ab2efd2b7cdb4b892249369e1eb4173ba",
+          "reserve": 11448,
+          "tokens": 2531
+        },
+        {
+          "stage": "judge",
+          "request": "8d46dbf2d247806574f967800684d8a549b10d3a21fdfc8250d21c1a15cae9fd",
+          "response": "bfc04ba10b4880218345a60eba762581c087540a2d0ed7c156c38f07997c0e07",
+          "reserve": 10370,
+          "tokens": 2118
+        },
+        {
+          "stage": "after",
+          "request": "d259565a74984b80b13160bfb6e39012deb9214d0f5dc938492630dfa754986f",
+          "response": "92df368d474650455c538a05ca557eec4203420886ca94f3e62e14fca09cabee",
+          "reserve": 15038,
+          "tokens": 3442
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "ed5de773fadcade5bcd1338e214dcc914226e5710868f6a03257c9346043f13d",
+          "response": "cda8f257dceb07701f314cf8913f0b2ebaefddb6f27e5bfb5bf4d22ec3ec0898",
+          "tokens": 1865,
+          "reserve": 8247
+        }
+      ]
+    },
+    "Algorithm-Generated-55": {
+      "facts": [
+        {
+          "request": "15a4e8bb5ce422d1dd8c74828273b1a394b82f3e3c0fa2c3f079094a1a89461e",
+          "response": "8e6b95b6a38730e46c07eb53134c069fb99ba7ee71791098a62a2684f44e2e59",
+          "tokens": 5120
+        },
+        {
+          "stage": "before",
+          "request": "f90b4f543837d3f8cb7aa0e0e22abdadbab917bbb540de1610d77f8193b72b4c",
+          "response": "0210010174c484e50d406e6d352d494a3b0b34b3ce1484b14ac5d090cbc85fe4",
+          "reserve": 18034,
+          "tokens": 3837
+        }
+      ],
+      "direct": [
+        {
+          "request": "15a4e8bb5ce422d1dd8c74828273b1a394b82f3e3c0fa2c3f079094a1a89461e",
+          "response": "8e6b95b6a38730e46c07eb53134c069fb99ba7ee71791098a62a2684f44e2e59",
+          "tokens": 5120
+        },
+        {
+          "stage": "before",
+          "request": "f90b4f543837d3f8cb7aa0e0e22abdadbab917bbb540de1610d77f8193b72b4c",
+          "response": "0210010174c484e50d406e6d352d494a3b0b34b3ce1484b14ac5d090cbc85fe4",
+          "reserve": 18034,
+          "tokens": 3837
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "ce007ac44d606976dc52069e4635bacf9471828993bc99fbdb90444659462ed1",
+          "response": "68c71798930f24b116cd2b1db51c0b6b9f876cd7938b2a74a8a4bbccb0ab8740",
+          "tokens": 5086,
+          "reserve": 23032
+        }
+      ]
+    },
+    "Algorithm-Generated-59": {
+      "facts": [
+        {
+          "request": "421d78b8448f02dc2a2b8ed6a2d35fb5904832a9f494e9dd65730cca09a123b3",
+          "response": "e31b103556add6dbf8838ef68499cf3a7d6ea4de7eff41045a30a56efda5dc30",
+          "tokens": 4596
+        }
+      ],
+      "direct": [
+        {
+          "request": "421d78b8448f02dc2a2b8ed6a2d35fb5904832a9f494e9dd65730cca09a123b3",
+          "response": "e31b103556add6dbf8838ef68499cf3a7d6ea4de7eff41045a30a56efda5dc30",
+          "tokens": 4596
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "7a44a8a980f6930ca985d426a9070d6f0a15b904e21d3fc2a4f987719f898e25",
+          "response": "fdb8f9e19c191071b6a76ec7ffd7ecf0eade3279886c22378d57825a1414c6cc",
+          "tokens": 4553,
+          "reserve": 19168
+        }
+      ]
+    },
+    "Algorithm-Generated-68": {
+      "facts": [
+        {
+          "request": "9e01661cb9dc4b96ac3585819173675a153c938754667a2759d290f212fb783a",
+          "response": "371bfc1e83a0a4ea1b8d4de605e33e9394f12b159635772136064c6b4ca53403",
+          "tokens": 2131
+        },
+        {
+          "stage": "before",
+          "request": "4e19e3b988b3b1918d09e71241f11f225a3e8e1a98475d9fa14a5a7e22ccb91e",
+          "response": "8fa1643e9d62bdc6d9bcb4cbc1ed638764cedd9331fb428d646e94e3c60e1e5f",
+          "reserve": 11338,
+          "tokens": 2349
+        },
+        {
+          "stage": "judge",
+          "request": "5737d8f9701ef1731c68dcebd8a8319754345cd74fa6bb9ef375fe0ad8af7e59",
+          "response": "faf801cd6356549f380863df31e7b0ae08c71bb45530eda889d2153c41b0b418",
+          "reserve": 9846,
+          "tokens": 1956
+        },
+        {
+          "stage": "after",
+          "request": "e52d7bac9ef0d4882cae0b37f9f1e6b5f46b84dd366235561a3639d1c7a6c4d8",
+          "response": "c8edc3673b079577b4d190e3615b8de5a8d7578bb3049aa808ae4374ab787cab",
+          "reserve": 15466,
+          "tokens": 3399
+        }
+      ],
+      "direct": [
+        {
+          "request": "9e01661cb9dc4b96ac3585819173675a153c938754667a2759d290f212fb783a",
+          "response": "371bfc1e83a0a4ea1b8d4de605e33e9394f12b159635772136064c6b4ca53403",
+          "tokens": 2131
+        },
+        {
+          "stage": "before",
+          "request": "4e19e3b988b3b1918d09e71241f11f225a3e8e1a98475d9fa14a5a7e22ccb91e",
+          "response": "8fa1643e9d62bdc6d9bcb4cbc1ed638764cedd9331fb428d646e94e3c60e1e5f",
+          "reserve": 11338,
+          "tokens": 2349
+        },
+        {
+          "stage": "judge",
+          "request": "5737d8f9701ef1731c68dcebd8a8319754345cd74fa6bb9ef375fe0ad8af7e59",
+          "response": "faf801cd6356549f380863df31e7b0ae08c71bb45530eda889d2153c41b0b418",
+          "reserve": 9846,
+          "tokens": 1956
+        },
+        {
+          "stage": "after",
+          "request": "81bd99f9e60efaff033b3df5787a1a66604fcc46aae35c7323cc95ad163ba9d8",
+          "response": "e0feda26b4d52b5ad063f96cc72a5d76c4871e22efe763509a055a445fc37fed",
+          "reserve": 15138,
+          "tokens": 3261
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "f2f9840a60734e599db5a02dded9ac338419737358a24c79e33a63b8d62e185e",
+          "response": "c0777b668338133ccba08b1bc497d915e5ea2bfc00789c2aa229fec5775560ad",
+          "tokens": 2126,
+          "reserve": 9857
+        }
+      ]
+    },
+    "Algorithm-Generated-73": {
+      "facts": [
+        {
+          "request": "f26e3bb895945d2ae2384c4881f520b2473e5bfe7119d152d76197f36b2b715a",
+          "response": "57882450972ce7bffb4e07d36a7979580b4cd4a60d86dd2bab6ecabecd540fd9",
+          "tokens": 1314
+        },
+        {
+          "stage": "before",
+          "request": "0f85b8d2e0f6a34c64634d0fc497c9bba2057bb1ee3c2e92175f7422acc2055a",
+          "response": "a89e7730b0cddba542530693af710daa3021151ac372283cfe7c833aab97bd1c",
+          "reserve": 11960,
+          "tokens": 2312
+        },
+        {
+          "stage": "judge",
+          "request": "6b98bef0f9c52a91c5f97f97a294c572f17da55a14c331b34af180312a319f07",
+          "response": "de906bb331b169baffd60600a05bea1ec3b0881a1c0ab79e386cc84ba4fbfd3c",
+          "reserve": 9778,
+          "tokens": 1914
+        },
+        {
+          "stage": "after",
+          "request": "7d635188c257090c87f36748e45121fa4d5eade9678e3b540c7150a506433eb9",
+          "response": "e12746f8a57114ac856be0b353acf7e5fe7d43eb44f1c2e7167206ca8bbeaf10",
+          "reserve": 15391,
+          "tokens": 3108
+        }
+      ],
+      "direct": [
+        {
+          "request": "f26e3bb895945d2ae2384c4881f520b2473e5bfe7119d152d76197f36b2b715a",
+          "response": "57882450972ce7bffb4e07d36a7979580b4cd4a60d86dd2bab6ecabecd540fd9",
+          "tokens": 1314
+        },
+        {
+          "stage": "before",
+          "request": "0f85b8d2e0f6a34c64634d0fc497c9bba2057bb1ee3c2e92175f7422acc2055a",
+          "response": "a89e7730b0cddba542530693af710daa3021151ac372283cfe7c833aab97bd1c",
+          "reserve": 11960,
+          "tokens": 2312
+        },
+        {
+          "stage": "judge",
+          "request": "6b98bef0f9c52a91c5f97f97a294c572f17da55a14c331b34af180312a319f07",
+          "response": "de906bb331b169baffd60600a05bea1ec3b0881a1c0ab79e386cc84ba4fbfd3c",
+          "reserve": 9778,
+          "tokens": 1914
+        },
+        {
+          "stage": "after",
+          "request": "27a920133e6ad34bcd6ec80ebb2b8b2d652cf310500b09de1a85df82e87830b0",
+          "response": "c676362cd51ef1c58744628008b582b61f286d44ac1830bb31f34ffcb55af8ee",
+          "reserve": 15063,
+          "tokens": 3029
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "b479e9bd6a7fcc45368951bafb6e6923ab1472abdbe7768edb307b8ef74b166a",
+          "response": "cb7d05ad733cda2d2aaa3f9598878b547cee8bd76ff16900a904f270af8664cb",
+          "tokens": 1261,
+          "reserve": 6889
+        }
+      ]
+    },
+    "Algorithm-Generated-74": {
+      "facts": [
+        {
+          "request": "91b2afbf686862890e9888127cd7ead144e44683e94374b40aabee984b7c46c6",
+          "response": "eec15bd7142d20e7b41e2e3bd486a6a5e1d5077ca85b2eb967f22e9bb09ba56d",
+          "tokens": 1732
+        },
+        {
+          "stage": "before",
+          "request": "ef3d4ca99a57ea483820a0b5b975cb6761ac4e05f197f064fe691917cbb0fd68",
+          "response": "b31c8ca343d3421a3c762b573dbb453a64714c0f559ac8c66590d58c22525547",
+          "reserve": 16805,
+          "tokens": 3742
+        },
+        {
+          "stage": "judge",
+          "request": "9c2111aa4194c91a142752153e4461cd51f9e0f6d8ac88981ff78dd3603c368f",
+          "response": "15c84611bb505fa20e404f5d64643147416fdafe44c2e065ae48a457734e73e0",
+          "reserve": 10708,
+          "tokens": 2178
+        },
+        {
+          "stage": "after",
+          "request": "1ae668a407b4b2c29c57c32bae29e5bb1ec1d8db523664abd4df609ee5c1484b",
+          "response": "81afbbeb8624c0e1661d770b63c284fc59523eb40e6bf5db2654f75dba4be3e9",
+          "reserve": 20810,
+          "tokens": 4680
+        }
+      ],
+      "direct": [
+        {
+          "request": "91b2afbf686862890e9888127cd7ead144e44683e94374b40aabee984b7c46c6",
+          "response": "eec15bd7142d20e7b41e2e3bd486a6a5e1d5077ca85b2eb967f22e9bb09ba56d",
+          "tokens": 1732
+        },
+        {
+          "stage": "before",
+          "request": "ef3d4ca99a57ea483820a0b5b975cb6761ac4e05f197f064fe691917cbb0fd68",
+          "response": "b31c8ca343d3421a3c762b573dbb453a64714c0f559ac8c66590d58c22525547",
+          "reserve": 16805,
+          "tokens": 3742
+        },
+        {
+          "stage": "judge",
+          "request": "9c2111aa4194c91a142752153e4461cd51f9e0f6d8ac88981ff78dd3603c368f",
+          "response": "15c84611bb505fa20e404f5d64643147416fdafe44c2e065ae48a457734e73e0",
+          "reserve": 10708,
+          "tokens": 2178
+        },
+        {
+          "stage": "after",
+          "request": "24691f9993921fa194d26705d614cd7ece25ddcf21aa16ebcee1f1a76dfec1a3",
+          "response": "6c7cb26454bc003091ee27aac6851e70821769ff8929852d751242e74c3a224f",
+          "reserve": 20482,
+          "tokens": 4579
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "20c179c02a8c3fff81f417f89eb393f33ca92cee2efd976ed161e1924384b8ba",
+          "response": "2a7b37d971dd6f0cedeb5afa773f278bf52d66a61df362a36800b92c8d8df939",
+          "tokens": 1685,
+          "reserve": 8087
+        }
+      ]
+    },
+    "Algorithm-Generated-80": {
+      "facts": [
+        {
+          "request": "0467f7daf58233ab9dd77815f848450da7874f653d735ecbfdde32f8e8a864f2",
+          "response": "478a2d3f35e53b926889a59a8ff0b88733a35d12b6d4383ec17be0221f5518df",
+          "tokens": 44576
+        }
+      ],
+      "direct": [
+        {
+          "request": "0467f7daf58233ab9dd77815f848450da7874f653d735ecbfdde32f8e8a864f2",
+          "response": "478a2d3f35e53b926889a59a8ff0b88733a35d12b6d4383ec17be0221f5518df",
+          "tokens": 44576
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "0d86b7bd1b8be0a0ab1c1b186e90c8b189523b7932d019e4f49bf4b77e9b3887",
+          "response": "3e1e404ec39d816765ee7539de658dcc6bb13d1ab9bdc70da16b5755922d9b19",
+          "tokens": 44567,
+          "reserve": 117307
+        }
+      ]
+    },
+    "Algorithm-Generated-81": {
+      "facts": [
+        {
+          "request": "7fb4da27fb66f2c23bf19dc9b9dbfa5ea0f55e5259bbf8f250437079817987c3",
+          "response": "eb78a5d297314c05b58367b1af5f142873b0d8e283703cc46207506384abab70",
+          "tokens": 1590
+        },
+        {
+          "stage": "before",
+          "request": "030da73a3ac06919c34e006842f3c4315678238c662a008eac2e87b84ecf49d4",
+          "response": "f3dccc5346473a32cb06fbf82d256e369fe9e70733abb3b3d92edb79ac505b06",
+          "reserve": 14496,
+          "tokens": 3261
+        },
+        {
+          "stage": "judge",
+          "request": "e94c63258f5c8517700eaf84bcbfa061f545d9b0917f4b2157579a9b80f2217d",
+          "response": "10241aa776493f0635030e4ddb0c89ebf35e4f4d62719c9720f8308ea5c04275",
+          "reserve": 9963,
+          "tokens": 2118
+        },
+        {
+          "stage": "after",
+          "request": "845ee7af2962185b3cca922033c1ae009c1b157789adc5b229dc253cc1d3a51e",
+          "response": "3e009e79ed0515d86f7af7ff16deb6df7987f20b750d0c216bb9e8aa2dc21388",
+          "reserve": 18049,
+          "tokens": 4170
+        }
+      ],
+      "direct": [
+        {
+          "request": "7fb4da27fb66f2c23bf19dc9b9dbfa5ea0f55e5259bbf8f250437079817987c3",
+          "response": "eb78a5d297314c05b58367b1af5f142873b0d8e283703cc46207506384abab70",
+          "tokens": 1590
+        },
+        {
+          "stage": "before",
+          "request": "030da73a3ac06919c34e006842f3c4315678238c662a008eac2e87b84ecf49d4",
+          "response": "f3dccc5346473a32cb06fbf82d256e369fe9e70733abb3b3d92edb79ac505b06",
+          "reserve": 14496,
+          "tokens": 3261
+        },
+        {
+          "stage": "judge",
+          "request": "e94c63258f5c8517700eaf84bcbfa061f545d9b0917f4b2157579a9b80f2217d",
+          "response": "10241aa776493f0635030e4ddb0c89ebf35e4f4d62719c9720f8308ea5c04275",
+          "reserve": 9963,
+          "tokens": 2118
+        },
+        {
+          "stage": "after",
+          "request": "147b8776faefb91eb384939a3dd0980ce0a0f791983d21deafe1e570f0f38731",
+          "response": "6e9d56120904f589a7b5083ce397828ee6a8d93fbd29d05e40dc1a2053e0a5a5",
+          "reserve": 17721,
+          "tokens": 4058
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "09aaa96e34df5f727d5c2f6c0918b564b594d506402a3f2306909848a5503bed",
+          "response": "263c760cc747106eadcc5194ca5fba0bd79fbb73d6427c318b5592f8348ec43c",
+          "tokens": 1612,
+          "reserve": 7326
+        }
+      ]
+    },
+    "Algorithm-Generated-87": {
+      "facts": [
+        {
+          "request": "7b0728c2c65dbadd78163a6d9b14fadabbfafc7188a17f6598a8eb2fddebd8bf",
+          "response": "7c464405b293a4b8b40a329690afd794cf010dcc6453fcea1ee70449c19598f0",
+          "tokens": 2384
+        },
+        {
+          "stage": "before",
+          "request": "38eb701e9b670cfdbcf2d9a67327379071adeb75af91490fb70c5497ee42f76a",
+          "response": "da06da17565b2f4222b3fcf5922cbcb0a194790351a150c0c1f57ef4ade0d8d2",
+          "reserve": 15528,
+          "tokens": 3486
+        },
+        {
+          "stage": "judge",
+          "request": "9ca68a96ce46875029b47f947bf71fc1a375c47fc63f3085ae551dc5c7a247de",
+          "response": "f5e94aa53837b99a38c590c0f1d8d0a385f3cedf60a9f73e09fc91a5d92ff640",
+          "reserve": 10551,
+          "tokens": 2279
+        },
+        {
+          "stage": "after",
+          "request": "8cbd0b470a4025fa5c82b8a2ccea29c3642ecc93581a73d2b16f3de1dec440c4",
+          "response": "e5a0f2110a5557cd1d8ad5ae94a5603f6099ed01aa8a6507334ca88015c7b8ee",
+          "reserve": 19524,
+          "tokens": 4565
+        }
+      ],
+      "direct": [
+        {
+          "request": "7b0728c2c65dbadd78163a6d9b14fadabbfafc7188a17f6598a8eb2fddebd8bf",
+          "response": "7c464405b293a4b8b40a329690afd794cf010dcc6453fcea1ee70449c19598f0",
+          "tokens": 2384
+        },
+        {
+          "stage": "before",
+          "request": "38eb701e9b670cfdbcf2d9a67327379071adeb75af91490fb70c5497ee42f76a",
+          "response": "da06da17565b2f4222b3fcf5922cbcb0a194790351a150c0c1f57ef4ade0d8d2",
+          "reserve": 15528,
+          "tokens": 3486
+        },
+        {
+          "stage": "judge",
+          "request": "9ca68a96ce46875029b47f947bf71fc1a375c47fc63f3085ae551dc5c7a247de",
+          "response": "f5e94aa53837b99a38c590c0f1d8d0a385f3cedf60a9f73e09fc91a5d92ff640",
+          "reserve": 10551,
+          "tokens": 2279
+        },
+        {
+          "stage": "after",
+          "request": "3d1721f9d44a1cefb7c4e5475f49f70d93e959802cbea965ffbe703aca206c0d",
+          "response": "05e34a9be7a3c81df40e1282038fdf39d338725dc45e03206ef0f90b6736c64a",
+          "reserve": 19196,
+          "tokens": 4461
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "fd337139bcda8d090881966bb3e2316b5e3f465ef61b1c9ff788fa7860363800",
+          "response": "1f8e0b35d3561c98fcaea3f61dc1999a4201734e22f9ceddfeffa2564ae341e5",
+          "tokens": 2342,
+          "reserve": 10829
+        }
+      ]
+    },
+    "Algorithm-Generated-88": {
+      "facts": [
+        {
+          "request": "8d879eb7e6a10a86969e0593f9da5bbf02794c332660f86a13bda103c03de34e",
+          "response": "74f6b59be1ba06ed0d6138c89bd781fed36d55ef32883b8e8135792e8f8d023e",
+          "tokens": 2925
+        },
+        {
+          "stage": "before",
+          "request": "f9f2803c033eb703c8d2e129ccdc64cbc0d1a95e32eba2c08f430c90d65464aa",
+          "response": "6e9ddba889ee6c8abe308b88afee6dd6cb1c34d940cef331e2395aaabacf119e",
+          "reserve": 17995,
+          "tokens": 4153
+        },
+        {
+          "stage": "judge",
+          "request": "dee280b974f9a797a7d6d279e2f9f638002d998f20bd8812fa58d5227cda2129",
+          "response": "59519f9f9068c47f5d5b17041741ec0cf492447396e6edf8480d65fb3fb52d43",
+          "reserve": 10911,
+          "tokens": 2152
+        },
+        {
+          "stage": "after",
+          "request": "a645d6d90df06f75f75932fabc9fa4b379c63016ee60a577b71bd470b489c6c6",
+          "response": "a15372a48d6b28f2ec4bfe11bf6af913c57eb19db1527118877e60e9e0609c73",
+          "reserve": 22124,
+          "tokens": 5127
+        }
+      ],
+      "direct": [
+        {
+          "request": "8d879eb7e6a10a86969e0593f9da5bbf02794c332660f86a13bda103c03de34e",
+          "response": "74f6b59be1ba06ed0d6138c89bd781fed36d55ef32883b8e8135792e8f8d023e",
+          "tokens": 2925
+        },
+        {
+          "stage": "before",
+          "request": "f9f2803c033eb703c8d2e129ccdc64cbc0d1a95e32eba2c08f430c90d65464aa",
+          "response": "6e9ddba889ee6c8abe308b88afee6dd6cb1c34d940cef331e2395aaabacf119e",
+          "reserve": 17995,
+          "tokens": 4153
+        },
+        {
+          "stage": "judge",
+          "request": "dee280b974f9a797a7d6d279e2f9f638002d998f20bd8812fa58d5227cda2129",
+          "response": "59519f9f9068c47f5d5b17041741ec0cf492447396e6edf8480d65fb3fb52d43",
+          "reserve": 10911,
+          "tokens": 2152
+        },
+        {
+          "stage": "after",
+          "request": "864a4be42464f10c5bab3e456fc1045c3b69b18538ff6ec6f48f8fc7fac340ee",
+          "response": "5d8c2d83f355c1748857d7f4cff6ed022c64060ec59ffe51e8339f24e9510125",
+          "reserve": 21796,
+          "tokens": 5035
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "64814a2e56fbc10778dba9761d6f049b4d708fda69b9a845ca7a284f833492f3",
+          "response": "1375214eef1f139d056acca3e047b6e492df14afc9750d9779066e83d56d3118",
+          "tokens": 2867,
+          "reserve": 12554
+        }
+      ]
+    },
+    "Algorithm-Generated-97": {
+      "facts": [
+        {
+          "request": "cd43c1b532fc95267d5384d90de899e070abae12aa96afb400fd2190b47c3823",
+          "response": "b5a8cb0c33178c9536904fbe803eff466007bf00f04c24ffe7f1b631339e1868",
+          "tokens": 1847
+        },
+        {
+          "stage": "before",
+          "request": "798749673e131a756c2f71abf74542ff57eae355c018f6e32a08ad96dd7de9b0",
+          "response": "553742340d3a98179abe14385af9a20ffd2aeb39f306ed02d2d26f58c2dbf4c6",
+          "reserve": 17885,
+          "tokens": 3603
+        },
+        {
+          "stage": "judge",
+          "request": "fe3417c2b85a6703138be5e5b8442f940ef980923c3334016629d55592476dc5",
+          "response": "a514dcea0b1a5283b1c2215d63605e171d0145377b67c32d3892547e37762fdc",
+          "reserve": 11408,
+          "tokens": 2196
+        },
+        {
+          "stage": "after",
+          "request": "8b6e7b90edc3da2827e8a42617f0debb99342a110d0e98b34540700f04cc8867",
+          "response": "0bfbb40e8827aab5b218f33bc72c2835ae3c79e21e765eebca7e94a03cd5b46c",
+          "reserve": 22016,
+          "tokens": 4524
+        }
+      ],
+      "direct": [
+        {
+          "request": "cd43c1b532fc95267d5384d90de899e070abae12aa96afb400fd2190b47c3823",
+          "response": "b5a8cb0c33178c9536904fbe803eff466007bf00f04c24ffe7f1b631339e1868",
+          "tokens": 1847
+        },
+        {
+          "stage": "before",
+          "request": "798749673e131a756c2f71abf74542ff57eae355c018f6e32a08ad96dd7de9b0",
+          "response": "553742340d3a98179abe14385af9a20ffd2aeb39f306ed02d2d26f58c2dbf4c6",
+          "reserve": 17885,
+          "tokens": 3603
+        },
+        {
+          "stage": "judge",
+          "request": "fe3417c2b85a6703138be5e5b8442f940ef980923c3334016629d55592476dc5",
+          "response": "a514dcea0b1a5283b1c2215d63605e171d0145377b67c32d3892547e37762fdc",
+          "reserve": 11408,
+          "tokens": 2196
+        },
+        {
+          "stage": "after",
+          "request": "846c630cfdec9626924632bc06c04187103f9254cdc406d7c273ebab3cac7b4c",
+          "response": "ab11bb75cabad4456cdac8b70c890eddf0c3797d2cc5fa3e7b23474a65b95151",
+          "reserve": 21688,
+          "tokens": 4417
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "b3614fd65d1e614dbae5321482462ce30b9a1be8108f904fb2c06022b666784e",
+          "response": "11b204fd1a471930525f5d16d84e333dcd9513f0eee40a1865f1c1725bcb7345",
+          "tokens": 1815,
+          "reserve": 9734
+        }
+      ]
+    },
+    "Algorithm-Generated-105": {
+      "facts": [
+        {
+          "request": "370192f5b66a46504a8de315af711727f58f68a85fddcb8cba20e474e8aea01b",
+          "response": "7b6d00e3ae0a551363e9a3f4774486bf393e6b413c641e61739ffde6eb6e6882",
+          "tokens": 2394
+        },
+        {
+          "stage": "before",
+          "request": "9fbfe9a741e91127524bac739065a1073847dff0169e9c9a56a21390cc38899c",
+          "response": "d987101e4f12a921b6fefcdbce3499e1424a7146ad0088945acc085ed112ddc6",
+          "reserve": 13957,
+          "tokens": 3078
+        },
+        {
+          "stage": "judge",
+          "request": "1073fb65784007bf4eda86b0b80d6f8b6a7d0b9e95a6a00219aaaf3a5df76404",
+          "response": "1b89cc2c5b735578a7b41db9274f77154c00cda048ebb0c4ee8fef8d6592341c",
+          "reserve": 10587,
+          "tokens": 2239
+        },
+        {
+          "stage": "after",
+          "request": "508d3636bb6681e9ba7830f95932cd040a2c4839ab532a113c69a24c57b5b8ad",
+          "response": "a9619c2593a052a6baed3f08966662fe02fd0be299ceedd7077c6b6aad9a13aa",
+          "reserve": 18353,
+          "tokens": 4252
+        }
+      ],
+      "direct": [
+        {
+          "request": "370192f5b66a46504a8de315af711727f58f68a85fddcb8cba20e474e8aea01b",
+          "response": "7b6d00e3ae0a551363e9a3f4774486bf393e6b413c641e61739ffde6eb6e6882",
+          "tokens": 2394
+        },
+        {
+          "stage": "before",
+          "request": "9fbfe9a741e91127524bac739065a1073847dff0169e9c9a56a21390cc38899c",
+          "response": "d987101e4f12a921b6fefcdbce3499e1424a7146ad0088945acc085ed112ddc6",
+          "reserve": 13957,
+          "tokens": 3078
+        },
+        {
+          "stage": "judge",
+          "request": "1073fb65784007bf4eda86b0b80d6f8b6a7d0b9e95a6a00219aaaf3a5df76404",
+          "response": "1b89cc2c5b735578a7b41db9274f77154c00cda048ebb0c4ee8fef8d6592341c",
+          "reserve": 10587,
+          "tokens": 2239
+        },
+        {
+          "stage": "after",
+          "request": "113ffb984627a1b1a2baa8a10fdd3b7217cab04de81edb4b40385b7855171e18",
+          "response": "fce914a04bbcd4ab2ca41e0627b4284b3265954c3390e9801ca0c4bc93ff3361",
+          "reserve": 18025,
+          "tokens": 4139
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "55af225f90af9d70505af90489caeba37644eb9664e64a03e6eae88669569f68",
+          "response": "8f7ab142680a80e1d5a28b36fed20dc5405507255c2fcddbb45a4dda6a98cd16",
+          "tokens": 2321,
+          "reserve": 10552
+        }
+      ]
+    },
+    "Algorithm-Generated-110": {
+      "facts": [
+        {
+          "request": "bd6526a3b0071e8c384e72bc22e22c5a09ffb9f60754ce9fe1a5f52cacaac365",
+          "response": "6682d071f2084d93aee9b32bf8eb62ec9d1ed10908867a28cd22d6e788084085",
+          "tokens": 12827
+        }
+      ],
+      "direct": [
+        {
+          "request": "bd6526a3b0071e8c384e72bc22e22c5a09ffb9f60754ce9fe1a5f52cacaac365",
+          "response": "6682d071f2084d93aee9b32bf8eb62ec9d1ed10908867a28cd22d6e788084085",
+          "tokens": 12827
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "246c5f10579f36f7ddf09260890cdb1b055dc0ad91035a6a52141f0463c15a43",
+          "response": "8869a5534f4ebc8d1fb60bb6246886659ec78b2bd216f9443656f6d8f1641e1e",
+          "tokens": 12841,
+          "reserve": 53197
+        }
+      ]
+    },
+    "Algorithm-Generated-126": {
+      "facts": [
+        {
+          "request": "3403fa206ed732d38bd44e0e253d1712b1c9cb96cd31fc0435e03102f6ff7833",
+          "response": "c35c2963fee39c673ea8e961d27839ca96bc049d70b104cc8885e6f9031f2fc3",
+          "tokens": 3431
+        },
+        {
+          "stage": "before",
+          "request": "7abf4f700766ad0c6e66261b5e6d142a587409257a00e070def411567b1cff68",
+          "response": "87f3771d1a077bd344fa816dda39dd707372dd031a44c62413e5f13fbd972655",
+          "reserve": 15853,
+          "tokens": 3689
+        },
+        {
+          "stage": "judge",
+          "request": "7ae4a038533ebed29a9ebc0860415b8ff9dc8fc8f3d89e60b47f48fe46846dbd",
+          "response": "02f42141d87f27be79350cfe0f031d1921ab0ce122efb95271275358dda6f74e",
+          "reserve": 11259,
+          "tokens": 2510
+        },
+        {
+          "stage": "after",
+          "request": "2146807076fee6105c0c1df3367c702a73a7556d4848173368d4d3e88e8f54db",
+          "response": "b631fd924bc1b428c8c9ff3cefcd86ff16beb7d8e891194d1afecf462d231368",
+          "reserve": 20012,
+          "tokens": 4768
+        }
+      ],
+      "direct": [
+        {
+          "request": "3403fa206ed732d38bd44e0e253d1712b1c9cb96cd31fc0435e03102f6ff7833",
+          "response": "c35c2963fee39c673ea8e961d27839ca96bc049d70b104cc8885e6f9031f2fc3",
+          "tokens": 3431
+        },
+        {
+          "stage": "before",
+          "request": "7abf4f700766ad0c6e66261b5e6d142a587409257a00e070def411567b1cff68",
+          "response": "87f3771d1a077bd344fa816dda39dd707372dd031a44c62413e5f13fbd972655",
+          "reserve": 15853,
+          "tokens": 3689
+        },
+        {
+          "stage": "judge",
+          "request": "7ae4a038533ebed29a9ebc0860415b8ff9dc8fc8f3d89e60b47f48fe46846dbd",
+          "response": "02f42141d87f27be79350cfe0f031d1921ab0ce122efb95271275358dda6f74e",
+          "reserve": 11259,
+          "tokens": 2510
+        },
+        {
+          "stage": "after",
+          "request": "b378e10bd6c32c64c27b023d2ab685db2e60dfcd2a79eff4aa9a4ff156f1ee72",
+          "response": "3739aa39c0c4f51ebc4bcddedcbfd95415f759d0f1cc1fe0d2930aab6b1263ff",
+          "reserve": 19684,
+          "tokens": 4754
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "2814f3e60f03c84e410cb1a6b8f4d15c63efcfb513cbcf92f87fb8a14cb4c9b8",
+          "response": "98b402aaefbfe14f05eee005722cb0e28d358e95f1b8e33992f7cb3a20cbf44e",
+          "tokens": 3366,
+          "reserve": 14122
+        }
+      ]
+    },
+    "Hand-Crafted-1": {
+      "facts": [
+        {
+          "request": "9a8c7f0d31f674371bafad856c628d5fd78e50292c4b40ed5ad285e62af8fec3",
+          "response": "58059c0a6383278014ab251951ddbd6764b9dfd6eea008732b1f89a708a58d36",
+          "tokens": 8614
+        }
+      ],
+      "direct": [
+        {
+          "request": "9a8c7f0d31f674371bafad856c628d5fd78e50292c4b40ed5ad285e62af8fec3",
+          "response": "58059c0a6383278014ab251951ddbd6764b9dfd6eea008732b1f89a708a58d36",
+          "tokens": 8614
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "b04784c3c1e832d66cb8d3d93e59e355350f73248c36f77d1b248117c812d018",
+          "response": "76162f6601dfcfd53b8ab4537dd4e11e432753db0a7d93f2cfe2f5d327a94308",
+          "tokens": 8613,
+          "reserve": 34949
+        }
+      ]
+    },
+    "Hand-Crafted-2": {
+      "facts": [
+        {
+          "request": "ebcf1eaac6d56b8e37a1d1d43e5fc93d8126873d4a720643361860546e891a13",
+          "response": "81d9b00fc9af701100fc5ae0e6b31da89c713abfa898029da89cda78cf8724f2",
+          "tokens": 25105
+        },
+        {
+          "stage": "before",
+          "request": "4e00d7832bff49f3120e4858401ebc57c60962b1cdfc1e3884a335ab02c09694",
+          "response": "63b50ba5391e581b4a9eda17d37e55ce9a0d62f96e60df29d368688a6756f802",
+          "reserve": 27553,
+          "tokens": 7128
+        },
+        {
+          "stage": "judge",
+          "request": "d1f2d624d8f2bc9bf19266b997a16173e43b200e14cc73b93b93c3119c7e69e5",
+          "response": "5abba723812d7447d2edca98eede48ef3f95596402a00142965745fef84d3f9b",
+          "reserve": 10154,
+          "tokens": 2098
+        },
+        {
+          "stage": "after",
+          "request": "4b022ac28e2727021a3d3a7ae42e8a329a1a6454f7e3526fd7bf2231ba7e8473",
+          "response": "2d16446f3844695826351c8f48fc9cf8214974b206124c9cdfc38789c7bc4c49",
+          "reserve": 27848,
+          "tokens": 6888
+        }
+      ],
+      "direct": [
+        {
+          "request": "ebcf1eaac6d56b8e37a1d1d43e5fc93d8126873d4a720643361860546e891a13",
+          "response": "81d9b00fc9af701100fc5ae0e6b31da89c713abfa898029da89cda78cf8724f2",
+          "tokens": 25105
+        },
+        {
+          "stage": "before",
+          "request": "4e00d7832bff49f3120e4858401ebc57c60962b1cdfc1e3884a335ab02c09694",
+          "response": "63b50ba5391e581b4a9eda17d37e55ce9a0d62f96e60df29d368688a6756f802",
+          "reserve": 27553,
+          "tokens": 7128
+        },
+        {
+          "stage": "judge",
+          "request": "d1f2d624d8f2bc9bf19266b997a16173e43b200e14cc73b93b93c3119c7e69e5",
+          "response": "5abba723812d7447d2edca98eede48ef3f95596402a00142965745fef84d3f9b",
+          "reserve": 10154,
+          "tokens": 2098
+        },
+        {
+          "stage": "after",
+          "request": "f19107cdd36d80ed557cb3e4d86d0533c31e4072ed1d969c61e16f9239e1cf74",
+          "response": "2347ce048cbe8dbf2cd97caffc5800691305f3876e4727855ae9a3dc86fb156c",
+          "reserve": 27520,
+          "tokens": 6792
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "032f9e4040cec811a89dbee6a292b209b22ace1cb23879f3e168e5f54917be6b",
+          "response": "1744b446c638c6121737211076390748304290cc02bd5db1ea2ad733cf08dfda",
+          "tokens": 25141,
+          "reserve": 100563
+        }
+      ]
+    },
+    "Hand-Crafted-3": {
+      "facts": [
+        {
+          "request": "be2f17b9fae2e6d12ff4e3f28cc0c495992febfab35d0604bb2d5877c66b46cd",
+          "response": "a34834637790e4db12f390e90243edf9a830f94c2146356e60150d0f13d01371",
+          "tokens": 29898
+        },
+        {
+          "stage": "before",
+          "request": "dcf35707cea12c51d791a158ea10f4ea95b42db82bc5ec32b17f079450df593c",
+          "response": "f13f241b8b60e49b1880f496e5d609702b8be1cda8be8081abcc57bb9f02a5d0",
+          "reserve": 27674,
+          "tokens": 7170
+        },
+        {
+          "stage": "judge",
+          "request": "6a4fbc72d537d5b90a8572da10ee6f9dff57432cb75bdb69960aa708d58fcc4c",
+          "response": "e25a52f506ca538d8e771ea004e7c1f519ef48ba8feddb56cfbb7e70c812cc54",
+          "reserve": 10720,
+          "tokens": 2362
+        },
+        {
+          "stage": "after",
+          "request": "3b2a3c017014a73d526c0d4d88dbd3ab1c4f83c43141160eb72ba5a0448cd256",
+          "response": "797d2fb3e59e9ad9c22ab1b9e427adba8047410a13fa3b3b83a0e5d33bd37f7c",
+          "reserve": 27361,
+          "tokens": 6846
+        }
+      ],
+      "direct": [
+        {
+          "request": "be2f17b9fae2e6d12ff4e3f28cc0c495992febfab35d0604bb2d5877c66b46cd",
+          "response": "a34834637790e4db12f390e90243edf9a830f94c2146356e60150d0f13d01371",
+          "tokens": 29898
+        },
+        {
+          "stage": "before",
+          "request": "dcf35707cea12c51d791a158ea10f4ea95b42db82bc5ec32b17f079450df593c",
+          "response": "f13f241b8b60e49b1880f496e5d609702b8be1cda8be8081abcc57bb9f02a5d0",
+          "reserve": 27674,
+          "tokens": 7170
+        },
+        {
+          "stage": "judge",
+          "request": "6a4fbc72d537d5b90a8572da10ee6f9dff57432cb75bdb69960aa708d58fcc4c",
+          "response": "e25a52f506ca538d8e771ea004e7c1f519ef48ba8feddb56cfbb7e70c812cc54",
+          "reserve": 10720,
+          "tokens": 2362
+        },
+        {
+          "stage": "after",
+          "request": "27f204c6e4aa9b827c7a64807db63b8818bbf344fe06325b33cbd7e9769fd184",
+          "response": "d4f4a36b079314ba1166f2d1bde1426e795f808fbc7bdc68f7b343a010dc4d99",
+          "reserve": 27033,
+          "tokens": 6762
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "5688ff1c4ffb16988db58585267076eebb5fc58c84c2ce8726466608dd6e84f5",
+          "response": "8d00a4d332e2f75c5e408b5d518d374527e390f053945dea7ece3b2e77f3bce5",
+          "tokens": 30004,
+          "reserve": 116023
+        }
+      ]
+    },
+    "Hand-Crafted-4": {
+      "facts": [
+        {
+          "request": "7e75be1374f1363ed7eed6c1a2be5f1d0bfbe3c85b04284c77a329f0f85004ce",
+          "response": "15629a910e461906885ac242e09f73ef6e3c1edc154b79f19f0374b11b9cdc88",
+          "tokens": 6604
+        }
+      ],
+      "direct": [
+        {
+          "request": "7e75be1374f1363ed7eed6c1a2be5f1d0bfbe3c85b04284c77a329f0f85004ce",
+          "response": "15629a910e461906885ac242e09f73ef6e3c1edc154b79f19f0374b11b9cdc88",
+          "tokens": 6604
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "1a223d26b58f3463d5ee30f7b28a7c5e88f624e8b95efd76d2d929c10d7d3e48",
+          "response": "ead694f250817b47bc594429f6200a3336f8d70729ebad94d712da7291e454ee",
+          "tokens": 6633,
+          "reserve": 26625
+        }
+      ]
+    },
+    "Hand-Crafted-7": {
+      "facts": [
+        {
+          "request": "9d3433b089a737c0f6fdd69c0a8c18687792e295bfc08330f64ba4db3bf2872e",
+          "response": "faad7636b056689ee39822506562db8491151e039c55325f4d2c65298c6d9127",
+          "tokens": 10580
+        }
+      ],
+      "direct": [
+        {
+          "request": "9d3433b089a737c0f6fdd69c0a8c18687792e295bfc08330f64ba4db3bf2872e",
+          "response": "faad7636b056689ee39822506562db8491151e039c55325f4d2c65298c6d9127",
+          "tokens": 10580
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "6ceabcd981779be9aad0e1a40b36ff5c6bc33d41a1c479755b0bf8ee252ad668",
+          "response": "b4a3182696b4ef5028f1cfd472a4d06982eac3a93b5ff8cff40f93bc7bc2c1a7",
+          "tokens": 10754,
+          "reserve": 40540
+        }
+      ]
+    },
+    "Hand-Crafted-10": {
+      "facts": [
+        {
+          "request": "e87d90e3f02cdd7adcc315e555d14d0f14563ea43010372e2f44583e3dc7371d",
+          "response": "75ca0587ee06a89c7205e6c7d720f217e630ce1b3f2ada9456f22ff25d6fcd80",
+          "tokens": 15485
+        }
+      ],
+      "direct": [
+        {
+          "request": "e87d90e3f02cdd7adcc315e555d14d0f14563ea43010372e2f44583e3dc7371d",
+          "response": "75ca0587ee06a89c7205e6c7d720f217e630ce1b3f2ada9456f22ff25d6fcd80",
+          "tokens": 15485
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "180f69a10051832154e2374e648f18641055fe118d66c3de4c951dcd60265683",
+          "response": "3446a3db9cce134717fa1d07b768e105344ef50dfd6c36a0c23f46393a3075ea",
+          "tokens": 15540,
+          "reserve": 62033
+        }
+      ]
+    },
+    "Hand-Crafted-20": {
+      "facts": [
+        {
+          "request": "e7d86e6e21f452d31c3d0dddb5007fc22b844ba4bc4fd9e23c13b63ee22e0956",
+          "response": "f7c3516082b071550fb16d03ddd7c1b47bff49e11672281b5ad0a510071670b9",
+          "tokens": 34663
+        },
+        {
+          "stage": "before",
+          "request": "ed214e2b611098b8e6a4874687fc1aba8dfe47ebd5c9386097ddc2989c0d0369",
+          "response": "5c8a9995f20284f6263b8baa23a1946e8b77c20ec6a132db21430d79aaa6bd1a",
+          "reserve": 25029,
+          "tokens": 6389
+        },
+        {
+          "stage": "judge",
+          "request": "2742bafad74a86abbfdfc7c2c921222acc22e17e907f9c37b646796fbec87808",
+          "response": "71b392efdd3a3e6f5b07229fbb1875f6cbcc46f194f704b908c3464ae028528f",
+          "reserve": 10822,
+          "tokens": 2368
+        },
+        {
+          "stage": "after",
+          "request": "a653031bc95d73304933edf2a46f12f4a20d434a3dbd6916dd3d2e6e861a95b7",
+          "response": "e343a83b244ad4f9934273971553d65b088f06ea25fff3e635d2a3401803e08a",
+          "reserve": 26077,
+          "tokens": 6480
+        }
+      ],
+      "direct": [
+        {
+          "request": "e7d86e6e21f452d31c3d0dddb5007fc22b844ba4bc4fd9e23c13b63ee22e0956",
+          "response": "f7c3516082b071550fb16d03ddd7c1b47bff49e11672281b5ad0a510071670b9",
+          "tokens": 34663
+        },
+        {
+          "stage": "before",
+          "request": "ed214e2b611098b8e6a4874687fc1aba8dfe47ebd5c9386097ddc2989c0d0369",
+          "response": "5c8a9995f20284f6263b8baa23a1946e8b77c20ec6a132db21430d79aaa6bd1a",
+          "reserve": 25029,
+          "tokens": 6389
+        },
+        {
+          "stage": "judge",
+          "request": "2742bafad74a86abbfdfc7c2c921222acc22e17e907f9c37b646796fbec87808",
+          "response": "71b392efdd3a3e6f5b07229fbb1875f6cbcc46f194f704b908c3464ae028528f",
+          "reserve": 10822,
+          "tokens": 2368
+        },
+        {
+          "stage": "after",
+          "request": "1dbf54b1bd6f6a5b711dde62a41a4497816cfbb342ed4b8723eb211572c3e1ea",
+          "response": "c1d0f07f8dc03fdc2841e8d5e8315ddf5a541ba3df8b59ac975515c21efecabf",
+          "reserve": 25749,
+          "tokens": 6387
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "e38c720b43aa798c002770e4813ca9b8602676301dd8e8308e3ec58716e3f985",
+          "response": "50420507a0af5e0239b421b992154fbff6bcff822e3b5884fc43839d9a63481d",
+          "tokens": 34685,
+          "reserve": 134243
+        }
+      ]
+    },
+    "Hand-Crafted-21": {
+      "facts": [
+        {
+          "request": "e58a815806ec7edc66a8543c5b99bfda4a82a1c2859398bf011fb4d1c5d51b44",
+          "response": "b8d891ac28e306b0afe8b3085896c98ad5948662da3d325e6448ece79fe54fc4",
+          "tokens": 8785
+        }
+      ],
+      "direct": [
+        {
+          "request": "e58a815806ec7edc66a8543c5b99bfda4a82a1c2859398bf011fb4d1c5d51b44",
+          "response": "b8d891ac28e306b0afe8b3085896c98ad5948662da3d325e6448ece79fe54fc4",
+          "tokens": 8785
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "526b62750604832cc832a9aa2fdfbf9c766cb310314ba8011774d739ac9fe362",
+          "response": "44ae55970b4a0102cf9fd7c8f18dc72b4aa5a5aecf9b2199d3df17e8d827781a",
+          "tokens": 8877,
+          "reserve": 36579
+        }
+      ]
+    },
+    "Hand-Crafted-24": {
+      "facts": [
+        {
+          "request": "4c5b43b6a2dbde4990efb857d4a11b70242587b9fb8e6a329064ff60f6aed446",
+          "response": "0d82806afa0c8245942d3df84eb459a43e038a2b79052556674c68843910a4b8",
+          "tokens": 2143
+        },
+        {
+          "stage": "before",
+          "request": "064d161bbc7f1ba503bd3d57f8b0aff8eb99f448629a4bf9b1d8ee7bfafb064b",
+          "response": "c14d3458663156bd8969173fa0e3a7de9a7c620cb5e253ca74ac02c25a2fec1b",
+          "reserve": 10884,
+          "tokens": 2301
+        },
+        {
+          "stage": "judge",
+          "request": "f8b19432ef01be47e42e540800dd141a4bf9adfdd0b632221b75109534505321",
+          "response": "48ab61fda9919c3946e65818e594ecb4e15ce16ce472882a4b72cce4ed819951",
+          "reserve": 10153,
+          "tokens": 2140
+        },
+        {
+          "stage": "after",
+          "request": "f3add75097c8fcf9c1f2729238404b5e48582128d9af2fabdb6c22ecda1d2628",
+          "response": "1c34a235d93edaedaa8225f0315502e0b9b90625be7570b8e0bae8e8ae1217c2",
+          "reserve": 14856,
+          "tokens": 3394
+        }
+      ],
+      "direct": [
+        {
+          "request": "4c5b43b6a2dbde4990efb857d4a11b70242587b9fb8e6a329064ff60f6aed446",
+          "response": "0d82806afa0c8245942d3df84eb459a43e038a2b79052556674c68843910a4b8",
+          "tokens": 2143
+        },
+        {
+          "stage": "before",
+          "request": "064d161bbc7f1ba503bd3d57f8b0aff8eb99f448629a4bf9b1d8ee7bfafb064b",
+          "response": "c14d3458663156bd8969173fa0e3a7de9a7c620cb5e253ca74ac02c25a2fec1b",
+          "reserve": 10884,
+          "tokens": 2301
+        },
+        {
+          "stage": "judge",
+          "request": "f8b19432ef01be47e42e540800dd141a4bf9adfdd0b632221b75109534505321",
+          "response": "48ab61fda9919c3946e65818e594ecb4e15ce16ce472882a4b72cce4ed819951",
+          "reserve": 10153,
+          "tokens": 2140
+        },
+        {
+          "stage": "after",
+          "request": "20db6a2bb70db6741930aa00bb7d6f2404a3d15e33d7d76b9728f7da1dec9e43",
+          "response": "b288eea1cd26bb15977fc99d4bb55d01bb4d8977958d2ef2c6ec18fb55d1a153",
+          "reserve": 14528,
+          "tokens": 3262
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "47f71c6af7bda2085cca958150a190a2d1b63b1294f03be4afc7e9bc6eefeea3",
+          "response": "a3041c8473d7ae1da7b3f6cac15293d9b6d1bc3797fc9e0fa4e92fdd6a78b4b6",
+          "tokens": 2090,
+          "reserve": 9655
+        }
+      ]
+    },
+    "Hand-Crafted-26": {
+      "facts": [
+        {
+          "request": "41c47610124169ecf3023e9b62721ae9194e514c6cc10687f4d70aed45ee63c6",
+          "response": "e06f4ceabcb3846389d86f0024462d90374fcb8de75749025f0421251759bbf2",
+          "tokens": 8107
+        }
+      ],
+      "direct": [
+        {
+          "request": "41c47610124169ecf3023e9b62721ae9194e514c6cc10687f4d70aed45ee63c6",
+          "response": "e06f4ceabcb3846389d86f0024462d90374fcb8de75749025f0421251759bbf2",
+          "tokens": 8107
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "5b382552e23c6fdecd897bdebe76b8e2e84e17fc362276edfe2762e5c4d164a9",
+          "response": "3bfc4d675954639ebb4045a09d878c8f2dca5918b7c7c5f30f73b07bd5d56841",
+          "tokens": 8051,
+          "reserve": 32615
+        }
+      ]
+    },
+    "Hand-Crafted-30": {
+      "facts": [
+        {
+          "request": "c9c5a8a3dc12cabd44decb3b9951efd8b2ad18ac9351711de5219859f3e5846e",
+          "response": "62fbfea25b375341d14552ceb253ee492342d1e3f648661d2d51e766578e6127",
+          "tokens": 70071
+        },
+        {
+          "stage": "before",
+          "request": "a947b6071c66afd9f2c7563ccf82cca332ec4da0cf17dbd48a59b06be3b1d2e3",
+          "response": "1d35a28b96660b39afbc13f4e8feae3c389d2206d9fc24ce11579c0ddf2dd149",
+          "reserve": 24468,
+          "tokens": 6378
+        },
+        {
+          "stage": "judge",
+          "request": "b269c44324949847aa1606cdb53b1baaede07e9e0e0439d2db437d4944364dd5",
+          "response": "d06584cf722fb1e09854d657d7a4e9629708cd2f55095f1c0ac8e4fc19585732",
+          "reserve": 10004,
+          "tokens": 2092
+        },
+        {
+          "stage": "after",
+          "request": "af96bde4f782a1b92e819222b82e2e984c850e9eded75d31a9fedee6e1b8a7dd",
+          "response": "a74e1a56b29bdcc8d95e9b6e19e6c197ce17a669bec44b1d3fcd985a84722b1d",
+          "reserve": 23059,
+          "tokens": 5668
+        }
+      ],
+      "direct": [
+        {
+          "request": "c9c5a8a3dc12cabd44decb3b9951efd8b2ad18ac9351711de5219859f3e5846e",
+          "response": "62fbfea25b375341d14552ceb253ee492342d1e3f648661d2d51e766578e6127",
+          "tokens": 70071
+        },
+        {
+          "stage": "before",
+          "request": "a947b6071c66afd9f2c7563ccf82cca332ec4da0cf17dbd48a59b06be3b1d2e3",
+          "response": "1d35a28b96660b39afbc13f4e8feae3c389d2206d9fc24ce11579c0ddf2dd149",
+          "reserve": 24468,
+          "tokens": 6378
+        },
+        {
+          "stage": "judge",
+          "request": "b269c44324949847aa1606cdb53b1baaede07e9e0e0439d2db437d4944364dd5",
+          "response": "d06584cf722fb1e09854d657d7a4e9629708cd2f55095f1c0ac8e4fc19585732",
+          "reserve": 10004,
+          "tokens": 2092
+        },
+        {
+          "stage": "after",
+          "request": "cf90b5dadb7b0e7f1d924d0263667f2945f578c8b872b41fbd098f1e0cfe50aa",
+          "response": "d710b63abc2d4c974aa3333f36c344afaec0e1bbb4312ec443e117f3da54bd95",
+          "reserve": 22731,
+          "tokens": 5569
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "6316c154aacc8996e8279fc76fc614e6ef2bc82bd83fc9eeb3e76bc137184a25",
+          "response": "76b14214b570e745af1d7ad524234c310eb40983d670048fbbf96d94318394fc",
+          "tokens": 70215,
+          "reserve": 330385
+        }
+      ]
+    },
+    "Hand-Crafted-32": {
+      "facts": [
+        {
+          "request": "061272338b0db91802966269a8476c5355ae96c8bbfef250464445ff285e5e9c",
+          "response": "eb953925af54ec4c904b71024e3e360edd1e21620d356719aae169c61308fddc",
+          "tokens": 4469
+        },
+        {
+          "stage": "before",
+          "request": "76b9c3442e3689c902b7bc964dc5590c945407374d817f54b025b34f1bfd6e37",
+          "response": "f89e7e64fbd9d751d01e869fbbdf530d7e6449cc3210a563959816bb85919bfc",
+          "reserve": 17489,
+          "tokens": 4254
+        },
+        {
+          "stage": "judge",
+          "request": "9ad7edd4a6ab83ec1637b88ee2e79c3e87a3126722f1f39f27b223caead14960",
+          "response": "770d6e791ebfd6d14932ff32b34515ca932e47c15228d5b75a41a276a235f91c",
+          "reserve": 10987,
+          "tokens": 2399
+        },
+        {
+          "stage": "after",
+          "request": "580ea24cab48bf25278470312500b5423dd84b614b81180bd92fb13ad0c9a764",
+          "response": "2517d86396afac1d6fa2df199a79ca7b69fd07bce6598218b96f43fe378ed6f4",
+          "reserve": 22075,
+          "tokens": 5397
+        }
+      ],
+      "direct": [
+        {
+          "request": "061272338b0db91802966269a8476c5355ae96c8bbfef250464445ff285e5e9c",
+          "response": "eb953925af54ec4c904b71024e3e360edd1e21620d356719aae169c61308fddc",
+          "tokens": 4469
+        },
+        {
+          "stage": "before",
+          "request": "76b9c3442e3689c902b7bc964dc5590c945407374d817f54b025b34f1bfd6e37",
+          "response": "f89e7e64fbd9d751d01e869fbbdf530d7e6449cc3210a563959816bb85919bfc",
+          "reserve": 17489,
+          "tokens": 4254
+        },
+        {
+          "stage": "judge",
+          "request": "9ad7edd4a6ab83ec1637b88ee2e79c3e87a3126722f1f39f27b223caead14960",
+          "response": "770d6e791ebfd6d14932ff32b34515ca932e47c15228d5b75a41a276a235f91c",
+          "reserve": 10987,
+          "tokens": 2399
+        },
+        {
+          "stage": "after",
+          "request": "216d067095af9d3efd01d3f1cade49674a5474e65da46d6a1f4d7a8751efc33e",
+          "response": "1cac79d61b3dbac5835f018d65937e78939013873069b5b93da1ed933e6487a1",
+          "reserve": 21747,
+          "tokens": 5322
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "f9728aca23a63d04b52f40452950d041abba3001b4f250d01748a8d1cda88b51",
+          "response": "686c44a0c76f8688cd7b4a6558d8ac1377d586fa76a219b7e5bdb3bb1604e236",
+          "tokens": 4475,
+          "reserve": 17838
+        }
+      ]
+    },
+    "Hand-Crafted-33": {
+      "facts": [
+        {
+          "request": "1c2cf7fedcbba0e304de8a39cd64b6e4dfde3ada10d3c6a55bd1ff55bdc2d7b1",
+          "response": "9fd988e8ea996de5b91f8aa5eb7445b64d36626fa286160a127703259799cfc2",
+          "tokens": 4501
+        }
+      ],
+      "direct": [
+        {
+          "request": "1c2cf7fedcbba0e304de8a39cd64b6e4dfde3ada10d3c6a55bd1ff55bdc2d7b1",
+          "response": "9fd988e8ea996de5b91f8aa5eb7445b64d36626fa286160a127703259799cfc2",
+          "tokens": 4501
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "a30576b6b2f31d95c1d883c5d90ebd8231e012d6607cecc43ea6e440333d1472",
+          "response": "a0e11807fa22e4e88eabc36021c815992e76fb8cc97c34bd085210180b5b1562",
+          "tokens": 4485,
+          "reserve": 18768
+        }
+      ]
+    },
+    "Hand-Crafted-34": {
+      "facts": [
+        {
+          "request": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "response": "f5e0ac90f058ad0b4e8798118167298aa2cf366fb219521073d8af106a921244",
+          "tokens": 4111
+        },
+        {
+          "stage": "before",
+          "request": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "response": "e43e97770b763ffd462bb6d4faabe3e2798bfdfc12cc13880af9677728c3db7b",
+          "reserve": 11828,
+          "tokens": 2478
+        },
+        {
+          "stage": "judge",
+          "request": "b2d8e5c2ee49dc03bd89e62251cce13236a5730b0c73a4e17b3be756981f5ae7",
+          "response": "0f63be443f45f3f5a4369d2230e7f920d63664dba92117c645df6fc3735fb2ce",
+          "reserve": 11380,
+          "tokens": 2285
+        },
+        {
+          "stage": "after",
+          "request": "4411746c55c0af6e99c675f6eeb406a9d78c836ba2c56e4d405d1becbc7e5d08",
+          "response": "5f0c7730c6162a73c9d5bc1755216e1da262700cbf9f873c1b36bb5c46d06417",
+          "reserve": 16339,
+          "tokens": 3621
+        }
+      ],
+      "direct": [
+        {
+          "request": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "response": "f5e0ac90f058ad0b4e8798118167298aa2cf366fb219521073d8af106a921244",
+          "tokens": 4111
+        },
+        {
+          "stage": "before",
+          "request": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "response": "e43e97770b763ffd462bb6d4faabe3e2798bfdfc12cc13880af9677728c3db7b",
+          "reserve": 11828,
+          "tokens": 2478
+        },
+        {
+          "stage": "judge",
+          "request": "b2d8e5c2ee49dc03bd89e62251cce13236a5730b0c73a4e17b3be756981f5ae7",
+          "response": "0f63be443f45f3f5a4369d2230e7f920d63664dba92117c645df6fc3735fb2ce",
+          "reserve": 11380,
+          "tokens": 2285
+        },
+        {
+          "stage": "after",
+          "request": "d3a1d8f893fa3c1f35cf11bcd9850dac2b0d05830ce5d192de009e6718c60870",
+          "response": "7249e155cd809ca1abce352fb307323702828582126642b4375d3d72c299128a",
+          "reserve": 16011,
+          "tokens": 3485
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "a624abcab20fd7c37fd13c22047754197bc8c590ac50a41f06588f9e4f984259",
+          "response": "35d67721f52705f6afb645fc188f651ce938754e32eb479586e23814e1222cae",
+          "tokens": 4129,
+          "reserve": 16807
+        }
+      ]
+    },
+    "Hand-Crafted-35": {
+      "facts": [
+        {
+          "request": "5f309195b39b0e95dcf246d5485646c7be7cace2d351119c9f5f3ff9004fe1a4",
+          "response": "a17763f4a5b49d58a803499f4d341a86a318e4ee556d8b9e54e806c8e5c14678",
+          "tokens": 12897
+        }
+      ],
+      "direct": [
+        {
+          "request": "5f309195b39b0e95dcf246d5485646c7be7cace2d351119c9f5f3ff9004fe1a4",
+          "response": "a17763f4a5b49d58a803499f4d341a86a318e4ee556d8b9e54e806c8e5c14678",
+          "tokens": 12897
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "0d6011711ec254b09a18c9bce2f9395875f5e2c82fa5dfe2d3026d57aee82743",
+          "response": "6425ad2fd8c066ab8ab78a06f2afcfe7994abe55d0de588d6de45d51a3abb335",
+          "tokens": 13010,
+          "reserve": 54175
+        }
+      ]
+    },
+    "Hand-Crafted-37": {
+      "facts": [
+        {
+          "request": "f0fb3cd7cd9c5d41a865580703d81892f089893bd7b259bb69fd8c4295265af4",
+          "response": "e2410f52564f466cf8f47e8c84510445583c07a7be27b3da862a09cf3151dd87",
+          "tokens": 16695
+        },
+        {
+          "stage": "before",
+          "request": "51ee322fb1ceedabcfac8d5ae8b2e3e8209e31cdadce27fedb4cafcf1cb35b13",
+          "response": "5ad7811d6cf4d13c97cdd57b3c0a42b121bef8b32432a09061441da54776f032",
+          "reserve": 26056,
+          "tokens": 6507
+        },
+        {
+          "stage": "judge",
+          "request": "bcfa7492ec5de6e9a17236030d2250a3de7437c5946158f79f0d6cb6b7fa34e1",
+          "response": "8c16392511d14a6b3f4e40d61213dd2556afa8a00711080ba58de29beb907bda",
+          "reserve": 11944,
+          "tokens": 2600
+        },
+        {
+          "stage": "after",
+          "request": "cd1913a24a97c1d7433c47d606f0537309e434adf896da3a58ec541fb6bcf579",
+          "response": "c936b65eeb136ded1d308fa397241a6b7d8a850b55fdfbb0ea7d6f1f221122da",
+          "reserve": 28474,
+          "tokens": 6889
+        }
+      ],
+      "direct": [
+        {
+          "request": "f0fb3cd7cd9c5d41a865580703d81892f089893bd7b259bb69fd8c4295265af4",
+          "response": "e2410f52564f466cf8f47e8c84510445583c07a7be27b3da862a09cf3151dd87",
+          "tokens": 16695
+        },
+        {
+          "stage": "before",
+          "request": "51ee322fb1ceedabcfac8d5ae8b2e3e8209e31cdadce27fedb4cafcf1cb35b13",
+          "response": "5ad7811d6cf4d13c97cdd57b3c0a42b121bef8b32432a09061441da54776f032",
+          "reserve": 26056,
+          "tokens": 6507
+        },
+        {
+          "stage": "judge",
+          "request": "bcfa7492ec5de6e9a17236030d2250a3de7437c5946158f79f0d6cb6b7fa34e1",
+          "response": "8c16392511d14a6b3f4e40d61213dd2556afa8a00711080ba58de29beb907bda",
+          "reserve": 11944,
+          "tokens": 2600
+        },
+        {
+          "stage": "after",
+          "request": "5dc7d104967c0e81da05c5ae075901d59bd4c121336524d065be0369a5bb08ee",
+          "response": "79fcb04250e392ba0fd2cce8aa685928169f131e227ed166a4037456deba4ac5",
+          "reserve": 28146,
+          "tokens": 6819
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "f9639d3dd8c81ac5e44bfd24d008496529f78f674284901ec1534a7d1250a180",
+          "response": "54934ed5f556a2779f304509b6e77e1c2a191478b3967f70aefbf5b208974a1d",
+          "tokens": 16762,
+          "reserve": 68774
+        }
+      ]
+    },
+    "Hand-Crafted-38": {
+      "facts": [
+        {
+          "request": "6fc55e244e3e5b07ded69d2e1605c6c8cd43a39f714be1a87439166e6a6359b7",
+          "response": "728a20d0e9817fea51efdfa6f6df392eddefe30eff76ebcefe0b3bf3e879ccf2",
+          "tokens": 25336
+        }
+      ],
+      "direct": [
+        {
+          "request": "6fc55e244e3e5b07ded69d2e1605c6c8cd43a39f714be1a87439166e6a6359b7",
+          "response": "728a20d0e9817fea51efdfa6f6df392eddefe30eff76ebcefe0b3bf3e879ccf2",
+          "tokens": 25336
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "3bc45b8e2d24c97bb87c02ae8fe6ec8d8f3a6ee570066e520c4505f982b1e7e2",
+          "response": "fc86bdf37f4766c6cfbf7c0ea6d44ae1c8a846ca562eb56836bb0488f4569789",
+          "tokens": 25346,
+          "reserve": 104414
+        }
+      ]
+    },
+    "Hand-Crafted-39": {
+      "facts": [
+        {
+          "request": "4c65c836d592ecec32a872fe9dce366dac15bc58b0f16bf40fbbc96e5f2b0896",
+          "response": "a96dc571ff95eef77af06c12195017d0b0bf3632016983f6c63f7c1956c33bc3",
+          "tokens": 15549
+        },
+        {
+          "stage": "before",
+          "request": "d6f5871a0bc7077af516f45d1acca41a32b6626de0085d9c25630babf0e6ef6c",
+          "response": "ae07241f923eeb383cd1f7acf6ea2c42d5e60a312370c1f1221c9f19e2ff2d51",
+          "reserve": 25826,
+          "tokens": 6666
+        },
+        {
+          "stage": "judge",
+          "request": "34cf34b558a9652c1cec9dfc096016b7f68116b44e6c896942604c3073f5e867",
+          "response": "bcb574629321f52e29fd281ebaf641c0890116ab0b21c65b0d23a6d975d6b110",
+          "reserve": 10348,
+          "tokens": 2251
+        },
+        {
+          "stage": "after",
+          "request": "d4da6dea96920ee957a7ca58d1fa1aaa0a8b4ba9b00b26d8cb5d26fe3ec25080",
+          "response": "c4baf9a9e3f123f50297cfbf0ed0ab4ed6ef18a888727cf0145a4c6b234f87fb",
+          "reserve": 26823,
+          "tokens": 6752
+        }
+      ],
+      "direct": [
+        {
+          "request": "4c65c836d592ecec32a872fe9dce366dac15bc58b0f16bf40fbbc96e5f2b0896",
+          "response": "a96dc571ff95eef77af06c12195017d0b0bf3632016983f6c63f7c1956c33bc3",
+          "tokens": 15549
+        },
+        {
+          "stage": "before",
+          "request": "d6f5871a0bc7077af516f45d1acca41a32b6626de0085d9c25630babf0e6ef6c",
+          "response": "ae07241f923eeb383cd1f7acf6ea2c42d5e60a312370c1f1221c9f19e2ff2d51",
+          "reserve": 25826,
+          "tokens": 6666
+        },
+        {
+          "stage": "judge",
+          "request": "34cf34b558a9652c1cec9dfc096016b7f68116b44e6c896942604c3073f5e867",
+          "response": "bcb574629321f52e29fd281ebaf641c0890116ab0b21c65b0d23a6d975d6b110",
+          "reserve": 10348,
+          "tokens": 2251
+        },
+        {
+          "stage": "after",
+          "request": "679f51f666be2f77b1c5291603d7aaa725d1e95953a2a2b052f8a6860620cc32",
+          "response": "22c5e28c4bb50bb4653259ea908166ad36f7c632121f8a44999e10ea00925c7c",
+          "reserve": 26495,
+          "tokens": 6670
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "6e06b30d224ff81826b5dd8aa90c2c7414f1a1ead3666e1778b85fafd4eebcf8",
+          "response": "6197d40e5886db5a84fa5b482a89e569a74f844473ffd21ffcd594fa6556c1b5",
+          "tokens": 15438,
+          "reserve": 61663
+        }
+      ]
+    },
+    "Hand-Crafted-42": {
+      "facts": [
+        {
+          "request": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "response": "571554083eccfeaca9d927eb379f80a53cf070dfeb9b3e119733d18f797001e0",
+          "tokens": 11019
+        },
+        {
+          "stage": "before",
+          "request": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "response": "90d6958c289bcae713d37747e70a27bde70b07d8999111f4ec4e6d1ace2c0a0b",
+          "reserve": 23517,
+          "tokens": 5393
+        },
+        {
+          "stage": "judge",
+          "request": "16a193e042d3ae5d57056e4a8d4aae657045757df0331fd9e41e57f534e89172",
+          "response": "5c02a1d8cbaf820637c1e37a1fe6e4c7a3f4fb615552e7bc8dbf2c496564a3ca",
+          "reserve": 10729,
+          "tokens": 2225
+        },
+        {
+          "stage": "after",
+          "request": "546f156f873d756472376f34ad774f908d6438e7ad755d568fa5e40ea682d187",
+          "response": "0119a1d766cb3d2ce3a91c15789796ac9e9544e31f20d5ef3a8930f9e9e244f2",
+          "reserve": 26840,
+          "tokens": 6116
+        }
+      ],
+      "direct": [
+        {
+          "request": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "response": "571554083eccfeaca9d927eb379f80a53cf070dfeb9b3e119733d18f797001e0",
+          "tokens": 11019
+        },
+        {
+          "stage": "before",
+          "request": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "response": "90d6958c289bcae713d37747e70a27bde70b07d8999111f4ec4e6d1ace2c0a0b",
+          "reserve": 23517,
+          "tokens": 5393
+        },
+        {
+          "stage": "judge",
+          "request": "16a193e042d3ae5d57056e4a8d4aae657045757df0331fd9e41e57f534e89172",
+          "response": "5c02a1d8cbaf820637c1e37a1fe6e4c7a3f4fb615552e7bc8dbf2c496564a3ca",
+          "reserve": 10729,
+          "tokens": 2225
+        },
+        {
+          "stage": "after",
+          "request": "7b22148bd822740df4e76f6cefe67f7a324990e03539e798baa578a1e7a4a45f",
+          "response": "ce33bf40b00c22c83aabd69d455254c5561e146a4f53441d469b614022eb4c4b",
+          "reserve": 26512,
+          "tokens": 6035
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "241fc68c523876e2e1bfdd1c3f77bf0332d0c95738ba6a4ee36a5d4f11e4035f",
+          "response": "40d96dadce9435c778d2291eedfee410ff490d36df69b4e13d77a26715d80f22",
+          "tokens": 10956,
+          "reserve": 48732
+        }
+      ]
+    },
+    "Hand-Crafted-44": {
+      "facts": [
+        {
+          "request": "393c2483b0127ebf4b51db2b1874d58d3a5be715229bfa2885450e198b5461c8",
+          "response": "01014c5b8e2a23b475ac786f5ec6f5c05cf892da2a627ad8de9db0433806aca1",
+          "tokens": 31444
+        }
+      ],
+      "direct": [
+        {
+          "request": "393c2483b0127ebf4b51db2b1874d58d3a5be715229bfa2885450e198b5461c8",
+          "response": "01014c5b8e2a23b475ac786f5ec6f5c05cf892da2a627ad8de9db0433806aca1",
+          "tokens": 31444
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "29bcb9e546fa99528ee225d35c64fc44c476cf95ce41964180db1806e88e0468",
+          "response": "9101295a9898cb0cdad9d7dc80910f5e19722b919a189ce015a49fe0cc1a44a7",
+          "tokens": 31413,
+          "reserve": 130157
+        }
+      ]
+    },
+    "Hand-Crafted-46": {
+      "facts": [
+        {
+          "request": "d8d987861176540977baab4aabd21e8e2b903c2dd876bddac0227f1544ebff64",
+          "response": "cded9effc55b1d2d006192fe9bcd84c05ba18d69b012fa7e2caaeddb24b0018b",
+          "tokens": 39671
+        }
+      ],
+      "direct": [
+        {
+          "request": "d8d987861176540977baab4aabd21e8e2b903c2dd876bddac0227f1544ebff64",
+          "response": "cded9effc55b1d2d006192fe9bcd84c05ba18d69b012fa7e2caaeddb24b0018b",
+          "tokens": 39671
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "59e364958eac253c112ce51992b5177ff0c68ecc12cba24b6cfd6fd459af67e7",
+          "response": "7227a1a6dd36619fc5db15086aef47379261419c0e309793afe66d1c26a8b1e4",
+          "tokens": 39703,
+          "reserve": 168222
+        }
+      ]
+    },
+    "Hand-Crafted-49": {
+      "facts": [
+        {
+          "request": "9031d558bd88875bf5f7165185c525616163ab172b43bd1625f1d84e1474c0ab",
+          "response": "6cc0c7addb944e8c168f79e3c23f8f2db20c6aa5394c1e2777d8e9c19dd261d2",
+          "tokens": 10711
+        },
+        {
+          "stage": "before",
+          "request": "dea94dea92d2fedadcf1e3722b07e3f79f9b1dbe5c93a863506c908c81619566",
+          "response": "3841de57651953b6835396da74855a975c0176fce6812cabfdad77cbff108cba",
+          "reserve": 20566,
+          "tokens": 4768
+        },
+        {
+          "stage": "judge",
+          "request": "187b95cc960779714d99743911a1864b990bf05710ba9b386dd9ad4da346f735",
+          "response": "82011e2d74a132ed89afafb9279f2ac9db9b9eb82dfa9c6839b6b9510f669daa",
+          "reserve": 10143,
+          "tokens": 2048
+        },
+        {
+          "stage": "after",
+          "request": "bd28a8ba40482a006dd69a806236d9a99dcf2a45495f082d77f60cc6a67a6b9e",
+          "response": "1d7b975e1a394459edb1d31d80c1dc2d57688769f7c4769634b4794406ff4889",
+          "reserve": 23979,
+          "tokens": 5571
+        }
+      ],
+      "direct": [
+        {
+          "request": "9031d558bd88875bf5f7165185c525616163ab172b43bd1625f1d84e1474c0ab",
+          "response": "6cc0c7addb944e8c168f79e3c23f8f2db20c6aa5394c1e2777d8e9c19dd261d2",
+          "tokens": 10711
+        },
+        {
+          "stage": "before",
+          "request": "dea94dea92d2fedadcf1e3722b07e3f79f9b1dbe5c93a863506c908c81619566",
+          "response": "3841de57651953b6835396da74855a975c0176fce6812cabfdad77cbff108cba",
+          "reserve": 20566,
+          "tokens": 4768
+        },
+        {
+          "stage": "judge",
+          "request": "187b95cc960779714d99743911a1864b990bf05710ba9b386dd9ad4da346f735",
+          "response": "82011e2d74a132ed89afafb9279f2ac9db9b9eb82dfa9c6839b6b9510f669daa",
+          "reserve": 10143,
+          "tokens": 2048
+        },
+        {
+          "stage": "after",
+          "request": "358f7322af9497a358d8eb1eb04a70d87d444af88a000e4a74b7be0939725ad9",
+          "response": "541a96baa3ad17eb7748809c7106689f3e7679d9f546e052cf494b7740224774",
+          "reserve": 23651,
+          "tokens": 5463
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "c7e9032ea5f77ba53c4ee253ef1b39a29891907e29b2fc0137a8d1772cd8ff10",
+          "response": "39146fe874d9d83db6545acad61f6b8791891d6c06560b42f6a25170b75123c9",
+          "tokens": 10663,
+          "reserve": 46369
+        }
+      ]
+    },
+    "Hand-Crafted-57": {
+      "facts": [
+        {
+          "request": "16238395b531c54346ef2d39736dc0cf1e37ddce10f99ff60f6a13bdd32a032f",
+          "response": "e9d8163611053617230eeae7284f10fe976f735b2a650ccc6463668924fde19d",
+          "tokens": 6209
+        },
+        {
+          "stage": "before",
+          "request": "f133ab3c0404a2c19aa3779fc53c0dbff1f8d084f30ddc1b045226561f27f810",
+          "response": "683bfce89d1c45732be7b18aacad9fe458a051fc2f63124ac0fd9a144abaa2b2",
+          "reserve": 19764,
+          "tokens": 4930
+        },
+        {
+          "stage": "judge",
+          "request": "42eedab9e164c0c22ab3323943322e05d9bc0bd41468c8310b03b3c34413a40e",
+          "response": "eba0a4708aec9ba34411b16e29ef775fcd342eecc440fe425a44bcff5036a642",
+          "reserve": 8699,
+          "tokens": 1804
+        },
+        {
+          "stage": "after",
+          "request": "cfce76481ece1fcf745ef9ade8e1829d29a2478f6c59ef0966b739864660405d",
+          "response": "3456016678433b0b18f30a66f37f3aefe137e97e2b4b6ac57d8770d3abe5de88",
+          "reserve": 22242,
+          "tokens": 5571
+        }
+      ],
+      "direct": [
+        {
+          "request": "16238395b531c54346ef2d39736dc0cf1e37ddce10f99ff60f6a13bdd32a032f",
+          "response": "e9d8163611053617230eeae7284f10fe976f735b2a650ccc6463668924fde19d",
+          "tokens": 6209
+        },
+        {
+          "stage": "before",
+          "request": "f133ab3c0404a2c19aa3779fc53c0dbff1f8d084f30ddc1b045226561f27f810",
+          "response": "683bfce89d1c45732be7b18aacad9fe458a051fc2f63124ac0fd9a144abaa2b2",
+          "reserve": 19764,
+          "tokens": 4930
+        },
+        {
+          "stage": "judge",
+          "request": "42eedab9e164c0c22ab3323943322e05d9bc0bd41468c8310b03b3c34413a40e",
+          "response": "eba0a4708aec9ba34411b16e29ef775fcd342eecc440fe425a44bcff5036a642",
+          "reserve": 8699,
+          "tokens": 1804
+        },
+        {
+          "stage": "after",
+          "request": "3a856ffc6d8c86ae17ff92b5a5541bccc2f1b96417bd081630bbc42ff1155430",
+          "response": "d08e966641cc3ef749d50daae04cac6b3275c4dcc28f48b378bf11793907e568",
+          "reserve": 21914,
+          "tokens": 5477
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "098cfcd6671c2f8a72ce45d1ba1c5a3e425c8368a9f1fcf9c4a728347565a7c8",
+          "response": "5ddd5c616f1d65bf88995421239bec8c6c04d38c4174eac5f38d948ecb395946",
+          "tokens": 6177,
+          "reserve": 23256
+        }
+      ]
+    },
+    "Hand-Crafted-58": {
+      "facts": [
+        {
+          "request": "cf943e44e58e64c17aa9e908941267efc08f42255c6ad9fb9a71ced66da6d496",
+          "response": "90363710b54d2cd19497eab89a5cb5a968bc023a9b9b553507ccc55adea6aff4",
+          "tokens": 37866
+        }
+      ],
+      "direct": [
+        {
+          "request": "cf943e44e58e64c17aa9e908941267efc08f42255c6ad9fb9a71ced66da6d496",
+          "response": "90363710b54d2cd19497eab89a5cb5a968bc023a9b9b553507ccc55adea6aff4",
+          "tokens": 37866
+        }
+      ],
+      "independent_indexed": [
+        {
+          "request": "85de70d904c328953849eb162fbeb6782e7b139fce1f0db631df2d5d248dac2e",
+          "response": "865ad3693f1e903588761c02206745360e68b104ebd1e7e1577c0f5f12483ca7",
+          "tokens": 37916,
+          "reserve": 149407
+        }
+      ]
+    }
+  }
+}

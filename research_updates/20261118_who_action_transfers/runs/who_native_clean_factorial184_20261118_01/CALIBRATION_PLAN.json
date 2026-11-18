@@ -1,0 +1,314 @@
+{
+  "subsets": {
+    "original48": [
+      "Algorithm-Generated-8",
+      "Algorithm-Generated-10",
+      "Algorithm-Generated-11",
+      "Algorithm-Generated-16",
+      "Algorithm-Generated-23",
+      "Algorithm-Generated-26",
+      "Algorithm-Generated-32",
+      "Algorithm-Generated-38",
+      "Algorithm-Generated-39",
+      "Algorithm-Generated-41",
+      "Algorithm-Generated-51",
+      "Algorithm-Generated-55",
+      "Algorithm-Generated-59",
+      "Algorithm-Generated-68",
+      "Algorithm-Generated-73",
+      "Algorithm-Generated-74",
+      "Algorithm-Generated-80",
+      "Algorithm-Generated-81",
+      "Algorithm-Generated-87",
+      "Algorithm-Generated-88",
+      "Algorithm-Generated-97",
+      "Algorithm-Generated-105",
+      "Algorithm-Generated-110",
+      "Algorithm-Generated-126",
+      "Hand-Crafted-1",
+      "Hand-Crafted-2",
+      "Hand-Crafted-3",
+      "Hand-Crafted-4",
+      "Hand-Crafted-7",
+      "Hand-Crafted-10",
+      "Hand-Crafted-20",
+      "Hand-Crafted-21",
+      "Hand-Crafted-24",
+      "Hand-Crafted-26",
+      "Hand-Crafted-30",
+      "Hand-Crafted-32",
+      "Hand-Crafted-33",
+      "Hand-Crafted-34",
+      "Hand-Crafted-35",
+      "Hand-Crafted-37",
+      "Hand-Crafted-38",
+      "Hand-Crafted-39",
+      "Hand-Crafted-42",
+      "Hand-Crafted-44",
+      "Hand-Crafted-46",
+      "Hand-Crafted-49",
+      "Hand-Crafted-57",
+      "Hand-Crafted-58"
+    ],
+    "clean": [
+      "Algorithm-Generated-8",
+      "Algorithm-Generated-10",
+      "Algorithm-Generated-11",
+      "Algorithm-Generated-16",
+      "Algorithm-Generated-23",
+      "Algorithm-Generated-26",
+      "Algorithm-Generated-38",
+      "Algorithm-Generated-39",
+      "Algorithm-Generated-41",
+      "Algorithm-Generated-51",
+      "Algorithm-Generated-55",
+      "Algorithm-Generated-59",
+      "Algorithm-Generated-68",
+      "Algorithm-Generated-73",
+      "Algorithm-Generated-74",
+      "Algorithm-Generated-80",
+      "Algorithm-Generated-81",
+      "Algorithm-Generated-87",
+      "Algorithm-Generated-97",
+      "Algorithm-Generated-110",
+      "Hand-Crafted-2",
+      "Hand-Crafted-3",
+      "Hand-Crafted-20",
+      "Hand-Crafted-21",
+      "Hand-Crafted-24",
+      "Hand-Crafted-38",
+      "Hand-Crafted-42",
+      "Hand-Crafted-57"
+    ],
+    "matched_count": [
+      "Algorithm-Generated-8",
+      "Algorithm-Generated-10",
+      "Algorithm-Generated-16",
+      "Algorithm-Generated-23",
+      "Algorithm-Generated-26",
+      "Algorithm-Generated-32",
+      "Algorithm-Generated-38",
+      "Algorithm-Generated-39",
+      "Algorithm-Generated-41",
+      "Algorithm-Generated-51",
+      "Algorithm-Generated-55",
+      "Algorithm-Generated-73",
+      "Algorithm-Generated-74",
+      "Algorithm-Generated-80",
+      "Algorithm-Generated-81",
+      "Algorithm-Generated-87",
+      "Algorithm-Generated-88",
+      "Algorithm-Generated-97",
+      "Algorithm-Generated-105",
+      "Algorithm-Generated-110",
+      "Hand-Crafted-1",
+      "Hand-Crafted-4",
+      "Hand-Crafted-10",
+      "Hand-Crafted-21",
+      "Hand-Crafted-32",
+      "Hand-Crafted-37",
+      "Hand-Crafted-38",
+      "Hand-Crafted-46"
+    ]
+  },
+  "quotas": {
+    "Algorithm-Generated": 20,
+    "Hand-Crafted": 8
+  },
+  "populations": {
+    "all_stratified_subsets": {
+      "native": {
+        "000000": 4228467936,
+        "110000": 3586646910
+      },
+      "stable_planner": {
+        "000000": 4228467936,
+        "010000": 3586646910
+      },
+      "stable_component": {
+        "000000": 4228467936,
+        "100000": 3586646910
+      },
+      "stable_both": {
+        "000000": 7815114846
+      }
+    },
+    "whole_calibration_questions": {
+      "native": {
+        "000000": 200901801,
+        "110000": 214930014
+      },
+      "stable_planner": {
+        "000000": 200901801,
+        "010000": 214930014
+      },
+      "stable_component": {
+        "000000": 200901801,
+        "100000": 214930014
+      },
+      "stable_both": {
+        "000000": 415831815
+      }
+    }
+  },
+  "states": {
+    "original48": {
+      "terminal": {
+        "head": "direct",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 2,
+          "direct": 1
+        },
+        "switch_votes": {
+          "support": 1,
+          "oppose": 2
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    },
+    "clean": {
+      "terminal": {
+        "head": "direct",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 1,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 1
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    },
+    "matched_count": {
+      "terminal": {
+        "head": "facts",
+        "hold_switch": true,
+        "routing_votes": {
+          "facts": 2,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 2
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    },
+    "relaxed": {
+      "terminal": {
+        "head": "direct",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 1,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 1
+        }
+      },
+      "edge": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      },
+      "unverified": {
+        "head": "facts",
+        "hold_switch": false,
+        "routing_votes": {
+          "facts": 0,
+          "direct": 0
+        },
+        "switch_votes": {
+          "support": 0,
+          "oppose": 0
+        }
+      }
+    }
+  },
+  "deployable_keys": [
+    "000000",
+    "010000",
+    "100000",
+    "110000"
+  ]
+}
