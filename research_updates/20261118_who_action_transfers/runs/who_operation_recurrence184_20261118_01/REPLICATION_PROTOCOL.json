@@ -1,0 +1,12 @@
+{
+  "script_sha256": "2a1cb975a07c761f365f57813f1f4e0d39807543c8bb32096609b95d5aa2de0a",
+  "journal_count": 13196,
+  "journal_inventory_sha256": "20606ac65439cc62e26724ad7e95cc2c1b23c005dcaa7c65c8c7a1d712ba92cb",
+  "target_sha256": "24ac533b735e41a55a0aedd8f9c763b08fd0dadbadb6e59cd498e04087d18d33",
+  "runs_scanned": [
+    "project",
+    "archive"
+  ],
+  "inclusion": "All api.json files under who* run directories in the local project and historical research archive at freeze. Selection uses no correctness labels. Match the 515 distinct wire requests of retained80, not another method or near-matching prompt.",
+  "definition": "Require a completed physical receipt, actual wire response and reconstructed request, exact request hash and model parameters, matching response identifier and token ledger. A different provider response ID at the exact input is a second observed draw; copied IDs, cached paths and identical logical replays are not draws. Report same-model-fingerprint availability separately. A complete independent run requires evidence for every needed slot and its actual dependent path."
+}
