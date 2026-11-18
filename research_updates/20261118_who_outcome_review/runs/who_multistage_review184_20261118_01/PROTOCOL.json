@@ -1,0 +1,48 @@
+{
+  "code": {
+    "scripts/who_multistage_review_20261118/score.py": "d801b1c99ff160bbc34050369fa93af8994f92d5471cb4dab7ae251abb7cc010",
+    "scripts/who_multistage_review_20261118/study.py": "f6899047e6f0505b73da00261451d5e3f64ef3ad33707ab9506982452f4c74a5",
+    "scripts/who_outcome_review_20261118/score.py": "c223cba00673d37edc264183113f6ace5a6bd4fefa35b75741744c8ee64a3689",
+    "scripts/who_outcome_review_20261118/study.py": "392d5894c52276c2d24a6c158744671eb64e9caf5b91790b0582639768b181c9",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515"
+  },
+  "source_router_code": {
+    "src/who_evidence_routing_20261118/policy.py": "7dd1af2fb24d2af2ba8372037a49a0073611e51d52b7f81f6e463a8f96492a5d",
+    "src/who_evidence_routing_20261118/scoring.py": "b9512b5e9e55d26cd70c9eaa5cbdafd871ad624bfd3233b1699b7773075f14b3",
+    "src/who_evidence_routing_20261118/study.py": "bf834ca54bc830c1eed2cbadcbdc25dd0399b51b29ca6a554abec0bdb02b8a68",
+    "src/who_evidence_routing_20261118/test_routing.py": "f447956ecb862baeb7c3aa13279a23d7c0ae02a02cdf2e6dd91c43b7ae009d35"
+  },
+  "n": 184,
+  "cohort": "edb467df32f2228aa0fef77c19e8333507e35c092caa1e007fde772eaee6127c",
+  "compact_protocol": "94bb9a0d5289097f0104d98bbd8522b2afd942e39b85aed98fb6fab973727ff5",
+  "compact_plans": "fdb0150ac23f441eed8f80db0ec30abec4ad1752545b2bf95fe5703f5224aeeb",
+  "compact_predictions": "3fc1b891a95f310121751f3e15e789e708403a37f061c8629808339b161523b1",
+  "router_protocol": "58b9af0879b17721f6309f210bca21826ca6c4ef5b25337d24fb1b4159600c16",
+  "router_policy": "9c611e9845c7e90320cdf4ea5ddb4d81c44ca1d5fc765fefa90c922d7398bc7d",
+  "arms": [
+    "full",
+    "no_outcome_review",
+    "no_planner_learning",
+    "neither"
+  ],
+  "calibration": 48,
+  "evaluation": 136,
+  "official_labels_in_inference": false,
+  "primary": "Evaluate full vs no_outcome_review and no_planner_learning on136 after training. Report all184, both groups, exact paired movements, resource use and the no-interaction baseline.",
+  "planner": "Original label-free learning rule. Pair balanced choices on the first48, then freeze. Removed planner still explores identically on48 but defaults to compact for the remaining136.",
+  "component": "Whenever the compact proposer is chosen, the outcome-review option routes to direct only on a verified terminal path. A wider proposer always ends with the original fact/ownership review. This staged policy is fixed irrespective of whether any additional archived responses happen to exist.",
+  "factorial": "full enables learned and compact outcome review; no_outcome_review keeps learning; no_planner_learning keeps compact outcome review; neither removes both. Every arm goes through one proposer, two directed reads and one Reader and final Judger when available.",
+  "feedback": "Only the chosen path's source-bound relation and handoff are observed after each calibration path. Controls can never update the learned state. Prediction labels and unchosen outcomes are excluded.",
+  "secondary": "Generate exact direct-review requests on expanded routes whose Reader connects to the outcome. Measure coverage in the two historical direct-review arms for the unrestricted composite; do not substitute other replies or score incomplete paths.",
+  "limits": {
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0,
+    "max_post_seed_calls": 3,
+    "max_post_seed_tokens": 200000,
+    "max_output_tokens": 2048
+  },
+  "cost": "Shared historical responses, current network disabled. Unknown invoice amount.",
+  "previously_exposed_development": true,
+  "new_calls": 0
+}

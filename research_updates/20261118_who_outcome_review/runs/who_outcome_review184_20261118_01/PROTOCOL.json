@@ -1,0 +1,52 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_outcome_review_20261118/score.py": "c223cba00673d37edc264183113f6ace5a6bd4fefa35b75741744c8ee64a3689",
+    "scripts/who_outcome_review_20261118/study.py": "392d5894c52276c2d24a6c158744671eb64e9caf5b91790b0582639768b181c9",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_outcome_review.py": "8c7881ba9684f0964f442cc905e6d23ea082495d81f05669d35567f5759c7ca3"
+  },
+  "sources": {
+    "runs/who_direct_choice184_20261117_01/COHORT.json": "886755e65f81b06c0f12ae457e19be0aa00dccb5dc501a93eac4881c301811a6",
+    "runs/who_direct_choice184_20261117_01/SEED_MANIFEST.json": "2ed209ed9413fc01a1c20dee819dcb7ac47ab56c1e50e11459490baf6c565b32",
+    "runs/who_direct_choice184_20261117_01/OFFLINE_AUDIT.json": "3b56a7360201a02f6b1c83695af37e0270114ab9a6bd83e5bceb07a71f37814f",
+    "runs/who_direct_choice184_20261117_01/PROTOCOL.json": "4235405033924d42e7fbef08a3da36a118d7e4f3ce4c565d58d579e07657cf2d",
+    "runs/who_direct_choice184_20261117_01/PROTOCOL_FROZEN.json": "ab3f303360d3ec871867bf24e4525bfa335b387ee75eef9fb2cf83b604f6a04f",
+    "runs/who_direct_choice184_20261117_01/FROZEN.json": "5815de79f62b87a68a0e3d5988dd3e21e0fe30e5ab67234187639de7da075581",
+    "runs/who_state_flow_full184_20261117_02/COHORT.json": "886755e65f81b06c0f12ae457e19be0aa00dccb5dc501a93eac4881c301811a6",
+    "runs/who_state_flow_full184_20261117_02/SEED_MANIFEST.json": "2ed209ed9413fc01a1c20dee819dcb7ac47ab56c1e50e11459490baf6c565b32",
+    "runs/who_state_flow_full184_20261117_02/OFFLINE_AUDIT.json": "37d72625c80f89f7527e8d5d67f0bd763d49040e8117300af7d0d5b93c8bd81f",
+    "runs/who_state_flow_full184_20261117_02/PROTOCOL.json": "eba3273b576319f681827acf5840171c53357a8f8b9cb0c32813716034bb098d",
+    "runs/who_state_flow_full184_20261117_02/PROTOCOL_FROZEN.json": "1abb281fed199c8b97b0373d5cc9db369b4e9d12968b1c384bdecd6cd131243a",
+    "runs/who_state_flow_full184_20261117_02/FROZEN.json": "bded3bdc15220a40c0e3b7c39d72ed688605005331f5a82a8a43fc6cccbed3c2",
+    "runs/who_evidence_routing184_20261118_01/PUBLIC_COHORT.json": "edb467df32f2228aa0fef77c19e8333507e35c092caa1e007fde772eaee6127c",
+    "runs/who_evidence_routing184_20261118_01/SCORES.json": "3e0e7a45ef156d4b65a354d38290a10bc6cde6f5c90b55d6506cbd29ba8a45b4"
+  },
+  "cohort_sha256": "8ee4bf0b0d773144f0468949235dbc960f5095d83b319757635eecbef1ab2cea",
+  "arms": [
+    "terminal_routed",
+    "without_terminal",
+    "without_local_review",
+    "facts_only",
+    "direct_only",
+    "separate_only"
+  ],
+  "main": "terminal_routed vs facts_only on all184; report both removals.",
+  "secondary": "Prior 48/136 split, source groups and paired comparison to previously sealed 73/184 router. No tuning on either subset.",
+  "model": "deepseek-flash",
+  "post_seed": {
+    "max_calls": 3,
+    "max_tokens": 200000,
+    "max_output": 2048,
+    "temperature": 0,
+    "thinking": "disabled"
+  },
+  "design": "Same compact proposer and two directed reads. Select a final review from the verified Reader response BEFORE seeing any final answer. Freeze all case plans before executing any arm.",
+  "terminal": "Positive changed_input or own_decision anchored to the alternative and to a directed witness. The consumer quote occurs in a same-step terminal window, or a specific identifier or four-token phrase in that quote recurs later in a terminal window. Recurrent anchors must be confined to the observed path and terminal steps. Text recurrence is a proxy, not a counterfactual.",
+  "heads": "facts uses the original two-proposition adjudication. direct uses the frozen source-bound direct comparison. separate uses the original no-local-competition prompt, packet and switch checks.",
+  "removals": "without_terminal requires only the positive Reader edge to route to direct. without_local_review replaces direct by separate on exactly the terminal-triggered cases. separate_only removes final contrast everywhere; prior proposer/Reader still investigate an alternative.",
+  "controls": "Replay the three fixed-head results and their per-case request accounting exactly. All arms enter the authentic native source/agent commit. Missing request aborts, completed invalid response stays a miss.",
+  "outcome": "Official Who and When text parser; Joint requires both. Known public development data and shared historical responses. No new API, new random sample, or estimate of historical billing.",
+  "new_calls": 0,
+  "actual_cost_cny": null
+}
