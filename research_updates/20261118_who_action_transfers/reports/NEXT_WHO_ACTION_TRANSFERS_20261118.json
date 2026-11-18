@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-18",
+  "main": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "research_parent": "b3d313b8a8f53817fba5065b9e9b56980b4aea21",
+  "retained": {
+    "entry": "scripts/who_owned_transfer_20261118/deploy.py",
+    "verify": "scripts/who_owned_transfer_20261118/verify.py",
+    "run": "runs/who_owned_transfer184_20261118_01",
+    "agent": 115,
+    "step": 80,
+    "joint": 76,
+    "n": 184,
+    "changes": 5,
+    "exact_case_decisions_and_ledgers": 184,
+    "vs75_joint_wins_losses": [1, 0],
+    "vs73_joint_wins_losses": [3, 0],
+    "vs75_exact_two_sided_p": 1.0,
+    "development_only": true,
+    "hypothesis_informed_by_prior_public_scores": true
+  },
+  "joint": {"full": 75, "local_only": 75, "state_only": 75, "control": 75},
+  "retrieval_joint": {"calibrated": 74, "fixed_agreement": 75, "owned_only": 73, "control": 75},
+  "stability_joint": {"both_stable": 75, "own_stable": 75, "response_stable": 75, "agreement": 75, "control": 75},
+  "distinct_joint": {"two_certificates": 76, "owned_certificate": 76, "response_certificate": 75, "agreement": 75, "control": 75},
+  "resources": {"logical_calls": 513, "logical_tokens": 2719205, "physical_new_calls": 0},
+  "new_spend_cny": 0,
+  "historical_billed_cny": null,
+  "studies": [
+    "runs/who_action_transfers184_20261118_01",
+    "runs/who_transfer_retrieval184_20261118_01",
+    "runs/who_transfer_stability184_20261118_01",
+    "runs/who_distinguishing_actions184_20261118_01"
+  ],
+  "diagnosis": "runs/who_action_transfers184_20261118_01/TRANSFER_COVERAGE.json",
+  "benchmark": {"collaborator_reported_joint": 79, "denominator": 184, "case_level_alignment": false},
+  "next": "Test whether an observed mismatch between an action's requested constraint and what the recorded response actually covers distinguishes repeated attempts. Use every eligible public case and a source-grounded comparison of the competing attempts. Keep this 76/184 entry frozen. Evaluate the experience signal on that responsibility distinction rather than simple recovery of which message followed another. Report candidate coverage, abstention, disagreements, paired correctness and matched costs.",
+  "open_dependencies": "Collaborator frozen original case-level inputs and responses, invoice reconciliation and a fresh matched live evaluation remain outstanding.",
+  "pr_summary": "Who&When 公开 184 条的单策略复核得到 76/184，上一版为 75/184，逐题 1 胜、0 负。新版在改判前要求动作原文能与每个竞争步骤区分。单策略独立核对 184 份账本和 5 次引证。本轮新增 DeepSeek 调用为零，结果来自反复使用的开发集。"
+}

@@ -1,0 +1,22 @@
+{
+  "code": {
+    "scripts/who_distinguishing_actions_20261118/study.py": "d17be52e3ba8e99f6f69210f740a326d0d48839e77b581d076207cefb3f231c9",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/distinguishing_actions.py": "5193b491cf714c4a66b8feeddd6c2fec8416f1c9445a9ae63bd5aa854f6fc08f",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_distinguishing_actions.py": "9025554ce94d2b96fdb2b5b113d6efc8139ea18b24f7352ba00f591091a675dd"
+  },
+  "n": 184,
+  "arms": [
+    "two_certificates",
+    "owned_certificate",
+    "response_certificate",
+    "agreement",
+    "control"
+  ],
+  "previous": "0dd839eead7d6c1b4125eb5d7a7be89e05a5f6d8828b3f18027955544d7abe15",
+  "parent_protocol": "4774c8bfa96d815a4c0d4f54568322e0277addf2367df2f73b93a954607695e4",
+  "parent_predictions": "c78181ce0cd04440b09b6893fdcc1c872e6a3dd4d567db97d19a58cf34b8a6ea",
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "rationale": "A model's explanation may match the same vocabulary on several operations. The nominal winner can then be decided by frequency or length even if removing individual words preserves the rank. This hypothesis was motivated by two observed differences on the same public development cohort before this study.",
+  "design": "For every proposed fixed two-channel switch, every other eligible operation of the same actor must be distinguishable from the winner by a query term that scored on the winning field and occurs nowhere in the entire competing field. Check owned action and observed counterpart independently. Different rivals may require different terms. Store the actual offsets and digests on the diagnostic clause and original field. No empirical margin threshold or benchmark-label-based routing. Keep the parent on any veto. No change of actor.",
+  "comparison": "Two certificates, only owned action, only observed counterpart, unfiltered agreement, unchanged parent. Full184 including invalid seeds. Re-create native runs and exact per-case ledgers; score only sealed predictions on official parser. These are repeated development trials and not fresh independent draws."
+}

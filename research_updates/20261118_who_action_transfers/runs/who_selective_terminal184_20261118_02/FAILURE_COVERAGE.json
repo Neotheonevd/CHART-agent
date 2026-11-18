@@ -1,0 +1,1881 @@
+{
+  "passed": true,
+  "summary": {
+    "n": 184,
+    "misses": 109,
+    "miss_coverage": {
+      "original_pair": 24,
+      "indexed_only": 10,
+      "outside_three": 75
+    },
+    "missing_from_three": {
+      "actor": 47,
+      "neither": 25,
+      "actorstep": 1,
+      "step": 2
+    },
+    "missed_final_coordinate": {
+      "neither": 65,
+      "actor_only": 40,
+      "step_only": 4
+    },
+    "union_of_three_frozen_outputs": 79,
+    "union_if_adding_frozen_independent_output": 82
+  },
+  "per_case": [
+    {
+      "case": "Algorithm-Generated-1",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-2",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-4",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-5",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-7",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-8",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-9",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-10",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-11",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-12",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-13",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-14",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": true,
+      "coverage": "outside_three",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-17",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-18",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-20",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-21",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-22",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-23",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-24",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-25",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-27",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-29",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-31",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-34",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-35",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-36",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-37",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-39",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-40",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-42",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-44",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-45",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-46",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-47",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-48",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-49",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-50",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-53",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-54",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-55",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-56",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-57",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-60",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-61",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-62",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-63",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-64",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-66",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-67",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-69",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-70",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-71",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-72",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-73",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-76",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-78",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-79",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-82",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-84",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-86",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-89",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-90",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": true,
+      "coverage": "outside_three",
+      "coordinates": "step",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-95",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-96",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-98",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-102",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-104",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-106",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-108",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-109",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-110",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-111",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-112",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-113",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-114",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-117",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-119",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-120",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-121",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-122",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Algorithm-Generated-123",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-124",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-7",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-9",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-12",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-13",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-14",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-16",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-17",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-19",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-20",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-22",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-23",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-25",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-26",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-27",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-28",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-29",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-31",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-33",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-34",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-36",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-38",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-40",
+      "final_joint": false,
+      "final_agent": true,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-41",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-43",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-44",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-46",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": true,
+      "coverage": "outside_three",
+      "coordinates": "step",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-50",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": true,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-53",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-54",
+      "final_joint": true,
+      "final_agent": true,
+      "final_step": true,
+      "coverage": "original_pair",
+      "coordinates": "actorstep",
+      "three_policy_union": true,
+      "four_policy_union": true
+    },
+    {
+      "case": "Hand-Crafted-55",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "actor",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-56",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "indexed_only",
+      "coordinates": "actorstep",
+      "three_policy_union": false,
+      "four_policy_union": false
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "final_joint": false,
+      "final_agent": false,
+      "final_step": false,
+      "coverage": "outside_three",
+      "coordinates": "neither",
+      "three_policy_union": false,
+      "four_policy_union": false
+    }
+  ],
+  "input_sha256": {
+    "who_graph_deployment184_20261118_01": "da33d2d5ddc90180070afbea76f1b7bba70cd0f55414c116c69860d510b8aa7b",
+    "who_independent_nomination184_20261118_01": "060c1f5d57da635e90f53804860620333aefdfd544306595f8cefa9eecbce0df",
+    "who_graph_competition184_20261118_01": "90df1f830908de275ec5b46362bbc88bee09f7f2b7dbaeb7ccb0cc40adef164b",
+    "DIAGNOSTIC_CANDIDATE_seed_Algorithm-Generated.txt": "e1fbc18c91e39dd0110525af690dfc2f1e2ef187af7be71f384515d980f14a57",
+    "DIAGNOSTIC_CANDIDATE_proposal_Algorithm-Generated.txt": "a0835ca2bf5e5b32f82ad1309fca3c04a6d5e1f67235193e4a3d55c8d5938248",
+    "DIAGNOSTIC_CANDIDATE_indexed_Algorithm-Generated.txt": "3586fb7e80d35b380b8f0ee1912098573a4090a9c97eedf914a3526e7ed96abf",
+    "DIAGNOSTIC_CANDIDATE_seed_Hand-Crafted.txt": "27727256543464dfd8bed44eb96d609aa8ebd90139b424badffc9496e7f8b24b",
+    "DIAGNOSTIC_CANDIDATE_proposal_Hand-Crafted.txt": "341e2b5e42b06b766b223d18c146cc7dc31121f1f3c1fee7218e24d9edd4716d",
+    "DIAGNOSTIC_CANDIDATE_indexed_Hand-Crafted.txt": "61a4a507eab92bfc1bf404eb9de099b3f3ff3ceb5faeb3358952c952aaa84296"
+  },
+  "official_parser_sha256": "4dcf3d651dbc6246d0a2ad07fdcb59f37b1b28f46164b51f1cd8b3a8de8656ea",
+  "after_prediction_seal": true,
+  "count_is_not_policy_score": true
+}

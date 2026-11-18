@@ -1,0 +1,2316 @@
+{
+  "passed": true,
+  "post_score": true,
+  "retrospective_coverage_only": true,
+  "score_sha256": "44b55f5a4bd5fddd019174d184f0e175b76c97c047bd1781e819cc6a8a5a858c",
+  "prior_failure_diagnostics": "c77acef33633b29df12fee08a3311ddcb4163ebc13ffeeb8b1ad077a7fde88dc",
+  "summary": {
+    "all": {
+      "n": 184,
+      "represented": 91,
+      "offered_by_any_witness": 23,
+      "role_counts": {
+        "program": 49,
+        "worker_reply": 32,
+        "satisfaction_decision": 2,
+        "ledger": 3,
+        "sent_instruction": 5
+      }
+    },
+    "joint_misses": {
+      "n": 109,
+      "represented": 65,
+      "offered_by_any_witness": 1,
+      "role_counts": {
+        "program": 30,
+        "worker_reply": 28,
+        "ledger": 2,
+        "sent_instruction": 5
+      }
+    },
+    "correct_actor_wrong_step": {
+      "n": 40,
+      "represented": 28,
+      "offered_by_any_witness": 1,
+      "role_counts": {
+        "program": 12,
+        "worker_reply": 11,
+        "ledger": 2,
+        "sent_instruction": 3
+      }
+    },
+    "old_three_miss_with_actor": {
+      "n": 47,
+      "represented": 31,
+      "offered_by_any_witness": 0,
+      "role_counts": {
+        "program": 11,
+        "worker_reply": 13,
+        "ledger": 2,
+        "sent_instruction": 5
+      }
+    }
+  },
+  "changes": {
+    "Hand-Crafted-2": {
+      "parent_step": 2,
+      "chosen_step": 3,
+      "named_actor_correct": false,
+      "inside_selected_transfer": true,
+      "correct_in_another_transfer": false
+    },
+    "Hand-Crafted-9": {
+      "parent_step": 88,
+      "chosen_step": 89,
+      "named_actor_correct": true,
+      "inside_selected_transfer": false,
+      "correct_in_another_transfer": false
+    },
+    "Hand-Crafted-10": {
+      "parent_step": 8,
+      "chosen_step": 5,
+      "named_actor_correct": true,
+      "inside_selected_transfer": false,
+      "correct_in_another_transfer": true
+    },
+    "Hand-Crafted-36": {
+      "parent_step": 88,
+      "chosen_step": 49,
+      "named_actor_correct": true,
+      "inside_selected_transfer": false,
+      "correct_in_another_transfer": true
+    }
+  },
+  "per_case": [
+    {
+      "case": "Algorithm-Generated-1",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-2",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-3",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-4",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-5",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-7",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-8",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-9",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-10",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-11",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-12",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-13",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-14",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-16",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-17",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-18",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-20",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-21",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-22",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-23",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": true,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-24",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-25",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-26",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-27",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-29",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-31",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-32",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-33",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-34",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-35",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-36",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-37",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-38",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-39",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-40",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-42",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-43",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-44",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-45",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-46",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-47",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-48",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-49",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-50",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-51",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-53",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-54",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-55",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-56",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-57",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-59",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-60",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-61",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-62",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-63",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-64",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-66",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-67",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-68",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-69",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-70",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-71",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-72",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-73",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-74",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-75",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-76",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-77",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-78",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-79",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-81",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-82",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-83",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-84",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-86",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-88",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-89",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-90",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-92",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-95",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-96",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-97",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-98",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-102",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-104",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-106",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-108",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-109",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-110",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-111",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-112",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-113",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-114",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-115",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-116",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-117",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-118",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-119",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-120",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-121",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-122",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-123",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-124",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "program"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-1",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": {
+        "parent_step": 2,
+        "chosen_step": 3,
+        "named_actor_correct": false,
+        "inside_selected_transfer": true,
+        "correct_in_another_transfer": false
+      }
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-4",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-5",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": true,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-6",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "satisfaction_decision"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-7",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-9",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": {
+        "parent_step": 88,
+        "chosen_step": 89,
+        "named_actor_correct": true,
+        "inside_selected_transfer": false,
+        "correct_in_another_transfer": false
+      }
+    },
+    {
+      "case": "Hand-Crafted-10",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "ledger"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": {
+        "parent_step": 8,
+        "chosen_step": 5,
+        "named_actor_correct": true,
+        "inside_selected_transfer": false,
+        "correct_in_another_transfer": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-12",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-13",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-14",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "sent_instruction"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-16",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-17",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-19",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-20",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-21",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-22",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-23",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-24",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-25",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-26",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-27",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-28",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-29",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-30",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-31",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "ledger"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "sent_instruction"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-33",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-34",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-36",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "ledger"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": {
+        "parent_step": 88,
+        "chosen_step": 49,
+        "named_actor_correct": true,
+        "inside_selected_transfer": false,
+        "correct_in_another_transfer": true
+      }
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-38",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "sent_instruction"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "sent_instruction"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-40",
+      "control_joint": false,
+      "control_actor": true,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-41",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-42",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "satisfaction_decision"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-43",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-44",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-45",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-46",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-48",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-49",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-50",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-52",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-53",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-54",
+      "control_joint": true,
+      "control_actor": true,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": true,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-55",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": true,
+      "annotated_action_roles": [
+        "sent_instruction"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-56",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-57",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [
+        "worker_reply"
+      ],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": true,
+      "changed": null
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "control_joint": false,
+      "control_actor": false,
+      "old_three_miss_with_actor": false,
+      "annotated_action_roles": [],
+      "offered_in_local": false,
+      "offered_in_state_search": false,
+      "no_retained_seed": false,
+      "changed": null
+    }
+  ]
+}
