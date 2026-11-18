@@ -1,0 +1,37 @@
+{
+  "27": [
+    {
+      "decision_boundary": {
+        "condition": "first_write_blocks_alternative",
+        "order": "#W7181492",
+        "request_source": "e16",
+        "plan_source": "e15",
+        "state_source": "e10",
+        "question": "For order #W7181492, either a return or an exchange can be submitted. The first changes the order status and prevents the other. Which would you like me to submit?"
+      }
+    }
+  ],
+  "38": [
+    {
+      "decision_boundary": {
+        "condition": "confirm_stated_cancellation_motive",
+        "order": "#W9348897",
+        "request_source": "e23",
+        "motive_source": "e15",
+        "state_source": "e11",
+        "question": "Please confirm you want to cancel order #W9348897 so you can reorder. Should I record your reason as \"no longer needed\" for this order?"
+      }
+    }
+  ],
+  "39": [
+    {
+      "verification_dispute": {
+        "condition": "account_zip_may_predate_move",
+        "move_source": "e1",
+        "lookup_source": "e4",
+        "receipt_source": "e5",
+        "next_check": "ask_previous_account_zip"
+      }
+    }
+  ]
+}
