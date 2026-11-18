@@ -1,0 +1,37 @@
+{
+  "code": {
+    "scripts/who_third_blind_20261118/grouped.py": "4f44beb762f7ac9a9628a939df589cebc706d34d2eebf035909d8af8f68d8634"
+  },
+  "policy": "096650a88384c9f1a54124afa200de767b48c62bdd639bb98b4b0018d07aa828",
+  "assignments": "878ff179bb5e6c5dd667f9f3ae0cd019785cb34b777d541e726be3a7a361da9c",
+  "identity": "56d247ac2c8361f4ce9a4b98c80bc67fccdc10bfdbd716f5ad90724bfda161f9",
+  "reference": "d22475f746973c434bcf5e132ac0f4b6d89ead9c20bd9a8b726b78a1a223d746",
+  "n": 184,
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "designs": [
+    "closest",
+    "hash_a",
+    "hash_b"
+  ],
+  "reserves": {
+    "spare": 0,
+    "eighth": 8
+  },
+  "rules": [
+    "retain",
+    "anchored",
+    "coordinate",
+    "exclusive"
+  ],
+  "primary": "eighth_anchored",
+  "design": "Original upstream question identifiers stay on one side. All three prespecified partitions and both budgets run from empty ledgers, including seeds and calibration. A primary reserve debits one eighth of both remaining resources after all seeds. Confirm the offered third candidate with the indexed full-trajectory diagnosis and an authored witness. Include a zero-reserve comparator and a retained-native and coordinate-only output on the exact same requests. These partitions reassign development examples and do not create independent tests."
+}
