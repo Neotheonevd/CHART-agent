@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "cases": 184,
+  "exact_previous_relaxed": 184,
+  "exact_parent_ledgers": 184,
+  "independent_single_entries": 184,
+  "copy_evidence": {
+    "phase_aware": {
+      "same_instruction": 2,
+      "vetoed": 1,
+      "diagnosed": {
+        "dispatch": 1,
+        "decision": 1
+      }
+    },
+    "protect_all_copies": {
+      "same_instruction": 2,
+      "vetoed": 2,
+      "diagnosed": {
+        "dispatch": 1,
+        "decision": 1
+      }
+    },
+    "no_copy_test": {
+      "same_instruction": 2,
+      "vetoed": 0,
+      "diagnosed": {
+        "dispatch": 1,
+        "decision": 1
+      }
+    },
+    "all_observed_attempts": {
+      "same_instruction": 2,
+      "vetoed": 1,
+      "diagnosed": {
+        "dispatch": 1,
+        "decision": 1
+      }
+    },
+    "parent": {
+      "same_instruction": 0,
+      "vetoed": 0,
+      "diagnosed": {}
+    }
+  },
+  "logical_calls": 513,
+  "logical_tokens": 2719205,
+  "physical_new_calls": 0,
+  "new_cost_cny": 0,
+  "historical_billed_cny": null,
+  "predictions_sha256": "a8e3b3b9c4204d6a18791ae2a3940eeb22224fa2d66a51155c0903e97c1ef4a6",
+  "protocol_sha256": "38bcb1c7e9f49a57659cb27914b307de6e8af6d47c7ef9dda0dc65b692767895"
+}

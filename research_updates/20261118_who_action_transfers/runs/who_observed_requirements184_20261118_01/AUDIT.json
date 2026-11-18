@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "cases": 184,
+  "changes": {
+    "full": 6,
+    "without_browser": 0,
+    "without_material": 6,
+    "without_browser_competition": 11,
+    "without_browser_feedback": 19,
+    "without_persistence": 6,
+    "without_origin_confirmation": 6,
+    "without_model_diagnosis": 6,
+    "direct_browser_only": 0,
+    "control": 0
+  },
+  "browser_attempts": 534,
+  "browser_assessments": 510,
+  "browser_confirmed_queries": 167,
+  "boundary_types": {
+    "after_action": 3
+  },
+  "repeated_candidates": 17,
+  "sliced_programs": 1,
+  "material_candidates": 0,
+  "controlled": {
+    "all": {
+      "n": 430,
+      "templates": 43,
+      "trajectories": 18,
+      "owner_correct": 430,
+      "final_correct": 430
+    },
+    "by_intervention": {
+      "landing_changed": {
+        "n": 86,
+        "templates": 43,
+        "trajectories": 18,
+        "owner_correct": 86,
+        "final_correct": 86
+      },
+      "planner_changed": {
+        "n": 86,
+        "templates": 43,
+        "trajectories": 18,
+        "owner_correct": 86,
+        "final_correct": 86
+      },
+      "unchanged": {
+        "n": 86,
+        "templates": 43,
+        "trajectories": 18,
+        "owner_correct": 86,
+        "final_correct": 86
+      },
+      "worker_changed": {
+        "n": 86,
+        "templates": 43,
+        "trajectories": 18,
+        "owner_correct": 86,
+        "final_correct": 86
+      },
+      "worker_then_repaired": {
+        "n": 86,
+        "templates": 43,
+        "trajectories": 18,
+        "owner_correct": 86,
+        "final_correct": 86
+      }
+    },
+    "by_phase": {
+      "calibration": {
+        "n": 230,
+        "templates": 23,
+        "trajectories": 9,
+        "owner_correct": 230,
+        "final_correct": 230
+      },
+      "evaluation": {
+        "n": 200,
+        "templates": 20,
+        "trajectories": 9,
+        "owner_correct": 200,
+        "final_correct": 200
+      }
+    }
+  },
+  "checked_source_records": {
+    "browser_evidence_spans": 52
+  },
+  "exact_parent_ledgers": 184,
+  "independent_single_arm_entries": 184,
+  "logical_calls": 513,
+  "logical_tokens": 2719205,
+  "physical_new_calls": 0,
+  "new_cost_cny": 0,
+  "historical_billed_cny": null,
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "predictions_sha256": "ea69b0854fb717a1d6231da78942c72152a2ae5d264a343257dde42dd21df026",
+  "controlled_sha256": "4c15924e39b7363a8253fa5f6e8ad67cc4c0576b80d38d8b9821544185863988",
+  "protocol_sha256": "56344efc6bf143820d9b75ffd49d6e892a9178ade9206558d121d5ca6a83c8cb"
+}

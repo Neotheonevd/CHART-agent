@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-18",
+  "prior_commit": "dbe36b11fdb576c28b0a44899c1d28450bc3ec93",
+  "retained": {
+    "entry": "scripts/who_decision_delivery_20261118/trial.py",
+    "function": "run_case",
+    "arm": "phase_aware",
+    "n": 184,
+    "actor": 117,
+    "step": 82,
+    "joint": 78,
+    "vs_prior": {"prior_joint": 76, "wins": 2, "losses": 0, "exact_two_sided_p": 0.5},
+    "scope": "repeated public development cohort; motivation included prior discordant cases",
+    "snapshot": "runs/who_decision_delivery184_20261118_01"
+  },
+  "conditions": {
+    "who_observed_requirements184_20261118_01": {
+      "full": 76, "without_browser": 76, "without_material": 76, "without_browser_competition": 76,
+      "without_browser_feedback": 77, "without_persistence": 76, "without_origin_confirmation": 76,
+      "without_model_diagnosis": 76, "direct_browser_only": 76, "control": 76
+    },
+    "who_decision_delivery184_20261118_01": {
+      "phase_aware": 78, "protect_all_copies": 78, "no_copy_test": 77, "all_observed_attempts": 77, "parent": 76
+    }
+  },
+  "resources": {"logical_calls": 513, "logical_tokens": 2719205, "physical_new_calls": 0, "new_cost_cny": 0},
+  "benchmark": {"previous_team_reference": 77, "newer_team_report": 79, "n": 184, "matched_cases_and_provider_records": false},
+  "unresolved": "The collaborator's original per-case inputs, seeds and receipts, invoice attribution, and independent matched fresh evaluation remain pending.",
+  "next": "Extend evidence coverage beyond browser delegation to the original executor's input and observed output, particularly for the algorithm-generated traces. Require an observed downstream use and isolate source changes through passive local arithmetic checks. Measure reachable errors and conditional paired outcomes before broadening the policy.",
+  "summary": "Who&When 公开开发集上，区分规划决定与同文指令后的单策略回放为 78/184，旧版为 76/184，联合结果逐例 2 胜、0 负。主体正确 117 条，步骤正确 82 条。缺少同文检查时为 77 条，一律保留原选同文步骤同样为 78 条。已核对 184 份同预算账本，新增 DeepSeek 调用为零。合作者近期报告 79/184，双方逐例材料尚待对齐。"
+}
