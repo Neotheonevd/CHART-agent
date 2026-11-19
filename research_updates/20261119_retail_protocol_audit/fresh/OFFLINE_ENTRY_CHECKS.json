@@ -1,0 +1,82 @@
+{
+  "platform": "Windows, CPython 3.12.13, LiteLLM 1.81.11",
+  "network": "Offline. The entry point blocks socket connect and connect_ex before loading the benchmark.",
+  "fresh_api_calls_in_this_check": 0,
+  "number_of_40_task_processes": 6,
+  "native_episodes_checked": 240,
+  "sha256": {
+    "entry": "e71ea7bd55cc055fb866125a4a90d4bbac8a751691166f5077b76148c163ba9c",
+    "cohort": "718a103ad74f67f80d871db14ece25a645781770c291cc44a45122354aab1d09",
+    "components": "b0140cc807c73db9c3d7729b9ef9c7bd63bda500b36bc543de766dacc33c1cca"
+  },
+  "commands": [
+    {
+      "arguments": [
+        "restore",
+        "native"
+      ],
+      "exit_status": 0,
+      "output": [
+        "native 32 / 40; 652 individual provider returns verified.",
+        "native restored from evidence ZIP: 32 / 40",
+        "Offline SDK cleanup complete."
+      ]
+    },
+    {
+      "arguments": [
+        "restore",
+        "verification"
+      ],
+      "exit_status": 0,
+      "output": [
+        "verification 38 / 40; 653 individual provider returns verified.",
+        "verification restored from evidence ZIP: 38 / 40",
+        "Offline SDK cleanup complete."
+      ]
+    },
+    {
+      "arguments": [
+        "component",
+        "moving_zip"
+      ],
+      "exit_status": 0,
+      "output": [
+        "moving_zip offline strict 38 /40; divergent cases ['39'] new provider calls 15",
+        "Offline SDK cleanup complete."
+      ]
+    },
+    {
+      "arguments": [
+        "component",
+        "write_priority"
+      ],
+      "exit_status": 0,
+      "output": [
+        "write_priority offline strict 38 /40; divergent cases [] new provider calls 0",
+        "Offline SDK cleanup complete."
+      ]
+    },
+    {
+      "arguments": [
+        "component",
+        "cancel_motive"
+      ],
+      "exit_status": 0,
+      "output": [
+        "cancel_motive offline strict 38 /40; divergent cases ['38'] new provider calls 5",
+        "Offline SDK cleanup complete."
+      ]
+    },
+    {
+      "arguments": [
+        "component",
+        "write_preconditions"
+      ],
+      "exit_status": 0,
+      "output": [
+        "write_preconditions offline strict 37 /40; divergent cases ['27', '86'] new provider calls 8",
+        "Offline SDK cleanup complete."
+      ]
+    }
+  ]
+}

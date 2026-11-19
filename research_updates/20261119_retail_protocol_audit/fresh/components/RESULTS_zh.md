@@ -33,3 +33,5 @@ python -B component_summary.py --check
 ```
 
 完整 SDK 数据保存在本机的 `components_sdk_evidence.zip`。搭配本轮 `verification_sdk_evidence.zip` 可用原生环境离线重放。GitHub 保存回执摘要、定位到消息和操作的证据、核验代码和两包的 SHA-256。[证据包核验信息](LOCAL_EVIDENCE.json)
+
+要复放第 27 题所在的消融组，可将完整修复 ZIP 解包至 `COREX_RETAIL_OUT`，消融 ZIP 解包至 `COREX_RETAIL_COMPONENTS`，使用相同的 `COREX_RETAIL_INPUT`，然后执行 `python -B offline_replay.py component write_preconditions`。同一入口也支持表中另三项对应的 `moving_zip`、`cancel_motive` 和 `write_priority`。[离线复放入口](../offline_replay.py)

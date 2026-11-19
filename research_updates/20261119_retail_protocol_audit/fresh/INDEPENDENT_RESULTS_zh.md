@@ -37,4 +37,11 @@ python -B compare.py --check
 
 两份完整 SDK 证据包保存在研究机，文件名为 `native_sdk_evidence.zip`、`verification_sdk_evidence.zip`。每份都从单独的空目录解包，在断网条件下重新执行官方环境与评分器，并核对每一笔请求与原有结果。两份 ZIP 的 SHA-256、文件数、成功数和回执数均在对应目录可查。GitHub 提供代码、逐题结果和回执摘要。[原生组还原校验](native/RESTORE_CHECK.json) · [修复组还原校验](verification/RESTORE_CHECK.json)
 
+要从 ZIP 原生重放，可将两份 ZIP 放入 `COREX_RETAIL_OUT` 指定的目录，在其中的 `native`、`verification` 子目录分别放入对应的 `LOCAL_EVIDENCE.json`、`AUDIT.json` 和 `RECEIPTS_HASHED.json`。配置下段的 `COREX_RETAIL_INPUT` 后运行下面两条命令。离线入口能在 Windows 禁用回环连接的环境里关闭空闲 SDK 客户端并正常退出。[离线入口](offline_replay.py)
+
+```sh
+python -B offline_replay.py restore native
+python -B offline_replay.py restore verification
+```
+
 若要重新向供应商采样，使用上一级 `fetch_peer.py --out <输入目录>/peer` 取得冻结代码，把完整上游匹配提交放在同一输入目录的 `official_peer` 下。将 `COREX_RETAIL_INPUT` 指向该输入目录，将 `COREX_RETAIL_OUT` 指向新的输出目录，`COREX_ENV_FILE` 指向本机的 DeepSeek 配置。按本次的 Python 3.12.13 与依赖版本，依次执行 `run_pair.py prepare`、`runtime_check.py native`、`runtime_check.py verification`、`run_pair.py native` 和 `run_pair.py verification`。最后两步会产生新的费用和对话。合作者未公布完整的依赖版本清单和历史原始回复，本次两组之间的控制和同回执重放均已核验。[实跑入口](run_pair.py) · [环境版本](RUNTIME.json)
