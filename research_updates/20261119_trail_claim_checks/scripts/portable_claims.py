@@ -202,7 +202,7 @@ def fresh(args):
         if not dest.exists():
             if not os.environ.get("DEEPSEEK_API_KEY"):
                 raise ValueError("Set DEEPSEEK_API_KEY in the calling environment for fresh inference")
-            client = HTTPDiagnosisProvider(HTTPConfig(dry_run=False,max_calls=1,max_total_tokens=reserve,
+            client = HTTPDiagnosisProvider(HTTPConfig(dry_run=False,response_mode="json_object",max_calls=1,max_total_tokens=reserve,
                 max_output_tokens=4096,timeout_seconds=120,journal_path=str(dest),retain_response_body=True))
             assert client.prepare(req) == (body,reserve)
             try:
