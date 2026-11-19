@@ -1,0 +1,640 @@
+{
+  "cases": {
+    "3f05ba33cd4ae18ccba6db9a5749c16f": {
+      "small_status": "complete",
+      "native_status": "complete",
+      "small_calls": 59,
+      "native_calls": 59,
+      "small_tokens": 254733,
+      "native_tokens": 254733,
+      "seven_calls": 7,
+      "seven_tokens": 33371,
+      "receipt_counts": {
+        "common_prefix": 59,
+        "reused_initial": 59,
+        "new_after_initial": 0,
+        "archived_not_on_native_path": 0,
+        "distinct_physical": 59
+      },
+      "physical_usage": {
+        "prompt": 244172,
+        "completion": 10561,
+        "tokens": 254733
+      },
+      "cases": {
+        "native": {
+          "Sauron7": {
+            "joint": 0.0,
+            "precision": 0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "predicted_pairs": 0
+          },
+          "Sauron_initial": {
+            "joint": 0.3333333333333333,
+            "precision": 1.0,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 1
+          },
+          "Sauron_native": {
+            "joint": 0.3333333333333333,
+            "precision": 1.0,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 1
+          },
+          "peer_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "fitted_graph_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "manual_graph_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "anchor_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "peer_J": {
+            "joint": 0.3333333333333333,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "predicted_pairs": 5
+          },
+          "fitted_graph_J": {
+            "joint": 0.3333333333333333,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "predicted_pairs": 5
+          },
+          "manual_graph_J": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 3,
+            "predicted_pairs": 4
+          },
+          "anchor_J": {
+            "joint": 0.3333333333333333,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "predicted_pairs": 5
+          }
+        },
+        "mapped": {
+          "Sauron7": {
+            "joint": 0.0,
+            "precision": 0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3,
+            "predicted_pairs": 0
+          },
+          "Sauron_initial": {
+            "joint": 0.3333333333333333,
+            "precision": 1.0,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 1
+          },
+          "Sauron_native": {
+            "joint": 0.3333333333333333,
+            "precision": 1.0,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 1
+          },
+          "peer_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "fitted_graph_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "manual_graph_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "anchor_I": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 1.0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 3,
+            "predicted_pairs": 3
+          },
+          "peer_J": {
+            "joint": 0.3333333333333333,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "predicted_pairs": 5
+          },
+          "fitted_graph_J": {
+            "joint": 0.3333333333333333,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "predicted_pairs": 5
+          },
+          "manual_graph_J": {
+            "joint": 0.0,
+            "precision": 0.0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 4,
+            "fn": 3,
+            "predicted_pairs": 4
+          },
+          "anchor_J": {
+            "joint": 0.3333333333333333,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 4,
+            "fn": 2,
+            "predicted_pairs": 5
+          }
+        }
+      },
+      "finalization": {
+        "Sauron7": {
+          "completed": 0,
+          "missing_criterion": 21
+        },
+        "Sauron_initial": {
+          "completed": 21,
+          "verdict_not_awarded": 1,
+          "cited_atoms_with_real_source": 1,
+          "verdict_awarded": 20
+        },
+        "Sauron_native": {
+          "completed": 21,
+          "verdict_not_awarded": 1,
+          "cited_atoms_with_real_source": 1,
+          "verdict_awarded": 20
+        }
+      }
+    },
+    "d857dc7d137db732306e97c3820652bd": {
+      "small_status": "registered_budget",
+      "native_status": "complete",
+      "small_calls": 91,
+      "native_calls": 147,
+      "small_tokens": 1141754,
+      "native_tokens": 1799262,
+      "seven_calls": 7,
+      "seven_tokens": 42975,
+      "receipt_counts": {
+        "common_prefix": 83,
+        "reused_initial": 91,
+        "new_after_initial": 56,
+        "archived_not_on_native_path": 0,
+        "distinct_physical": 147
+      },
+      "physical_usage": {
+        "prompt": 1776645,
+        "completion": 22617,
+        "tokens": 1799262
+      },
+      "cases": {
+        "native": {
+          "Sauron7": {
+            "joint": 0.0,
+            "precision": 0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 0
+          },
+          "Sauron_initial": {
+            "joint": 0.0,
+            "precision": 0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 0
+          },
+          "Sauron_native": {
+            "joint": 0.5,
+            "precision": 0.16666666666666666,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 5,
+            "fn": 1,
+            "predicted_pairs": 6
+          },
+          "peer_I": {
+            "joint": 1.0,
+            "precision": 0.18181818181818182,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 9,
+            "fn": 0,
+            "predicted_pairs": 11
+          },
+          "fitted_graph_I": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "manual_graph_I": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "anchor_I": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "peer_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "fitted_graph_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "manual_graph_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "anchor_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          }
+        },
+        "mapped": {
+          "Sauron7": {
+            "joint": 0.0,
+            "precision": 0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 0
+          },
+          "Sauron_initial": {
+            "joint": 0.0,
+            "precision": 0,
+            "location": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2,
+            "predicted_pairs": 0
+          },
+          "Sauron_native": {
+            "joint": 0.5,
+            "precision": 0.16666666666666666,
+            "location": 1.0,
+            "tp": 1,
+            "fp": 5,
+            "fn": 1,
+            "predicted_pairs": 6
+          },
+          "peer_I": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "fitted_graph_I": {
+            "joint": 1.0,
+            "precision": 0.2222222222222222,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 7,
+            "fn": 0,
+            "predicted_pairs": 9
+          },
+          "manual_graph_I": {
+            "joint": 1.0,
+            "precision": 0.2222222222222222,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 7,
+            "fn": 0,
+            "predicted_pairs": 9
+          },
+          "anchor_I": {
+            "joint": 1.0,
+            "precision": 0.2222222222222222,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 7,
+            "fn": 0,
+            "predicted_pairs": 9
+          },
+          "peer_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "fitted_graph_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "manual_graph_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          },
+          "anchor_J": {
+            "joint": 1.0,
+            "precision": 0.2,
+            "location": 1.0,
+            "tp": 2,
+            "fp": 8,
+            "fn": 0,
+            "predicted_pairs": 10
+          }
+        }
+      },
+      "finalization": {
+        "Sauron7": {
+          "completed": 0,
+          "missing_criterion": 21
+        },
+        "Sauron_initial": {
+          "completed": 1,
+          "verdict_awarded": 1,
+          "missing_criterion": 20
+        },
+        "Sauron_native": {
+          "completed": 21,
+          "verdict_awarded": 14,
+          "verdict_not_awarded": 7,
+          "cited_atoms_with_real_source": 6
+        }
+      }
+    }
+  },
+  "summary": {
+    "native": {
+      "Sauron7": {
+        "location_category_joint": 0.0,
+        "pair_precision": 0.0,
+        "location_accuracy": 0.0,
+        "weighted_category_f1": 0.0
+      },
+      "Sauron_initial": {
+        "location_category_joint": 0.16666666666666666,
+        "pair_precision": 0.5,
+        "location_accuracy": 0.5,
+        "weighted_category_f1": 0.26666666666666666
+      },
+      "Sauron_native": {
+        "location_category_joint": 0.41666666666666663,
+        "pair_precision": 0.5833333333333334,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4666666666666666
+      },
+      "peer_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.09090909090909091,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "fitted_graph_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "manual_graph_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "anchor_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "peer_J": {
+        "location_category_joint": 0.6666666666666666,
+        "pair_precision": 0.2,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.6
+      },
+      "fitted_graph_J": {
+        "location_category_joint": 0.6666666666666666,
+        "pair_precision": 0.2,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.6
+      },
+      "manual_graph_J": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1,
+        "location_accuracy": 0.5,
+        "weighted_category_f1": 0.6
+      },
+      "anchor_J": {
+        "location_category_joint": 0.6666666666666666,
+        "pair_precision": 0.2,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.6
+      }
+    },
+    "mapped": {
+      "Sauron7": {
+        "location_category_joint": 0.0,
+        "pair_precision": 0.0,
+        "location_accuracy": 0.0,
+        "weighted_category_f1": 0.0
+      },
+      "Sauron_initial": {
+        "location_category_joint": 0.16666666666666666,
+        "pair_precision": 0.5,
+        "location_accuracy": 0.5,
+        "weighted_category_f1": 0.26666666666666666
+      },
+      "Sauron_native": {
+        "location_category_joint": 0.41666666666666663,
+        "pair_precision": 0.5833333333333334,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4666666666666666
+      },
+      "peer_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "fitted_graph_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1111111111111111,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "manual_graph_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1111111111111111,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "anchor_I": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1111111111111111,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.4
+      },
+      "peer_J": {
+        "location_category_joint": 0.6666666666666666,
+        "pair_precision": 0.2,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.6
+      },
+      "fitted_graph_J": {
+        "location_category_joint": 0.6666666666666666,
+        "pair_precision": 0.2,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.6
+      },
+      "manual_graph_J": {
+        "location_category_joint": 0.5,
+        "pair_precision": 0.1,
+        "location_accuracy": 0.5,
+        "weighted_category_f1": 0.6
+      },
+      "anchor_J": {
+        "location_category_joint": 0.6666666666666666,
+        "pair_precision": 0.2,
+        "location_accuracy": 1.0,
+        "weighted_category_f1": 0.6
+      }
+    }
+  },
+  "physical": {
+    "new_responses": 206,
+    "prompt": 2020817,
+    "completion": 33178,
+    "tokens": 2053995,
+    "actual_cny": null
+  },
+  "initial_public_sha256": "47f4921867a31a93dbcb076bb58cd6e5d9aee1fce8f153c21dd00a0e267f37ed",
+  "predictions_sha256": "fbc2ff3932c33ae15e0f8d9cfa3b1e344dbdc8e486b0f8d4433a9b33dacd093a",
+  "ceri_frozen_sha256": "154ea8480bc841ed373f9c4c4a6311dbca55c2a57812ac6d2666d70800c1e479",
+  "scoring_inputs_sha256": "b654859ff67c2482271f404ba40b49abd9112cf59408252dd26d90c7a7257e36"
+}
