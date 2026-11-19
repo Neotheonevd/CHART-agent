@@ -4,11 +4,13 @@
 
 | 基准 | 截至 2026-11-19 的证据 | 下一项实验 |
 | --- | --- | --- |
-| Who&When | 184 条公开开发轨迹，历史 512 次模型回复离线重跑为 83/184。相同模型、输入、算法及预算上限下，510 次全新模型回复得到 76/184。新回复上的终局驳回溯源消融为 76 对 76。 | 追踪复核为何把 4 道初判正确题改错。冻结改动后在新回复上对照。队友报告的 70/184 待逐题对齐。 |
+| Who&When | 历史 83/184，上轮独立原系统 76/184。冻结新裁决后，另两轮 184 题同回复对照为 67→68 与 77→79，新增 1,016 次真实回复。三次救回中有一次出现在四个设计案例之外。两轮首判就相差 13 题。 | 在相同预算内对照首判中两个竞争来源的证据。保留现有局部裁决作为对照，同时测量复核救回与改错的题数。 |
 | τ²-Bench | Airline 首轮真实交互中，原生、证据拦截、通用提示均为 30/50，拦截触发 0 次。合作者 Retail 冻结开发实跑原生 39/40、修补后 40/40。其 95/95 归档属于 Telecom。 | Airline 检验结束前核对用户授权与工具回执，加等预算通用复核对照。Retail 按 40 题冻结协议复核，Telecom 补齐现有学习消融。 |
-| TRAIL | GAIA 117 条的冻结同输入对照为 22.3900% 对 22.1763%，分差来自 1 条。新做的 16 条与另 24 条开发试验，预先指定的局部竞争分别持平于 25.00% 和 30.39%。在 24 条的同一批回复上修正引文定位，联合分升至 32.38%，增加 2 个命中、16 个误报。 | 在其他轨迹上同时核对引文定位带来的命中和误报，检验能否保住配对精确率。 |
+| TRAIL | GAIA 117 条的冻结同输入对照为 22.3900% 对 22.1763%。引文定位在 24 条中多 2 个命中、16 个误报。追加的全 117 条实验中，要求重复调用返回同状态触发 0 次。仅凭同参数判错，新增 9 个误报、0 个命中。 | 优先研究有可见终局证据的归因，在先前试验之外同时核对定位命中与误报，保留配对精确率约束。 |
 
 Who&When 的正式口径用官方文本解析器，在同题上同时核对责任人和步骤。归档及新实跑的完整回执、两种评分和逐题变动均可离线核验。[184 题独立复现实验](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_who_reproduction/EXPERIMENT.md)
+
+最新两轮的真实回复逐笔通过核验，七个推理版本均从空白检查点重建。TRAIL 的完整返回状态在模型输入中的覆盖不足，36 组同参数动作中有 33 组缺少完整证据。[Who&When 双重复与逐项消融](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_who_review_stability/RESULTS_zh.md) · [TRAIL 117 条返回状态审计](https://github.com/Neotheonevd/corex-rsi/blob/c32963aed688a6a34ef373b4a732aa7c63eedd32/research_updates/20261119_trail_repeated_result/RESULTS_zh.md)
 
 Airline 的 800 段固定对话曾从 431 增至 441 次成功。同一拦截移入新生成的 50 个任务后未触发。合作者 Retail 的 40 题已在开发时检查过。[Airline 逐题研究报告](https://github.com/Neotheonevd/corex-rsi/tree/codex/trail-raw148-research-20261116/research_updates/20261118_airline_live50) · [Retail 40 题协议](https://github.com/Neotheonevd/corex-rsi/tree/bdffd3ccfeabd8c48f3844e0476269a8298c4bb4/v28_upgrade/experiments/retail_40of40_20261118) · [Telecom 冻结提交](https://github.com/Neotheonevd/corex-rsi/commit/3166604ac0eaee0b6456e4a378c4aa02a7987c62)
 
