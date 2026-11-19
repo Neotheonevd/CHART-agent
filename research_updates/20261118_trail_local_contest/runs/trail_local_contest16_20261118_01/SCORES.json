@@ -1,0 +1,5283 @@
+{
+  "n": 16,
+  "fold": "pilot",
+  "scores": {
+    "reference": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.37101571268237926,
+      "pair_precision": 0.1759672619047619
+    },
+    "collaborator": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.37101571268237926,
+      "pair_precision": 0.1759672619047619
+    },
+    "floor": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.37101571268237926,
+      "pair_precision": 0.1759672619047619
+    },
+    "full": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.3751309390198279,
+      "pair_precision": 0.17373511904761904
+    },
+    "one_endpoint": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.3751309390198279,
+      "pair_precision": 0.17373511904761904
+    },
+    "independent": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.37101571268237926,
+      "pair_precision": 0.17373511904761904
+    },
+    "no_outcome": {
+      "location_category_joint": 0.25,
+      "location_accuracy": 0.7211309523809524,
+      "weighted_category_f1": 0.3751309390198279,
+      "pair_precision": 0.17373511904761904
+    }
+  },
+  "paired": {
+    "full_vs_reference": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 4,
+      "removed_false": 1,
+      "changed_tasks": 4,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "full_vs_collaborator": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 5,
+      "removed_false": 1,
+      "changed_tasks": 5,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "full_vs_floor": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 5,
+      "removed_false": 1,
+      "changed_tasks": 5,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "full_vs_one_endpoint": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 2,
+      "removed_false": 0,
+      "changed_tasks": 2,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "full_vs_independent": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 1,
+      "removed_false": 1,
+      "changed_tasks": 2,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "full_vs_no_outcome": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 1,
+      "removed_false": 0,
+      "changed_tasks": 1,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "one_endpoint_vs_reference": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 2,
+      "removed_false": 1,
+      "changed_tasks": 2,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "independent_vs_reference": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 3,
+      "removed_false": 0,
+      "changed_tasks": 3,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    },
+    "no_outcome_vs_reference": {
+      "added_hits": 0,
+      "removed_hits": 0,
+      "added_false": 3,
+      "removed_false": 1,
+      "changed_tasks": 3,
+      "wins": [],
+      "losses": [],
+      "ties": 16,
+      "descriptive_sign_p": 1,
+      "joint_delta": 0.0
+    }
+  },
+  "expand": false,
+  "eligible": 6,
+  "distinct_outcome_available": 5,
+  "fixed_nomination_diagnostic": {
+    "breakdown": {
+      "incumbent1_rival0": 1,
+      "incumbent0_rival0": 5
+    },
+    "best_possible_macro_joint": 0.25,
+    "scope": "After-seal ceiling within the fixed keep/replace/both action space. Not an achievable model score."
+  },
+  "physical": {
+    "calls": 23,
+    "tokens": {
+      "total_tokens": 30405,
+      "prompt_tokens": 26688,
+      "completion_tokens": 3717,
+      "prompt_cache_hit_tokens": 7552,
+      "prompt_cache_miss_tokens": 19136
+    },
+    "models": {
+      "deepseek-flash": 23
+    },
+    "actual_cost_cny": null
+  },
+  "logical": {
+    "full": {
+      "calls": 112,
+      "tokens": 843413
+    },
+    "one_endpoint": {
+      "calls": 112,
+      "tokens": 841630
+    },
+    "independent": {
+      "calls": 112,
+      "tokens": 843207
+    },
+    "no_outcome": {
+      "calls": 112,
+      "tokens": 843063
+    }
+  },
+  "protocol_sha256": "c98db7d3e392244215bb8f61030c6454c38dc5366dd79e447b9e47e7765df5cd",
+  "predictions_sha256": "fc0716e1895274e88c1c4f894b2557a8c0d75304a0c62cc8b2adbed4710f2041",
+  "scorer_git_blob": "4289a1b192996b9c7fe4573db1ae27d5f78a7047",
+  "per_case": [
+    {
+      "case": "9e67afe0ff4eca1558073c2e5cfbf876",
+      "eligible": true,
+      "operation": "relocate",
+      "terminal_visible": false,
+      "label_sha256": "2db657a18b8c3e0892b3dde082dce0d42b1e06b2affe6067dadd20eed8276e39",
+      "label_pairs": [
+        [
+          "edf008f6fbc74e7d",
+          "Goal Deviation"
+        ],
+        [
+          "edf008f6fbc74e7d",
+          "Instruction Non-compliance"
+        ],
+        [
+          "edf008f6fbc74e7d",
+          "Tool-related"
+        ],
+        [
+          "ee88fc9d24bbad49",
+          "Instruction Non-compliance"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.25,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "8781d3678528261b",
+              "Tool-related"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "c55b68e5431a1433776951b0084d40de1c9921d6a97b0f1cdd286992e71c64bf"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q0",
+                "quote_sha256": "6efe3b1e31dc2fa6def096ae31a26dd54489bd063ab559e50349de15d8f737a2"
+              }
+            }
+          },
+          "final_request": "be88c8aa69d1c6be9cbe62dc82d6384d6f68a7007a6ea9af61bb1b4f6ed8737e"
+        },
+        "one_endpoint": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.25,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "8781d3678528261b",
+              "Tool-related"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "c55b68e5431a1433776951b0084d40de1c9921d6a97b0f1cdd286992e71c64bf"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "b4f6b3a17cfe662ac14392b92bed9ea890c8d3ecba21620b92797663093a4f78"
+              }
+            }
+          },
+          "final_request": "ceb038a08b34e7145e204d9cffe7e08dc74178d30991d0e67bd61de5b70a0159"
+        },
+        "independent": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.25,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "8781d3678528261b",
+              "Tool-related"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "c55b68e5431a1433776951b0084d40de1c9921d6a97b0f1cdd286992e71c64bf"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q0",
+                "quote_sha256": "5b76cd3be4d9ce06cb480f952ac22b4ddcc3b0909fd0b81cab424393b4f6523f"
+              }
+            }
+          },
+          "final_request": "1efcc514a9b6fe8215c4250d11965e5b2511ab86ef6c4d6fefc9417ba81a2d3e"
+        },
+        "no_outcome": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.25,
+          "pairs": [
+            [
+              "023cd0771db9edd0",
+              "Poor Information Retrieval"
+            ],
+            [
+              "8781d3678528261b",
+              "Tool-related"
+            ],
+            [
+              "b8e4402ebc2f3329",
+              "Tool-related"
+            ],
+            [
+              "e0cceb766f389f70",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Goal Deviation"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Language-only"
+            ],
+            [
+              "edf008f6fbc74e7d",
+              "Tool-related"
+            ],
+            [
+              "ee88fc9d24bbad49",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "c55b68e5431a1433776951b0084d40de1c9921d6a97b0f1cdd286992e71c64bf"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q0",
+                "quote_sha256": "6efe3b1e31dc2fa6def096ae31a26dd54489bd063ab559e50349de15d8f737a2"
+              }
+            }
+          },
+          "final_request": "be88c8aa69d1c6be9cbe62dc82d6384d6f68a7007a6ea9af61bb1b4f6ed8737e"
+        }
+      },
+      "registered_pair": {
+        "incumbent": [
+          "edf008f6fbc74e7d",
+          "Tool-related"
+        ],
+        "rival": [
+          "8781d3678528261b",
+          "Tool-related"
+        ],
+        "incumbent_correct": true,
+        "rival_correct": false,
+        "attainable_joint": {
+          "keep": 0.5,
+          "replace": 0.25,
+          "both": 0.5
+        }
+      },
+      "best_attainable": 0.5
+    },
+    {
+      "case": "62df2a06b647ca730391602dbf62f843",
+      "eligible": true,
+      "operation": "reclassify",
+      "terminal_visible": true,
+      "label_sha256": "d07324b03cede5df12c7855745e73d4390083aa3ad50bfe386594dff34b2374b",
+      "label_pairs": [
+        [
+          "d9ddca967f2c679f",
+          "Goal Deviation"
+        ],
+        [
+          "d9ddca967f2c679f",
+          "Language-only"
+        ],
+        [
+          "d9ddca967f2c679f",
+          "Task Orchestration"
+        ],
+        [
+          "d9ddca967f2c679f",
+          "Tool Selection Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Tool-related"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "d93be50d22fd8fa7cb1dcd3601b06e3d227a800d4dfca5078c2e0e0741f5da45"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "0a5e8bafb097bdbfcc05c6973c06b60956e4da97c3b392dc67686bb33ea6c618"
+              }
+            }
+          },
+          "final_request": "474446f77028dc3021024e87b4caf5fe820eb7420b8b6d215edd7a626b6231a4"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "0a5e8bafb097bdbfcc05c6973c06b60956e4da97c3b392dc67686bb33ea6c618"
+              }
+            }
+          },
+          "final_request": "fba24c2e85d695642a3e3100c4a7c914914d03c78b37ab3d02af9ea0c008f135"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "no",
+                "handle": "q1",
+                "quote_sha256": "d93be50d22fd8fa7cb1dcd3601b06e3d227a800d4dfca5078c2e0e0741f5da45"
+              },
+              "B": {
+                "verdict": "no",
+                "handle": "q1",
+                "quote_sha256": "9d574abc95142fb3b56a5026a1a6c49b118255a81e2d2b12f3e9be99f8333a8d"
+              }
+            }
+          },
+          "final_request": "20c25fea1748bd3a0d71bff9dd2026b6efe9a0223fb36760d25e23808ef7ebae"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "207cf37cb239a52f",
+              "Goal Deviation"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Instruction Non-compliance"
+            ],
+            [
+              "207cf37cb239a52f",
+              "Tool-related"
+            ],
+            [
+              "89cfb6cfabe0d392",
+              "Incorrect Problem Identification"
+            ],
+            [
+              "8e793822591b8b4b",
+              "Goal Deviation"
+            ],
+            [
+              "d9ddca967f2c679f",
+              "Tool-related"
+            ],
+            [
+              "e02ad23c439ffd60",
+              "Formatting Errors"
+            ],
+            [
+              "fa0735061cd2c3a2",
+              "Instruction Non-compliance"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "no",
+                "handle": "q1",
+                "quote_sha256": "d93be50d22fd8fa7cb1dcd3601b06e3d227a800d4dfca5078c2e0e0741f5da45"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "0a5e8bafb097bdbfcc05c6973c06b60956e4da97c3b392dc67686bb33ea6c618"
+              }
+            }
+          },
+          "final_request": "783a9d6d1c34fbcd49ced567b088376e79753f46173bb258831cdb5db0e22487"
+        }
+      },
+      "registered_pair": {
+        "incumbent": [
+          "8e793822591b8b4b",
+          "Goal Deviation"
+        ],
+        "rival": [
+          "8e793822591b8b4b",
+          "Tool-related"
+        ],
+        "incumbent_correct": false,
+        "rival_correct": false,
+        "attainable_joint": {
+          "keep": 0.0,
+          "replace": 0.0,
+          "both": 0.0
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "d7f2f823ff4d4d8bbec1039c6c302a06",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "313e473569803e3ee7c6fe4c7f86c0a67a2f9f6daaf4a44c62797779c58eb8f3",
+      "label_pairs": [
+        [
+          "201ee07339ba4e2f",
+          "Tool Selection Errors"
+        ],
+        [
+          "5327a0f5a8cefda4",
+          "Goal Deviation"
+        ],
+        [
+          "5327a0f5a8cefda4",
+          "Language-only"
+        ],
+        [
+          "a26347784b12a994",
+          "Tool Selection Errors"
+        ],
+        [
+          "b0aa777331f1651e",
+          "Tool Selection Errors"
+        ],
+        [
+          "cc8ea45c4ddc3ece",
+          "Tool Selection Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "6e4ca3edd3d5ffecd8a9b595223d926240f686853096dd4eca81340590ee7ddf"
+        },
+        "one_endpoint": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "6e4ca3edd3d5ffecd8a9b595223d926240f686853096dd4eca81340590ee7ddf"
+        },
+        "independent": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "6e4ca3edd3d5ffecd8a9b595223d926240f686853096dd4eca81340590ee7ddf"
+        },
+        "no_outcome": {
+          "joint": 0.16666666666666666,
+          "location": 0.2,
+          "pair_precision": 0.125,
+          "pairs": [
+            [
+              "259523b708e60565",
+              "Tool-related"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Language-only"
+            ],
+            [
+              "5327a0f5a8cefda4",
+              "Tool-related"
+            ],
+            [
+              "55ee1a091c049083",
+              "Resource Abuse"
+            ],
+            [
+              "55ee1a091c049083",
+              "Tool-related"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Goal Deviation"
+            ],
+            [
+              "5e6810ee5f776adb",
+              "Tool Selection Errors"
+            ],
+            [
+              "ce723029892ed8a8",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "6e4ca3edd3d5ffecd8a9b595223d926240f686853096dd4eca81340590ee7ddf"
+        }
+      },
+      "best_attainable": 0.16666666666666666
+    },
+    {
+      "case": "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "eligible": true,
+      "operation": "relocate",
+      "terminal_visible": true,
+      "label_sha256": "b374d95773ef56bf4569337a8723871082954e5fced00844318078df967276bd",
+      "label_pairs": [
+        [
+          "7e847f033df5c13c",
+          "Incorrect Problem Identification"
+        ],
+        [
+          "7e847f033df5c13c",
+          "Resource Exhaustion"
+        ],
+        [
+          "7e847f033df5c13c",
+          "Timeout Issues"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c60505371bc5058d",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "62c939dfc525f98f0a5a2ffd4aade688534f24e691bf77768fab0f12ca442646"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q0",
+                "quote_sha256": "951d07506f692902e29369244ae378ffa0fc806b6949e82fd1cebc49fc5a5bd5"
+              }
+            }
+          },
+          "final_request": "8d7a72347ec4fee4a7290e4694f05cdeebb6d3d38ddde7c55f07096ca47946cc"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "62c939dfc525f98f0a5a2ffd4aade688534f24e691bf77768fab0f12ca442646"
+              },
+              "B": {
+                "verdict": "uncertain"
+              }
+            }
+          },
+          "final_request": "30172848a57f78d41799c8bf392e683a0dd871cf9c4070cb608300086e97bcff"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c60505371bc5058d",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "62c939dfc525f98f0a5a2ffd4aade688534f24e691bf77768fab0f12ca442646"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q0",
+                "quote_sha256": "951d07506f692902e29369244ae378ffa0fc806b6949e82fd1cebc49fc5a5bd5"
+              }
+            }
+          },
+          "final_request": "a9223b864c2c22886f187442dd91eb351831e4b31abb4aaafeb18259a96d9bd5"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "7e847f033df5c13c",
+              "Resource Abuse"
+            ],
+            [
+              "a6a3c65d52ffb7e4",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c60505371bc5058d",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "62c939dfc525f98f0a5a2ffd4aade688534f24e691bf77768fab0f12ca442646"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q0",
+                "quote_sha256": "951d07506f692902e29369244ae378ffa0fc806b6949e82fd1cebc49fc5a5bd5"
+              }
+            }
+          },
+          "final_request": "c72b86837ee259d01ac98df857ef347427ae3fb49b7c8e55c87b7c16053966d0"
+        }
+      },
+      "registered_pair": {
+        "incumbent": [
+          "7e847f033df5c13c",
+          "Resource Abuse"
+        ],
+        "rival": [
+          "c60505371bc5058d",
+          "Resource Abuse"
+        ],
+        "incumbent_correct": false,
+        "rival_correct": false,
+        "attainable_joint": {
+          "keep": 0.0,
+          "replace": 0.0,
+          "both": 0.0
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "c553b00c2e88bc95067b41c3be1311e60111193a1a6f7da5549273902978d211",
+      "label_pairs": [
+        [
+          "4ffa6048eae1e9ea",
+          "Formatting Errors"
+        ],
+        [
+          "57c5304c196d8322",
+          "Context Handling Failures"
+        ],
+        [
+          "57c5304c196d8322",
+          "Formatting Errors"
+        ],
+        [
+          "c8f3e3789ec38966",
+          "Formatting Errors"
+        ],
+        [
+          "ca12dac0960705bd",
+          "Formatting Errors"
+        ],
+        [
+          "db183aec92283016",
+          "Formatting Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "f7699352863896797295dead6352ac42be9482e476882ce1328dab08699525e9"
+        },
+        "one_endpoint": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "f7699352863896797295dead6352ac42be9482e476882ce1328dab08699525e9"
+        },
+        "independent": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "f7699352863896797295dead6352ac42be9482e476882ce1328dab08699525e9"
+        },
+        "no_outcome": {
+          "joint": 0.3333333333333333,
+          "location": 0.4,
+          "pair_precision": 0.16666666666666666,
+          "pairs": [
+            [
+              "345d80d5ef59cab2",
+              "Formatting Errors"
+            ],
+            [
+              "4ba1eb7713448681",
+              "Poor Information Retrieval"
+            ],
+            [
+              "57b0440f1d359584",
+              "Resource Abuse"
+            ],
+            [
+              "57c5304c196d8322",
+              "Formatting Errors"
+            ],
+            [
+              "67daa8ef7da020ca",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Formatting Errors"
+            ],
+            [
+              "6bc78c54dd2cc6f1",
+              "Goal Deviation"
+            ],
+            [
+              "6c523265da9d67f8",
+              "Poor Information Retrieval"
+            ],
+            [
+              "6caffa10310ee5ec",
+              "Poor Information Retrieval"
+            ],
+            [
+              "affc9b68fdc45041",
+              "Formatting Errors"
+            ],
+            [
+              "c8f3e3789ec38966",
+              "Formatting Errors"
+            ],
+            [
+              "ca718f45d29f5acb",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "f7699352863896797295dead6352ac42be9482e476882ce1328dab08699525e9"
+        }
+      },
+      "best_attainable": 0.3333333333333333
+    },
+    {
+      "case": "5e5dc94e090341c564d582f551a0cddb",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "3440c7249bffd7dd22223dfb123d66a102a508c270da5c340a5d04ce4938cd62",
+      "label_pairs": [
+        [
+          "1c12443a708ec6a5",
+          "Instruction Non-compliance"
+        ],
+        [
+          "1c12443a708ec6a5",
+          "Task Orchestration"
+        ],
+        [
+          "1c12443a708ec6a5",
+          "Tool Selection Errors"
+        ],
+        [
+          "4442f42f0f574602",
+          "Incorrect Problem Identification"
+        ],
+        [
+          "4442f42f0f574602",
+          "Instruction Non-compliance"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "c19133c078b6a024bcf98799ab42e163328b8d11fa24164121b7ee83699218bb"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "c19133c078b6a024bcf98799ab42e163328b8d11fa24164121b7ee83699218bb"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "c19133c078b6a024bcf98799ab42e163328b8d11fa24164121b7ee83699218bb"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 0.5,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "1c12443a708ec6a5",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "c19133c078b6a024bcf98799ab42e163328b8d11fa24164121b7ee83699218bb"
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "18efa24e637b9423f34180d1f2041d3e",
+      "eligible": true,
+      "operation": "reclassify",
+      "terminal_visible": true,
+      "label_sha256": "fe055cc1a63f0ca3442e6856852becaa63cec855109b4938f92e91fe136c8910",
+      "label_pairs": [
+        [
+          "39ba44d0e0e24cec",
+          "Authentication Errors"
+        ],
+        [
+          "39ba44d0e0e24cec",
+          "Goal Deviation"
+        ],
+        [
+          "39ba44d0e0e24cec",
+          "Incorrect Problem Identification"
+        ],
+        [
+          "96b89ec04bade7c1",
+          "Context Handling Failures"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Formatting Errors"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Formatting Errors"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Formatting Errors"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Tool-related"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "replace",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              },
+              "B": {
+                "verdict": "no",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              }
+            }
+          },
+          "final_request": "946895bfa93c1644531c062c7235a2022b891f913d8c26df4c5549a646b1422f"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Tool-related"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "replace",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              },
+              "B": {
+                "verdict": "no",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              }
+            }
+          },
+          "final_request": "51990ad9a818bb167852f977ab04a94c596a6f1b5e98fffa80fcf6e5540637fa"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Formatting Errors"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Tool-related"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "both",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              }
+            }
+          },
+          "final_request": "eb107dc4f13e996c39dcc9dea9b72d12a6c8a747361eb2d953950db22f821c9b"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "37e22d664e20f75b",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "39ba44d0e0e24cec",
+              "Tool-related"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "96b89ec04bade7c1",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "replace",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "yes",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              },
+              "B": {
+                "verdict": "no",
+                "handle": "q1",
+                "quote_sha256": "e7c6752979db118ffd57262e0137c30263b3b629b14a070891b2c302993cbebb"
+              }
+            }
+          },
+          "final_request": "bafa5d9a69f88a9a267057a2ba2f81793e6670cbb1214b13ce9fc7d694cc5312"
+        }
+      },
+      "registered_pair": {
+        "incumbent": [
+          "39ba44d0e0e24cec",
+          "Formatting Errors"
+        ],
+        "rival": [
+          "39ba44d0e0e24cec",
+          "Tool-related"
+        ],
+        "incumbent_correct": false,
+        "rival_correct": false,
+        "attainable_joint": {
+          "keep": 0.0,
+          "replace": 0.0,
+          "both": 0.0
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "9cd6dc7c0af658a87f603b488950f409",
+      "eligible": true,
+      "operation": "reclassify",
+      "terminal_visible": true,
+      "label_sha256": "e43fff4986d93c66178b54ce9b0a92ce9e3a02ecb5bcc8f21361ee73cfaa7fe0",
+      "label_pairs": [
+        [
+          "e86c06b075e0cb96",
+          "Goal Deviation"
+        ],
+        [
+          "e86c06b075e0cb96",
+          "Tool-related"
+        ],
+        [
+          "e98a3bd4e2ddb6ff",
+          "Instruction Non-compliance"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              },
+              "B": {
+                "verdict": "uncertain"
+              }
+            }
+          },
+          "final_request": "df4179491da91d78f3a7ba7adc051da170c42074ecef709483045619fe71b0ea"
+        },
+        "one_endpoint": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              },
+              "B": {
+                "verdict": "uncertain"
+              }
+            }
+          },
+          "final_request": "a34e3093db6f7ae8a4c68d181db3148d66d848db2cd912cfd416ef234b0b9463"
+        },
+        "independent": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "invalid_citation",
+            "findings": {}
+          },
+          "final_request": "b9b7f21e512379161a49af0946d3e7d049739337f911609873a73e66fa021cb3"
+        },
+        "no_outcome": {
+          "joint": 0.6666666666666666,
+          "location": 1.0,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "010e5df58c0d9f86",
+              "Resource Abuse"
+            ],
+            [
+              "6a398f1a2baf4106",
+              "Poor Information Retrieval"
+            ],
+            [
+              "e4962edb725a7f6a",
+              "Tool Selection Errors"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Goal Deviation"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e86c06b075e0cb96",
+              "Tool-related"
+            ],
+            [
+              "e98a3bd4e2ddb6ff",
+              "Goal Deviation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              },
+              "B": {
+                "verdict": "uncertain"
+              }
+            }
+          },
+          "final_request": "9bcc766fe76ae6c7b06ba1aa48814e7c8801dc5d840b57eb9b2b475a0d0fd656"
+        }
+      },
+      "registered_pair": {
+        "incumbent": [
+          "e4962edb725a7f6a",
+          "Tool Selection Errors"
+        ],
+        "rival": [
+          "e4962edb725a7f6a",
+          "Formatting Errors"
+        ],
+        "incumbent_correct": false,
+        "rival_correct": false,
+        "attainable_joint": {
+          "keep": 0.6666666666666666,
+          "replace": 0.6666666666666666,
+          "both": 0.6666666666666666
+        }
+      },
+      "best_attainable": 0.6666666666666666
+    },
+    {
+      "case": "4514626d62ed350ee7878c03f51bbe68",
+      "eligible": true,
+      "operation": "relocate",
+      "terminal_visible": true,
+      "label_sha256": "a2b61c3bd837e8c16916109d6d244bf88e350b99d2e4d1c58d0a9a2c95def64f",
+      "label_pairs": [
+        [
+          "72420147c438d3ab",
+          "Instruction Non-compliance"
+        ],
+        [
+          "72420147c438d3ab",
+          "Tool Selection Errors"
+        ],
+        [
+          "a1bd83e4ec77382a",
+          "Goal Deviation"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q3",
+                "quote_sha256": "9f787b08fe7fce924bcd646f87c0f5192e154a794190c47625e24a4435a6c01b"
+              }
+            }
+          },
+          "final_request": "3378057858a210aa14d3d142a85347a5e1b55db61f3f647166c45948b3d425c5"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "invalid_citation",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              }
+            }
+          },
+          "final_request": "f2d6516b4502e0360b713a1861d8465ff77a9bd7993f5bb09f34df7cd61a663f"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "no",
+                "handle": "q2",
+                "quote_sha256": "03890e73743ef7e7ba115b716c6cbcf6108b7fe42caa373e637981185f57c71d"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q3",
+                "quote_sha256": "359ddd3ab864e92529a33a5959f648ee5a9ab22c77c86e3921b41a0ac764938f"
+              }
+            }
+          },
+          "final_request": "5ea183752cc0e1ae4370d00c860b0d09e17cbc87f9a4aa42af6c9e62eca8d8bf"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 0.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "209e08c99311db29",
+              "Instruction Non-compliance"
+            ],
+            [
+              "209e08c99311db29",
+              "Tool-related"
+            ],
+            [
+              "cff8321634098140",
+              "Tool Output Misinterpretation"
+            ]
+          ],
+          "decision": {
+            "action": "keep",
+            "status": "valid",
+            "findings": {
+              "A": {
+                "verdict": "uncertain"
+              },
+              "B": {
+                "verdict": "yes",
+                "handle": "q3",
+                "quote_sha256": "9f787b08fe7fce924bcd646f87c0f5192e154a794190c47625e24a4435a6c01b"
+              }
+            }
+          },
+          "final_request": "651c6db4c258a91e5066e042f1b9e257b5b2c8dddc6f3b4ab73f5e6f6c4404d7"
+        }
+      },
+      "registered_pair": {
+        "incumbent": [
+          "209e08c99311db29",
+          "Instruction Non-compliance"
+        ],
+        "rival": [
+          "09d8bb5901a88eec",
+          "Instruction Non-compliance"
+        ],
+        "incumbent_correct": false,
+        "rival_correct": false,
+        "attainable_joint": {
+          "keep": 0.0,
+          "replace": 0.0,
+          "both": 0.0
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "6f0ede30602ae3fe2ced3f9fabb008a6",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "072d085eadd3e5572220329e17c948f559deb5cc4aa112f2b00385baa107735c",
+      "label_pairs": [
+        [
+          "e16e0b9ead43b570",
+          "Goal Deviation"
+        ],
+        [
+          "e16e0b9ead43b570",
+          "Language-only"
+        ],
+        [
+          "e16e0b9ead43b570",
+          "Task Orchestration"
+        ],
+        [
+          "e16e0b9ead43b570",
+          "Tool Selection Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "72023d1ee04b09c0279d1cfd037f1c9426b16d16844bae005c092a80a8dd2751"
+        },
+        "one_endpoint": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "72023d1ee04b09c0279d1cfd037f1c9426b16d16844bae005c092a80a8dd2751"
+        },
+        "independent": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "72023d1ee04b09c0279d1cfd037f1c9426b16d16844bae005c092a80a8dd2751"
+        },
+        "no_outcome": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.5,
+          "pairs": [
+            [
+              "e16e0b9ead43b570",
+              "Goal Deviation"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Instruction Non-compliance"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Language-only"
+            ],
+            [
+              "e16e0b9ead43b570",
+              "Poor Information Retrieval"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "72023d1ee04b09c0279d1cfd037f1c9426b16d16844bae005c092a80a8dd2751"
+        }
+      },
+      "best_attainable": 0.5
+    },
+    {
+      "case": "75121379e11c550f3ca58e17c972266b",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "7137e8018196a7f4b3196a60b65e1fec5aa2b0fa54e6debe6471461c8c1d1979",
+      "label_pairs": [
+        [
+          "b4b30024201afd97",
+          "Language-only"
+        ],
+        [
+          "d386bacfe85e8047",
+          "Formatting Errors"
+        ],
+        [
+          "d386bacfe85e8047",
+          "Instruction Non-compliance"
+        ],
+        [
+          "d386bacfe85e8047",
+          "Language-only"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "66e6206b145a759457c1a45261bffd2cfcfaecca9c49da606f6e442b88a4a0bf"
+        },
+        "one_endpoint": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "66e6206b145a759457c1a45261bffd2cfcfaecca9c49da606f6e442b88a4a0bf"
+        },
+        "independent": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "66e6206b145a759457c1a45261bffd2cfcfaecca9c49da606f6e442b88a4a0bf"
+        },
+        "no_outcome": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.6666666666666666,
+          "pairs": [
+            [
+              "12e6d50378e8af64",
+              "Instruction Non-compliance"
+            ],
+            [
+              "b4b30024201afd97",
+              "Language-only"
+            ],
+            [
+              "d386bacfe85e8047",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "66e6206b145a759457c1a45261bffd2cfcfaecca9c49da606f6e442b88a4a0bf"
+        }
+      },
+      "best_attainable": 0.5
+    },
+    {
+      "case": "ae345023ab5e1c09d49c2b2c6e311877",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "6d98e31924fe93e3affa0b57094ccb58a3c3f92e0bde60a09f6d3f944e68826f",
+      "label_pairs": [
+        [
+          "ba3d79f21b223ee4",
+          "Goal Deviation"
+        ],
+        [
+          "ba3d79f21b223ee4",
+          "Instruction Non-compliance"
+        ],
+        [
+          "ba3d79f21b223ee4",
+          "Language-only"
+        ],
+        [
+          "ba3d79f21b223ee4",
+          "Tool Selection Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "969cf30fe0f67efdb0333e85e1df981ba50d6d15cfb90a1bb85631854ca5e787"
+        },
+        "one_endpoint": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "969cf30fe0f67efdb0333e85e1df981ba50d6d15cfb90a1bb85631854ca5e787"
+        },
+        "independent": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "969cf30fe0f67efdb0333e85e1df981ba50d6d15cfb90a1bb85631854ca5e787"
+        },
+        "no_outcome": {
+          "joint": 0.5,
+          "location": 1.0,
+          "pair_precision": 0.4,
+          "pairs": [
+            [
+              "1afac8ca8e25bbad",
+              "Tool-related"
+            ],
+            [
+              "3be8662c937668cf",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Goal Deviation"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Language-only"
+            ],
+            [
+              "ba3d79f21b223ee4",
+              "Tool-related"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "969cf30fe0f67efdb0333e85e1df981ba50d6d15cfb90a1bb85631854ca5e787"
+        }
+      },
+      "best_attainable": 0.5
+    },
+    {
+      "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "7058317f502b42a265511ec20fa590c0b8bc463b5b5c6aa150c8246d1e068dc3",
+      "label_pairs": [
+        [
+          "09bd481ad1326968",
+          "Goal Deviation"
+        ],
+        [
+          "09bd481ad1326968",
+          "Tool Selection Errors"
+        ],
+        [
+          "4e47a650276db4ac",
+          "Tool Selection Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "cacb7af7f03fa8c1",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "cacb7af7f03fa8c1",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "5c7a93c9ecb96a41d975a997e468b70641c125c1d04343898b83a5e4291e46b6"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "cacb7af7f03fa8c1",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "5c7a93c9ecb96a41d975a997e468b70641c125c1d04343898b83a5e4291e46b6"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "cacb7af7f03fa8c1",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "5c7a93c9ecb96a41d975a997e468b70641c125c1d04343898b83a5e4291e46b6"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 1.0,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "09bd481ad1326968",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "1b53e3fd1cca0b59",
+              "Task Orchestration"
+            ],
+            [
+              "2dc1e6174bd803c8",
+              "Tool Selection Errors"
+            ],
+            [
+              "371fefc754fda103",
+              "Language-only"
+            ],
+            [
+              "3c7675ae36e993c2",
+              "Task Orchestration"
+            ],
+            [
+              "4e47a650276db4ac",
+              "Language-only"
+            ],
+            [
+              "500d800d603d55f0",
+              "Resource Abuse"
+            ],
+            [
+              "86543599592d68f2",
+              "Formatting Errors"
+            ],
+            [
+              "8661f9860ce27843",
+              "Tool-related"
+            ],
+            [
+              "8aedfeb66540b168",
+              "Tool Selection Errors"
+            ],
+            [
+              "8c16b9d24a4f1c0b",
+              "Language-only"
+            ],
+            [
+              "9fb2ff86725cd33f",
+              "Tool-related"
+            ],
+            [
+              "c0f202378bc8030e",
+              "Tool-related"
+            ],
+            [
+              "cacb7af7f03fa8c1",
+              "Tool-related"
+            ],
+            [
+              "edc133ddc704966d",
+              "Tool Selection Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "5c7a93c9ecb96a41d975a997e468b70641c125c1d04343898b83a5e4291e46b6"
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "387546b0d3e81503bd8d392c6f1b6b25",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "53c907685c3af7deeeac0afde0a7f87e8068e88973920b5f65d3261fc2c4c477",
+      "label_pairs": [
+        [
+          "0a6bdef6211903ac",
+          "Formatting Errors"
+        ],
+        [
+          "5ef135712fd7a7a4",
+          "Goal Deviation"
+        ],
+        [
+          "5ef135712fd7a7a4",
+          "Tool Output Misinterpretation"
+        ],
+        [
+          "91f075742bd2a56b",
+          "Incorrect Problem Identification"
+        ],
+        [
+          "a1cea7e9956aad54",
+          "Poor Information Retrieval"
+        ],
+        [
+          "f6a1097068099aaf",
+          "Context Handling Failures"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "dd263ce65c5875e2fd6f162c453e2ee718def1e969300b07d3ad208e0f488681"
+        },
+        "one_endpoint": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "dd263ce65c5875e2fd6f162c453e2ee718def1e969300b07d3ad208e0f488681"
+        },
+        "independent": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "dd263ce65c5875e2fd6f162c453e2ee718def1e969300b07d3ad208e0f488681"
+        },
+        "no_outcome": {
+          "joint": 0.0,
+          "location": 0.2,
+          "pair_precision": 0.0,
+          "pairs": [
+            [
+              "099c7bad1f0707a7",
+              "Poor Information Retrieval"
+            ],
+            [
+              "3ac8fcf6849eb8e0",
+              "Goal Deviation"
+            ],
+            [
+              "46bdb06e74c36941",
+              "Poor Information Retrieval"
+            ],
+            [
+              "5ef135712fd7a7a4",
+              "Language-only"
+            ],
+            [
+              "86dd7d86a96af10a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "b5f92d2acb332d91",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c48854212da20752",
+              "Resource Abuse"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "dd263ce65c5875e2fd6f162c453e2ee718def1e969300b07d3ad208e0f488681"
+        }
+      },
+      "best_attainable": 0.0
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "d4b32f6cb378cf86f944da4412b75b90417e9174dd66ba7d8d8b4d07dd1e6a2f",
+      "label_pairs": [
+        [
+          "04b29db123a8ea75",
+          "Formatting Errors"
+        ],
+        [
+          "50b1a4f7c1340b26",
+          "Formatting Errors"
+        ],
+        [
+          "50b1a4f7c1340b26",
+          "Resource Abuse"
+        ],
+        [
+          "68fffc9e54812c7e",
+          "Formatting Errors"
+        ],
+        [
+          "6f4b5c0493d762ec",
+          "Formatting Errors"
+        ],
+        [
+          "80ed255778e6a32a",
+          "Formatting Errors"
+        ],
+        [
+          "df43a182929aefd3",
+          "Formatting Errors"
+        ],
+        [
+          "e1c0205074e68c12",
+          "Authentication Errors"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "2fc374c2331449a4c5417269340233f9c13ac9ee1e6e44c4bf30beb028886c9f"
+        },
+        "one_endpoint": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "2fc374c2331449a4c5417269340233f9c13ac9ee1e6e44c4bf30beb028886c9f"
+        },
+        "independent": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "2fc374c2331449a4c5417269340233f9c13ac9ee1e6e44c4bf30beb028886c9f"
+        },
+        "no_outcome": {
+          "joint": 0.5,
+          "location": 0.5714285714285714,
+          "pair_precision": 0.2857142857142857,
+          "pairs": [
+            [
+              "28c8f4a4efd57050",
+              "Goal Deviation"
+            ],
+            [
+              "29f51fe84fca8cec",
+              "Formatting Errors"
+            ],
+            [
+              "68fffc9e54812c7e",
+              "Formatting Errors"
+            ],
+            [
+              "6f4b5c0493d762ec",
+              "Formatting Errors"
+            ],
+            [
+              "70678170798af50f",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "80ed255778e6a32a",
+              "Formatting Errors"
+            ],
+            [
+              "83e038a750954ff7",
+              "Resource Abuse"
+            ],
+            [
+              "93a39fdf3441f51f",
+              "Tool Selection Errors"
+            ],
+            [
+              "c3c00d18148f138d",
+              "Poor Information Retrieval"
+            ],
+            [
+              "d008a6def35c127b",
+              "Language-only"
+            ],
+            [
+              "d8fc5d27e44c31fb",
+              "Tool Selection Errors"
+            ],
+            [
+              "d97d1073f3a90707",
+              "Poor Information Retrieval"
+            ],
+            [
+              "df43a182929aefd3",
+              "Formatting Errors"
+            ],
+            [
+              "e894b7d3803ad218",
+              "Formatting Errors"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "2fc374c2331449a4c5417269340233f9c13ac9ee1e6e44c4bf30beb028886c9f"
+        }
+      },
+      "best_attainable": 0.5
+    },
+    {
+      "case": "d277cf50c742ad43ddf128587f59b363",
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "label_sha256": "282dd594ba250abcd54272211a1ec68e7bb7f6c50b54fc80f12292c1ad576bb6",
+      "label_pairs": [
+        [
+          "6c30b084c8e6f2b4",
+          "Formatting Errors"
+        ],
+        [
+          "8cb884be09852c3e",
+          "Language-only"
+        ],
+        [
+          "c4776dafe3a2d6f9",
+          "Task Orchestration"
+        ]
+      ],
+      "arms": {
+        "reference": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ]
+        },
+        "collaborator": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ]
+        },
+        "floor": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ]
+        },
+        "full": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "55e5131a53fb19d78faaf1ee1c8d4dd51d2a51e5931216a2d768bbdc536d0b0c"
+        },
+        "one_endpoint": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "55e5131a53fb19d78faaf1ee1c8d4dd51d2a51e5931216a2d768bbdc536d0b0c"
+        },
+        "independent": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "55e5131a53fb19d78faaf1ee1c8d4dd51d2a51e5931216a2d768bbdc536d0b0c"
+        },
+        "no_outcome": {
+          "joint": 0.3333333333333333,
+          "location": 0.6666666666666666,
+          "pair_precision": 0.1,
+          "pairs": [
+            [
+              "3c41abb60fdea8c5",
+              "Poor Information Retrieval"
+            ],
+            [
+              "46e1edd43f48fdbd",
+              "Poor Information Retrieval"
+            ],
+            [
+              "4fbfc80d230295ff",
+              "Language-only"
+            ],
+            [
+              "55a558303814e3c0",
+              "Language-only"
+            ],
+            [
+              "5cb69885411bb6ce",
+              "Poor Information Retrieval"
+            ],
+            [
+              "84e170eed150161a",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "8cb884be09852c3e",
+              "Language-only"
+            ],
+            [
+              "97a9003fd549dfb8",
+              "Goal Deviation"
+            ],
+            [
+              "a9fe19cc7db05a19",
+              "Tool Output Misinterpretation"
+            ],
+            [
+              "c4776dafe3a2d6f9",
+              "Language-only"
+            ]
+          ],
+          "decision": {
+            "action": "unchanged",
+            "status": "no_contest",
+            "findings": {}
+          },
+          "final_request": "55e5131a53fb19d78faaf1ee1c8d4dd51d2a51e5931216a2d768bbdc536d0b0c"
+        }
+      },
+      "best_attainable": 0.3333333333333333
+    }
+  ],
+  "scope": "Previously development-exposed GAIA tasks. The six-call prefix and earlier RSI policy are held fixed per task. One conditional last-call assay, with no learning updates."
+}
