@@ -1,0 +1,75 @@
+{
+  "actual_cost_cny": null,
+  "distinct_new_provider_calls": 28,
+  "frozen_protocol_sha256": "4ea8ce44d1f6f234feae71619c785e4828d07acf49547734a3712059117a5260",
+  "full": 38,
+  "n": 40,
+  "new_reported_tokens": 159444,
+  "reference_sha256": "7b476844124015a23ce98e48a7613a7fc71ac63238b816c85698d9f73486f766",
+  "results": {
+    "cancel_motive": {
+      "diverged": [
+        "38"
+      ],
+      "full_only": [],
+      "logical_calls": 651,
+      "logical_tokens": 3027664,
+      "new_calls": 5,
+      "new_tokens": 31318,
+      "removed_only": [],
+      "role_counts": {
+        "agent": 2,
+        "judge": 1,
+        "user": 2
+      },
+      "strict_successes": 38
+    },
+    "moving_zip": {
+      "diverged": [
+        "39"
+      ],
+      "full_only": [],
+      "logical_calls": 656,
+      "logical_tokens": 3054689,
+      "new_calls": 15,
+      "new_tokens": 75675,
+      "removed_only": [],
+      "role_counts": {
+        "agent": 10,
+        "judge": 1,
+        "user": 4
+      },
+      "strict_successes": 38
+    },
+    "write_preconditions": {
+      "diverged": [
+        "27",
+        "86"
+      ],
+      "full_only": [
+        "27"
+      ],
+      "logical_calls": 651,
+      "logical_tokens": 3029286,
+      "new_calls": 8,
+      "new_tokens": 52451,
+      "removed_only": [],
+      "role_counts": {
+        "agent": 5,
+        "user": 3
+      },
+      "strict_successes": 37
+    },
+    "write_priority": {
+      "diverged": [],
+      "full_only": [],
+      "logical_calls": 653,
+      "logical_tokens": 3039673,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "removed_only": [],
+      "role_counts": {},
+      "strict_successes": 38
+    }
+  }
+}
