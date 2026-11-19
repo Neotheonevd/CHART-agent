@@ -144,7 +144,7 @@ def run(args):
         os.environ["LITELLM_API_KEY"]="offline"
     else:
         os.environ["LITELLM_API_KEY"]=os.environ["DEEPSEEK_API_KEY"]
-    os.environ["LITELLM_BASE_URL"]=ENDPOINT.rsplit("/",1)[0]
+    os.environ["LITELLM_BASE_URL"]=ENDPOINT.removesuffix("/chat/completions")
     os.environ["SAURON_MODEL"]="deepseek-flash"
     assert not os.environ.get("LITELLM_PROJECT_ID")
     _,_,tax=data_at(args.parent)
