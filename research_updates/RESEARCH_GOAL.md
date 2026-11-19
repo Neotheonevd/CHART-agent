@@ -5,7 +5,7 @@
 | 基准 | 截至 2026-11-19 的证据 | 下一项实验 |
 | --- | --- | --- |
 | Who&When | 历史 83/184，上轮独立原系统 76/184。冻结新裁决后，另两轮 184 题同回复对照为 67→68 与 77→79，新增 1,016 次真实回复。三次救回中有一次出现在四个设计案例之外。两轮首判就相差 13 题。 | 在相同预算内对照首判中两个竞争来源的证据。保留现有局部裁决作为对照，同时测量复核救回与改错的题数。 |
-| τ²-Bench | Airline 的授权与回执复核在全新 50 题触发 10 次，五组均 29/50。旧前缀分叉中触发 6 次，五组均 30/50。合作者 Retail 的逐题结果复算为 39→40/40，唯一新增成功为第 27 题。Telecom 的归档为 95/95。 | Airline 淘汰本轮复核版本，研究一笔订票如何同时满足多项授权、如何防止无资格写入。Retail 已找到八项输入完全匹配的官方提交，接续同协议实跑。Telecom 补齐学习消融。 |
+| τ²-Bench | Airline 两个 50 题队列的五组分别同为 29/50、30/50。Retail 合作者归档 39→40/40，同配置独立重跑为 32→38/40。两组 1,305 次新回复已断网核验。Telecom 归档为 95/95。 | Retail 逐项检验搬家后邮编、退换货优先级、取消原因和写操作前置条件。Airline 研究复合预订与取消资格。Telecom 补齐学习消融。 |
 | TRAIL | GAIA 117 条的冻结同输入对照为 22.3900% 对 22.1763%。引文定位在 24 条中多 2 个命中、16 个误报。追加的全 117 条实验中，要求重复调用返回同状态触发 0 次。仅凭同参数判错，新增 9 个误报、0 个命中。 | 优先研究有可见终局证据的归因，在先前试验之外同时核对定位命中与误报，保留配对精确率约束。 |
 
 Who&When 的正式口径用官方文本解析器，在同题上同时核对责任人和步骤。归档及新实跑的完整回执、两种评分和逐题变动均可离线核验。[184 题独立复现实验](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_who_reproduction/EXPERIMENT.md)
@@ -15,6 +15,8 @@ Who&When 的正式口径用官方文本解析器，在同题上同时核对责�
 Airline 的 800 段固定对话曾从 431 增至 441 次成功。同一拦截移入新生成的 50 个任务后未触发。合作者 Retail 的 40 题已在开发时检查过。[Airline 逐题研究报告](https://github.com/Neotheonevd/corex-rsi/tree/codex/trail-raw148-research-20261116/research_updates/20261118_airline_live50) · [Retail 40 题协议](https://github.com/Neotheonevd/corex-rsi/tree/bdffd3ccfeabd8c48f3844e0476269a8298c4bb4/v28_upgrade/experiments/retail_40of40_20261118) · [Telecom 冻结提交](https://github.com/Neotheonevd/corex-rsi/commit/3166604ac0eaee0b6456e4a378c4aa02a7987c62)
 
 Airline 新实验共取得 970 个新回复，500 份交互和官方得分已断网重建。全新组有一题发生了缺少政策依据的取消操作，两种行为同得零分。[Airline 五组实跑与机制追踪](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_airline_obligations/RESULTS_zh.md) · [Retail 的匹配官方版本](https://github.com/sierra-research/tau2-bench/tree/937fe68bbcc41b81dd1471dea385224ae0662148)
+
+Retail 两个独立队列的 40 个首轮请求全部一致，27 道题的首条模拟用户回复已经不同。独立两组的净差 6 题中，7 题改善、1 题退步。修复组实际触发 4 题，和改善题重叠的只有第 27 题。[Retail 独立双组复现与逐题诊断](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_retail_protocol_audit/fresh/INDEPENDENT_RESULTS_zh.md)
 
 TRAIL 的论文历史报告为 22.33%，仍需对齐原始样本和回复。新进行的 16 条与 24 条试验共取得 119 个真实模型回复。[局部竞争与证据定位报告](https://github.com/Neotheonevd/corex-rsi/blob/108c557f5b0ef0b4bf1fa6093d2fd7e88cb63950/research_updates/20261118_trail_local_contest/RESULTS_zh.md)
 

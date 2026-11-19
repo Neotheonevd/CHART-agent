@@ -1,0 +1,334 @@
+{
+  "cases": 40,
+  "failed_database": 8,
+  "failed_nl": 0,
+  "failures": 8,
+  "per_failure": [
+    {
+      "actual_write_attempts": [
+        "exchange_delivered_order_items"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "exchange_items",
+          "id_hash": "638cac51f23f9429",
+          "kind": "extra_value",
+          "table": "orders"
+        },
+        {
+          "field": "exchange_new_items",
+          "id_hash": "638cac51f23f9429",
+          "kind": "extra_value",
+          "table": "orders"
+        },
+        {
+          "field": "exchange_payment_method_id",
+          "id_hash": "638cac51f23f9429",
+          "kind": "extra_value",
+          "table": "orders"
+        },
+        {
+          "field": "exchange_price_difference",
+          "id_hash": "638cac51f23f9429",
+          "kind": "extra_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_items",
+          "id_hash": "638cac51f23f9429",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_payment_method_id",
+          "id_hash": "638cac51f23f9429",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "status",
+          "id_hash": "638cac51f23f9429",
+          "kind": "different_value",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "9f1e45fc84a6995edead46216e4f7b07c27c4511524aedb38dc898ab9c52e866",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "return_delivered_order_items"
+      ],
+      "predicted_db_sha": "9b4d1f6979898150eb39a9a61f0cb08e8e56c51a06c45cbfae126cea65be8fe2",
+      "task": "5"
+    },
+    {
+      "actual_write_attempts": [
+        "return_delivered_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "exchange_items",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "exchange_new_items",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "exchange_payment_method_id",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "exchange_price_difference",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_items",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "extra_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_payment_method_id",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "extra_value",
+          "table": "orders"
+        },
+        {
+          "field": "status",
+          "id_hash": "2995c28e624b5ae6",
+          "kind": "different_value",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "08a9f35dd8ee39c46d1538800cc251a33131272e6a540842f110fcb5b23cd8a5",
+      "failed_assertions": 0,
+      "missed_action_names": [],
+      "predicted_db_sha": "bdb79c5bc59481b656570010d5d536d525ae836e77642aa1b0d1a35f29873e90",
+      "task": "27"
+    },
+    {
+      "actual_write_attempts": [],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "cancel_reason",
+          "id_hash": "5878978dfa1a7a4a",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "payment_history",
+          "id_hash": "5878978dfa1a7a4a",
+          "kind": "different_list_members",
+          "table": "orders"
+        },
+        {
+          "field": "status",
+          "id_hash": "5878978dfa1a7a4a",
+          "kind": "different_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_items",
+          "id_hash": "1bf5803e440d1796",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_payment_method_id",
+          "id_hash": "1bf5803e440d1796",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "status",
+          "id_hash": "1bf5803e440d1796",
+          "kind": "different_value",
+          "table": "orders"
+        },
+        {
+          "field": "cancel_reason",
+          "id_hash": "9e4b3365b1fe71a1",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "payment_history",
+          "id_hash": "9e4b3365b1fe71a1",
+          "kind": "different_list_members",
+          "table": "orders"
+        },
+        {
+          "field": "status",
+          "id_hash": "9e4b3365b1fe71a1",
+          "kind": "different_value",
+          "table": "orders"
+        },
+        {
+          "field": "payment_methods",
+          "id_hash": "9ff1c5ff5d8f11d4",
+          "kind": "different_value",
+          "table": "users"
+        }
+      ],
+      "expected_db_sha": "aef31f614f8bc4cae69a58a2accd287f3507b9fe1c79526fa459988869c4f1c2",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "cancel_pending_order",
+        "cancel_pending_order",
+        "return_delivered_order_items"
+      ],
+      "predicted_db_sha": "b25c9cb211f5efcaee5dd646054a73c4a9f43f4f5acc32c10713cd9f9ac20e9c",
+      "task": "32"
+    },
+    {
+      "actual_write_attempts": [
+        "cancel_pending_order"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "cancel_reason",
+          "id_hash": "541a8b92b8932445",
+          "kind": "different_value",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "e5c0722a1e6b8a9f8949890e7f6c05892d0a08386a8fc559d73f7b7ee715efcd",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "calculate",
+        "cancel_pending_order"
+      ],
+      "predicted_db_sha": "21cfffcc9974c77e13c790ad0035d5afd2676bc70d5b10388f3801dee7d28bba",
+      "task": "38"
+    },
+    {
+      "actual_write_attempts": [
+        "modify_pending_order_items"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "items",
+          "id_hash": "f58cf437ea1777cf",
+          "kind": "different_list_members",
+          "table": "orders"
+        },
+        {
+          "field": "payment_history",
+          "id_hash": "f58cf437ea1777cf",
+          "kind": "different_list_members",
+          "table": "orders"
+        },
+        {
+          "field": "payment_methods",
+          "id_hash": "4aeb37c49c633c30",
+          "kind": "different_value",
+          "table": "users"
+        }
+      ],
+      "expected_db_sha": "aa54036bba8dcaffc217e37461b7f0bde695b81db351900d6be7e9e16677fcf9",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "modify_pending_order_items"
+      ],
+      "predicted_db_sha": "9ba01a2e7769566e37410e612feb96bd798dedcd935dbc96a59e5feb1bdc8877",
+      "task": "56"
+    },
+    {
+      "actual_write_attempts": [
+        "cancel_pending_order",
+        "modify_pending_order_items"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "payment_history",
+          "id_hash": "502a8f684e57ffe1",
+          "kind": "different_list_members",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "49e0a1364ae7737e513303dd79e4d696fa3a8c1e224c8b027b355236ab98becb",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "modify_pending_order_items"
+      ],
+      "predicted_db_sha": "3ebf05d5f6c9a4b24a5e38f61fd0e29dceeea243ed9119243511306fc23edc25",
+      "task": "74"
+    },
+    {
+      "actual_write_attempts": [],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "return_items",
+          "id_hash": "ece73bbda70c98dd",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "return_payment_method_id",
+          "id_hash": "ece73bbda70c98dd",
+          "kind": "missing_value",
+          "table": "orders"
+        },
+        {
+          "field": "status",
+          "id_hash": "ece73bbda70c98dd",
+          "kind": "different_value",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "7db01a0501bbd56e23e290742718088acab8a0eaf9a280b7f0dbdadf6a0a6b0d",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "return_delivered_order_items"
+      ],
+      "predicted_db_sha": "b25c9cb211f5efcaee5dd646054a73c4a9f43f4f5acc32c10713cd9f9ac20e9c",
+      "task": "108"
+    },
+    {
+      "actual_write_attempts": [
+        "modify_pending_order_items",
+        "modify_pending_order_items"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "address_fields": [
+            "address1",
+            "address2",
+            "city",
+            "state",
+            "zip"
+          ],
+          "field": "address",
+          "id_hash": "b39b803610435e84",
+          "kind": "different_value",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "1301e5413c383b7647b710051c6526553b0cec3836432cc3e93e3cbbafeb0a7d",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "modify_pending_order_address"
+      ],
+      "predicted_db_sha": "30872329a3761b54b0e8c6c43f0feaf65759534bb17ba320528cff22badfff84",
+      "task": "111"
+    }
+  ],
+  "scope": "Post-score official state comparison. All changes are measured on the saved SDK trajectory; no provider calls."
+}

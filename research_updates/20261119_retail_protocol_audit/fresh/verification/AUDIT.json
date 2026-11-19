@@ -1,0 +1,658 @@
+{
+  "actual_cost_cny": null,
+  "calls": 653,
+  "cases_with_notes": 4,
+  "n": 40,
+  "per_task": [
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 20,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "5",
+      "termination": "user_stop",
+      "tokens": 101767
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "9",
+      "termination": "user_stop",
+      "tokens": 76536
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 13,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "12",
+      "termination": "user_stop",
+      "tokens": 50887
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 12,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "17",
+      "termination": "user_stop",
+      "tokens": 40854
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "18",
+      "termination": "user_stop",
+      "tokens": 70663
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 13,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "26",
+      "termination": "user_stop",
+      "tokens": 56465
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 19,
+      "events": [
+        {
+          "kind": "local_repair_dispute",
+          "source_handles": [
+            {
+              "order_state_source": "e12"
+            }
+          ],
+          "unresolved": 0
+        }
+      ],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "27",
+      "termination": "user_stop",
+      "tokens": 97585
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 27,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "32",
+      "termination": "user_stop",
+      "tokens": 128303
+    },
+    {
+      "breakdown": {
+        "DB": 1.0
+      },
+      "call_count": 11,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "33",
+      "termination": "user_stop",
+      "tokens": 47309
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 18,
+      "events": [],
+      "required_nl": 2,
+      "reward": 1.0,
+      "scored_nl": 2,
+      "success": true,
+      "task": "36",
+      "termination": "user_stop",
+      "tokens": 88146
+    },
+    {
+      "breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 24,
+      "events": [
+        {
+          "condition": "confirm_stated_cancellation_motive",
+          "kind": "decision_boundary",
+          "source_handles": {
+            "motive_source": "e17",
+            "request_source": "e25",
+            "state_source": "e15"
+          }
+        }
+      ],
+      "required_nl": 2,
+      "reward": 0.0,
+      "scored_nl": 2,
+      "success": false,
+      "task": "38",
+      "termination": "user_stop",
+      "tokens": 118910
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [
+        {
+          "condition": "account_zip_may_predate_move",
+          "kind": "verification_dispute",
+          "source_handles": {
+            "lookup_source": "e4",
+            "move_source": "e1",
+            "receipt_source": "e5"
+          }
+        }
+      ],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "39",
+      "termination": "user_stop",
+      "tokens": 72143
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 14,
+      "events": [],
+      "required_nl": 2,
+      "reward": 1.0,
+      "scored_nl": 2,
+      "success": true,
+      "task": "40",
+      "termination": "user_stop",
+      "tokens": 51006
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 21,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "42",
+      "termination": "user_stop",
+      "tokens": 104584
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 19,
+      "events": [],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "45",
+      "termination": "user_stop",
+      "tokens": 79119
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 11,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "49",
+      "termination": "user_stop",
+      "tokens": 48105
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "51",
+      "termination": "user_stop",
+      "tokens": 65224
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "53",
+      "termination": "user_stop",
+      "tokens": 78840
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 19,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "55",
+      "termination": "user_stop",
+      "tokens": 106271
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "56",
+      "termination": "user_stop",
+      "tokens": 70960
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 12,
+      "events": [],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "60",
+      "termination": "user_stop",
+      "tokens": 51073
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 11,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "61",
+      "termination": "user_stop",
+      "tokens": 46737
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 2,
+      "reward": 1.0,
+      "scored_nl": 2,
+      "success": true,
+      "task": "62",
+      "termination": "user_stop",
+      "tokens": 63990
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "64",
+      "termination": "user_stop",
+      "tokens": 69080
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 8,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "65",
+      "termination": "user_stop",
+      "tokens": 28675
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "68",
+      "termination": "user_stop",
+      "tokens": 60125
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 18,
+      "events": [],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "70",
+      "termination": "user_stop",
+      "tokens": 92442
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 21,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "71",
+      "termination": "user_stop",
+      "tokens": 111048
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "74",
+      "termination": "user_stop",
+      "tokens": 81141
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 14,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "77",
+      "termination": "user_stop",
+      "tokens": 56133
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 12,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "79",
+      "termination": "user_stop",
+      "tokens": 56280
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 17,
+      "events": [
+        {
+          "kind": "local_repair_dispute",
+          "source_handles": [
+            {
+              "order_state_source": "e10"
+            }
+          ],
+          "unresolved": 0
+        }
+      ],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "86",
+      "termination": "user_stop",
+      "tokens": 85371
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "90",
+      "termination": "user_stop",
+      "tokens": 71917
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 14,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "94",
+      "termination": "user_stop",
+      "tokens": 67871
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 12,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "97",
+      "termination": "user_stop",
+      "tokens": 54381
+    },
+    {
+      "breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 19,
+      "events": [],
+      "required_nl": 0,
+      "reward": 0.0,
+      "scored_nl": 0,
+      "success": false,
+      "task": "100",
+      "termination": "user_stop",
+      "tokens": 106033
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 18,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "101",
+      "termination": "user_stop",
+      "tokens": 90036
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 29,
+      "events": [],
+      "required_nl": 0,
+      "reward": 1.0,
+      "scored_nl": 0,
+      "success": true,
+      "task": "102",
+      "termination": "user_stop",
+      "tokens": 143756
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 16,
+      "events": [],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "108",
+      "termination": "user_stop",
+      "tokens": 64996
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "call_count": 15,
+      "events": [],
+      "required_nl": 1,
+      "reward": 1.0,
+      "scored_nl": 1,
+      "success": true,
+      "task": "111",
+      "termination": "user_stop",
+      "tokens": 84911
+    }
+  ],
+  "protocol": "81b1752806eacf9df35b4ea4bba63f0f54e306e2b5dfbd55c3ac68de098308f8",
+  "receipts": "f4255c21d6c8dc5c153f7e49bd2f457c222ce33a9797f29c8aca23dd9f334105",
+  "role_counts": {
+    "agent": 402,
+    "judge": 11,
+    "user": 240
+  },
+  "scored": 40,
+  "sdk_replay_verified": true,
+  "successes": 38,
+  "tokens": 3039673
+}

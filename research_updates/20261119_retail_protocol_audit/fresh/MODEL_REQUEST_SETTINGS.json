@@ -1,0 +1,116 @@
+{
+  "arms": {
+    "native": [
+      {
+        "calls": 405,
+        "role": "agent",
+        "settings": {
+          "api_base": "https://api.deepseek.com",
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "max_tokens": 2048,
+          "model": "deepseek/deepseek-flash",
+          "num_retries": 0,
+          "seed": 626729,
+          "temperature": 0,
+          "timeout": 55
+        }
+      },
+      {
+        "calls": 11,
+        "role": "judge",
+        "settings": {
+          "api_base": "https://api.deepseek.com",
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "max_tokens": 2048,
+          "model": "deepseek/deepseek-flash",
+          "num_retries": 0,
+          "temperature": 0,
+          "timeout": 55
+        }
+      },
+      {
+        "calls": 236,
+        "role": "user",
+        "settings": {
+          "api_base": "https://api.deepseek.com",
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "max_tokens": 2048,
+          "model": "deepseek/deepseek-flash",
+          "num_retries": 0,
+          "seed": 626729,
+          "temperature": 0,
+          "timeout": 55
+        }
+      }
+    ],
+    "verification": [
+      {
+        "calls": 402,
+        "role": "agent",
+        "settings": {
+          "api_base": "https://api.deepseek.com",
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "max_tokens": 2048,
+          "model": "deepseek/deepseek-flash",
+          "num_retries": 0,
+          "seed": 626729,
+          "temperature": 0,
+          "timeout": 55
+        }
+      },
+      {
+        "calls": 11,
+        "role": "judge",
+        "settings": {
+          "api_base": "https://api.deepseek.com",
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "max_tokens": 2048,
+          "model": "deepseek/deepseek-flash",
+          "num_retries": 0,
+          "temperature": 0,
+          "timeout": 55
+        }
+      },
+      {
+        "calls": 240,
+        "role": "user",
+        "settings": {
+          "api_base": "https://api.deepseek.com",
+          "extra_body": {
+            "thinking": {
+              "type": "disabled"
+            }
+          },
+          "max_tokens": 2048,
+          "model": "deepseek/deepseek-flash",
+          "num_retries": 0,
+          "seed": 626729,
+          "temperature": 0,
+          "timeout": 55
+        }
+      }
+    ]
+  },
+  "protocol": "81b1752806eacf9df35b4ea4bba63f0f54e306e2b5dfbd55c3ac68de098308f8",
+  "source": "Whitelisted settings from every SDK request after the evaluator's metering transformation."
+}
