@@ -1,0 +1,12 @@
+{
+  "protocol": "ebe924f66187fe15f89c6d1fe58d6e12ffa9eb7e831247aa682cec9e411c3e80",
+  "original": {
+    "scripts\\trail_repeated_result_20261119\\grounding.py": "7d47e1afbf2a66a8050869e28acc380413febf4d441eb775a603009c998e8803",
+    "scripts\\trail_repeated_result_20261119\\study.py": "91d9d45ff0993c2584ca4745ae6d386bf080ab0f92e2704a9be4d3a01e5a07ae"
+  },
+  "fixed": {
+    "scripts\\trail_repeated_result_20261119\\grounding.py": "7d47e1afbf2a66a8050869e28acc380413febf4d441eb775a603009c998e8803",
+    "scripts\\trail_repeated_result_20261119\\study.py": "ec932634582339a147986267f3540c59d68d3f9475b2893208fc66b8824a8c45"
+  },
+  "reason": "The schema-fixed parent retained the shared draft request locally but its physical API receipt is in the original collaborator tree. Use that primary receipt and assert the two stored requests are identical. The initial prediction attempt stopped on its first unverifiable journal, before any output was sealed or scored."
+}
