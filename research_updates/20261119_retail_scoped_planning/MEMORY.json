@@ -1,0 +1,907 @@
+[
+  {
+    "action": "exchange_delivered_order_items",
+    "eligible": false,
+    "fact": [
+      "credit_card",
+      "different_from_original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 9,
+        "call_message": 21,
+        "case": "98",
+        "receipt_digest": "6f97d97e1d80ff30181aa4fa7dfa30d129c712c4ebeb8851a51955cc692643e6",
+        "receipt_message": 23
+      }
+    ]
+  },
+  {
+    "action": "exchange_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "credit_card",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 13,
+        "call_message": 20,
+        "case": "93",
+        "receipt_digest": "205e45911642355abab6ba332a106389b7b618397588c6d1cfb00040bafe619a",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 12,
+        "call_message": 19,
+        "case": "23",
+        "receipt_digest": "4816ff5996c91607fc6f21bd00631e74146ee9b8953c7cce8b1d3f71184374a2",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 10,
+        "call_message": 21,
+        "case": "23",
+        "receipt_digest": "547a7963c5f78d65191cb2a5db94ff72333e33bcb157380190ef4339659112c1",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 12,
+        "call_message": 20,
+        "case": "95",
+        "receipt_digest": "b88e6f796d6f561b045d37a72e56c3d45c6d5a625d08dcbdb2ea3db9eebd0575",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 13,
+        "call_message": 22,
+        "case": "95",
+        "receipt_digest": "205e45911642355abab6ba332a106389b7b618397588c6d1cfb00040bafe619a",
+        "receipt_message": 23
+      },
+      {
+        "before_message": 11,
+        "call_message": 21,
+        "case": "98",
+        "receipt_digest": "5dcb7ac37d8413338c1cbeefba0002cb1b721e42d35c1af2823395c1b3d5c08f",
+        "receipt_message": 22
+      }
+    ]
+  },
+  {
+    "action": "exchange_delivered_order_items",
+    "eligible": false,
+    "fact": [
+      "gift_card",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 7,
+        "call_message": 19,
+        "case": "80",
+        "receipt_digest": "d58e1b80eeb4950c9b66d0686673334f31e195fcf2ac8bc6e147c033a32fe2e1",
+        "receipt_message": 20
+      }
+    ]
+  },
+  {
+    "action": "exchange_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "paypal",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 9,
+        "call_message": 18,
+        "case": "29",
+        "receipt_digest": "8585ceb3d5c33191e7b439629244d33d6299967d0d5176baf56e3280e07ab2a0",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 10,
+        "call_message": 18,
+        "case": "29",
+        "receipt_digest": "e3ed64879b6980c655771408c13ba4c2d6cafd90055cbef1c47fa79fedebd7bf",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 9,
+        "call_message": 20,
+        "case": "107",
+        "receipt_digest": "c075b90b05f360cddabe98f578c32ade5423828eb3c47e6e18e438b18a5575a0",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 10,
+        "call_message": 20,
+        "case": "107",
+        "receipt_digest": "2e2de963eed9d4f4bd5c579c2596692faca1340dfb9f2c312e3e421cc3aaa4d7",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 14,
+        "call_message": 24,
+        "case": "106",
+        "receipt_digest": "4e3533121379cb5e5a4f1423cd3a0be960020237d82f157c21ac278bcdd749e1",
+        "receipt_message": 25
+      },
+      {
+        "before_message": 9,
+        "call_message": 25,
+        "case": "7",
+        "receipt_digest": "5c4d2495f45c0f40f7b2ab4c5eec6eac71d6e198a0f4698625626903fe7bc614",
+        "receipt_message": 26
+      },
+      {
+        "before_message": 9,
+        "call_message": 23,
+        "case": "8",
+        "receipt_digest": "746501f63e4a6d89974f926070bac9489e7400741e626df37453d1867d36ee93",
+        "receipt_message": 24
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_items",
+    "eligible": true,
+    "fact": [
+      "credit_card",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 9,
+        "call_message": 23,
+        "case": "23",
+        "receipt_digest": "79cdbd4680162769b7cde2692c19349f8ef746c140a30a588e52b63ab20bd503",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 15,
+        "call_message": 26,
+        "case": "37",
+        "receipt_digest": "e566fce293473c188ccb4508f209c8b33861476d9550cfd8bd6e534bd3dbe493",
+        "receipt_message": 27
+      },
+      {
+        "before_message": 35,
+        "call_message": 44,
+        "case": "103",
+        "receipt_digest": "91c8a8e45882272039aead43efacdea694ef644e1a15642bd3c013e111abf22a",
+        "receipt_message": 45
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_items",
+    "eligible": false,
+    "fact": [
+      "gift_card",
+      "different_from_original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 12,
+        "call_message": 23,
+        "case": "21",
+        "receipt_digest": "5cc43dd4cbbcb214bbe5a5e635a71eb5e74ce8dec18e54dd7a4f446f6a9b273e",
+        "receipt_message": 24
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_items",
+    "eligible": false,
+    "fact": [
+      "gift_card",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 22,
+        "call_message": 23,
+        "case": "112",
+        "receipt_digest": "11cd4f6f15e1e8d7ae64073dee878ac72d24e16319d0d2b3910cfbe737f6b2d2",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 11,
+        "call_message": 29,
+        "case": "112",
+        "receipt_digest": "b03ae386956e7d195b47475f792c934eb419957715c6bafe59e68a013fd45362",
+        "receipt_message": 30
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_items",
+    "eligible": false,
+    "fact": [
+      "paypal",
+      "different_from_original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 9,
+        "call_message": 22,
+        "case": "72",
+        "receipt_digest": "1e3a1f5029ffb2ee7ed7ba86676d3e223014b8782198c99e7dd902db14f7dfef",
+        "receipt_message": 23
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_items",
+    "eligible": true,
+    "fact": [
+      "paypal",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 18,
+        "call_message": 17,
+        "case": "96",
+        "receipt_digest": "cfe27ece367650e124702c63907c48328966f26ffcafa793649321dc06456679",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 9,
+        "call_message": 18,
+        "case": "15",
+        "receipt_digest": "6f6e1b73760c049194f636ac34553b6d0a5b4ada1b1661e974647bf85e90f21e",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 12,
+        "call_message": 20,
+        "case": "85",
+        "receipt_digest": "f289ee82daa81df41fc9328eb39ed365c10196c0748286a47885de71523a83bf",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 13,
+        "call_message": 19,
+        "case": "35",
+        "receipt_digest": "6bb0262cbb7b83dec865d26dcd1e6de30cb6716f002e6dce4834a6238bc00df7",
+        "receipt_message": 21
+      }
+    ]
+  },
+  {
+    "action": "return_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "credit_card",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 9,
+        "call_message": 16,
+        "case": "92",
+        "receipt_digest": "6298c5f65b7ef18e821b303f2e88c82f69d31e9e47643018ec021f88cfb7cdb5",
+        "receipt_message": 17
+      },
+      {
+        "before_message": 10,
+        "call_message": 16,
+        "case": "92",
+        "receipt_digest": "db8465d808a18c05154290a874a6372fb30ea78ca6745938f9fbfe95de435213",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 11,
+        "call_message": 20,
+        "case": "103",
+        "receipt_digest": "cc4ca2852e22cb0a96996798fec8016908a1317292dcabb68227e6bafc1c4c82",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 14,
+        "call_message": 28,
+        "case": "103",
+        "receipt_digest": "cb5ef547d16a0e89443c70eed8726c90afe84abec8b38a98c928e23011e178c2",
+        "receipt_message": 29
+      }
+    ]
+  },
+  {
+    "action": "return_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "gift_card",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 12,
+        "call_message": 17,
+        "case": "82",
+        "receipt_digest": "f05bb5a0327472ee3131c43265ee9e9287c5786ba9b01683cbc8f4a83cfe7909",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 11,
+        "call_message": 19,
+        "case": "54",
+        "receipt_digest": "814fb1fffeec09591a11c9bad35ee6c8408943441d86b6593ce1e4d8341ba982",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 12,
+        "call_message": 17,
+        "case": "84",
+        "receipt_digest": "176240bdc18f2ebaa244da468533d1eeb6fdec9f1c5bc19dcf3e4f8e317684ef",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 12,
+        "call_message": 21,
+        "case": "83",
+        "receipt_digest": "176240bdc18f2ebaa244da468533d1eeb6fdec9f1c5bc19dcf3e4f8e317684ef",
+        "receipt_message": 22
+      }
+    ]
+  },
+  {
+    "action": "return_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "paypal",
+      "original"
+    ],
+    "kind": "tender",
+    "sources": [
+      {
+        "before_message": 11,
+        "call_message": 16,
+        "case": "16",
+        "receipt_digest": "29b80cad506562ead6db0384c43dcdae20faa648bf0d91cb6f0b9eff38a29b67",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 11,
+        "call_message": 14,
+        "case": "48",
+        "receipt_digest": "a861eae7f519f5c34c8a03caa154c50460502842a3d833070739e1441bd7ae96",
+        "receipt_message": 15
+      },
+      {
+        "before_message": 9,
+        "call_message": 17,
+        "case": "28",
+        "receipt_digest": "f0c4695a552ffe09e1d331a45f7d4e4109d292afa2cf66446e98248619cf6317",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 10,
+        "call_message": 23,
+        "case": "28",
+        "receipt_digest": "adae78175264243120b7890bd0132d64733fbbc80912c8883d03d032ae21dfa1",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 11,
+        "call_message": 29,
+        "case": "28",
+        "receipt_digest": "eebc99d7491d71afe15bdc9b4dff3b2fad96e821a0d7dc15fc7b999343512a30",
+        "receipt_message": 30
+      },
+      {
+        "before_message": 11,
+        "call_message": 16,
+        "case": "47",
+        "receipt_digest": "51d9df03b484e2fe89af7c53136a725757563dd4c21136cc050f872176217019",
+        "receipt_message": 17
+      },
+      {
+        "before_message": 11,
+        "call_message": 18,
+        "case": "46",
+        "receipt_digest": "9b6265543dfb7045dfdcf7f223b6c5100e773b6ee6285571cbca141c8ec91cc8",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 14,
+        "call_message": 19,
+        "case": "35",
+        "receipt_digest": "ebe8d0c30f67b30e312f812ba55e6d86f9bb7daad8dcc78905b67fa71bff7283",
+        "receipt_message": 20
+      }
+    ]
+  },
+  {
+    "action": "cancel_pending_order",
+    "eligible": true,
+    "fact": [
+      "pending",
+      "cancelled"
+    ],
+    "kind": "transition",
+    "sources": [
+      {
+        "before_message": 9,
+        "call_message": 16,
+        "case": "16",
+        "receipt_digest": "134b60ad3de4a18e45612298b223122a14ccbd5711970d62dfa6024d475c0fc0",
+        "receipt_message": 17
+      },
+      {
+        "before_message": 10,
+        "call_message": 16,
+        "case": "16",
+        "receipt_digest": "5c9c7b86483c863ab1c4e8b6d1c13c8c1623c6cf7489d10fb283d40465b66f9d",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 12,
+        "call_message": 19,
+        "case": "54",
+        "receipt_digest": "afd92a6b57c21a300eacbf8fff19877c8cde0f5087afa7f061544ea669ba6d05",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 14,
+        "call_message": 19,
+        "case": "54",
+        "receipt_digest": "4c0580a5c8a14dc305e1c13ea292f301ac3c77cac0f412dd6e96f48475c7958a",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 28,
+        "call_message": 31,
+        "case": "78",
+        "receipt_digest": "8e8da14e6a9e430aaac771d746820bf92abaea9132fd737d268568fbb5f306e1",
+        "receipt_message": 32
+      },
+      {
+        "before_message": 14,
+        "call_message": 19,
+        "case": "81",
+        "receipt_digest": "9c78ad2073c5e0bf58b0be8f248d6a417d49d5a7c66d59c25960747af33bd3ee",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 12,
+        "call_message": 19,
+        "case": "81",
+        "receipt_digest": "201796cce1e162fff0afb9b75f484f12159af521ac84b19843977bb8b78e1c05",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 11,
+        "call_message": 17,
+        "case": "66",
+        "receipt_digest": "091480541fb4efa726870583c46a35dda0b3611c8f5b37832f39cb8ba42cee59",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 10,
+        "call_message": 21,
+        "case": "98",
+        "receipt_digest": "d95b004444cb8b560d6bcc08fecdcb908a1fb682e4265b62d72b0286c0fc21e5",
+        "receipt_message": 24
+      }
+    ]
+  },
+  {
+    "action": "exchange_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "delivered",
+      "exchange requested"
+    ],
+    "kind": "transition",
+    "sources": [
+      {
+        "before_message": 7,
+        "call_message": 19,
+        "case": "80",
+        "receipt_digest": "d58e1b80eeb4950c9b66d0686673334f31e195fcf2ac8bc6e147c033a32fe2e1",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 13,
+        "call_message": 20,
+        "case": "93",
+        "receipt_digest": "205e45911642355abab6ba332a106389b7b618397588c6d1cfb00040bafe619a",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 7,
+        "call_message": 19,
+        "case": "1",
+        "receipt_digest": "b9985a2aeb5d8b6eac239c0c989a8188eb66994ac9948b8ac7acf846f3f09ea1",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 12,
+        "call_message": 19,
+        "case": "23",
+        "receipt_digest": "4816ff5996c91607fc6f21bd00631e74146ee9b8953c7cce8b1d3f71184374a2",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 10,
+        "call_message": 21,
+        "case": "23",
+        "receipt_digest": "547a7963c5f78d65191cb2a5db94ff72333e33bcb157380190ef4339659112c1",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 9,
+        "call_message": 18,
+        "case": "29",
+        "receipt_digest": "8585ceb3d5c33191e7b439629244d33d6299967d0d5176baf56e3280e07ab2a0",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 10,
+        "call_message": 18,
+        "case": "29",
+        "receipt_digest": "e3ed64879b6980c655771408c13ba4c2d6cafd90055cbef1c47fa79fedebd7bf",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 12,
+        "call_message": 20,
+        "case": "95",
+        "receipt_digest": "b88e6f796d6f561b045d37a72e56c3d45c6d5a625d08dcbdb2ea3db9eebd0575",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 13,
+        "call_message": 22,
+        "case": "95",
+        "receipt_digest": "205e45911642355abab6ba332a106389b7b618397588c6d1cfb00040bafe619a",
+        "receipt_message": 23
+      },
+      {
+        "before_message": 9,
+        "call_message": 20,
+        "case": "107",
+        "receipt_digest": "c075b90b05f360cddabe98f578c32ade5423828eb3c47e6e18e438b18a5575a0",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 10,
+        "call_message": 20,
+        "case": "107",
+        "receipt_digest": "2e2de963eed9d4f4bd5c579c2596692faca1340dfb9f2c312e3e421cc3aaa4d7",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 14,
+        "call_message": 24,
+        "case": "106",
+        "receipt_digest": "4e3533121379cb5e5a4f1423cd3a0be960020237d82f157c21ac278bcdd749e1",
+        "receipt_message": 25
+      },
+      {
+        "before_message": 9,
+        "call_message": 25,
+        "case": "7",
+        "receipt_digest": "5c4d2495f45c0f40f7b2ab4c5eec6eac71d6e198a0f4698625626903fe7bc614",
+        "receipt_message": 26
+      },
+      {
+        "before_message": 9,
+        "call_message": 23,
+        "case": "8",
+        "receipt_digest": "746501f63e4a6d89974f926070bac9489e7400741e626df37453d1867d36ee93",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 11,
+        "call_message": 21,
+        "case": "98",
+        "receipt_digest": "5dcb7ac37d8413338c1cbeefba0002cb1b721e42d35c1af2823395c1b3d5c08f",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 9,
+        "call_message": 21,
+        "case": "98",
+        "receipt_digest": "6f97d97e1d80ff30181aa4fa7dfa30d129c712c4ebeb8851a51955cc692643e6",
+        "receipt_message": 23
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_address",
+    "eligible": true,
+    "fact": [
+      "pending",
+      "pending"
+    ],
+    "kind": "transition",
+    "sources": [
+      {
+        "before_message": 11,
+        "call_message": 17,
+        "case": "96",
+        "receipt_digest": "e5521547af7fd9ae3621fe21092270323f4c9d2eab8d896a0fe87bfe2411b178",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 11,
+        "call_message": 18,
+        "case": "34",
+        "receipt_digest": "4838fb8f5601f3e217010d8e5b47db689fd4eac2f01b1b1af233db626ae5be45",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 9,
+        "call_message": 13,
+        "case": "78",
+        "receipt_digest": "a066c62cac3f4c12942bb3caf2614650f225c46d5265c18314de93e0e5529f24",
+        "receipt_message": 14
+      },
+      {
+        "before_message": 14,
+        "call_message": 21,
+        "case": "112",
+        "receipt_digest": "51f300762f3ab838f6705b7b34ef0387c617f04ff0f0a892788a86a85e0fcbdc",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 15,
+        "call_message": 34,
+        "case": "103",
+        "receipt_digest": "5230c57035c2893577dd97cb5f9212ab67b667c100082596b269254edb473807",
+        "receipt_message": 35
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_address",
+    "eligible": false,
+    "fact": [
+      "pending (item modified)",
+      "pending (item modified)"
+    ],
+    "kind": "transition",
+    "sources": [
+      {
+        "before_message": 23,
+        "call_message": 24,
+        "case": "72",
+        "receipt_digest": "d325ef1509b9e36ef3a5373f6aa31278d8742055f1af2c3b1da5f3ec1018d15d",
+        "receipt_message": 25
+      }
+    ]
+  },
+  {
+    "action": "modify_pending_order_items",
+    "eligible": true,
+    "fact": [
+      "pending",
+      "pending (item modified)"
+    ],
+    "kind": "transition",
+    "sources": [
+      {
+        "before_message": 18,
+        "call_message": 17,
+        "case": "96",
+        "receipt_digest": "cfe27ece367650e124702c63907c48328966f26ffcafa793649321dc06456679",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 9,
+        "call_message": 23,
+        "case": "23",
+        "receipt_digest": "79cdbd4680162769b7cde2692c19349f8ef746c140a30a588e52b63ab20bd503",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 9,
+        "call_message": 18,
+        "case": "15",
+        "receipt_digest": "6f6e1b73760c049194f636ac34553b6d0a5b4ada1b1661e974647bf85e90f21e",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 12,
+        "call_message": 20,
+        "case": "85",
+        "receipt_digest": "f289ee82daa81df41fc9328eb39ed365c10196c0748286a47885de71523a83bf",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 14,
+        "call_message": 23,
+        "case": "78",
+        "receipt_digest": "f85855b2be6961f49baa2875d53422e8331b5019a3817ac0df05528d6e1628b0",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 22,
+        "call_message": 23,
+        "case": "112",
+        "receipt_digest": "11cd4f6f15e1e8d7ae64073dee878ac72d24e16319d0d2b3910cfbe737f6b2d2",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 11,
+        "call_message": 29,
+        "case": "112",
+        "receipt_digest": "b03ae386956e7d195b47475f792c934eb419957715c6bafe59e68a013fd45362",
+        "receipt_message": 30
+      },
+      {
+        "before_message": 15,
+        "call_message": 26,
+        "case": "37",
+        "receipt_digest": "e566fce293473c188ccb4508f209c8b33861476d9550cfd8bd6e534bd3dbe493",
+        "receipt_message": 27
+      },
+      {
+        "before_message": 9,
+        "call_message": 22,
+        "case": "72",
+        "receipt_digest": "1e3a1f5029ffb2ee7ed7ba86676d3e223014b8782198c99e7dd902db14f7dfef",
+        "receipt_message": 23
+      },
+      {
+        "before_message": 13,
+        "call_message": 19,
+        "case": "35",
+        "receipt_digest": "6bb0262cbb7b83dec865d26dcd1e6de30cb6716f002e6dce4834a6238bc00df7",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 35,
+        "call_message": 44,
+        "case": "103",
+        "receipt_digest": "91c8a8e45882272039aead43efacdea694ef644e1a15642bd3c013e111abf22a",
+        "receipt_message": 45
+      },
+      {
+        "before_message": 12,
+        "call_message": 23,
+        "case": "21",
+        "receipt_digest": "5cc43dd4cbbcb214bbe5a5e635a71eb5e74ce8dec18e54dd7a4f446f6a9b273e",
+        "receipt_message": 24
+      }
+    ]
+  },
+  {
+    "action": "return_delivered_order_items",
+    "eligible": true,
+    "fact": [
+      "delivered",
+      "return requested"
+    ],
+    "kind": "transition",
+    "sources": [
+      {
+        "before_message": 11,
+        "call_message": 16,
+        "case": "16",
+        "receipt_digest": "29b80cad506562ead6db0384c43dcdae20faa648bf0d91cb6f0b9eff38a29b67",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 11,
+        "call_message": 14,
+        "case": "48",
+        "receipt_digest": "a861eae7f519f5c34c8a03caa154c50460502842a3d833070739e1441bd7ae96",
+        "receipt_message": 15
+      },
+      {
+        "before_message": 12,
+        "call_message": 17,
+        "case": "82",
+        "receipt_digest": "f05bb5a0327472ee3131c43265ee9e9287c5786ba9b01683cbc8f4a83cfe7909",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 11,
+        "call_message": 19,
+        "case": "54",
+        "receipt_digest": "814fb1fffeec09591a11c9bad35ee6c8408943441d86b6593ce1e4d8341ba982",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 12,
+        "call_message": 17,
+        "case": "84",
+        "receipt_digest": "176240bdc18f2ebaa244da468533d1eeb6fdec9f1c5bc19dcf3e4f8e317684ef",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 9,
+        "call_message": 17,
+        "case": "28",
+        "receipt_digest": "f0c4695a552ffe09e1d331a45f7d4e4109d292afa2cf66446e98248619cf6317",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 10,
+        "call_message": 23,
+        "case": "28",
+        "receipt_digest": "adae78175264243120b7890bd0132d64733fbbc80912c8883d03d032ae21dfa1",
+        "receipt_message": 24
+      },
+      {
+        "before_message": 11,
+        "call_message": 29,
+        "case": "28",
+        "receipt_digest": "eebc99d7491d71afe15bdc9b4dff3b2fad96e821a0d7dc15fc7b999343512a30",
+        "receipt_message": 30
+      },
+      {
+        "before_message": 11,
+        "call_message": 16,
+        "case": "47",
+        "receipt_digest": "51d9df03b484e2fe89af7c53136a725757563dd4c21136cc050f872176217019",
+        "receipt_message": 17
+      },
+      {
+        "before_message": 11,
+        "call_message": 18,
+        "case": "46",
+        "receipt_digest": "9b6265543dfb7045dfdcf7f223b6c5100e773b6ee6285571cbca141c8ec91cc8",
+        "receipt_message": 19
+      },
+      {
+        "before_message": 12,
+        "call_message": 21,
+        "case": "83",
+        "receipt_digest": "176240bdc18f2ebaa244da468533d1eeb6fdec9f1c5bc19dcf3e4f8e317684ef",
+        "receipt_message": 22
+      },
+      {
+        "before_message": 14,
+        "call_message": 19,
+        "case": "35",
+        "receipt_digest": "ebe8d0c30f67b30e312f812ba55e6d86f9bb7daad8dcc78905b67fa71bff7283",
+        "receipt_message": 20
+      },
+      {
+        "before_message": 9,
+        "call_message": 16,
+        "case": "92",
+        "receipt_digest": "6298c5f65b7ef18e821b303f2e88c82f69d31e9e47643018ec021f88cfb7cdb5",
+        "receipt_message": 17
+      },
+      {
+        "before_message": 10,
+        "call_message": 16,
+        "case": "92",
+        "receipt_digest": "db8465d808a18c05154290a874a6372fb30ea78ca6745938f9fbfe95de435213",
+        "receipt_message": 18
+      },
+      {
+        "before_message": 11,
+        "call_message": 20,
+        "case": "103",
+        "receipt_digest": "cc4ca2852e22cb0a96996798fec8016908a1317292dcabb68227e6bafc1c4c82",
+        "receipt_message": 21
+      },
+      {
+        "before_message": 14,
+        "call_message": 28,
+        "case": "103",
+        "receipt_digest": "cb5ef547d16a0e89443c70eed8726c90afe84abec8b38a98c928e23011e178c2",
+        "receipt_message": 29
+      }
+    ]
+  }
+]
