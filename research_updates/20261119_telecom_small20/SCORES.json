@@ -1,0 +1,350 @@
+{
+  "arms": {
+    "stock": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 19,
+      "unresolved": 0,
+      "calls": 397,
+      "tokens": 2424835,
+      "tool_calls": 92,
+      "quota_reads": 10,
+      "quota_events": {},
+      "role_calls": {
+        "user": 211,
+        "agent": 186
+      },
+      "planner_actions": {},
+      "planner_tasks": 0,
+      "source_tasks": []
+    },
+    "empty": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 20,
+      "unresolved": 0,
+      "calls": 357,
+      "tokens": 2122073,
+      "tool_calls": 106,
+      "quota_reads": 8,
+      "quota_events": {},
+      "role_calls": {
+        "user": 211,
+        "agent": 146
+      },
+      "planner_actions": {},
+      "planner_tasks": 0,
+      "source_tasks": []
+    },
+    "transfer": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 20,
+      "unresolved": 0,
+      "calls": 348,
+      "tokens": 2068701,
+      "tool_calls": 106,
+      "quota_reads": 8,
+      "quota_events": {},
+      "role_calls": {
+        "user": 204,
+        "agent": 144
+      },
+      "planner_actions": {
+        "apply_graph_commitment": 2
+      },
+      "planner_tasks": 1,
+      "source_tasks": [
+        84,
+        98,
+        100,
+        101,
+        108,
+        109
+      ]
+    },
+    "no_quota_reuse": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 20,
+      "unresolved": 0,
+      "calls": 348,
+      "tokens": 2068701,
+      "tool_calls": 106,
+      "quota_reads": 8,
+      "quota_events": {},
+      "role_calls": {
+        "user": 204,
+        "agent": 144
+      },
+      "planner_actions": {
+        "apply_graph_commitment": 2
+      },
+      "planner_tasks": 1,
+      "source_tasks": [
+        84,
+        98,
+        100,
+        101,
+        108,
+        109
+      ]
+    },
+    "no_carrier": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 20,
+      "unresolved": 0,
+      "calls": 348,
+      "tokens": 2068701,
+      "tool_calls": 106,
+      "quota_reads": 8,
+      "quota_events": {},
+      "role_calls": {
+        "user": 204,
+        "agent": 144
+      },
+      "planner_actions": {
+        "apply_graph_commitment": 2
+      },
+      "planner_tasks": 1,
+      "source_tasks": [
+        84,
+        98,
+        100,
+        101,
+        108,
+        109
+      ]
+    },
+    "no_apn": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 20,
+      "unresolved": 0,
+      "calls": 357,
+      "tokens": 2122116,
+      "tool_calls": 106,
+      "quota_reads": 8,
+      "quota_events": {},
+      "role_calls": {
+        "user": 211,
+        "agent": 146
+      },
+      "planner_actions": {},
+      "planner_tasks": 0,
+      "source_tasks": []
+    },
+    "no_residual_switch": {
+      "scheduled": 20,
+      "attempted": 20,
+      "scored": 20,
+      "successes": 20,
+      "unresolved": 0,
+      "calls": 348,
+      "tokens": 2068701,
+      "tool_calls": 106,
+      "quota_reads": 8,
+      "quota_events": {},
+      "role_calls": {
+        "user": 204,
+        "agent": 144
+      },
+      "planner_actions": {
+        "apply_graph_commitment": 2
+      },
+      "planner_tasks": 1,
+      "source_tasks": [
+        84,
+        98,
+        100,
+        101,
+        108,
+        109
+      ]
+    }
+  },
+  "paired": {
+    "empty": {
+      "matched": 20,
+      "wins": [
+        8
+      ],
+      "losses": [],
+      "ties": 19,
+      "new_suffix": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "changed_customer_service_tools": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "calls": {
+        "net": -40,
+        "less": 10,
+        "more": 9,
+        "equal": 1
+      },
+      "tokens": {
+        "net": -302762,
+        "less": 11,
+        "more": 9,
+        "equal": 0
+      }
+    },
+    "transfer": {
+      "matched": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "new_suffix": [
+        17
+      ],
+      "changed_customer_service_tools": [],
+      "calls": {
+        "net": -9,
+        "less": 1,
+        "more": 0,
+        "equal": 19
+      },
+      "tokens": {
+        "net": -53372,
+        "less": 1,
+        "more": 0,
+        "equal": 19
+      }
+    },
+    "no_quota_reuse": {
+      "matched": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "new_suffix": [],
+      "changed_customer_service_tools": [],
+      "calls": {
+        "net": 0,
+        "less": 0,
+        "more": 0,
+        "equal": 20
+      },
+      "tokens": {
+        "net": 0,
+        "less": 0,
+        "more": 0,
+        "equal": 20
+      }
+    },
+    "no_carrier": {
+      "matched": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "new_suffix": [],
+      "changed_customer_service_tools": [],
+      "calls": {
+        "net": 0,
+        "less": 0,
+        "more": 0,
+        "equal": 20
+      },
+      "tokens": {
+        "net": 0,
+        "less": 0,
+        "more": 0,
+        "equal": 20
+      }
+    },
+    "no_apn": {
+      "matched": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "new_suffix": [
+        17
+      ],
+      "changed_customer_service_tools": [],
+      "calls": {
+        "net": 9,
+        "less": 0,
+        "more": 1,
+        "equal": 19
+      },
+      "tokens": {
+        "net": 53415,
+        "less": 0,
+        "more": 1,
+        "equal": 19
+      }
+    },
+    "no_residual_switch": {
+      "matched": 20,
+      "wins": [],
+      "losses": [],
+      "ties": 20,
+      "new_suffix": [],
+      "changed_customer_service_tools": [],
+      "calls": {
+        "net": 0,
+        "less": 0,
+        "more": 0,
+        "equal": 20
+      },
+      "tokens": {
+        "net": 0,
+        "less": 0,
+        "more": 0,
+        "equal": 20
+      }
+    }
+  },
+  "physical_complete_requests": 738,
+  "provider_tokens": 4488304,
+  "prompt_tokens": 4448440,
+  "completion_tokens": 39864,
+  "physical_roles": {
+    "user": 413,
+    "agent": 325
+  },
+  "unknown_requests": 0,
+  "unresolved_request_records": [],
+  "actual_cost_cny": null
+}
