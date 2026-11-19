@@ -12,6 +12,8 @@ Who&When 的正式口径用官方文本解析器，在同题上同时核对责�
 
 隐藏答案的 Who&When 实验核实了 5,977 个有效回复和 1 笔未知请求。11 组跑完全程，另 1 组保全了 184 个首判。相同回复上的竞争改判救回 6 个题次、丢掉 19 个。补齐发言者身份使更多证据能够绑定，四轮首判联合分的变化为 0、−1、0、0。算法生成子集的原系统步骤分为 50.53%，人工设计子集为 22.99%。公开 EMFA 的 DeepSeek 行分别为 40.48% 与 24.56%，模型版本和预算仍有差异。[完整研究与复核入口](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_who_seed_contest/RESULTS_zh.md) · [EMFA 表 2](https://arxiv.org/html/2610.11600v1)
 
+这批回复也核验了七种下游裁决。保留单一首判的三轮里，下游溯源使联合正确数从 73、76、72 变为 75、76、73。11 个完整流程中，移除“沿用同一主张”丢掉 9 个题次，集中在两题。排除四个旧设计案例后，整个下游溯源救回 2 个题次、丢掉 1 个。[下游七项同回复比较](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_who_seed_contest/downstream/RESULTS_zh.md)
+
 最新两轮的真实回复逐笔通过核验，七个推理版本均从空白检查点重建。TRAIL 的完整返回状态在模型输入中的覆盖不足，36 组同参数动作中有 33 组缺少完整证据。[Who&When 双重复与逐项消融](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_who_review_stability/RESULTS_zh.md) · [TRAIL 117 条返回状态审计](https://github.com/Neotheonevd/corex-rsi/blob/c32963aed688a6a34ef373b4a732aa7c63eedd32/research_updates/20261119_trail_repeated_result/RESULTS_zh.md)
 
 Airline 的 800 段固定对话曾从 431 增至 441 次成功。同一拦截移入新生成的 50 个任务后未触发。合作者 Retail 的 40 题已在开发时检查过。[Airline 逐题研究报告](https://github.com/Neotheonevd/corex-rsi/tree/codex/trail-raw148-research-20261116/research_updates/20261118_airline_live50) · [Retail 40 题协议](https://github.com/Neotheonevd/corex-rsi/tree/bdffd3ccfeabd8c48f3844e0476269a8298c4bb4/v28_upgrade/experiments/retail_40of40_20261118) · [Telecom 冻结提交](https://github.com/Neotheonevd/corex-rsi/commit/3166604ac0eaee0b6456e4a378c4aa02a7987c62)
