@@ -41,3 +41,7 @@ TRAIL 的编号裁决双重复共取得 1,638 份新回执。完整组在 A、B 
 TRAIL 的 C、D 两轮获得 934 份新回执。撤销旧归因时要求替代节点保留同一类别，保住了 1 个正确配对，也在两个重复中分别留下 29、26 个误报。必须获得早期专家同位置同类别提名或直接执行错误才允许新增，减少了 87、83 个误报，同时损失了 5、3 个命中。联合阻塞动作在两轮均无有效触发。两种预先登记的候选均未满足全量和 77 条子集同时超过两种基线的条件。[原始引文、责任转移、两轮对照与复现入口](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261119_trail_source_transfer/RESULTS_zh.md)
 
 三项均保留各自的评测口径与待完成实验。目前还缺少三项均超过可比 SOTA 的实证。[此前的三项证据记录](https://github.com/Neotheonevd/corex-rsi/blob/codex/trail-raw148-research-20261116/research_updates/20261118_three_benchmarks/reports/NEXT_RESEARCH_TASK_ACTIVE_THREE_BENCHMARKS_20261118.json)
+
+### 11 月 18 日的三项数字如何比较
+
+当日 Who&When 的 83/184 和 TRAIL-GAIA 的 22.39% 是开发过程中得到的成绩，队友论文分别报告 79/184 和 22.33%。Who&When 的 83 可以从原回复重算，独立重新请求得到 76。TRAIL 当时的同输入、同评分对照中，格式修正版为 22.3900%，队友源码为 22.1763%，只有一条轨迹改善；后来四轮同条件比较，这个格式修正版一轮领先、一轮持平、两轮落后。τ² Airline 的 431→441/800 比较的是同一批归档对话上启用规则前后，独立生成对话时原生客服和规则组同为 30/50。上述三个差值不能合计为对队友的三项胜绩，也不能据此断定队友三项全胜。[原表与历史对照](https://github.com/Neotheonevd/corex-rsi/blob/4904fee806839eff111e26f3658901fb19176d61/research_updates/20261116_trail_raw148/reports/CERI_三数据集研究进展_20261118.txt) · [TRAIL 前两轮](https://github.com/Neotheonevd/corex-rsi/blob/ef9999ffe960f4f4a3d93617365d29a5398f3ff9/research_updates/20261119_trail_indexed/RESULTS_zh.md) · [TRAIL 后两轮](https://github.com/Neotheonevd/corex-rsi/blob/07b9e3c87172679d11175eb2dc6329ce3a285832/research_updates/20261119_trail_source_transfer/RESULTS_zh.md)
