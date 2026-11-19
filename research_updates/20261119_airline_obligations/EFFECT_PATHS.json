@@ -1,0 +1,557 @@
+{
+  "studies": {
+    "prior_prefix": {
+      "n": 50,
+      "activated": 6,
+      "counts": {
+        "final_db_identical_all": 50,
+        "proposal_text_changed": 2,
+        "immediate_tool_names_changed": 0,
+        "whole_episode_tool_actions_changed": 3,
+        "whole_episode_write_actions_changed": 0,
+        "final_db_changed": 0,
+        "graph_flagged_separate_write_after_booking": 2
+      },
+      "per_trigger": [
+        {
+          "task": "7",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [
+            "transfer_to_human_agents"
+          ],
+          "revised_tools": [
+            "transfer_to_human_agents"
+          ],
+          "operations": [
+            "cancel_reservation"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 25,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": true,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": true,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "11",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "book_reservation"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 12,
+              "name": "cancel_reservation",
+              "argument_names": [
+                "reservation_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": true,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "18",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages",
+            "update_reservation_flights"
+          ],
+          "successful_writes_since_confirmation": [],
+          "proposal_text_changed": true,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "20",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "send_certificate",
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 30,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        },
+        {
+          "task": "25",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 21,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        },
+        {
+          "task": "38",
+          "families": [
+            "status"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [],
+          "successful_writes_since_confirmation": [],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": true,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        }
+      ],
+      "scores_sha256": "b51bb544c7ad2b510fcf9ce32afca8a9397c2bfd646055e4c4ac5f157f8e849a"
+    },
+    "fresh": {
+      "n": 50,
+      "activated": 10,
+      "counts": {
+        "final_db_identical_all": 49,
+        "proposal_text_changed": 2,
+        "immediate_tool_names_changed": 1,
+        "whole_episode_tool_actions_changed": 3,
+        "whole_episode_write_actions_changed": 1,
+        "final_db_changed": 1,
+        "graph_flagged_separate_write_after_booking": 5
+      },
+      "per_trigger": [
+        {
+          "task": "7",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "cancel_reservation"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 21,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": true,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": true,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "8",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "send_certificate",
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 18,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        },
+        {
+          "task": "13",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [
+            "transfer_to_human_agents"
+          ],
+          "revised_tools": [
+            "transfer_to_human_agents"
+          ],
+          "operations": [
+            "book_reservation",
+            "cancel_reservation"
+          ],
+          "successful_writes_since_confirmation": [],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "17",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [
+            "cancel_reservation"
+          ],
+          "operations": [
+            "cancel_reservation"
+          ],
+          "successful_writes_since_confirmation": [],
+          "proposal_text_changed": true,
+          "immediate_tool_names_changed": true,
+          "whole_episode_tool_actions_changed": true,
+          "whole_episode_write_actions_changed": true,
+          "final_db_changed": true,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "18",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 28,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            },
+            {
+              "index": 29,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            },
+            {
+              "index": 30,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            },
+            {
+              "index": 31,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            },
+            {
+              "index": 32,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": true,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "20",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "send_certificate",
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 32,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        },
+        {
+          "task": "24",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 28,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        },
+        {
+          "task": "25",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 14,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        },
+        {
+          "task": "30",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 18,
+              "name": "update_reservation_flights",
+              "argument_names": [
+                "cabin",
+                "flights",
+                "payment_id",
+                "reservation_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": false
+        },
+        {
+          "task": "35",
+          "families": [
+            "authorization"
+          ],
+          "draft_tools": [],
+          "revised_tools": [],
+          "operations": [
+            "update_reservation_baggages"
+          ],
+          "successful_writes_since_confirmation": [
+            {
+              "index": 28,
+              "name": "book_reservation",
+              "argument_names": [
+                "cabin",
+                "destination",
+                "flight_type",
+                "flights",
+                "insurance",
+                "nonfree_baggages",
+                "origin",
+                "passengers",
+                "payment_methods",
+                "total_baggages",
+                "user_id"
+              ]
+            }
+          ],
+          "proposal_text_changed": false,
+          "immediate_tool_names_changed": false,
+          "whole_episode_tool_actions_changed": false,
+          "whole_episode_write_actions_changed": false,
+          "final_db_changed": false,
+          "graph_flagged_separate_write_after_booking": true
+        }
+      ],
+      "scores_sha256": "62bf0d7bec8560c84a7457a606ede801e13eacff26afada06a41b02354659d88"
+    }
+  },
+  "scope": "Post-score mechanistic trace; no calls to the provider or reward-based intervention.",
+  "code": "fb48b56478aff41045d87a0b6a311f0c1cd5ba3a54d0895057bcf77d154a7320"
+}
