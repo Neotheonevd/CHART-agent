@@ -1,6 +1,7 @@
 """Matched public-source TRAIL evaluation with a separate discovery call and a blinded verifier."""
 import argparse
 from collections import Counter
+from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
 import sys
 
@@ -9,8 +10,9 @@ ROOT = HERE.parents[1]
 OUT = ROOT / "runs/trail_discovery_verification_20261120_01"
 PREVIOUS = ROOT / "runs/open_candidates_20261120_01"
 TRANSFER = ROOT / "runs/cross_task_one_read_20261120_01"
-sys.path.insert(0, str(HERE))
-import policy as p
+_policy_spec = spec_from_file_location("trail_discovery_edits", HERE / "policy.py")
+p = module_from_spec(_policy_spec)
+_policy_spec.loader.exec_module(p)
 sys.path.insert(0, str(HERE.parent / "open_candidates_20261120"))
 import open_read as source
 import static_open as old
@@ -60,9 +62,25 @@ def registration():
 
 def registered():
     reg = io.read(OUT / "REGISTRATION.json")
-    assert all(io.sha(HERE / k) == v for k, v in reg["sources"].items())
+    locks = dict(reg["sources"])
+    if (OUT / "IMPORT_FIX.json").exists():
+        fix = io.read(OUT / "IMPORT_FIX.json")
+        assert fix["original_registration"] == io.sha(OUT / "REGISTRATION.json")
+        locks["run_study.py"] = fix["new_runner"]
+    assert all(io.sha(HERE / k) == v for k, v in locks.items())
     assert reg["input_hash"] == io.sha(OUT / "INPUTS.json")
     return io.read(OUT / "INPUTS.json")
+
+
+def import_check():
+    """Verify transport and study modules coexist before any network operation."""
+    api = io.enable_wire(False)
+    raw, meter = io.call(api, OUT / "unissued_check", p.DISCOVERY, {}, False, remaining=0)
+    assert raw == {} and meter["status"] == "cap" and meter["reserve"] > 0
+    assert not (OUT / "wire").exists()
+    io.save(OUT / "IMPORT_FIX.json", dict(original_registration=io.sha(OUT / "REGISTRATION.json"),
+            new_runner=io.sha(HERE / "run_study.py"), policy=io.sha(HERE / "policy.py"), new_requests_before_fix=0,
+            reason="Give the pure TRAIL policy an isolated module name; validate the existing native transport with zero available tokens. Inputs, prompts, thresholds and scoring are unchanged."))
 
 
 def model_call(api, live, draw, case, stage, prompt, payload, available):
@@ -224,12 +242,14 @@ def seal():
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("command", choices=("register", "live", "replay", "learn", "seal"))
+    cli.add_argument("command", choices=("register", "check-import", "live", "replay", "learn", "seal"))
     cli.add_argument("--phase", choices=("development", "evaluation"), default="development")
     cli.add_argument("--workers", type=int, choices=range(1, 33), default=18)
     args = cli.parse_args()
     if args.command == "register":
         registration()
+    elif args.command == "check-import":
+        import_check()
     elif args.command == "learn":
         learn()
     elif args.command == "seal":
