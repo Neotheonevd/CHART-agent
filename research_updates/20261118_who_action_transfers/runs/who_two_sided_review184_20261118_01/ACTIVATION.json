@@ -1,0 +1,1547 @@
+{
+  "arms": {
+    "reference83": {
+      "promoted": [],
+      "vs_reference": {
+        "wins": [],
+        "losses": [],
+        "ties": 184,
+        "exact_p": 1.0
+      },
+      "switched": [],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 96,
+          "alternative_correct": 20,
+          "alternative_correct_seed_wrong": 20,
+          "correct_alternative_reached_judge": 19,
+          "correct_alternative_selected_natively": 7
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-25",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-36",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-99",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "paired_terminal": {
+      "promoted": [
+        "Algorithm-Generated-50",
+        "Algorithm-Generated-65",
+        "Algorithm-Generated-69",
+        "Algorithm-Generated-91",
+        "Algorithm-Generated-108",
+        "Algorithm-Generated-123",
+        "Hand-Crafted-5",
+        "Hand-Crafted-9",
+        "Hand-Crafted-14",
+        "Hand-Crafted-16",
+        "Hand-Crafted-27"
+      ],
+      "vs_reference": {
+        "wins": [],
+        "losses": [],
+        "ties": 184,
+        "exact_p": 1.0
+      },
+      "switched": [],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 92,
+          "alternative_correct": 20,
+          "alternative_correct_seed_wrong": 20,
+          "correct_alternative_reached_judge": 19,
+          "correct_alternative_selected_natively": 7
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-25",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-36",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-99",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "paired_bound": {
+      "promoted": [
+        "Algorithm-Generated-50",
+        "Algorithm-Generated-65",
+        "Algorithm-Generated-69",
+        "Algorithm-Generated-91",
+        "Algorithm-Generated-108",
+        "Algorithm-Generated-123",
+        "Hand-Crafted-5",
+        "Hand-Crafted-9",
+        "Hand-Crafted-14",
+        "Hand-Crafted-16",
+        "Hand-Crafted-27"
+      ],
+      "vs_reference": {
+        "wins": [],
+        "losses": [],
+        "ties": 184,
+        "exact_p": 1.0
+      },
+      "switched": [],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 92,
+          "alternative_correct": 20,
+          "alternative_correct_seed_wrong": 20,
+          "correct_alternative_reached_judge": 19,
+          "correct_alternative_selected_natively": 7
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-25",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-36",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-99",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "pair_only": {
+      "promoted": [
+        "Algorithm-Generated-7",
+        "Algorithm-Generated-13",
+        "Algorithm-Generated-18",
+        "Algorithm-Generated-20",
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-34",
+        "Algorithm-Generated-37",
+        "Algorithm-Generated-44",
+        "Algorithm-Generated-50",
+        "Algorithm-Generated-62",
+        "Algorithm-Generated-63",
+        "Algorithm-Generated-65",
+        "Algorithm-Generated-69",
+        "Algorithm-Generated-79",
+        "Algorithm-Generated-84",
+        "Algorithm-Generated-90",
+        "Algorithm-Generated-91",
+        "Algorithm-Generated-92",
+        "Algorithm-Generated-98",
+        "Algorithm-Generated-108",
+        "Algorithm-Generated-123",
+        "Algorithm-Generated-125",
+        "Hand-Crafted-5",
+        "Hand-Crafted-9",
+        "Hand-Crafted-14",
+        "Hand-Crafted-16",
+        "Hand-Crafted-27",
+        "Hand-Crafted-36",
+        "Hand-Crafted-43",
+        "Hand-Crafted-55"
+      ],
+      "vs_reference": {
+        "wins": [],
+        "losses": [
+          "Algorithm-Generated-28",
+          "Algorithm-Generated-36"
+        ],
+        "ties": 182,
+        "exact_p": 0.5
+      },
+      "switched": [
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-36"
+      ],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 88,
+          "alternative_correct": 18,
+          "alternative_correct_seed_wrong": 18,
+          "correct_alternative_reached_judge": 17,
+          "correct_alternative_selected_natively": 6
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-25",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "terminal_only": {
+      "promoted": [
+        "Algorithm-Generated-50",
+        "Algorithm-Generated-65",
+        "Algorithm-Generated-66",
+        "Algorithm-Generated-69",
+        "Algorithm-Generated-91",
+        "Algorithm-Generated-102",
+        "Algorithm-Generated-108",
+        "Algorithm-Generated-123",
+        "Hand-Crafted-5",
+        "Hand-Crafted-9",
+        "Hand-Crafted-11",
+        "Hand-Crafted-14",
+        "Hand-Crafted-16",
+        "Hand-Crafted-27"
+      ],
+      "vs_reference": {
+        "wins": [],
+        "losses": [],
+        "ties": 184,
+        "exact_p": 1.0
+      },
+      "switched": [],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 90,
+          "alternative_correct": 20,
+          "alternative_correct_seed_wrong": 20,
+          "correct_alternative_reached_judge": 19,
+          "correct_alternative_selected_natively": 7
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-25",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-36",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "unbound_direct_choice",
+            "status": "unbound_direct_choice",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-99",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "handoff_unverified",
+            "status": "handoff_unverified",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "any_verified": {
+      "promoted": [
+        "Algorithm-Generated-7",
+        "Algorithm-Generated-13",
+        "Algorithm-Generated-14",
+        "Algorithm-Generated-18",
+        "Algorithm-Generated-20",
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-34",
+        "Algorithm-Generated-37",
+        "Algorithm-Generated-44",
+        "Algorithm-Generated-50",
+        "Algorithm-Generated-62",
+        "Algorithm-Generated-63",
+        "Algorithm-Generated-65",
+        "Algorithm-Generated-66",
+        "Algorithm-Generated-69",
+        "Algorithm-Generated-79",
+        "Algorithm-Generated-84",
+        "Algorithm-Generated-90",
+        "Algorithm-Generated-91",
+        "Algorithm-Generated-92",
+        "Algorithm-Generated-98",
+        "Algorithm-Generated-102",
+        "Algorithm-Generated-108",
+        "Algorithm-Generated-117",
+        "Algorithm-Generated-123",
+        "Algorithm-Generated-125",
+        "Hand-Crafted-5",
+        "Hand-Crafted-9",
+        "Hand-Crafted-11",
+        "Hand-Crafted-14",
+        "Hand-Crafted-16",
+        "Hand-Crafted-27",
+        "Hand-Crafted-36",
+        "Hand-Crafted-43",
+        "Hand-Crafted-52",
+        "Hand-Crafted-54",
+        "Hand-Crafted-55"
+      ],
+      "vs_reference": {
+        "wins": [],
+        "losses": [
+          "Algorithm-Generated-28",
+          "Algorithm-Generated-36",
+          "Hand-Crafted-54"
+        ],
+        "ties": 181,
+        "exact_p": 0.25
+      },
+      "switched": [
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-36",
+        "Hand-Crafted-54"
+      ],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 86,
+          "alternative_correct": 18,
+          "alternative_correct_seed_wrong": 18,
+          "correct_alternative_reached_judge": 17,
+          "correct_alternative_selected_natively": 6
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-25",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": true,
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "unbound_direct_choice",
+            "status": "unbound_direct_choice",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "compare_facts",
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          }
+        ]
+      }
+    },
+    "all_pairs": {
+      "promoted": [
+        "Algorithm-Generated-4",
+        "Algorithm-Generated-7",
+        "Algorithm-Generated-13",
+        "Algorithm-Generated-14",
+        "Algorithm-Generated-17",
+        "Algorithm-Generated-18",
+        "Algorithm-Generated-20",
+        "Algorithm-Generated-21",
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-30",
+        "Algorithm-Generated-31",
+        "Algorithm-Generated-34",
+        "Algorithm-Generated-35",
+        "Algorithm-Generated-37",
+        "Algorithm-Generated-44",
+        "Algorithm-Generated-46",
+        "Algorithm-Generated-48",
+        "Algorithm-Generated-49",
+        "Algorithm-Generated-50",
+        "Algorithm-Generated-57",
+        "Algorithm-Generated-62",
+        "Algorithm-Generated-63",
+        "Algorithm-Generated-65",
+        "Algorithm-Generated-66",
+        "Algorithm-Generated-69",
+        "Algorithm-Generated-70",
+        "Algorithm-Generated-76",
+        "Algorithm-Generated-79",
+        "Algorithm-Generated-84",
+        "Algorithm-Generated-89",
+        "Algorithm-Generated-90",
+        "Algorithm-Generated-91",
+        "Algorithm-Generated-92",
+        "Algorithm-Generated-96",
+        "Algorithm-Generated-98",
+        "Algorithm-Generated-102",
+        "Algorithm-Generated-108",
+        "Algorithm-Generated-109",
+        "Algorithm-Generated-112",
+        "Algorithm-Generated-117",
+        "Algorithm-Generated-121",
+        "Algorithm-Generated-123",
+        "Algorithm-Generated-125",
+        "Hand-Crafted-5",
+        "Hand-Crafted-9",
+        "Hand-Crafted-11",
+        "Hand-Crafted-14",
+        "Hand-Crafted-16",
+        "Hand-Crafted-22",
+        "Hand-Crafted-27",
+        "Hand-Crafted-28",
+        "Hand-Crafted-31",
+        "Hand-Crafted-36",
+        "Hand-Crafted-43",
+        "Hand-Crafted-52",
+        "Hand-Crafted-54"
+      ],
+      "vs_reference": {
+        "wins": [],
+        "losses": [
+          "Algorithm-Generated-25",
+          "Algorithm-Generated-28",
+          "Algorithm-Generated-36",
+          "Hand-Crafted-54"
+        ],
+        "ties": 180,
+        "exact_p": 0.125
+      },
+      "switched": [
+        "Algorithm-Generated-25",
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-36",
+        "Algorithm-Generated-49",
+        "Algorithm-Generated-109",
+        "Hand-Crafted-54"
+      ],
+      "candidates": {
+        "counts": {
+          "evaluation_cases": 136,
+          "distinct_candidate_proposed": 79,
+          "alternative_correct": 17,
+          "alternative_correct_seed_wrong": 17,
+          "correct_alternative_reached_judge": 16,
+          "correct_alternative_selected_natively": 5
+        },
+        "cases": [
+          {
+            "case": "Algorithm-Generated-5",
+            "arrived": false,
+            "head": null,
+            "signal": null,
+            "open_status": null,
+            "status": null,
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-30",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-62",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-66",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "unbound_direct_choice",
+            "status": "unbound_direct_choice",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-67",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-85",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-92",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-93",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Algorithm-Generated-96",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-119",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-121",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Algorithm-Generated-124",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-5",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-28",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          },
+          {
+            "case": "Hand-Crafted-43",
+            "arrived": true,
+            "head": "direct",
+            "signal": "alternative",
+            "open_status": "switch_requested",
+            "status": "switch_requested",
+            "selected": true
+          },
+          {
+            "case": "Hand-Crafted-52",
+            "arrived": true,
+            "head": "direct",
+            "signal": "incumbent",
+            "open_status": "direct_incumbent",
+            "status": "direct_incumbent",
+            "selected": false
+          }
+        ]
+      }
+    }
+  },
+  "predictions_sha256": "6bd740b0ad34d87d4b527085b23cf9e4a2ac6c3919075ed21e7de08890b04537"
+}

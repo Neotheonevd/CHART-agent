@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-18",
+  "main": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "research_parent": "aff30c992c86d6fba33a0eb73a84e9ccaf742964",
+  "previous_publication": "reports/github_updates/who_cross_format_20261118",
+  "publication": "reports/github_updates/who_operation_recurrence_20261118",
+  "study": "runs/who_operation_recurrence184_20261118_01",
+  "report": "reports/WhoWhen_首次操作与知情重试_20261118.txt",
+  "retained": "runs/who_binding_fallback184_20261118_01:early_repair",
+  "all_joint": {
+    "full": 80,
+    "without_feedback": 80,
+    "without_input_conflict": 80,
+    "without_origin_diagnosis": 80,
+    "identical_only": 80,
+    "always_origin": 80,
+    "always_retry": 79,
+    "cross_then_full": 80,
+    "cross79": 79,
+    "retained80": 80,
+    "frozen76": 76
+  },
+  "additional_verified_files": {
+    "scripts/who_operation_recurrence_20261118/replication.py": "2a1cb975a07c761f365f57813f1f4e0d39807543c8bb32096609b95d5aa2de0a",
+    "runs/who_operation_recurrence184_20261118_01/INTERVENTIONS.json": "cab7f03059cdeac79e3ca9ca78d3eb41526ffcab3c59ccb83e47a0a590f0aa7e",
+    "runs/who_operation_recurrence184_20261118_01/REPLICATION_PROTOCOL.json": "633b62edaa0dfa3aeed91246f5d12264e947b05246b3abe2a162bcb2128fb78a",
+    "runs/who_operation_recurrence184_20261118_01/REPLICATION_PROTOCOL_FROZEN.json": "48ff501917eec08adb813e855aaf8839c3f74a5972394bb7c40dfcabe497b824",
+    "runs/who_operation_recurrence184_20261118_01/REPLICATION_COVERAGE.json": "56cfcdad52256874b05e8bf857a8022f6290d8bc325805ab130433580a885dfb"
+  },
+  "commit_title": "Verify prior operations and informed retries against original Who&When receipts",
+  "summary": "Who&When 操作归因在 184 条公开轨迹上复核了 45 组相邻操作对。规则修复了双视图方案唯一的已知退步（79→80），原 80 条版本逐例相同。冻结检查 13,196 份本地调用日志后，原方案 515 个请求均只找到一份真实服务商返回。新增 API 调用为零。",
+  "formal": "The user-supplied audited manuscript reports 79/184. A new provider run under the matched handoff protocol has not been performed.",
+  "next": "Build an interchangeable receipt transport for the retained policy. Reproduce every original wire body and decision with archived responses, then test changed initial and intermediate responses on the same entry point. Keep the formal paid run gated by the active research objective."
+}

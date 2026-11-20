@@ -1,0 +1,31 @@
+{
+  "n": 184,
+  "arms": [
+    "full",
+    "local_only",
+    "state_only",
+    "control"
+  ],
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "control": "29c78796d8b4d7fe6c96b3764915068138e679505549290dd98204e0b4c476fa",
+  "code": {
+    "scripts/who_action_transfers_20261118/entry.py": "faaacbf016810d0dd8b398e288e0c1ad74c4bf0600a87eba07246345743bb5a1",
+    "scripts/who_action_transfers_20261118/score.py": "567f77036a8189b0c0648118e8387603a4fd74c6f5bfcd86c25390ffebb63116",
+    "scripts/who_action_transfers_20261118/study.py": "3f3b09b940e6f5e330a550a98710ac0562b0c93f4042ca6007277ae40b9be397",
+    "scripts/who_outcome_review_20261118/study.py": "392d5894c52276c2d24a6c158744671eb64e9caf5b91790b0582639768b181c9",
+    "scripts/who_selective_terminal_20261118/entry.py": "dfcc0f6966fcdd51c05164e4e8f000f031225bdbf802c8603e7ef21621f3d0c8",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/action_transfers.py": "eaa4c605dc8341ea5683c08f1e4713593e304779048ea446c2aff195d337717c",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/graph_strategy.py": "cf5e3ae5df579c79815282261eb3f988096cb0aa940383a6d9740815edeb0905",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/responsibility_location.py": "d5c22246755b41a05692986afd3600f74058734c3a917a6f07a92d8b3602273c",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_action_transfers.py": "5a1351162ed884c656b79cabb5f7d08f858ffabbfceea5ae39d684a5103217d5"
+  },
+  "inputs": "Original question and history, the structured DeepSeek seed and its existing selective review. Discover source links across every public case. Only localize the same actor if the parent retains its seed.",
+  "edges": "Delegation requires one unambiguous parsed ledger, an identical decoded instruction in the immediate dispatch and its exact recipient. Track an optional Next speaker notification and the actual addressed reply. Completion requires a positive boolean, Request satisfied notification, and a recorded termination. Execution requires one fenced program followed immediately by the Computer_terminal exit and Code output record.",
+  "policies": "local_only locates the diagnosed decision, issued directive, recipient reply or terminal result in a recorded transfer containing the seed coordinate. state_only searches all transfers for a concrete value in the model's action claim, the program/instruction and the observed output/reply, absent from the task question. full reconciles both witness sets and abstains on conflicting steps. control returns the parent. All changes register an exact native source and keep the nominated actor.",
+  "labels": "Freeze all 736 decisions and reproduce traces before opening source annotation files. Historical public development.",
+  "resources": "Identical DeepSeek seed, requests, responses, per-case calls and tokens across all four policies. Additional deterministic local transcript reads documented separately. No network at inference.",
+  "primary": "Paired full vs control across all184, broken down by public trace schema, with both component ablations.",
+  "physical_new_calls": 0,
+  "historical_billed_cny": null
+}

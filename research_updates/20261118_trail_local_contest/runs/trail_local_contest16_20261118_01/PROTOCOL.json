@@ -1,0 +1,1306 @@
+{
+  "fold": "pilot",
+  "n": 16,
+  "arms": [
+    "full",
+    "one_endpoint",
+    "independent",
+    "no_outcome"
+  ],
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "output_tokens": 4096,
+  "logical_calls_per_task": 7,
+  "logical_token_cap": 360000,
+  "prior_calls": 6,
+  "reader_slots": 32,
+  "pilot_selection_seed": "source-region-context16-v1",
+  "actual_new_requests": 23,
+  "cases": [
+    {
+      "case": "9e67afe0ff4eca1558073c2e5cfbf876",
+      "reference_case": "gaia_9e67afe0ff4eca1558073c2e5cfbf876",
+      "events": "public/001.json",
+      "events_sha256": "77a4e68eb0d9721ada7cf7687428daabbd10991cc3a8332ae02b53678f16c86d",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "bd4ab9db3c99f7df8f35cb6642168dde7c683cbc4cd0f4832cbdaeaf2f0fcecc",
+          "response": "f289f2710e2ccda136f13a107d80024329d238f5a60c1e89e13db40a03e48ae1",
+          "tokens": 3017
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "9072d3fdc269148dc9cd3fd8fcbced979030423396ca4c3e34df442e139409c5",
+          "response": "40fbbac41d56943d60e7aee2703804421a70a9c7a122b331a990bc7741976815",
+          "tokens": 3242
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "d8b5e6e80453f611e98045eda3de52b02f8cf1ebb0b8bfbfe029a29a0e9a4630",
+          "response": "40796a7ee88e8223da9b0740f40620ea1b6a9f17b874e60dacb2835bb0a69b53",
+          "tokens": 4473
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "9bd34c0b7947bb0aa344b0e9e72b0a9bbde8db01fc01cc5890a1baf90437ce5f",
+          "response": "47b04185826ba4aa3da77086a55861ad55140a6a4db7eafd536174ebed816886",
+          "tokens": 4794
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "2d2db96f64e51cf481cbcd7bc8b3065f1f117a13604f1170dd8c5bfee59d516e",
+          "response": "9e39c5edfbfb951ddfee2b499d0c21febd5b8c40fa976d44b0274c2065ad43f1",
+          "tokens": 5333
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "3902cf51bd5e1f63f4a9533f50b378b3a00472960862a1c6bd9fbab9135e2c5f",
+          "response": "4f2e3ca855f0cb2d2b2625951c499f7ef578ee2a10664a142067f57037ff0e6d",
+          "tokens": 7293
+        }
+      ],
+      "prefix_tokens": 28152,
+      "upstream_final": {
+        "request_hash": "fd29fed53894b3d855c0bb0e9eecc3f1a80d6093ad3a0c8e505ef4074a51f6bd",
+        "logical_tokens": 5916,
+        "files": {
+          "REQUEST.json": "292be05baa63a07c0fc05169625724caa4fad0ff994cd362c3f5e66ff5be399b",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "b7be19c7b08cecf6fc30374ff386e559776c664578ec69a7761b6ee968b22cf1",
+          "WIRE_RESPONSE_1.json": "90ba365c3bf21ca5f151422f1773b5a806f57953e09b8e928eb54e12537f1146"
+        }
+      },
+      "eligible": true,
+      "operation": "relocate",
+      "terminal_visible": false,
+      "requests": {
+        "full": {
+          "hash": "be88c8aa69d1c6be9cbe62dc82d6384d6f68a7007a6ea9af61bb1b4f6ed8737e",
+          "reserve": 8880
+        },
+        "one_endpoint": {
+          "hash": "ceb038a08b34e7145e204d9cffe7e08dc74178d30991d0e67bd61de5b70a0159",
+          "reserve": 8223
+        },
+        "independent": {
+          "hash": "1efcc514a9b6fe8215c4250d11965e5b2511ab86ef6c4d6fefc9417ba81a2d3e",
+          "reserve": 8673
+        },
+        "no_outcome": {
+          "hash": "be88c8aa69d1c6be9cbe62dc82d6384d6f68a7007a6ea9af61bb1b4f6ed8737e",
+          "reserve": 8880
+        }
+      },
+      "input_sha256": "41ab1d2880e3edc36dcdff3d6c1ddfe017e463c79b66ea776b8a349e76b2c333"
+    },
+    {
+      "case": "62df2a06b647ca730391602dbf62f843",
+      "reference_case": "gaia_62df2a06b647ca730391602dbf62f843",
+      "events": "public/056.json",
+      "events_sha256": "bde9ed31a5f068f24e8d148794274b9a9ed3e0e768ab6aeaaabc7eba446a84e0",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "713c4b1a4cee727b2475cbc4d9e48548bd4eb7138aa8add93c1e7be82f568f40",
+          "response": "3b0c845d13416d7d21e4032aa835a91629715a36f00bd2977119e04ff236f6c9",
+          "tokens": 3792
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "dce18ab023d4b659d2ac904f38835e0900ff1f6b7a6ff8921613a31f4e820179",
+          "response": "c2261aa4e2987dd5078d7b56bdf99a35b06e18d4e28874384223d01d8281021c",
+          "tokens": 4119
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "bc40e44f3d21e221b5019355faa958a9ea747f68c24e9307f674ee349565df0a",
+          "response": "d7af97b7820c35697989add6f628ec310d071c566d608a9b8f967cd17529c544",
+          "tokens": 5228
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "6eadd495e7540076359e99ec56b8b00997324b7b6bfb9c4307026fa3563c6e1c",
+          "response": "49c953f92a99761a96aaf8a960b7c093151b95b191f5e226f194e1b4950ac4aa",
+          "tokens": 5968
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "0baced9b53a55fc73765c7e01e3436315c804d7bed525a783d381be0272f5870",
+          "response": "e5f8b7d9a3e50345eea324d35f2a786be6e4fab8031ca571349d19d4737ce91f",
+          "tokens": 6775
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "0bb0385882062744defc4970d617566e796ba5082c4e8168ed0b2bc306823d6e",
+          "response": "d613521bd579d2403c942770add99917407fae94119989b56bb1d52657eb6f80",
+          "tokens": 8194
+        }
+      ],
+      "prefix_tokens": 34076,
+      "upstream_final": {
+        "request_hash": "5a1ac9fff0ad3313fc1ddd77ca0173b619b6c9c3d92e44d8ff295ebee4f2143e",
+        "logical_tokens": 4877,
+        "files": {
+          "REQUEST.json": "21d90c4e65739efcadc47284af3399d3a9add9f2fef7e73eb222795bf7f28018",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "8452b8be650eced5958d72b3b959d0b05ff47e0a2d28864afd088c0174b5406a",
+          "WIRE_RESPONSE_1.json": "d271c9a5bed15d0662ec113039394059d24ac62580f70cc010a9ad591fea0ac6"
+        }
+      },
+      "eligible": true,
+      "operation": "reclassify",
+      "terminal_visible": true,
+      "requests": {
+        "full": {
+          "hash": "474446f77028dc3021024e87b4caf5fe820eb7420b8b6d215edd7a626b6231a4",
+          "reserve": 10411
+        },
+        "one_endpoint": {
+          "hash": "fba24c2e85d695642a3e3100c4a7c914914d03c78b37ab3d02af9ea0c008f135",
+          "reserve": 8673
+        },
+        "independent": {
+          "hash": "20c25fea1748bd3a0d71bff9dd2026b6efe9a0223fb36760d25e23808ef7ebae",
+          "reserve": 10204
+        },
+        "no_outcome": {
+          "hash": "783a9d6d1c34fbcd49ced567b088376e79753f46173bb258831cdb5db0e22487",
+          "reserve": 9930
+        }
+      },
+      "input_sha256": "a5b0df4435a64bc718ee980eb8b0e0ce6eb8ce1de691cd3dd2c5c83b246bd4c0"
+    },
+    {
+      "case": "d7f2f823ff4d4d8bbec1039c6c302a06",
+      "reference_case": "gaia_d7f2f823ff4d4d8bbec1039c6c302a06",
+      "events": "public/083.json",
+      "events_sha256": "da1c2a0eadbcf5234e67985c44268b0ebb8aa8db34bee4b6562704dc785aa824",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "01243a4e7a25489bcb7075049af71ed79df115df42a8107771c7dbf222cd6eb0",
+          "response": "61189c1bfde1b3fdc7db664b7c01b7c118bbe61e00ecaedf5007653681e396d9",
+          "tokens": 5189
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "bff0f75929c3475ed6cb9c10c62c0fcf314ba516baca7b3a4a0d6f33421ff9ab",
+          "response": "66d5523fe7a7c85bb27436ec212bffdba91a06b038ab138a11d9b4fb3dc2ee7e",
+          "tokens": 5492
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "fce95a4d4672418710c5cc5a04c5473d1c9eb379ecd66b2aaa8db2d61624485f",
+          "response": "7b2de4ac497d4a3ab8033c68fa2ac3331b9460114a114f660b0d3865b39b6117",
+          "tokens": 4380
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "5b713478299953e7cf29573d72e93d6ddfa43a2940287301497886124aef516d",
+          "response": "27705556f21e22ef818b872088cc7fc57a1d042155617fa5e06f3d13409ef061",
+          "tokens": 4152
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "3d55b9a99d74041a9a100925a01ed263ccc3d1cd1e7fc02f2df4ca06c3d8f6b6",
+          "response": "70a311335608398b8bce39dbe922632825c87ee6a017f7bdfc38e4449c30bb48",
+          "tokens": 8253
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "ea21947c7427ae755357bb22dbe90ed32925f55fb78e6754b01a0f77cc5d0726",
+          "response": "ff2fbd756905d8773b97ef2a622c7e296a4814473f3395aa1dd2d9f17df370be",
+          "tokens": 9095
+        }
+      ],
+      "prefix_tokens": 36561,
+      "upstream_final": {
+        "request_hash": "6e4ca3edd3d5ffecd8a9b595223d926240f686853096dd4eca81340590ee7ddf",
+        "logical_tokens": 4991,
+        "files": {
+          "REQUEST.json": "c85b7019f0a2cdaad66fa1ababfafce4a5976a34b0a2244eacd4613031eceb3f",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "955bb1a0928e152db16b0454d06736d294e66cfe0d443bf95e14bfac712e486c",
+          "WIRE_RESPONSE_1.json": "87cfdc934bfceb229203fa7c959697b7f99aaf60ce81c64c9fb4c5eee43d778b"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "72774870949c7df9bab3a5711b2d2cb5c9fbbf9da529c6914ec19f6be4c7cc46"
+    },
+    {
+      "case": "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "reference_case": "gaia_7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "events": "public/034.json",
+      "events_sha256": "798b974a5c574a1994783df2abfe06d8fcadc6e262a7f13cd417e70770b007bd",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "60fca6581273b35d68dd57f15ea05fc1ea24e02982cb673fe9d2591300263645",
+          "response": "1b5100816858aab32c14b5057160261defc51b35618772184ac0d18f2739e51a",
+          "tokens": 4730
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "e2307896ae8ea7c2861c231f5be033f9bc7ec0b23830c65f0ffa27ee342f646a",
+          "response": "659582ebda4c75da61229c0e156e1ff8161efd537d61d6696e2234dd15f945c3",
+          "tokens": 4985
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "e3372025e93cbc08587fff9d2ca81c76e1f0e1b8a9d06c78112f8ffcd21a901e",
+          "response": "2a7928f93de7e8c629ea49f2a7ce630c628b163f7ccdf33c88cf3ef000fe718a",
+          "tokens": 4674
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "13f040bb02f1d35d4054626e9df9a37c1f030f5ac8c55a3058ed2bbcc8fca7a4",
+          "response": "631e52463203889748cbd01a2b47acf31f89343cadb811901f19ecf227c8d6e6",
+          "tokens": 4856
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "951acb8d838d2bf44b1470f2acab73bf21e98e9f0603e5f31b431ea51324fe12",
+          "response": "ec86aec04982bdc2e0ec0eb956abed998562dac2735d977e66d74979c127ef5f",
+          "tokens": 5955
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "047d0360139860a043e1d8836bd6afcaa32e32dbfd0d1738404bf53b2484abbd",
+          "response": "0abdc7cee1b913b02f7c3c8d91216ae86e4d0c9787f85c9402d9ddfc1a632f96",
+          "tokens": 6246
+        }
+      ],
+      "prefix_tokens": 31446,
+      "upstream_final": {
+        "request_hash": "0c1f8f36f741590758979ddd823e22763abe8ebda2c0696dfaf9a21176fd955b",
+        "logical_tokens": 4314,
+        "files": {
+          "REQUEST.json": "5674351bd1c44824c970a0775bead59e6cc8cf960da13b32a3461fb97c7c5ff3",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "cae20db93c390d00769865067fd608afd474efb1bd28945e135dd604220a9d33",
+          "WIRE_RESPONSE_1.json": "86e4f193b7e64ba2847fe5077fd35838d7a05532c06be34c3db58c0ba7de07f8"
+        }
+      },
+      "eligible": true,
+      "operation": "relocate",
+      "terminal_visible": true,
+      "requests": {
+        "full": {
+          "hash": "8d7a72347ec4fee4a7290e4694f05cdeebb6d3d38ddde7c55f07096ca47946cc",
+          "reserve": 10139
+        },
+        "one_endpoint": {
+          "hash": "30172848a57f78d41799c8bf392e683a0dd871cf9c4070cb608300086e97bcff",
+          "reserve": 8375
+        },
+        "independent": {
+          "hash": "a9223b864c2c22886f187442dd91eb351831e4b31abb4aaafeb18259a96d9bd5",
+          "reserve": 9932
+        },
+        "no_outcome": {
+          "hash": "c72b86837ee259d01ac98df857ef347427ae3fb49b7c8e55c87b7c16053966d0",
+          "reserve": 9992
+        }
+      },
+      "input_sha256": "712aa769284950f5f8a25351741cb14bb0977ea90c982d42373d30bd8a330568"
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "reference_case": "gaia_14be0e98b825d2da5665e2e10f6cc927",
+      "events": "public/051.json",
+      "events_sha256": "c64fae34be10e75b44c4c01c9b8ea870e8413f81c6de9ab2ff4a8290561c227d",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "2d89f7fd18f1354e529305a1b35abce2a5fdf7284fb139ad6ad6c3488a83aa05",
+          "response": "144231ddc800fff76d4d4a90549bf8ec4472897398cc8f30239f0c2edb6ec2a6",
+          "tokens": 20868
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "188e00627661b318fc08c9997625630c99f978e3c33a28324061c01c2d808ed1",
+          "response": "897719f271ecf58b576c4aff762bae067bb48c460b78e2effef5fd7325718879",
+          "tokens": 21317
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "b3566a77635c1bee630b1dca68a3e491aab5361776b6ac4a56226ee5aeaaf0c0",
+          "response": "2cf9369a5781a0f59d2399d439d8c23673dc90eba758d15c77170806bab54bea",
+          "tokens": 10473
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "95905956bfaca82461df94a8c56ac434de91d7e996408a7b458300fd8895a520",
+          "response": "555e04646f988aad3e4fcf1292ce2f7cb9306b03f96ae3a92e30abbdc733e4ce",
+          "tokens": 10232
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "bea4ba7a97c5cffeacc0a69147773f1efd668520eb3d69db6b23671e898b503f",
+          "response": "42ff27c305ad1ea16ea23ad48825d154cca094407e942ad46ec8ed8435572aa1",
+          "tokens": 25527
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "076a80c6fdbbcebd3b1c49ffb556498e1f5f8a01da2ced5c30d4925a821dfee0",
+          "response": "4db13de6de1f30a6c8c23f88e168d3a0192acc6aa118faf4309f322ac2a07eb2",
+          "tokens": 17450
+        }
+      ],
+      "prefix_tokens": 105867,
+      "upstream_final": {
+        "request_hash": "f7699352863896797295dead6352ac42be9482e476882ce1328dab08699525e9",
+        "logical_tokens": 10760,
+        "files": {
+          "REQUEST.json": "f17d5da6f0d581e46c7c4d35b1423d6509be61d7181381800ded522f90e9e040",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "bc78570c164b124d5a9cdcc74006ec160b85de37dde0505d482d8ebc5843f8d4",
+          "WIRE_RESPONSE_1.json": "991be022b8aa20ccd4a5f91b683067f11c8a6fbc3a194c9bcb6c5ed15db6dc50"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "77f796c39dd46905c98509870b53fd235d663a390f4ed575a82bb76fe8ecb20c"
+    },
+    {
+      "case": "5e5dc94e090341c564d582f551a0cddb",
+      "reference_case": "gaia_5e5dc94e090341c564d582f551a0cddb",
+      "events": "public/107.json",
+      "events_sha256": "0e44ac31f315a359d97ffa5135625a25411f463178a393b23e5c71d52b16ff41",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "f9fc5f85202d0e6d16eac394549c6d3e62dc00d6359a52730360f8cbf38898ad",
+          "response": "261fdd0442f9be60f350c096121e925bf515cd9352b9b88f468297679451e9da",
+          "tokens": 2933
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "2bdf5c64ee85292d909f5a2ab8327fe2448ea221952ee1fc8e8abb99f0ea1c33",
+          "response": "561a15eb19819c9eeb7163c5a90019283169d4e72f94766f4e0f4376893c0fcd",
+          "tokens": 3111
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "cd5642231957c18fb226f5c21703b4bac77e1997d3fbde6905360f57c0230870",
+          "response": "a54a0894e52307f10324602538ca4180f84b8d86a60d3027f6ebb3fdc647efb8",
+          "tokens": 3329
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "f0883012e506dd8d9574de6018d31cd2353347e5b1698a1353a50878dd958fd5",
+          "response": "8eb11b432eb17dfdab651b48c35f42619f2ce3bb36b91d07d3caed6473a43d77",
+          "tokens": 3631
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "85a4d03e31a1df07c20251fec7baf3a7387c3f2864bbc2b4805d7232815b6ae3",
+          "response": "bcc5bada4b5514f5cbc60dfc7cb9c99918319dac258a98ff31705949b2250f9f",
+          "tokens": 3768
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "ebb7ac509cfc24ef99704b943dc474125b39775e061722ebd0bed89f065c5531",
+          "response": "82bd76234a29b48fc3b6af3b6920418c88659fb146a7438177a6ec3598131984",
+          "tokens": 4174
+        }
+      ],
+      "prefix_tokens": 20946,
+      "upstream_final": {
+        "request_hash": "c19133c078b6a024bcf98799ab42e163328b8d11fa24164121b7ee83699218bb",
+        "logical_tokens": 4156,
+        "files": {
+          "REQUEST.json": "50ebb29440ac7e45118994149963d3bff6632c60699871974a266c26f1929e79",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "e27e9e5cc928e45f5255a98b0554a799c1e58118c1c2f000c6324a9f6aa26f37",
+          "WIRE_RESPONSE_1.json": "8a034798f2af34d710f84ef8e8b78a2ea66f800fda0d35f05a46a735b223d205"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "ac17984ee1d94f8fede993398b15ff7fb2786ea4536a3837ad65e5d81f26e4ba"
+    },
+    {
+      "case": "18efa24e637b9423f34180d1f2041d3e",
+      "reference_case": "gaia_18efa24e637b9423f34180d1f2041d3e",
+      "events": "public/058.json",
+      "events_sha256": "d9a37f425cb8b98ff8b330b6bd4cf615269c05a9a9ac13fed980c9d9b5c0a4d5",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "bbacd66eeddd2c699c5a02f043437c9dd5fb7c94a09c14ebb0048228188c1c90",
+          "response": "b65e160076a657aae14c86711fe50e4ef04a78efe81df295ec2989a3a0ddec8c",
+          "tokens": 3718
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "54cd4ab1e22a3820ac3b0f47ec5a7e867f481f8036f12d94bb8eeae8ecea1ac5",
+          "response": "be9a54040193e6d528df03d7a6ba25ba902986ee9a4601c8c744e329836c2f86",
+          "tokens": 3951
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "38365cd2a6bbcd86de81f70737dbd13eb8e394649672afbe0b5e59e0317b6766",
+          "response": "a9ce1693c6bcd28e286e90bc203936e692f4ded502afc46da06937ff1ae22743",
+          "tokens": 3352
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "f003f54e39976a5a4826b203a1a7814406b3941ed88638516b1eed3becf7ea0a",
+          "response": "223fa953bc16f1d65edd36bb0419944db7a16ac9b9dd9236e436dda4c591032f",
+          "tokens": 3519
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "e77b32058745f161e05137e72edcda28a720058e9f19fc9a04cb5f5f99682e6d",
+          "response": "c70a3b15973c7a689ab0756e192f5469ddbde61c81303038c8ec8a3259972352",
+          "tokens": 5474
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "640f4199a621b5cbf345e80fcb0a770b0e92a30c111817d3b13bb7587b6cb2d9",
+          "response": "887cca7d7e465212fc6848225410e1b90777edb2fc80e0e8d1911d4319b477ea",
+          "tokens": 5881
+        }
+      ],
+      "prefix_tokens": 25895,
+      "upstream_final": {
+        "request_hash": "c7618e07f47dca88eb0f8778ceedc1493e463e3bfd2db8e39f9ac219c5576f93",
+        "logical_tokens": 3885,
+        "files": {
+          "REQUEST.json": "57ab7add31db3de90cbed39aa5099e82ec7d5d34d839cce0b1533203899d1dee",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "463fe51d7db6815cb314d6af49bd04f11e92e565d8d7ff0c80c4064f1d5b40ac",
+          "WIRE_RESPONSE_1.json": "0e11501acb12cfc95d289898340203040a87a05cef5cfed8779a704abcb2ac3a"
+        }
+      },
+      "eligible": true,
+      "operation": "reclassify",
+      "terminal_visible": true,
+      "requests": {
+        "full": {
+          "hash": "946895bfa93c1644531c062c7235a2022b891f913d8c26df4c5549a646b1422f",
+          "reserve": 9080
+        },
+        "one_endpoint": {
+          "hash": "51990ad9a818bb167852f977ab04a94c596a6f1b5e98fffa80fcf6e5540637fa",
+          "reserve": 8478
+        },
+        "independent": {
+          "hash": "eb107dc4f13e996c39dcc9dea9b72d12a6c8a747361eb2d953950db22f821c9b",
+          "reserve": 8873
+        },
+        "no_outcome": {
+          "hash": "bafa5d9a69f88a9a267057a2ba2f81793e6670cbb1214b13ce9fc7d694cc5312",
+          "reserve": 8934
+        }
+      },
+      "input_sha256": "40512f61ada06690eb4a1534a3c9d241aecba0460c8f18f8aa473e7922379414"
+    },
+    {
+      "case": "9cd6dc7c0af658a87f603b488950f409",
+      "reference_case": "gaia_9cd6dc7c0af658a87f603b488950f409",
+      "events": "public/082.json",
+      "events_sha256": "8745bdcd4912a7ac0e9be69ae7a1014c49710c733bcae092196884d5524e3bfc",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "ddcc3558417bd3ac09da1d025d93ed32629e9eb8b50c6aca831e96ed1a416734",
+          "response": "baf4294d1cd36cafecc09d5c8ed486481dd375e57039de6af81f6623203bf4a7",
+          "tokens": 3189
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "1721c65ed3c0049fc4c7fd26760e620ef78ec681cd46db61bf05a37c9b9dc898",
+          "response": "4a44e3abe84f399716e622532670bcae71d6cf9f74363aabce7dcfb744b0a80e",
+          "tokens": 3423
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "2a54e1ba48b2d7a31fb2bd1c3108927803a1838135d4dead86c2bbad53a51253",
+          "response": "36e9ff17bfe7fd9c3312fd08f362a218f9e9d4d56de8dd676c0f3777d292380b",
+          "tokens": 4398
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "f5e6aa544fce6550773b63785e3a78eba3253c3d469441da54ffcba59ac1e38f",
+          "response": "b5c90dfaf9b21131b062b11715a4320efbf8d417f18999f44e98b62feb1b3db2",
+          "tokens": 4723
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "029877245ccd7395bddcfd53ec5f305411a94602c0f01ec3a0150ede44c988fa",
+          "response": "d7e354bf29648d0b62c7e0fdcd6ee105212730a82fc1c8e2ba0927ad2a1976a5",
+          "tokens": 5692
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "d75412d920df8b96673b8a420922eea8c2cd3755f5cec79c4f5f574cd17e85c3",
+          "response": "a736b06aaca3bdbe6d66f6ca815d164c4f79e0d821e718b8844131370c35a52a",
+          "tokens": 7031
+        }
+      ],
+      "prefix_tokens": 28456,
+      "upstream_final": {
+        "request_hash": "fdc2830714b8f3f78ba02013bfaf2c4c4d18635c05cf4e205a58e8a66a5237cc",
+        "logical_tokens": 5717,
+        "files": {
+          "REQUEST.json": "40c71091ae20182c0ed6afeb5930505cee069b2ca0765cc83706dcb9563a0d8b",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "2d9a000ac8c1f21558fd652247365cc884812d4f882470a3e9d54d7bb7bbd89b",
+          "WIRE_RESPONSE_1.json": "8e87f61ffccf5152a2e24e5ac0601acce3c1a2753951ec22800ab255a3eafb62"
+        }
+      },
+      "eligible": true,
+      "operation": "reclassify",
+      "terminal_visible": true,
+      "requests": {
+        "full": {
+          "hash": "df4179491da91d78f3a7ba7adc051da170c42074ecef709483045619fe71b0ea",
+          "reserve": 9155
+        },
+        "one_endpoint": {
+          "hash": "a34e3093db6f7ae8a4c68d181db3148d66d848db2cd912cfd416ef234b0b9463",
+          "reserve": 7341
+        },
+        "independent": {
+          "hash": "b9b7f21e512379161a49af0946d3e7d049739337f911609873a73e66fa021cb3",
+          "reserve": 8948
+        },
+        "no_outcome": {
+          "hash": "9bcc766fe76ae6c7b06ba1aa48814e7c8801dc5d840b57eb9b2b475a0d0fd656",
+          "reserve": 8978
+        }
+      },
+      "input_sha256": "4c138da862bb769272d33ee124ac44ac2ad695d88b910a82bd7953eb8fbeba15"
+    },
+    {
+      "case": "4514626d62ed350ee7878c03f51bbe68",
+      "reference_case": "gaia_4514626d62ed350ee7878c03f51bbe68",
+      "events": "public/076.json",
+      "events_sha256": "133ce9de5f5f5cdee12a8217d03ec8f1e4f5f7ab1259da1cc8399cdd3cf32d93",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "e53e21ed6e5e20f2265a22261f4a512d929514b035adcec28fd918804640e7a1",
+          "response": "bf1148ec8bb6eaf4466cc422e878f2ba309bfd2d4a36b5101050c7eecef7c963",
+          "tokens": 3937
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "f6809a371c2feed82b6df69052e73cc17ca6d60c0027d22ebfc2081f5aca516d",
+          "response": "d41f79b251b9faf57b8e62680c264b91f9b9f91438ebb5cdac3cd395ece94933",
+          "tokens": 4181
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "c26bf10717a31eafb2760445ffdad8e1604ca6dd1f7912173f82046494a64bf9",
+          "response": "26a59408941db501a44f52261d9535b507f7a1b60797ad0de356cf7519c928d8",
+          "tokens": 3157
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "a742666382bc199133d3cdd694b70301383823aab002f724dbe810478c5ed9d5",
+          "response": "a5bf91211aaf422bb7da7c77b99b78b2dea01574ac64c72875bf3b9de8371d0c",
+          "tokens": 3233
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "ee5d9b9eabb69580e583c7fe4c73769e7046220f0787b46af1994f16a1702728",
+          "response": "529e3525ad1d60d633a9e844e06b23b3330bc56ae1122abd721fdd80bf609c5a",
+          "tokens": 5428
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "a43e2b6cc35b55d76ee3bce3864543e143aee49273490a219d965dbf8e6aed41",
+          "response": "f566ca3dd8770f5968bf10f96b2a3ad02f9a9d29f54de6acf1f448a4847d6e98",
+          "tokens": 5421
+        }
+      ],
+      "prefix_tokens": 25357,
+      "upstream_final": {
+        "request_hash": "e3a96359740eb379c45e5fc16eb54bd018b72a23f8ca9854f9d1a07fe5b814c6",
+        "logical_tokens": 3887,
+        "files": {
+          "REQUEST.json": "820e1b48110dc6c388fc84800b953fcc50fc7ff69cdbee4dd66550d51889f8b3",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "0f0411bd0d10b72ead8067f8020a278eb91d35e3f1bb199149666c0d00a164f9",
+          "WIRE_RESPONSE_1.json": "b77283c5a3409a74613d761b23aaa49c6de2794c6a38271c8bc75dc559bce56c"
+        }
+      },
+      "eligible": true,
+      "operation": "relocate",
+      "terminal_visible": true,
+      "requests": {
+        "full": {
+          "hash": "3378057858a210aa14d3d142a85347a5e1b55db61f3f647166c45948b3d425c5",
+          "reserve": 9294
+        },
+        "one_endpoint": {
+          "hash": "f2d6516b4502e0360b713a1861d8465ff77a9bd7993f5bb09f34df7cd61a663f",
+          "reserve": 8692
+        },
+        "independent": {
+          "hash": "5ea183752cc0e1ae4370d00c860b0d09e17cbc87f9a4aa42af6c9e62eca8d8bf",
+          "reserve": 9087
+        },
+        "no_outcome": {
+          "hash": "651c6db4c258a91e5066e042f1b9e257b5b2c8dddc6f3b4ab73f5e6f6c4404d7",
+          "reserve": 9149
+        }
+      },
+      "input_sha256": "5b1d9cad36db61c1f98281336f76993500d051cfbcd86fafccf8600fd04834b3"
+    },
+    {
+      "case": "6f0ede30602ae3fe2ced3f9fabb008a6",
+      "reference_case": "gaia_6f0ede30602ae3fe2ced3f9fabb008a6",
+      "events": "public/061.json",
+      "events_sha256": "87cd000b84638ae4b6bf2a878343a18084286bcae642ffdbc43decee236a0b0c",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "b2aff952f239bb285cd863d0c2ba4242d442105975d6a52f59424afbaa5243fc",
+          "response": "04813528ca37e17d21ee0447a79b76ac56701ad114f79c9acc78d3a3f69dbc69",
+          "tokens": 3113
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "0f000cbe000c2c4e16bb00a4e895f3bf54250cb1b111801a8f4c9432b89f84af",
+          "response": "c670e78b2897216b4a7ced566d81a2ba3d427d2bbe6ac174872c85c9d23213b3",
+          "tokens": 3409
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "7a7feffc71383992ea5afad1fabb47a4bdf0cbc7ff0a265e352309d1a700fd03",
+          "response": "9db359a3ff63286fca088e23cfb8c27a68d498a192f0ed9cc5693184b5463d22",
+          "tokens": 3851
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "6358a11ac932e61095b916005120edd65f023aed68224106bc0f59a23191feb9",
+          "response": "0a538d2ee8f168ce5a4cf0e294e0d81d1bd063c8c277c93d39a1b0377220a01b",
+          "tokens": 4057
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "432c66ca9ad114bed178a850e14ccbd4864a2c0861f6e70c7a1f211195cc6f21",
+          "response": "deed31c9c925265b6aaa23d46717b0a66d8221c19bf698ccf3e84012c28711d5",
+          "tokens": 4574
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "b7792bc5192abd0195739671db488cbc4810f4223b6bea940688b19360c82013",
+          "response": "8558285aaae045bfbf21afe7e35e28e2b7f7e7484bf492ad31de48e4595d8053",
+          "tokens": 6589
+        }
+      ],
+      "prefix_tokens": 25593,
+      "upstream_final": {
+        "request_hash": "72023d1ee04b09c0279d1cfd037f1c9426b16d16844bae005c092a80a8dd2751",
+        "logical_tokens": 5510,
+        "files": {
+          "REQUEST.json": "81500e8331447bc1b8e6853cb75669d1e338223932ea384b387cac373c1d22fd",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "4b6b5150eafcd50db3f356cd491f73b3af4b21f15788997cf3666efa64894ef9",
+          "WIRE_RESPONSE_1.json": "d9e6401338a5f4dd76295d0429e3da4f9962872b6ecc0bfa3ded4cca33dd363b"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "22350648539ae4ae99cd2ffdeca4f4b6d0161710adeaee32335dc648a3515ac8"
+    },
+    {
+      "case": "75121379e11c550f3ca58e17c972266b",
+      "reference_case": "gaia_75121379e11c550f3ca58e17c972266b",
+      "events": "public/057.json",
+      "events_sha256": "05f444eb2257359025f837284336eaaffed3c24f03577f97412da8e53d7a1c56",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "5c0bd1c671bb1f31d36a0b3630200f56803f225feeae57ffcefc91a0508cc909",
+          "response": "4b07c98d5b17b3372ce73bdd876441d7fe814265dd713ec253431dd657c8dd96",
+          "tokens": 3210
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "1fdbd23caebc3a949c0ae336633b81f1ae64bf7f12300aa8efb6f89f1bb489b6",
+          "response": "e3d265152679defbdaddccf7b4038ddeddd0f50f6d341db4a2d5d2428984495e",
+          "tokens": 3454
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "e54d5d94bebdd406d448ac921d1839209b479b35ba40e27faf54e5e791d8bb5f",
+          "response": "1f610c75fc788f1583823898ec29b7031c72e15a6abf6ea260b79e2459412147",
+          "tokens": 4190
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "6ea3f016169cd982f0594fb5c4eb8b75fc343c3cf854c6a69f2b6605644f748a",
+          "response": "b6ba5668adcd4768e5312e8b48c328efba3f344b83dbe6e32c1808270dce8894",
+          "tokens": 4462
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "9f765e89a0b9ae97509b6d87f5d34b82673683e3c7699d50fdf4ef4d8c8a0235",
+          "response": "b816b701cf9bdd7d9d3c21c64342beb5e6c3d3860c43e6787d0a9b364744e6fb",
+          "tokens": 4703
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "b1539aa0de155085b91c87e5a5750bd22edcb1e40549d821056a78806e90a77b",
+          "response": "ea303677bfef68f4aecb8d0ff19eb98fc1b7599a6eb8c2e3f409e4a6176a4bb1",
+          "tokens": 5783
+        }
+      ],
+      "prefix_tokens": 25802,
+      "upstream_final": {
+        "request_hash": "66e6206b145a759457c1a45261bffd2cfcfaecca9c49da606f6e442b88a4a0bf",
+        "logical_tokens": 4006,
+        "files": {
+          "REQUEST.json": "1336d9d5e97b20c8b475d04c59fe09f909ccea086e853ddbac79594ff662a8bc",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "a4681e62762404c4c09a45dc6f1c4c43fa01bd98e353510f546084aeacbc3e54",
+          "WIRE_RESPONSE_1.json": "9472493dfc7a193caef7d826e6f03b37718e6352e14f2baaf406478f02e461e3"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "d9ad1cad17a37e0fd39a7d241880cb54b65a62aa1f28459e20ce3473e24df473"
+    },
+    {
+      "case": "ae345023ab5e1c09d49c2b2c6e311877",
+      "reference_case": "gaia_ae345023ab5e1c09d49c2b2c6e311877",
+      "events": "public/112.json",
+      "events_sha256": "b31605f17e4e5c9011790dbe7bb62312aad1f68789017d733e7a24d7979b4671",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "18cdcba13ff6f1758cbc618327f8fab32ea2b9d249cdba6c4de6941e6005d6d0",
+          "response": "a5b88d15bb5275676a35627d830c9a514ce4bf47cbad668c4de2aa9498ea185d",
+          "tokens": 3010
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "5344a750cdd8d06c848354755fcf01e9bc83f7c924291040668b24e824a8b62c",
+          "response": "c08918d248e9f7391951148c75005f858f6af97ce739db8a716ad1eef27aea3f",
+          "tokens": 3176
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "ea91add87897c09bca18aa8e1232b12d6019b1bf7a73321d85ad3804f06a1d12",
+          "response": "53602519608cba3a0e7d50f4dae48e7e0ffbd7dc8ee84d734501f16a2094744a",
+          "tokens": 3524
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "59a94c08f7ca38ce1562aa65f3b7a1857752fa3b279386cc8556e18761f6d27d",
+          "response": "678ed4bfc4ba1350d1960aad285737221d75c59bc3f5aa74a29e5d5634e5eaf3",
+          "tokens": 3501
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "812c440abfd5091b37ffe9e3794e2393ca01406900fa130289e6c85de2d0f005",
+          "response": "e3ff2e18c444fa63ba7c50851f4ee740ab82e3349a0e09cb3588eee82997ea23",
+          "tokens": 4786
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "69c09da595511303858d6d25dad57c381fd56f87e98c36f920bb30c426d40e0c",
+          "response": "08fba4906bda63ad24e9307e02f4a1257eb9f3dea48f332e02318b463cd9f622",
+          "tokens": 5812
+        }
+      ],
+      "prefix_tokens": 23809,
+      "upstream_final": {
+        "request_hash": "969cf30fe0f67efdb0333e85e1df981ba50d6d15cfb90a1bb85631854ca5e787",
+        "logical_tokens": 4236,
+        "files": {
+          "REQUEST.json": "bc82b650e25c1441ed8dfeda6966a72931d31606cc70b94961ae5bb22bc90788",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "936bd77271ff99443f05c9e79db97c5272ef239147a91f209147c4b1bb7ca725",
+          "WIRE_RESPONSE_1.json": "adf1db41586cc4960969d7a62928575e1abd3d4b10000c8660e6ae22f65548cd"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "21965c9db2cda6bb74ba59b1e777bb4e8a63a5b3d61f17d0f5f3530e5b555e50"
+    },
+    {
+      "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+      "reference_case": "gaia_3205fa0cb2135fe671bf7cd0e5a26151",
+      "events": "public/030.json",
+      "events_sha256": "dca9d736282ab5b24dc647d4245fab84918d5c6e11871eb829d23939efe7594a",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "8cbd7152cd0e749b21ac9bbff6f4090546ba097745770a6cf50b5a146eca9ea6",
+          "response": "39a8f2008cce3c7a9562d2577d389b65c6498037f40fb10612a2c8685a0d878a",
+          "tokens": 15146
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "99378cbb65ebf21605a789b9742159e823fa905bd8f1a6a0269a47e995fce7db",
+          "response": "36d2cd704e8fad378842e20ad9f10135aab2848a787186f69dce5e06f7f3b87b",
+          "tokens": 15597
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "d85eed1352f6bec60015024f06be72f1f9044f2631a9405654ceff621a00e17f",
+          "response": "c756a7a3744e818271cbba4e314bbbf9698de76250e9ae818db3d6acb973b6e7",
+          "tokens": 12527
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "06a8b862be8cfa6dbe46622a1e183c2712abb8f5d07c334e2367d76b69fc397e",
+          "response": "2cda0c89c8ca1f1df7314ccb69a21efa37c1c3628b0101920a2b186eb92ac2ea",
+          "tokens": 10776
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "3f211415b4f24a147e75a33e1ed9d63d664ccb8d222e1a775596d7c8973f26e0",
+          "response": "bd13344e76c43f901a4b4db26714ec38c7ce3c538effd89850856c456216a539",
+          "tokens": 20425
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "a5b0355a741ca41e84895d63686fb05083b50729ef27b44bfbbca0659a443580",
+          "response": "fe054f567a22eb3a16d4ff2f189b29737368c087672d467a1369bfc572649c6d",
+          "tokens": 17557
+        }
+      ],
+      "prefix_tokens": 92028,
+      "upstream_final": {
+        "request_hash": "5c7a93c9ecb96a41d975a997e468b70641c125c1d04343898b83a5e4291e46b6",
+        "logical_tokens": 10112,
+        "files": {
+          "REQUEST.json": "c15789725bcddb7de7544d6fd91546af5863161288c8a90c09d931109b2bd20c",
+          "RESULT.json": "7e546eb004ba525d08793a8557922cdc28457e2be81cc21ad27bd14197c12051",
+          "api.json": "12f358b45565dcecf70452b9b6a98138c3e93dad71984466dd84a93f142323ac",
+          "WIRE_RESPONSE_1.json": "e2b7fbed187fa8d9ae4d2254b62bdf6fb05e7ee25828cf3a8967ce5846b8a9b1"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "b4092de7293a32494b68a5808411c026ef6a2a19b7447cb2ca9fd3ac14016b6e"
+    },
+    {
+      "case": "387546b0d3e81503bd8d392c6f1b6b25",
+      "reference_case": "gaia_387546b0d3e81503bd8d392c6f1b6b25",
+      "events": "public/066.json",
+      "events_sha256": "1e8e31e03fdb44f4b0a282a79c84fbdaccc8e730c3772d236e31845fcba749c3",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "6857425385b31aa8b0aaf21ab1bd34d64fd4b1e1cd95b3280947503d203890a7",
+          "response": "8b20e8667553d78e051a0af63445ebc01b39d642dbcb2401294f10d5890fec9e",
+          "tokens": 15483
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "90a4dd8a963f17f611664b5e9bcf8468f21d61729760a2996a3b080ce4582974",
+          "response": "01c68be75a6bc4914c263780c31ef8a25a230e3a8ec374a952380d7bd5b10eb2",
+          "tokens": 15930
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "8cf37df4f9197313f5bbad95e168b8ce0c2d2211dcf71d8694c9d328226090ed",
+          "response": "50066fecb67575afd0f51c122fd21c98ef756a4fe25292d4dfcd6037b818c77a",
+          "tokens": 9983
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "5f2eb01a537a4955d34c1a3037b016fbdc1598a52767634b430926c2e8570fbb",
+          "response": "217d87f9b9067339d392bde776a8469a1320e2ba2ccfaec42e8a20f4187fb665",
+          "tokens": 9457
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "aa9bdf4441beab74c88065348b5427836d6a4b5c836a48c957ccc7d4b34a68d4",
+          "response": "a4b2f9a27584093c8bec77d0b407651f14710d9416dd4c3edf19752fb9693d36",
+          "tokens": 18765
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "f2aa8e5371bacf57a640b1036b9f6241e292cebfa0f6785ba1523579528a5768",
+          "response": "8a96085304b874f9acb39b7a22a022c28c4393bc21fdde4bf6a2b609b391bd0f",
+          "tokens": 11305
+        }
+      ],
+      "prefix_tokens": 80923,
+      "upstream_final": {
+        "request_hash": "dd263ce65c5875e2fd6f162c453e2ee718def1e969300b07d3ad208e0f488681",
+        "logical_tokens": 6614,
+        "files": {
+          "REQUEST.json": "86d7a1eb8dd1eb300d3800ff1a80507c766c9d579deb1908ecc203e58ac67d60",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "77383fa932bff71fc37a279322fe0f3e8d724d230164714ca0ea4378ddb06716",
+          "WIRE_RESPONSE_1.json": "017f46de236f8025db2ecf822ba3e0e7d82d210393bcaba3454931baf2ae4e9d"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "be6f355e6829eb6ebc61969a6d581ffacdaca674cbc68673457764c18f180f57"
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "reference_case": "gaia_dcb89b6b049d424caf4c3e5fcd22c84c",
+      "events": "public/021.json",
+      "events_sha256": "fa8e78a14c671400cdfb8993759af2d3a081f52d973971caef5a6faccadb389c",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "3daed28d379aa75b0eb388ca916158e2e40d57e7333eb6a8f7991f8f6949116c",
+          "response": "67d67f8c98651826e7d17c6219d9e573af90391bd235c7b0d427aea6404ccab5",
+          "tokens": 21685
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "ce4881200af490e83d8b19f7ff897563908de468bacb424317d45db4d2c34910",
+          "response": "8c778e4497a988d17e169606bd2f803f126150818afb70fa3b3da2da8578483f",
+          "tokens": 22220
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "19512b6bcb1bb57082deb74c9eaecda249a56a059cc7342eaef20b3769d3c269",
+          "response": "d916ceffe54d0f94269e1715033919db6fc6f1445d3d0abf273c4b98027a5d81",
+          "tokens": 12738
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "f4c81de1b73c643ff691b24aaa9e1485efe86768bcba9e8edf988ace1949efba",
+          "response": "7d6e61e5ac03e0520d76a13f28bb7487f77ea4f01b636f4bc8431c3bb181fbbd",
+          "tokens": 10074
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "596f3cbef5325c62cfe6f976770ac04121c3563512ddf808840c741aa6dd29b6",
+          "response": "c779b2b42df7ba327dbae4048b2769c3353bb61484f5be526c5042da6908f84b",
+          "tokens": 26656
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "49a66c1fd4e8369aeccd39ab965c849471de129575e75bddb5eac9d9e240d590",
+          "response": "06f67a089130de457083e315a7562a26c0bd8fcf313690902c522d3eec7a5fc6",
+          "tokens": 16299
+        }
+      ],
+      "prefix_tokens": 109672,
+      "upstream_final": {
+        "request_hash": "2fc374c2331449a4c5417269340233f9c13ac9ee1e6e44c4bf30beb028886c9f",
+        "logical_tokens": 9038,
+        "files": {
+          "REQUEST.json": "0c13bb7f69c06483031143d7d188c64c505cb5ebcd6a82ff0650ad2f86743963",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "fb20747c882f44dc2253bea38053675815bbbf57c9248baccf17bbc88725e115",
+          "WIRE_RESPONSE_1.json": "67ac47d32d9506fc3318490bfd52c927b8c7fdf83328fdf1ed15963b3abba268"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "ffe38e229c015a3fecb36cc121f03999c059bc82dd712b019f63af8ddaae8be6"
+    },
+    {
+      "case": "d277cf50c742ad43ddf128587f59b363",
+      "reference_case": "gaia_d277cf50c742ad43ddf128587f59b363",
+      "events": "public/031.json",
+      "events_sha256": "2f460e3d0ca9254a69c538bde11545238e50daf2ddc4eafd07c90fe781ba15e7",
+      "prefix": [
+        {
+          "role": "shared_draft",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "12fefbb38909b3b1a3876681b11b8b27f873eb6cda5cbc8da1b07832756483c3",
+          "response": "c6920e935917a4f8e25546be33f04561d8ad0bec7ca52f39ca2a002713f2193c",
+          "tokens": 11186
+        },
+        {
+          "role": "shared_local",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "de6e29b020c0397f6160c01e586d41fc9c122679199577a2fc40155669245a5d",
+          "response": "a6e681895b32d41e1b3ae5ebb264904d60f6c2a2392883c9e9f77b78c5c7d392",
+          "tokens": 11526
+        },
+        {
+          "role": "shared_local",
+          "index": 1,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "97423d17bf276ca7090d015b078a6c2df1ac6a1db904092a7d53cd7b88da7e2c",
+          "response": "781e7117b4a17e4760e649b8d42f613ffa60efa8e0580bbef59028d02e6ad098",
+          "tokens": 8301
+        },
+        {
+          "role": "shared_local",
+          "index": 2,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "d5056c0b6448001a895a74c13020eaf674d9622bbbd09ef817f9ef77bdd0e789",
+          "response": "bacdc1eef613b5d93479c79dbacbe73d67d4792d3ff3f84e8fdc690f61077532",
+          "tokens": 8815
+        },
+        {
+          "role": "full",
+          "index": 0,
+          "origin": "trail_collaborator117_20261117_01",
+          "request": "289a710dd35a199b3fb90e57bc4030c99621572c40f9c1f1cdb5484e601f8ce9",
+          "response": "385dc4ea97cf8717c7319ded9e549e16e7cedfb3d5d360602521b1ed636db3c1",
+          "tokens": 15807
+        },
+        {
+          "role": "full",
+          "index": 1,
+          "origin": "trail_pair_schema117_20261117_01",
+          "request": "ef431b01f3f5b86c86d706db456eeb5d14144724c35c59b46d98ba904e828c09",
+          "response": "f69e2337f9bb5f051c58f2b4e7ca4223e169190148091df07660340fcfbd7c1e",
+          "tokens": 14625
+        }
+      ],
+      "prefix_tokens": 70260,
+      "upstream_final": {
+        "request_hash": "55e5131a53fb19d78faaf1ee1c8d4dd51d2a51e5931216a2d768bbdc536d0b0c",
+        "logical_tokens": 10664,
+        "files": {
+          "REQUEST.json": "1b1204310ac58a77064deaf368e1ef38404bdcdba14419166ba555e9811d28f1",
+          "RESULT.json": "0c8799f0b9c81871cc56016a792c04660ee4836c42cae19ff415a5b5123cb8bd",
+          "api.json": "d7ec02c71cae36aea71f7a55dc71e7fa6e47fa28d2270ade8a0b0e722657d7bb",
+          "WIRE_RESPONSE_1.json": "646ca59ebf3b243d34ba30f8c55fdc4994be08830fbd7fbc81b0ffe413b3e532"
+        }
+      },
+      "eligible": false,
+      "operation": null,
+      "terminal_visible": false,
+      "requests": {},
+      "input_sha256": "6dd52ae829d91a24eb954bdf99833e321bb3828dd69038d5578495bfda5cb13a"
+    }
+  ],
+  "code": {
+    "corex-rsi/scripts/trail_local_contest_20261118/inventory.py": "5cc4b965a5a8316e1a8e98f09c1dc3914b88f6d760f620ce2fb85211a1c5ff8b",
+    "corex-rsi/scripts/trail_local_contest_20261118/policy.py": "fadefa1bb0b58ff1db76660adbc6344e4dbfddd77a59b61b7c308a76c27da40e",
+    "corex-rsi/scripts/trail_local_contest_20261118/run_trial.py": "2822b087e348cc9bdef1bbf4139da04be4fb62b6d368a35caa54f793a34e02ba",
+    "corex-rsi/scripts/trail_local_contest_20261118/score.py": "e9d3109f6f7a7c4ae8df05fc11e203d5a35ecfaa380da4315e4fc8b29eeee62f",
+    "ceri-research/src/trail_bound_source117_20261117/study_bound.py": "0462f7d50144e5ed9681661bc17cbb00fb92eb83ead194471ecc362756ff62a2",
+    "ceri-research/src/trail_collaborator117_20261117/runtime.py": "c205c51062b1d035a1ec5cb6dabdfef1f186449c608b5a3119dca9f6bed7f470",
+    "ceri-research/src/trail_collaborator117_20261117/pair_schema_candidate.py": "1a52b897086bdafe75d97b87e93cfe39c39c0da87567fda114f6e1c92f73b5b7",
+    "ceri-research/src/trail_full148_20261116/common.py": "9a7b8b21a9aaf29ea8f9268fd2f8ef0519b730ba3d7585f9d949f821b87ab573",
+    "ceri-research/src/trail_full148_20261116/transport.py": "a51550202a7301359ad641bba5203f3d9695e2e6c48fc0a3c34681a74ba8c1b1",
+    "ceri-research/src/trail_full148_20261116/score_reference.py": "f231d81cd28f36d913d428607225a04b404606f229934d70ad3e964af60fb3b3"
+  },
+  "history": {
+    "corex-rsi/runs/trail_local_contest117_20261118_01/MANIFEST.json": "fe362cc749fc5385ddff129b2b9e606ab97dba992d4c13ebc04347bb2aada699",
+    "ceri-research/runs/trail_source_region_preview117_20261117_01/PREVIEW.json": "c4b3d837fb8daca74030bbd776762bdcf8f5bca2f02fa545de00419376624812",
+    "ceri-research/runs/trail_pair_schema117_20261117_01/FROZEN.json": "6ec0863b894512e294398466542205f0614e88045541dff60950198ec3a942d4",
+    "ceri-research/runs/trail_pair_schema117_20261117_01/COHORT.json": "e062ef3a708643aacd8518501d98f3a1f03d2dbbbe8c0847e661dce2d7199a20",
+    "ceri-research/runs/trail_pair_schema117_20261117_01/PREDICTIONS.json": "d22a7ec3473c5c4160e81437e2ded7e405ad3e7fff20310e377d2d2a6b8b9304",
+    "ceri-research/runs/trail_pair_schema117_20261117_01/OFFLINE_REPLAY_AUDIT.json": "07fe9a3359edd6e29fc1046cc2fcf5ee6e8b059df34ac35802abfb390b887534",
+    "ceri-research/runs/trail_pair_schema117_20261117_01/HISTORICAL_UNKNOWN_HASHES.json": "206e3e66095e8037d1c531c9fd5129d1c2a2613ff2f58de8bf9824f39a4afe9f",
+    "ceri-research/runs/trail_collaborator117_20261117_01/PREDICTIONS.json": "f8b692c0df1496ea66566bdb944e4dbf21ec2167734b77b39b2e6dead6569fa5"
+  },
+  "primary": "Official mean per-trajectory joint recall over every scheduled task. Compare full versus frozen schema-fixed parent. Original collaborator and pre-final floor are also scored.",
+  "comparisons": "Full versus removal of one direct endpoint observation, explicit causal competition, or independent submitted-answer observation. All share the same nominated pair, A/B ordering, response schema, action space and caps. An identical final body shares its real response. Ineligible tasks use the original verified final call. The previously observed submitted value is not a target answer.",
+  "actions": "One preselected draft record may be replaced by its specialist rival or both retained. Each binary verdict needs a literal visible citation. Uncertain/invalid verdicts keep the pre-final report. New records use the rival's original authorized evidence. Log citations and pair changes separately.",
+  "diagnosis": "After all predictions are sealed, enumerate keep, replace and retain-both for every registered contest. Count genuinely correct incumbents and challengers and compute the best possible macro joint in this fixed action space. This is an oracle coverage diagnostic, not a model score.",
+  "expansion": "Proceed to all other 101 only if full improves mean joint over parent, loses zero prior correct pairs, has no lower weighted F1 or mean pair precision than parent, and is at least tied on joint with each of the three ablations. Remaining tasks and alternative nominations already fixed. Report all four arms even if component benefit is absent.",
+  "exposure": "Previously development-exposed GAIA tasks. The six-call prefix and earlier RSI policy are held fixed per task. One conditional last-call assay, with no learning updates.",
+  "accounting": "Each arm pays for six frozen prefix calls plus one final. Report new DeepSeek receipts separately from logical use, including reused finals. No automatic resends of uncertain requests; bounded four workers.",
+  "actual_cny": null
+}

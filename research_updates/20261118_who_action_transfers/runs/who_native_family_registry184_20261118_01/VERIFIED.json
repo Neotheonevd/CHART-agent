@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "metadata": {
+    "upstream_commit": "1bcbbd96ba563400cededae6189833b8ea59dcae",
+    "upstream_blobs": 184,
+    "raw_task_ids": {
+      "total": 139,
+      "multiplicities": {
+        "1": 94,
+        "2": 45
+      },
+      "overlap": 20,
+      "warm_questions": 45,
+      "evaluation_questions": 114,
+      "evaluation_only_questions": 94,
+      "clean_training_cases": 28,
+      "evaluation_without_warm": 116
+    },
+    "verbatim_question_reference": {
+      "total": 142,
+      "multiplicities": {
+        "1": 100,
+        "2": 42
+      },
+      "overlap": 19,
+      "warm_questions": 46,
+      "evaluation_questions": 115,
+      "evaluation_only_questions": 96,
+      "clean_training_cases": 29,
+      "evaluation_without_warm": 117
+    },
+    "additional_families": [
+      [
+        {
+          "case": "Algorithm-Generated-22",
+          "phase": "evaluation",
+          "wording": "c2d4589f22ccf9b37fab8d6aae7de62df8087b6c2c9b4ef40c4922fb6a269e8e"
+        },
+        {
+          "case": "Hand-Crafted-51",
+          "phase": "evaluation",
+          "wording": "9a28a4157b553066f8037a14cacfb359c92a62b47d8be0b5e3ec40e42c517d76"
+        }
+      ],
+      [
+        {
+          "case": "Algorithm-Generated-41",
+          "phase": "calibration",
+          "wording": "002e9ad977fcec29fab9f87d3629aa2640adee1c2913b9ffdc40875861caeccd"
+        },
+        {
+          "case": "Hand-Crafted-24",
+          "phase": "calibration",
+          "wording": "baea8255a8ec987f6e75b7851d096f8ffe68ac8113732fae9ec8761488a36538"
+        }
+      ],
+      [
+        {
+          "case": "Algorithm-Generated-70",
+          "phase": "evaluation",
+          "wording": "bf62849933d7ab1f87bc9a3a50d1b2c57dc06f367544ee9217be4b82d3fcdfb7"
+        },
+        {
+          "case": "Hand-Crafted-49",
+          "phase": "calibration",
+          "wording": "07ccfe250441635f7e6faf4ae0f6542c7b5eb7e05a407c6ac54470dfb61496e3"
+        }
+      ]
+    ]
+  },
+  "family_sha256": "56d247ac2c8361f4ce9a4b98c80bc67fccdc10bfdbd716f5ad90724bfda161f9",
+  "script_sha256": "e48417775c5ef57c4e54ec0f3ae7766312b0387f8102c9f013c9e22aee69ee3c"
+}

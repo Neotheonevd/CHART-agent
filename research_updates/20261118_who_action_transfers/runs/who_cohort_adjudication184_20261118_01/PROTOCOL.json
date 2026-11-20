@@ -1,0 +1,45 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_adjudication_factors_20261118/cohort.py": "2851a3635feda58092dbc7b3abc200bd21f8968ce0dde31e89c3c3859308de59",
+    "scripts/who_adjudication_factors_20261118/fixed.py": "c2323aadd91ef76f426647858ea300f1615508602402ea404c5f088c428f1067",
+    "scripts/who_adjudication_factors_20261118/contracts.py": "1ffee0e12cb5c4cbca8d8633d021f9fc070158b5669275077cd7fa1f5448f1ea",
+    "scripts/who_grouped_budget_20261118/grouped_trial.py": "975b7545abc2345812bb10d310ccbc9da539a3d1ec76d65e8b5a43cdc09ae1db",
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_review_allocation.py": "f2901ddc66d32863e1c97bd325177beacfbd2a4969b6830ae188c4caecaa90c2",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_cohort_budget.py": "7830df82d388125e3da7d441fd3a104cc64a2c929cb902097bf1f2d0284462d5"
+  },
+  "upstream": {
+    "state_flow": "98d51f5a8d96ec2b8709eed85c26e2ac3b6db7a9078844193ef1aa70ae818b73",
+    "direct_choice": "d377d324cc0265cf7c0e507ffa9f453e1a0e646306a77b814bc965e5175b7479"
+  },
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "reference": "1231cdc4889038764e50cec3957bfd1a89b43ea1abe9c6c2f510402b5da53997",
+  "schedule_reference": "dc5550fb3786fc44899713d7c68015f0f812f399f685018c90b50da0a6e6a354",
+  "arms": [
+    "compact_compare_routed_open",
+    "compact_compare_routed_bypass",
+    "compact_compare_facts_open",
+    "compact_compare_facts_bypass",
+    "compact_separate_routed_open",
+    "compact_separate_routed_bypass",
+    "compact_separate_facts_open",
+    "compact_separate_facts_bypass",
+    "all_separate_routed_open",
+    "all_separate_facts_open",
+    "all_separate_facts_bypass",
+    "all_separate_proof_shortcut"
+  ],
+  "design": "Rebuild the published 83-result budgeted workflow from all raw replies. Each arm keeps the original 48 calibration episodes; after that, change the facts prompt, terminal reviewer routing, and post-return relation gate independently on the original compact review path. In all eight factorial arms, reopened expanded reviews retain their original contract. All arms use the same online planner and original proof-pruning policy before dispatch. Token use, the ordering of reopenings and allowed later calls can change through actual observed replies. Keep terminal source registration enabled for every arm.",
+  "extension": "Also apply separate instructions or admission to expanded reopenings. Run additional true end-to-end arms for separate+routed+open, separate+facts+open and separate+facts+bypass. When an unobserved request is reached, record its digest, stage, case, reservation and prefix, terminate the affected adaptive phase, and withhold the full score. A further distinct deployable condition skips a final call whenever the already validated Reader relation makes an alternative impossible under its bypass-only predicate. It uses no archive-availability lookahead. Scores cannot be inferred across these policies.",
+  "outcome": "Whole-cohort official joint score, physical receipts, gate-specific contrasts and candidate inclusion vs selection. Public developmental data. The restored 83rd success was previously inspected. No new API expense."
+}

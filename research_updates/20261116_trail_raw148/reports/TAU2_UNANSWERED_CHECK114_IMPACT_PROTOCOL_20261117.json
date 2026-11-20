@@ -1,0 +1,20 @@
+{
+  "n": 114,
+  "parent": "F:\\projects\\asi\\ceri-research\\runs\\tau2_full_ceri114_compat_20261117_01",
+  "parent_protocol_sha256": "e4adb15caffc61f2fed8498933ad081b7c5b3bd5e0c49ae6a3ae3ff7d2c3c8e7",
+  "parent_amendment_sha256": "36ab72add4321c69fd873dafc91832cf5ad7033692fffcc10b708f9f88c09b2f",
+  "cohort_sha256": "6d677397192bc734ff03c210e9518a9f1ae1df1b4e551593b9d91fc3ed0afa42",
+  "code": {
+    "src\\tau2_unanswered_impact_v2_20261117\\impact_v2.py": "5b4924dcbced5ef7e4f3faeae0cceef8490b3453448280b158a280c59f35616e",
+    "src\\tau2_unanswered_impact_v2_20261117\\diagnose_state.py": "435771eaaa40d627d9dcd4ec16fb1ce327b01663ca9cc1e6a1c047a20fc3eef8",
+    "src\\tau2_unanswered_check_20261117\\bounded_followup.py": "f91a0ba1b869b94e345a6363fd27fe94f1671a252f1e8fc63b39a8f8a2b8ba91"
+  },
+  "correction": "Same frozen bounded_followup guard. No inference source change after first impact study.",
+  "amendment": "The first offline probe stopped at index113 because identical native trajectories can yield different source final_feedback/switch_examples under the changed next_check function. Record this as a post-task feedback/state difference, not an unknown task outcome or an unchanged learning stream. Keep first source/protocol/partial progress; repeat only offline all114 verification.",
+  "prior_probe_protocol_sha256": "668bcc2f2bccf77fc038d4048d6a7228f1773915fc98d1a43a6110cd51bbe505",
+  "prior_probe_progress_sha256": "91df671b99135bfcc8adbb2dc8a5177ec4218a561cbc1abf4077a73b6895033e",
+  "state": "Each case uses exact original full-learning before-task state; no candidate state is propagated to later cases. Candidate rule remains active through both native rollout and final feedback.",
+  "effect": "Classify native request/action divergence separately from feedback/after-state difference. Only fully identical native/model/evaluator paths may reuse scores. Changed paths remain unknown.",
+  "max_new_model_calls": 0,
+  "score_limit": "Offline path/feedback impact only; not a new independent learning stream or benchmark accuracy."
+}

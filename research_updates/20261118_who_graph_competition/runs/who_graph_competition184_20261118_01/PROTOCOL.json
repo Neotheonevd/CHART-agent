@@ -1,0 +1,51 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_graph_competition_20261118/archive.py": "495696ac20b8715839d7502a374fe58c8a27189494b494f347c26e30f45f584f",
+    "scripts/who_graph_competition_20261118/score.py": "47cf17ee7258a9a21bad5b99ba46c927458166d6d4aa4eebcbfa6269d4174840",
+    "scripts/who_graph_competition_20261118/study.py": "cf63f1c7077e81e586f1dc5b7476d1ac07c08abf498804b93ef7be177ac6821f",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/responsibility_graph.py": "50aec9ccc1d6c11c9aae94bbc74fc6738d3f8e6fac7232673436b8f934b600ec",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/paired_responsibility_read.py": "48276d07d9b95db2e6352572a2832b72642173a733ba86f18124ad20f47992cb",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_responsibility_graph.py": "4a8d5f067454ec1fe545d4a7510f7fcb9fab783f46ba584de43f65930f357e4f"
+  },
+  "previous_code": {
+    "scripts/who_independent_nomination_20261118/score.py": "ab7f08cd7771c7ae2c25e9be239c67b8730f885ec239dedc8c2992dd5545229c",
+    "scripts/who_independent_nomination_20261118/study.py": "b8ef6296427f7bc4b924ab013f0ed2f8f33898f0f46a92fd8a09122df654718e",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/independent_nomination.py": "11e38297fbe70cd811325816667af84ac4a9c987325f335f9598b516b1667de8",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_independent_nomination.py": "1a75efbcc56e8afa498be0fb0a5094ec5cee1fd2b4553cc90542a07d345ed151",
+    "scripts/who_outcome_review_20261118/study.py": "392d5894c52276c2d24a6c158744671eb64e9caf5b91790b0582639768b181c9"
+  },
+  "sources": {
+    "PROTOCOL.json": "9e95e0b8244d97c21bf2eb37c20a51ce3373bfc0f6722b9a86c97c7a4d065dd9",
+    "PROTOCOL_FROZEN.json": "a7fba47202bb897342398eda2721b7a519e9113351b27ef429fe9fe7b73d757a",
+    "COHORT.json": "99f5facc8f4bc395d0abb7f6dff5362fb5e59b8e3c24405a755fe917ffbd2de9",
+    "PREDICTIONS_FROZEN.json": "4ae176e5b9af0aec3c31df4683a90cb798c2b4d135a8547a11f4b13ffd98cd3b",
+    "CACHE_MANIFEST.json": "2f14e8025c956f3e3a01325dee44dc501862f37f08f29560c527c71206a6fd42"
+  },
+  "cohort_sha256": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "nomination_seal": "fb5d1f92a6d58651949e167884f9459dc6518ec3b2a39a601a72adbec265bf84",
+  "arms": [
+    "full",
+    "without_within",
+    "without_nested",
+    "without_local_competition",
+    "old_geometry",
+    "direct_reference",
+    "three_stage",
+    "three_stage_old_geometry",
+    "core_budget",
+    "seed"
+  ],
+  "main": "full versus the exact four-stage outcome-first direct recheck on 184 public development traces. Who, When and Joint with the archived official parser. Matched four post-seed draws in the five variants and direct reference.",
+  "evidence": "For a same-turn used/transformed or reset edge, verify unique physical input spans end before a distinct output state, and the independently supplied edge quote overlaps the output in meaningful original characters. Merge a nested outcome quote only at one unambiguous physical location. No generic same-step state merging.",
+  "competition": "Both nominated steps must have Reader observations. Authored or executed actions require the precise actor and source step, plus the recorded speaker or an explicit embedded signature in its quote. Project aliases and evaluate graph derivability with AND across each edge's inputs and OR between alternative edges. A present reset yields independent source evidence. Select the unique candidate whose actions reach the observed outcome and whose deletion breaks all represented derivations. Otherwise retain the frozen direct judgment (or seed in the three-stage arms). This is a graph intervention, not a real repair.",
+  "removals": "Remove within-turn edges, nested terminal aliases, both geometric changes, or symmetric competition. The latter accepts a source-bound challenger with any active path. Each consumes exactly the same archived model draws as the direct control. Original direct judgment never sees new graph fields.",
+  "prefix": "three_stage and three_stage_old_geometry skip the final model; use the corresponding graph with original seed fallback. core_budget separately checks each requested prefix before opening its reply, at most3 post-seed calls and 200000 tokens including reservation. The archived Reader output limit is 4096. Report the cap exceptions, logical calls and tokens explicitly.",
+  "independent": "Run the authentic independent numbered nomination first under the same three-call/200000-token cap. If a registered nominee differs from the seed, acquire the authentic candidate-blind outcome. If observed, build two matched action windows and up to two downstream recurrence lookups, plus the locked outcome. Remove both rationales from the model-facing packet, shuffle candidates from the public key, give each equal window size. Input permutation must produce an identical Reader body. Use the same original factual Reader and the three-stage graph decision. An unavailable response is an incomplete case; keep every such case in bounds.",
+  "guards": "The new Reader uses the actual DeepSeek JSON request builder, thinking off, temperature omitted, max4096. On a matched COMPLETE response verify request/response/usage and replay it. A physically COMPLETE-invalid Reader means empty facts. Rejected/missing/unknown responses are never manufactured or replaced by a different call.",
+  "score": "Freeze every decision and the complete case ledger before opening responsibility labels. Compute the number of possible joint hits across unavailable independent-pair responses only afterward. Report decisions for the ten newly reachable cases from the previous study descriptively, without using that information at inference.",
+  "new_paid_calls": 0,
+  "actual_historical_billing_cny": null,
+  "previous_public_exposure": true
+}

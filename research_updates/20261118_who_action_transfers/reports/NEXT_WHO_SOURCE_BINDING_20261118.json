@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-18",
+  "upstream": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "research_parent": "133f8efc8f7a1808d5fb2159e9d69139dda3a1c3",
+  "retained": {
+    "study": "who_binding_fallback184_20261118_01",
+    "entry": "scripts/who_binding_fallback_20261118/fallback.py",
+    "function": "run_case",
+    "arm": "early_repair",
+    "n": 184,
+    "actor": 118,
+    "step": 83,
+    "joint": 80,
+    "resource": {
+      "calls": 515,
+      "tokens": 2725222,
+      "resolved": 184,
+      "routes": {
+        "retained": 177,
+        "restore_seed": 1,
+        "local_only": 3,
+        "full": 1,
+        "local_only_then_original_speaker": 2
+      }
+    },
+    "paired_vs_previous": {
+      "wins": [
+        "Algorithm-Generated-40",
+        "Hand-Crafted-50"
+      ],
+      "losses": [],
+      "ties": 182,
+      "exact_p": 0.5
+    },
+    "development_only": true
+  },
+  "studies": {
+    "who_result_origins184_20261118_01": {
+      "joint": {
+        "full": 78,
+        "arithmetic_only": 78,
+        "artifact_only": 78,
+        "credit_calculation": 76,
+        "credit_first_attempt": 78,
+        "without_consumption": 78,
+        "without_diagnosis": 78,
+        "parent": 78,
+        "frozen76": 76
+      }
+    },
+    "who_coordinate_binding184_20261118_01": {
+      "joint": {
+        "full": 79,
+        "local_only": 78,
+        "independent_only": 79,
+        "require_agreement": 78,
+        "step_owner": 79,
+        "restore_seed": 78,
+        "parent": 78,
+        "frozen76": 76
+      }
+    },
+    "who_binding_fallback184_20261118_01": {
+      "joint": {
+        "supported_then_project": 80,
+        "early_repair": 80,
+        "one_read": 80,
+        "projection_only": 79,
+        "no_projection": 79,
+        "parent": 78,
+        "frozen76": 76
+      }
+    }
+  },
+  "benchmark": {
+    "manuscript": "CERI_en_experiment_audited.pdf",
+    "section": "4.2",
+    "sha256": "5a9fabc2f02c1e10462c8629fdc6c659318ce8eca64c28da6808e38e64a16f58",
+    "reported_joint": 79,
+    "n": 184,
+    "earliest_team_frozen_reference": 77,
+    "raw_pairing_available": false
+  },
+  "billing_matchability": {
+    "physical_calls": 677,
+    "inputs": 4765985,
+    "outputs": 268020,
+    "distinct_token_pairs": 667,
+    "bucket_seconds": {
+      "1": {
+        "occupied_utc_buckets": 668,
+        "requests_straddling_a_bucket": 664,
+        "unique_in_reconstructed_export": 677,
+        "ambiguous_in_reconstructed_export": 0
+      },
+      "60": {
+        "occupied_utc_buckets": 36,
+        "requests_straddling_a_bucket": 35,
+        "unique_in_reconstructed_export": 663,
+        "ambiguous_in_reconstructed_export": 14
+      },
+      "3600": {
+        "occupied_utc_buckets": 2,
+        "requests_straddling_a_bucket": 1,
+        "unique_in_reconstructed_export": 663,
+        "ambiguous_in_reconstructed_export": 14
+      },
+      "86400": {
+        "occupied_utc_buckets": 1,
+        "requests_straddling_a_bucket": 0,
+        "unique_in_reconstructed_export": 659,
+        "ambiguous_in_reconstructed_export": 18
+      }
+    },
+    "provider_export_present": false,
+    "verified_payable_cny": null,
+    "new_provider_calls": 0
+  },
+  "new_cost_cny": 0,
+  "historical_billed_cny": null,
+  "limitations": "Post-hoc integration on a previously reused public cohort. Collaborator raw original inputs, responses, billing reconciliation and the fresh matched official evaluation remain open.",
+  "next": "Freeze this policy. Diagnose errors among the source-bound predictions using actual trajectory evidence. Validate any further research revision independently of this inspected public cohort when the formal materials and billing prerequisites are available.",
+  "summary": "Who&When 公开开发集联合正确达到 80/184（43.48%），合作者英文稿第 4.2 节为 79/184（42.93%）。相对我们前一版 78 条为 2 胜、0 负。两条新增命中分别来自恢复截断后缺失的归因、核实原步骤的实际发言人。默认方案在 184 条上独立重放，逻辑调用 515 次，新增服务商调用为零。两个 79 条版本的差异参与了本轮设计，正式同协议新评测仍待完成。"
+}

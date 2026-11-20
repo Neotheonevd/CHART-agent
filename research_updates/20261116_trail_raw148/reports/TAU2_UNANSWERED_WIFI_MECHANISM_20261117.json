@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "model_calls": 0,
+  "original_environment_reward": 0.0,
+  "read_only_environment_reward": 0.0,
+  "observed_wifi_calling": "Wi-Fi Calling is currently turned ON.",
+  "read_and_toggle_environment_reward": 1.0,
+  "toggle_back_environment_reward": 0.0,
+  "toggle_alone_environment_reward": 0.0,
+  "original_tool_responses_exactly_replayed": 22,
+  "material_action_deletions": [
+    {
+      "index": 6,
+      "name": "reset_apn_settings",
+      "requestor": "user",
+      "environment_reward": 0.0
+    },
+    {
+      "index": 7,
+      "name": "reboot_device",
+      "requestor": "user",
+      "environment_reward": 0.0
+    },
+    {
+      "index": 11,
+      "name": "refuel_data",
+      "requestor": "assistant",
+      "environment_reward": 0.0
+    },
+    {
+      "index": 18,
+      "name": "grant_app_permission",
+      "requestor": "user",
+      "environment_reward": 0.0
+    },
+    {
+      "index": 23,
+      "name": "toggle_wifi_calling",
+      "requestor": "user",
+      "environment_reward": 0.0
+    }
+  ],
+  "proposal": {
+    "check": "wifi_calling",
+    "question": "Please check whether Wi-Fi Calling is on or off and tell me the result.",
+    "source_turn": 53,
+    "failed_retest": 53,
+    "fixed_check": "wifi_calling",
+    "policy_evidence": null,
+    "corrected_but_unresolved": [],
+    "learning_target": null
+  },
+  "protocol_sha256": "087cd0063a4aab7fed8721450f5474c68213b838b45f23e11c1de0366c3b47db",
+  "file_pins": {
+    "drop_11.json": "decbfe5835c44ff35670089bd430eab12ca5a9c72e97829b11dacb725e72bc67",
+    "drop_18.json": "b3bdd9467e4e32cc66238de8eb6a99f5b9fc8048307a0597a0f93a110b7ccbd1",
+    "drop_23.json": "e5e8a34b73756ff16ae984cd546f0a88522c312c81bf4af990c00b8732883667",
+    "drop_6.json": "868ef271bb901f4296769744822131c70323c393c595f2545cc6d1ec5f651828",
+    "drop_7.json": "26152e880cf1eeff5e0c09c7453ca9856a46bd50dc8af335e9a7519b5f9949a7",
+    "PROTOCOL.json": "087cd0063a4aab7fed8721450f5474c68213b838b45f23e11c1de0366c3b47db",
+    "read_and_toggle.json": "e19f48fea002de692158d7eeec2713a48e24e1655c4eb055e20adcd5fcd99e7c",
+    "read_only.json": "279e7fc1c8a02f5e4ff18f77d121f5fe3cdb480ca633ae30452f2ef227121037",
+    "recorded.json": "6c55f717866f830e37e859654e1ed8c1d6958d7a07230a9e8c906aebb027400f",
+    "toggle_alone_from_initial.json": "30f13343af31660bd33fa8868e50371f3b6dc569c446c891f27ebe6850f9b4cd",
+    "toggle_back_on.json": "c45d5c16addbaee2c30ed0227077d1784f44f152c601ddfdd430252d27c2a61f"
+  },
+  "limit": "Environmental dependency experiment; not an agent-generated continuation, new task accuracy, automatic repair performance, or evidence that learning alone caused the original failure."
+}

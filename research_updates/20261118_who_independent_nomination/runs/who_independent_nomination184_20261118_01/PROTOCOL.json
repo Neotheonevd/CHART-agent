@@ -1,0 +1,41 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_independent_nomination_20261118/score.py": "ab7f08cd7771c7ae2c25e9be239c67b8730f885ec239dedc8c2992dd5545229c",
+    "scripts/who_independent_nomination_20261118/study.py": "b8ef6296427f7bc4b924ab013f0ed2f8f33898f0f46a92fd8a09122df654718e",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/independent_nomination.py": "11e38297fbe70cd811325816667af84ac4a9c987325f335f9598b516b1667de8",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_independent_nomination.py": "1a75efbcc56e8afa498be0fb0a5094ec5cee1fd2b4553cc90542a07d345ed151",
+    "scripts/who_outcome_review_20261118/study.py": "392d5894c52276c2d24a6c158744671eb64e9caf5b91790b0582639768b181c9"
+  },
+  "sources": {
+    "runs/who_indexed_full184_20261116_01/COHORT.json": "e7f91d202cb9b6d055dcca3f2b9600fcc659e4690505e24bf532a9d89d9a5270",
+    "runs/who_indexed_full184_20261116_01/PROTOCOL.json": "a9990ee3c4bd480dddd86fbaafc0dd61b8b8976cc159c9efe285e67bd602564a",
+    "runs/who_indexed_full184_20261116_01/PROTOCOL_FROZEN.json": "3b76f59a4f8efbd9e32eeaf436575569e6b930121b8fdd6768f7f7c546a8788e",
+    "runs/who_indexed_full184_20261116_01/PREDICTIONS_FROZEN.json": "cfd6ec2d5f58fe6ec1a08cff94a1cf560ebbf4b0ab4d5e901e0a6bdd7c2098cd",
+    "runs/who_official_full184_20261116_01/COHORT.json": "2b6d9db71c71e109b27ec7a7f38f8adda1a74136614bd39faf5296de9d1b15d2",
+    "runs/who_official_full184_20261116_01/PROTOCOL.json": "cd527611161b4b18b043608e03a8034dae890e99d70d8685f4fd2f656c8aae71",
+    "runs/who_official_full184_20261116_01/PROTOCOL_FROZEN.json": "1ffbdfbb5bcb7e6aa6db211080c0dcf63385ef3f326fee8315814a92106ba0da",
+    "runs/who_official_full184_20261116_01/PREDICTIONS_FROZEN.json": "79b91c895d12c9951320c265873b6223245e74466205c9372ce2acee755e4197"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "terminal_plan_sha256": "fdb0150ac23f441eed8f80db0ec30abec4ad1752545b2bf95fe5703f5224aeeb",
+  "reference_scores_sha256": "8e69a0a3d8762b648e60820c8912fbd96cf5215d9a918d7d3e459e07d1990314",
+  "arms": [
+    "full",
+    "without_new_candidate",
+    "without_action_evidence",
+    "without_corroboration"
+  ],
+  "independent_model": "deepseek-flash; plain text, thinking disabled, omitted temperature, output1024",
+  "conditional_model": "deepseek-flash; JSON, thinking disabled, temperature0, output2048",
+  "scope": "All184 previously exposed public cases. A single complete invalid frozen seed stays unresolved.",
+  "design": "First replay the compact conditional proposer. Then independently regenerate the official numbered full-trajectory request. If its registered agent+step differs from both seed and proposal, attempt the unnumbered original official query as a second independent witness. Neither plain-text request sees the seed or the conditional proposal.",
+  "decision": "Adopt the independent nomination only if the conditional proposal or the separately obtained original-text nomination agrees on the registered agent and step, and at least one agreeing rationale has a quoted source span, distinctive identifier, or four-token phrase at that exact event. Submit the actual source span via native ReadCheckpoint; otherwise retain the seed.",
+  "removals": "without_new_candidate only accepts an agreement with the conditional proposal; without_action_evidence still registers a neutral displayed event span but drops the rationale-overlap test; without_corroboration accepts a single source-linked independent nomination. All four use exactly the same acquisition schedule and charges.",
+  "budget": "One inherited seed, at most three post-seed calls, at most 200000 post-seed tokens with conservative reservation before every query. When the numbered full trace does not fit, use the frozen compact terminal-review path with its identical already charged proposer. Skip an unaffordable unnumbered witness. Never consume a cached answer to an unadmitted request.",
+  "primary": "Full Joint on184 vs the 73/184 compact terminal-review reference and paired component removals. Also report prior136 evaluation split, cost including seeds, source binding and candidate-set coverage. Pool coverage is a post-label diagnostic upper bound, never an inference rule.",
+  "sampling": "Exact historical responses, not independent new random samples. Protocol differences between source methods reported.",
+  "new_api_calls": 0,
+  "actual_historical_cost_cny": null
+}

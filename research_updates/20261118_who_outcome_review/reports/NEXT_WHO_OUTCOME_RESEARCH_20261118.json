@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-18",
+  "upstream_main": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "goal_active": true,
+  "no_live_job": true,
+  "new_deepseek_calls": 0,
+  "current_candidate": {
+    "study": "runs/who_outcome_review184_20261118_01",
+    "all_joint": 73,
+    "n": 184,
+    "no_terminal_requirement": 70,
+    "replace_triggered_local_comparison": 71,
+    "fixed_previous_facts": 72,
+    "prior_learned": 73,
+    "wins_losses_vs_prior_learned": [6, 6],
+    "logical_calls": 707,
+    "logical_tokens": 3507731
+  },
+  "factorial": {
+    "study": "runs/who_multistage_review184_20261118_01",
+    "arms_all_joint": [73, 73, 73, 71],
+    "arms_evaluation_joint": [57, 57, 57, 55],
+    "calibration": 48,
+    "evaluation": 136
+  },
+  "unrestricted": {
+    "study": "runs/who_unrestricted_review184_20261118_01",
+    "known_joint": 59,
+    "completed_paths": 156,
+    "missing_true_final_responses": 28,
+    "missing_with_either_allowed_answer_correct": 20,
+    "conditional_joint_bounds": [59, 79],
+    "measured_full_joint": null
+  },
+  "historical_collaborator_reported": 79,
+  "historical_raw_case_alignment": false,
+  "next": "Freeze and test an independent candidate nomination using the original numbered plain-text model replies alongside the structured seed and conditional proposer. Measure genuine new source-registered steps, the changed proposal set, and matched full-cohort decisions. Keep the current case labels out of nomination and adjudication.",
+  "outstanding": "Independent samples and real symmetric graph scoring, separate planner and component experience ablations at live protocol parity, alignment of collaborator raw inputs and invoice reconciliation remain open."
+}

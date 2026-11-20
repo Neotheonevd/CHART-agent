@@ -1,0 +1,26 @@
+{
+  "n": 184,
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "code": {
+    "scripts/who_binding_fallback_20261118/fallback_trial.py": "ab4e1534da52b49ea892e228c94e6a3db0c01798babf10c2c1f4764fe7e7ca7a",
+    "scripts/who_binding_fallback_20261118/fallback.py": "3498511b43952a9d6ae1b9083c8a2278310c9af655849bbc6085fd0d09def930",
+    "scripts/who_coordinate_binding_20261118/binding_trial.py": "229e0243b94a76edd51446956c7768a077da68116412fce02640f6f978f48b32",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/coordinate_binding.py": "a7ffa9a4e32962c6a839dc6a4cc1bdc6bbad366dde17b065e86422fa1b5ea71b"
+  },
+  "arms": [
+    "supported_then_project",
+    "early_repair",
+    "one_read",
+    "projection_only",
+    "no_projection",
+    "parent",
+    "frozen76"
+  ],
+  "prior": "46868ac55ff708ef165f349544b9d83045a622dc6f4437992f794891ba92cc7b",
+  "prior_audit": "fbb30a4c197d58548d951d9feaa488a6d51b76f602b621fb27d057f43096f8ad",
+  "primary": "early_repair against the preceding full 79/184 policy and the frozen 78/184 reference. All 184 cases, official joint plus marginals, paired results and realized per-case resources.",
+  "policy": "Retain every authenticated pair. For a known step with a speaker conflict prefer a source-supported local alternative; if unavailable, read the speaker from that exact step. For a missing answer reuse a valid, text-supported initial diagnosis when available. Otherwise recover using budgeted independent historical model views. An unbound or truncated pair alone cannot establish responsibility.",
+  "contrasts": "Compare the same projection after an unrestricted corroboration attempt, use just the first independent view in the economical policy, project known steps alone, or drop final projection. Every actual request must be a member of the earlier admissible per-case receipt sequence.",
+  "exposure": "Post-hoc exploratory design. The two previous 79/184 conditions improved different cases in this same public development cohort. Their discordances were inspected before specifying this policy. The decision rule reads only source availability, speaker binding and model evidence, with no case list or correctness input. The old evaluation suffix has previously been inspected.",
+  "controls": "Freeze predictions before applying the evaluator. Reopen each of the three final policies separately from the original seed and model receipts. Labels never enter a read, routing or registration decision."
+}

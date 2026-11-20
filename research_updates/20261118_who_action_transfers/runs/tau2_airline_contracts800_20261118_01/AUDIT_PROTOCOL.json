@@ -1,0 +1,11 @@
+{
+  "script_sha256": "7a08fdd5049b48b760d3e98113e48f292d931e36957e7340828e4ce5c478657c",
+  "scores_sha256": "82a04cec89bb515b86a396d9858e527b2612e4aa9a2b474c3fd41f1e8380b239",
+  "frozen_predictions_sha256": "5bca5d853f0800e702858472e37409661c695b05140fff2c03ccf92286522442",
+  "native_hashes": {
+    "src/tau2/evaluator/evaluator.py": "cb737f2c2646a4fa75b6134bc13a4174da7b8e74a9a7db8aeeccb876b5ae808a",
+    "src/tau2/evaluator/evaluator_communicate.py": "9b29797302320b8b233348d3ffa399b2e0c4460f1ee88463794152c82c3ed3b4"
+  },
+  "scope": "Post hoc check of two native reward components after observing paired database results. Reconstruct the golden state once per native task from its evaluation actions and initial state, separated from the candidate. Independently regenerate state for every archived action sequence and compare all unmodified tool returns in canonical form. Compute the native CommunicateEvaluator on the fixed assistant utterances for all 800. Check the archived total before crediting any paired change. Add last attempted write on each of the same 43 flagged dialogues as an equal-activation control; this control uses hindsight on which dialogues the primary rule flagged.",
+  "inference": "Historical tool arguments and utterances after the removed action are held fixed. Also report the subset in which every subsequent native tool return is unchanged. These are offline outcomes, not new interactive agent episodes."
+}

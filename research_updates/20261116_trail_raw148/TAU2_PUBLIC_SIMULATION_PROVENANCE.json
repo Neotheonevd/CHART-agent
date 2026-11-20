@@ -1,0 +1,58 @@
+{
+  "passed": true,
+  "official_repository": "https://github.com/sierra-research/tau2-bench",
+  "official_commit": "40f46d3540dc95aca145ddecb0464fdd9a1e8c15",
+  "source_files": {
+    "README.md": {
+      "git_blob": "9f90276ef40184fb02bd5c7e32b4baa7f615c307",
+      "sha256": "41433654807fa2642f2d6e3990aa669c63bbdfa542e523aad2f383dc8bc789eb",
+      "official_url": "https://github.com/sierra-research/tau2-bench/blob/40f46d3540dc95aca145ddecb0464fdd9a1e8c15/README.md"
+    },
+    "data/tau2/domains/telecom/db.toml": {
+      "git_blob": "6c8a639d85896a049a5daf87332107a840a55aac",
+      "sha256": "562d647ef9d7df8df91eafd8ee76036e707c8f9e32aaedc4a7fde06975aea2c0",
+      "official_url": "https://github.com/sierra-research/tau2-bench/blob/40f46d3540dc95aca145ddecb0464fdd9a1e8c15/data/tau2/domains/telecom/db.toml"
+    },
+    "data/tau2/domains/telecom/user_db.toml": {
+      "git_blob": "1def9a98eabf1d4a5fc95a67387ec294f56196d8",
+      "sha256": "4886107ea0c16f8e16d74bef91cfb557de61822afe9361f5a9b241806aea2e4c",
+      "official_url": "https://github.com/sierra-research/tau2-bench/blob/40f46d3540dc95aca145ddecb0464fdd9a1e8c15/data/tau2/domains/telecom/user_db.toml"
+    },
+    "data/tau2/domains/telecom/tasks.json": {
+      "git_blob": "87b904294c773f6f937777e375179d0343b4f541",
+      "sha256": "192a2c143b3b512c37c3775fdf6c5040c33717388620c38b140c731dc6153cd7",
+      "official_url": "https://github.com/sierra-research/tau2-bench/blob/40f46d3540dc95aca145ddecb0464fdd9a1e8c15/data/tau2/domains/telecom/tasks.json"
+    },
+    "src/tau2/domains/telecom/utils.py": {
+      "git_blob": "5f444347376bf4b8aa3a457d00d2cc76bcea7c23",
+      "sha256": "ee7b5bb9ba813e4ccb16b610afe16b7eab4b858ee4cebcb86fca7336b474535d",
+      "official_url": "https://github.com/sierra-research/tau2-bench/blob/40f46d3540dc95aca145ddecb0464fdd9a1e8c15/src/tau2/domains/telecom/utils.py"
+    }
+  },
+  "cases": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "original_official_task_equal": true,
+      "customer_identity_records_matching_public_simulation_fixture": 1
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "original_official_task_equal": true,
+      "customer_identity_records_matching_public_simulation_fixture": 1
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "original_official_task_equal": true,
+      "customer_identity_records_matching_public_simulation_fixture": 1
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "original_official_task_equal": true,
+      "customer_identity_records_matching_public_simulation_fixture": 1
+    }
+  ],
+  "context": "Official README defines this as a simulation framework. Local db, user_db and tasks exactly match official public Git blobs. Customer identity literals in all four planned requests match the public simulation fixture. Native environment/evaluator replays already verified these as generated benchmark simulations, not external customer records.",
+  "authorized_use": "User explicitly authorized official public data and DeepSeek evaluation, no monetary cap. This is the same approved endpoint/model and synthetic benchmark dataset; no user personal files or private customer database is an input.",
+  "previous_rejection": "Auto-review considered simulated customer attributes possibly private. This provenance check was completed before a renewed approval review; no rejected command ran.",
+  "started": false
+}

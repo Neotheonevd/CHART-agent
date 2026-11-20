@@ -1,0 +1,85 @@
+{
+  "status": "audited_development_results",
+  "goal_active": true,
+  "no_live_job": true,
+  "live_handles": [],
+  "as_of": "2026-11-18",
+  "main_checked": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1",
+  "previous_published": "e042bee7e99a0e4d166fb5bf3f127ad4455c36bd",
+  "root": "F:\\projects\\asi\\ceri-research",
+  "who": {
+    "run": "runs\\who_evidence_routing184_20261118_01",
+    "compact": 72,
+    "routing": 73,
+    "always_expanded": 72,
+    "learning_removed": 71,
+    "train_n": 48,
+    "evaluation_n": 136,
+    "evaluation_learned": 57,
+    "evaluation_removal": 55,
+    "heldout_wins": 4,
+    "heldout_losses": 2,
+    "reported_external": 79,
+    "external_raw_aligned": false,
+    "fixed_two_route_union_upper_bound": 76,
+    "shared_responses": true,
+    "new_api_calls": 0,
+    "score_sha256": "3e0e7a45ef156d4b65a354d38290a10bc6cde6f5c90b55d6506cbd29ba8a45b4",
+    "symmetric_model_score": null,
+    "symmetric_preflight": "runs\\who_decisive_pair_preflight184_20261118_01",
+    "planned_changed_cases": 171
+  },
+  "tau2": {
+    "original_full": 113,
+    "full_own_state": 114,
+    "full_own_state_n": 114,
+    "frozen_own_state": 97,
+    "frozen_own_state_n": 97,
+    "matched_pairs": 97,
+    "remaining_frozen": 17,
+    "conditional_ablation": {
+      "full": 114,
+      "no_permission_facts": 113,
+      "no_unanswered_followup": 114,
+      "no_progress_guard": 112,
+      "no_permission_action": 113
+    },
+    "cap_stops_without_native_ALL": 2,
+    "recovery": "runs\\tau2_chronological_checkpoint_recovery97_20261118_01",
+    "extension": "runs\\tau2_chronological_offline_extension_20261118_01",
+    "original_paired_run": "runs\\tau2_chronological114_live_20261117_01",
+    "extension_result_sha256": "01271570bf503aaa25a53dec9dcb20070163086436fc3bf889230505b57f89c0",
+    "first_missing_control_request": {
+      "index": 97,
+      "case": "task_39958e0a3cf3e793",
+      "reason": "offline_absent_response",
+      "request_sha256": "fc41ba8c113699d9d11a3a4af0d345c89e87f7120db10bfdcda05107848278e4",
+      "role": "agent",
+      "reservation": 40003,
+      "received_historical_calls": 22,
+      "dispatched": false
+    },
+    "reported95_aligned": false
+  },
+  "trail": {
+    "n": 117,
+    "local_joint": 0.223899580950863,
+    "reproduced_source_joint": 0.22176282881411083,
+    "reported_paper_percent": 22.33
+  },
+  "accounting": {
+    "since_previous_commit_calls": 622,
+    "since_previous_commit_tokens": 4263306,
+    "this_resumed_turn_calls": 0,
+    "unknown": 0,
+    "actual_cost_cny": null
+  },
+  "next_who": "Evaluate the frozen anonymous pair Reader and Judger with real responses. Equal-budget independent graph and local competition removals, richer RSI, additional stable comparisons remain.",
+  "next_tau2": "Retain the114 completed chronological full paths and verified97 pairs. Continue the never-dispatched control request from case index97 under the governing live-evaluation authorization; do not resample completed full arms.",
+  "publication": {
+    "base_commit": "e042bee7e99a0e4d166fb5bf3f127ad4455c36bd",
+    "branch": "codex/trail-raw148-research-20261116",
+    "pr": "https://github.com/Neotheonevd/corex-rsi/pull/1"
+  }
+}

@@ -1,0 +1,3106 @@
+{
+  "n": 117,
+  "pilot_n": 16,
+  "counts": {
+    "eligible": 55,
+    "eligible_in_frozen_pilot": 6,
+    "both_operations_available": 8,
+    "relocate_available": 31,
+    "reclassify_available": 32
+  },
+  "selection_seed": "two-readings-one-local-contest-v1",
+  "new_model_calls": 0,
+  "source_preview_sha256": "c4b3d837fb8daca74030bbd776762bdcf8f5bca2f02fa545de00419376624812",
+  "code_sha256": "5cc4b965a5a8316e1a8e98f09c1dc3914b88f6d760f620ce2fb85211a1c5ff8b",
+  "scope": "Input-side inventory for the final judging call on development data. The incumbent is a draft prediction available before that call. No outcome labels, correct-pair files or final model outputs enter the inventory. One hash-selected contest at most per case. Counts describe opportunities, not accuracy.",
+  "study": "A contest requires an existing draft pair, a distinct specialist alternative, two reciprocally linked exact quotes, a comparison at an endpoint, and an explicit edge on those endpoints. Keep, replace or retain both can be tested in the final call. Preserve the six identical prior calls; give every final-call variant the same output and total-token limits. Compare both quoted endpoints with one endpoint, and explicit competition with a final call reading the same evidence without that instruction. Include all cases, record old hits lost and new false positives, and report the official joint score. No paid comparison has been made by this registration.",
+  "cases": [
+    {
+      "case": "88c63c780aba1f23c3c5345aa340d7e2",
+      "pilot": false,
+      "request_sha256": "cd0b95d5ab1928801bab060b29409be6707b796bd1d9bc0c87becfc18284bd73",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "9e67afe0ff4eca1558073c2e5cfbf876",
+      "pilot": true,
+      "request_sha256": "c8f49ecf16c6686cc5ed89aa800cb2f2b460d8e80018a59ac61f002b4a75c50a",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "edf008f6fbc74e7d",
+          "Tool-related"
+        ],
+        "challenger": [
+          "8781d3678528261b",
+          "Tool-related"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c6",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "edf008f6fbc74e7d",
+          "target": "8781d3678528261b",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "8781d3678528261b",
+              "sha256": "bc9609f25428702ff545c38520eb8cafd386cc915d3de5f2071c6736f8cab22c",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "edf008f6fbc74e7d",
+              "sha256": "8fa5ab1ea3191a9d1f88a53e8a6aba5f7b846ca9cac6808ab2eff12e6af60c75",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "b810534e7915119254ea6977a72493ae",
+      "pilot": false,
+      "request_sha256": "5734fc0c52d2f178389f440630c6b605985ee841f4ea334d5e47ad452964fa0f",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "75a59b98bacd237a",
+          "Instruction Non-compliance"
+        ],
+        "challenger": [
+          "75a59b98bacd237a",
+          "Incorrect Problem Identification"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e1",
+          "relation": "propagates",
+          "source": "7a0754540697d4ad",
+          "target": "75a59b98bacd237a",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "7a0754540697d4ad",
+              "sha256": "83525249224681b95ec9d91be5729ad751aec9e6d2e56923ba34bfc793394fe6",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "75a59b98bacd237a",
+              "sha256": "f10183b375fd569d67db0d65efa4737a0bed3f93989f5aff08af377461c73862",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "672d36d8ecc4816738433c75136eb99d",
+      "pilot": false,
+      "request_sha256": "8a1442df45d02e98dfeffb37c79170acdd7a6063521359dda840310229e987b8",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "59365b27641e501d105b0e8f5e7c5af7",
+      "pilot": false,
+      "request_sha256": "d44fe683840c6252e133597d7f0a1b740ad1e3fbb5c80fb67c1992000076da78",
+      "eligible": 2,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "64eb31013e3f698d",
+          "Tool Output Misinterpretation"
+        ],
+        "challenger": [
+          "64eb31013e3f698d",
+          "Language-only"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c9",
+          "edge": "e8",
+          "relation": "propagates",
+          "source": "64eb31013e3f698d",
+          "target": "f315708a3a5ef3d3",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "f315708a3a5ef3d3",
+              "sha256": "a81c4ab7d1b24690f09d724ef060d7db58ac1be0db162693a1b8e61f1101e420",
+              "fields": [
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "64eb31013e3f698d",
+              "sha256": "4967048bf344f3fa311a760ded53e5a89a4221cfc3784d772024eb8ae7187ac0",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "512475a321c616e45337da3575f6a185",
+      "pilot": false,
+      "request_sha256": "4507a17111092cb4ee833d012541b8290a2cb9f1c45a1cd4266bf809e6e6dd72",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "aa76e85e274bb7187a186c5ed9c90b43",
+      "pilot": false,
+      "request_sha256": "ed8de337fc59bc298ad014ede37529042d091b239170580550a01996fcb37b4f",
+      "eligible": 1,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "5faaf0a474225a6d",
+          "Formatting Errors"
+        ],
+        "challenger": [
+          "5faaf0a474225a6d",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e0",
+          "relation": "repeated",
+          "source": "5faaf0a474225a6d",
+          "target": "8da9dce6290008a1",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "5faaf0a474225a6d",
+              "sha256": "05be6ff6b83565ac119028950c402d67ee9725e0d054372487e7eb4e7ff303cf",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "8da9dce6290008a1",
+              "sha256": "53d597011658657f27ac9b2724c122f88d33c73c64a394790053774c1d6dc5b6",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "915d2c66879657f694f88e0ed6f02cf5",
+      "pilot": false,
+      "request_sha256": "04a3fc6f68ca80c1c3a63f9ee433dbcb1a0d7d15669bce6fbf797628e7e2593f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "fcdcb46c7df316b571138b53bd3c822a",
+      "pilot": false,
+      "request_sha256": "771d3a2a9a6d6000f970a62f63e6064ab7b0bfc4266c356349a7f542496c3807",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "880f73f67c2b5bd4",
+          "Tool-related"
+        ],
+        "challenger": [
+          "27ab32d73b5deaad",
+          "Tool-related"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "880f73f67c2b5bd4",
+          "target": "27ab32d73b5deaad",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "27ab32d73b5deaad",
+              "sha256": "f8860a3c243c77b4d1ee5c48f37bb56b75eb17977ea8a0eb2833ceee14bc4a72",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "880f73f67c2b5bd4",
+              "sha256": "c045fd9bdf4a583f6e4691c218e313cec6d2be6f66e61c9404ba174bef6c6bc8",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "3f05ba33cd4ae18ccba6db9a5749c16f",
+      "pilot": false,
+      "request_sha256": "b1564dc8cefcbd35914c9cba45df0128e04dc1c1e7e8748ed489b51b9dc79362",
+      "eligible": 4,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "e2bb029a8ae930b7",
+          "Tool-related"
+        ],
+        "challenger": [
+          "e2bb029a8ae930b7",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "0f84af88a0e1ca6a",
+          "target": "e2bb029a8ae930b7",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "e2bb029a8ae930b7",
+              "sha256": "dc62691f26a627bcd65dc38ff689e7afd8e5146bf6677a64f01ac50b9a8384c5",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "0f84af88a0e1ca6a",
+              "sha256": "d584f11d32530a44b8be628f2ddcccf7a1cb13bd09ee31aa4072a02afa07d855",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "3637c5845140adbf29c565923c20e94d",
+      "pilot": false,
+      "request_sha256": "1d8ccc29c6f9b4c96a2043c3d500c546c9045023b0fb8ace576b4e6731b2efe5",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "5dc4cf8d5175f2782f46265456998d39",
+      "pilot": false,
+      "request_sha256": "3aae3ba04214dc06a30b24e2fcc3fd1779f008aad05724e439a10205eca27f82",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "bc9c8f8dc13a51d0cd6762bd325ab17e",
+      "pilot": false,
+      "request_sha256": "333015989ec06806aeb7ca1af176fc7db0ddc36bc5d66a0826d3c8b706ef9c21",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "41b597524173272503073a0799ac523c",
+      "pilot": false,
+      "request_sha256": "4937b4e0414a486c7b2aaaa20d2c4c2bb9d2be1ffd5440c8ef4869d414798c70",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "f2de3b74884dc2312bb0fbf7c9867a9c",
+      "pilot": false,
+      "request_sha256": "bc42864741fbfc99656d36d99b7a74eb3c919088035596e12ffdf55eb7be518a",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "e6ebe916d0045c57",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "318b6be237033592",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "318b6be237033592",
+          "target": "e6ebe916d0045c57",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "318b6be237033592",
+              "sha256": "98d491c8c768c0c71eb8dd542c276914f90c0cfb4b45078822306954deb2031a",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "e6ebe916d0045c57",
+              "sha256": "663589c825073c8c1ce9f9f1fd0d227df4969a455aecce5c3d209ab57ac95aa4",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "0035f455b3ff2295167a844f04d85d34",
+      "pilot": false,
+      "request_sha256": "4cab10ffff573ffb7d829929fdc1aae552e680890b4317a7e13db78966252765",
+      "eligible": 5,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "2f5bc0fdc71c99df",
+          "Tool Selection Errors"
+        ],
+        "challenger": [
+          "2f5bc0fdc71c99df",
+          "Tool-related"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "2f5bc0fdc71c99df",
+          "target": "bc20feefb97e11e5",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "2f5bc0fdc71c99df",
+              "sha256": "395e7dedee2cd854728103751305b9beb78e90405b4d89c3a08f95fa3cdfd32c",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "bc20feefb97e11e5",
+              "sha256": "a5a424a42bee5d09fd0f7a3a9a86e5f97963fb3278e86c34748acd35713b6755",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "860f9d45f2e50bfecb190bb26eff1f32",
+      "pilot": false,
+      "request_sha256": "9a7ffbc999c094d4835f8339d64bc1b080ce5e35e9d3b02d6dd65a1489f647c7",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "f04b425c107f7b972209528a46c407d9",
+      "pilot": false,
+      "request_sha256": "d8762206ccd976ad472c44981289f9db007f34973c7a4e2e82b31c4de16d2eea",
+      "eligible": 2,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "983bb8ef7929be6d",
+          "Tool Output Misinterpretation"
+        ],
+        "challenger": [
+          "983bb8ef7929be6d",
+          "Incorrect Problem Identification"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c7",
+          "edge": "e6",
+          "relation": "propagates",
+          "source": "983bb8ef7929be6d",
+          "target": "cbd8bc77ae06b689",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "cbd8bc77ae06b689",
+              "sha256": "ae430d2a9fd1def498c3557b144d5e086fe82a62bf375a16e1debbf67838f3c1",
+              "fields": [
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "983bb8ef7929be6d",
+              "sha256": "455679254aad6a19ad4640ecf3600e0c564a416ef0aff12626ca597823ead7b7",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "dbc070b918d4a052c0b686081408fb52",
+      "pilot": false,
+      "request_sha256": "3b885a849d0042d81bb8d9d0c1d75301db7a2634af0b221e54811ab7642949a1",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "0b053dba529c87ee",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "dcd9f5685b16dd5c",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "dcd9f5685b16dd5c",
+          "target": "0b053dba529c87ee",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "dcd9f5685b16dd5c",
+              "sha256": "2e06627d52b0359961165f476b8b1f45af4672d50893d7503ffd8025c618fe59",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "0b053dba529c87ee",
+              "sha256": "db6d4083c105feb4588cc7ff92cb3fbd7b6eef2ff2bf04922dec6cee8eacf007",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "b1f9b9baefa4c69d1d848e35c130e29d",
+      "pilot": false,
+      "request_sha256": "dc49e58832826ed45de6ac012095dc01b72539b27ade88d1efb7c83c1dd2d5a1",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "21f0c6c8d76ac61f4388f36ddffe1c38",
+      "pilot": false,
+      "request_sha256": "ff3f934b26067e77e2b71c49bd36bf5b6724d90c90301d5a4e39677c236e4c24",
+      "eligible": 5,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "fd709b4e03149813",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "fd709b4e03149813",
+          "Incorrect Problem Identification"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c7",
+          "edge": "e6",
+          "relation": "propagates",
+          "source": "fd709b4e03149813",
+          "target": "35a89cb5cf0c62c2",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "35a89cb5cf0c62c2",
+              "sha256": "767821bc3615689f6ddec7d0cd6b37519384c119a02b24e915e8efb1fabe6e75",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "fd709b4e03149813",
+              "sha256": "0bc84237436bdab1fa5a6996821f17d3dfa399cb431671b9f3a9c62d8ed8fd2c",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "pilot": true,
+      "request_sha256": "db28d72beb0c486b9d5a8184e4ec30e6f4fdb33560119bf09bb620ca52c631b9",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "3215fc75e81bdb73706a4fb37b66427f",
+      "pilot": false,
+      "request_sha256": "2cb017d9f1c87482915008bf0a895dfb5ed05f343b695f98c7f614628ec82d30",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "ee939c276d2bdab808593f5121c52faf",
+      "pilot": false,
+      "request_sha256": "c4e1fa3a838d436756ec95648153da627aecd1ca1fefefcd8855365048a13183",
+      "eligible": 4,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "5d9e67d2719b3b2c",
+          "Formatting Errors"
+        ],
+        "challenger": [
+          "d00d362f01711c73",
+          "Formatting Errors"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c0",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "5d9e67d2719b3b2c",
+          "target": "d00d362f01711c73",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "5d9e67d2719b3b2c",
+              "sha256": "3c8a769243736abbddea644e4a1dca3930e60e55c5ca69905114698552910ff4",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "d00d362f01711c73",
+              "sha256": "706caefe6344453b118d6777cee8f57dec71add38a21f024c6fca3a93100609a",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "f84e4dfe98f92d8d39a1e00115cd77df",
+      "pilot": false,
+      "request_sha256": "e94d3418625ba144f5c32c38b7b643901ebf3a910fc5494f36139ad0c59a1e5f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "5b5a35053775cbf29701c171e6675853",
+      "pilot": false,
+      "request_sha256": "340fcc867dc4db6b32407b80a86b6aea00221f073fbca6ae5d41e6ba9f994707",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "a041b8d88e3fedcc7d387da328f8a3b4",
+      "pilot": false,
+      "request_sha256": "4e0d99c5a4f95e0ec470aba2673e10874766fc2bb1241b09bcd30dc2a757404b",
+      "eligible": 1,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "335fdb1addd36029",
+          "Language-only"
+        ],
+        "challenger": [
+          "335fdb1addd36029",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c6",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "335fdb1addd36029",
+          "target": "480bae7bc7e0e83c",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "480bae7bc7e0e83c",
+              "sha256": "54a09610b8173f1077c999a1f5642cb8c65c72ca4ad50c082e32172f555481ee",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "335fdb1addd36029",
+              "sha256": "46cd16d59d2d491b178584371669d738b86977525f1b459deec01ccee1506864",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "f39aec9b8a61fd2aaed5849cc00bc165",
+      "pilot": false,
+      "request_sha256": "ec0249176085aa32243967ea519184e7336d8a87161a148fd5834b6f59432ceb",
+      "eligible": 2,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "319b2ed911c389e7",
+          "Task Orchestration"
+        ],
+        "challenger": [
+          "319b2ed911c389e7",
+          "Instruction Non-compliance"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c5",
+          "edge": "e3",
+          "relation": "propagates",
+          "source": "70aa07c93404e3e1",
+          "target": "319b2ed911c389e7",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "70aa07c93404e3e1",
+              "sha256": "4227d42305b61eab97df7d973eadb7d3a0e75145626a4df9509a7e3e46f597d1",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "319b2ed911c389e7",
+              "sha256": "079e5b6f3c67dde265a4d8226aa64237bc9be4f1ebf8b168a4fe641d347926ca",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "08be1639c58e086cf0bb8c269039973d",
+      "pilot": false,
+      "request_sha256": "e7049e5b9c50a78f7d43ac1a9fb5792a1c055b1e550e27a3caa39872a1d20a55",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "4c79c8ba0cf1e8fcb1c408d53016c560",
+      "pilot": false,
+      "request_sha256": "f8a8090096073d2f7a7ee2a068009c03352762b9adc91b59b97a8e9aac722fc8",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "1813f4090bc6e14d",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "ebb20734fd244edb",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e1",
+          "relation": "propagates",
+          "source": "ebb20734fd244edb",
+          "target": "1813f4090bc6e14d",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "ebb20734fd244edb",
+              "sha256": "60d4c5f1ac203ca779f3105d19ad44dd51c7ba14c5cea6c2e841b93dfb63fd1e",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "1813f4090bc6e14d",
+              "sha256": "db6d4083c105feb4588cc7ff92cb3fbd7b6eef2ff2bf04922dec6cee8eacf007",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+      "pilot": true,
+      "request_sha256": "fe05f18fdb305b06ae78fd6fdd06ce1fd7bddd135581f6baaa789a85cec9ca0a",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "d277cf50c742ad43ddf128587f59b363",
+      "pilot": true,
+      "request_sha256": "ae1a724571144e1d70793d825bc3202a6053f4d28fd543be399c6fc4836a86de",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "7bf0addde339e4cac9dd3b772232a7e0",
+      "pilot": false,
+      "request_sha256": "e613e3413aee77f5430a94dbaa70271add79841386290e302294a6e8b0a8421f",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "58b698eb28a43e98",
+          "Tool Selection Errors"
+        ],
+        "challenger": [
+          "58b698eb28a43e98",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "94aeac7638b3455f",
+          "target": "58b698eb28a43e98",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "94aeac7638b3455f",
+              "sha256": "5590d5c87a079db282607677135ac39a7b0908deb44bffc74c0cfaf02d35c274",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "58b698eb28a43e98",
+              "sha256": "11e7d46aad42ea1cf367fc24ce89f6d4aadfe316df204163531dd9f0f6b8e559",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "5bbd1534b199c57861f55b58be9949a0",
+      "pilot": false,
+      "request_sha256": "6c46cd1e653ead5ef79b37e0b4e1d8f8732e9104f98266c562d63d2cba4b354d",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "pilot": true,
+      "request_sha256": "4cea59d974d1acda6fccedb167f1696a0518f9a462d38a60f5c6ff42b48cd44c",
+      "eligible": 2,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "7e847f033df5c13c",
+          "Resource Abuse"
+        ],
+        "challenger": [
+          "c60505371bc5058d",
+          "Resource Abuse"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c0",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "c60505371bc5058d",
+          "target": "7e847f033df5c13c",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "c60505371bc5058d",
+              "sha256": "26c0497d31dfcb98700d7f950e3d95bf8231fb3498a9b868995bac66efbbc17a",
+              "fields": [
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "7e847f033df5c13c",
+              "sha256": "6098b9c8697639c7f252dfca3a1f4727c6138e4b683d8f222e095ee637e0eda0",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "63ac9e03bf750e58eecbc5b148d8d215",
+      "pilot": false,
+      "request_sha256": "070211b374b2269fcef5708cf00fa4b3ef1d12c82474be4780e30ebc048e0a0a",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "b93b2145c5e2022c56bc2a50d5e94d8a",
+      "pilot": false,
+      "request_sha256": "7b1731ba192645c57f3ffa9ec43736ae971da2b06a070f0720196e0f8a0918dc",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "2713fa0aa73f0c5a8b480f026c21a547",
+      "pilot": false,
+      "request_sha256": "2e5007f7d0f5d0ff4af6a3d3505496e02399545494d9a33cd655163856fc9c77",
+      "eligible": 9,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "f84f4bfbb36d8ee9",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "f84f4bfbb36d8ee9",
+          "Incorrect Problem Identification"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c9",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "78df3bcc79a77e21",
+          "target": "f84f4bfbb36d8ee9",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "78df3bcc79a77e21",
+              "sha256": "d36d135c71d300ac13bdba600cc0b8923f610d61fe66a1f721bbc7c35607db2f",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "f84f4bfbb36d8ee9",
+              "sha256": "8489a39bae3bbac785d8b26cc37d79175ad78167ef6d33d553bc36c238c3b764",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "cbefff615c15f4de61bd0ffd1ce97d2e",
+      "pilot": false,
+      "request_sha256": "9ee219354ac9bb8f00b202d1f2ca0d259591aaa7c2ffce5da4f2269a5df20c91",
+      "eligible": 1,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "545940b193d2a95c",
+          "Instruction Non-compliance"
+        ],
+        "challenger": [
+          "545940b193d2a95c",
+          "Language-only"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c6",
+          "edge": "e4",
+          "relation": "propagates",
+          "source": "7008d0134dc02150",
+          "target": "545940b193d2a95c",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "7008d0134dc02150",
+              "sha256": "2c0ea4b8cf5dbf8b11e0da482c81fbf5cf7a56d80ee89dd3024983bba5742e78",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "545940b193d2a95c",
+              "sha256": "3511b85af45be572a6e6e07bc883aa67c1f196b4589f7ad2c74ba8ebadd219e1",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "85c14ced5177cdad83f1f1f898a1c6c7",
+      "pilot": false,
+      "request_sha256": "daf1ab6a9ba4970cb08473ce2bfeaeff2768aabe192ada0cb17b34ea874d24b5",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "a5c2947f441d65edf60131463fb79999",
+      "pilot": false,
+      "request_sha256": "011a57b329d5529766f600c8b813d1640e987ff0636066902057e59b2e353d39",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "4a9437630657982e",
+          "Language-only"
+        ],
+        "challenger": [
+          "b87336d3f71df1ec",
+          "Language-only"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c12",
+          "edge": "e6",
+          "relation": "propagates",
+          "source": "4a9437630657982e",
+          "target": "b87336d3f71df1ec",
+          "quotes": [
+            {
+              "handle": "q6",
+              "span": "b87336d3f71df1ec",
+              "sha256": "2432f985a56ea9d52e50eacd83af36f6dcbd9591698ef243d1ced00000199736",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q7",
+              "span": "4a9437630657982e",
+              "sha256": "69443192431e5e8564b7a9363519b38d3106127c9438d7fa5a4af53466a932eb",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "25c8275651013fe8398ef0f735eb0912",
+      "pilot": false,
+      "request_sha256": "c88c4a8a2d2e3d7d8116655b3d22cc6f8ad1c18e7df3b30d4a725bc976e2b4df",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "01c5727165fc43899b3b594b9bef5f19",
+      "pilot": false,
+      "request_sha256": "fa305009d01bd7e7b9d31f0e813ad3cc94180eddc50b7b42f0ab545bdb65f47e",
+      "eligible": 2,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "c6a0305dc5f5140a",
+          "Poor Information Retrieval"
+        ],
+        "challenger": [
+          "51ab8d2268386a19",
+          "Poor Information Retrieval"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e2",
+          "relation": "repeated",
+          "source": "c6a0305dc5f5140a",
+          "target": "51ab8d2268386a19",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "51ab8d2268386a19",
+              "sha256": "cae9536f01fdfa82d9c739f063fc33a5bb52bb10500292565a82a94f19eb0213",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "c6a0305dc5f5140a",
+              "sha256": "38bebcbc108b4ea9fa38a9263971f4b0ce7fcce9283e3f687f45049c87b30673",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "0adc4f3b99d9564d32811e913cc9d248",
+      "pilot": false,
+      "request_sha256": "d07750d390798c8226da4b757653070e95b001181b2b459aa85af568e0ae3a94",
+      "eligible": 2,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "e0e4d8934c019e6d",
+          "Language-only"
+        ],
+        "challenger": [
+          "32ac0cb6aaa074ff",
+          "Language-only"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "e0e4d8934c019e6d",
+          "target": "32ac0cb6aaa074ff",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "e0e4d8934c019e6d",
+              "sha256": "b4fe5ff0ffe6333f76a353320680ace9c391dfe0102d7a4d35c47fb3536c9c15",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "32ac0cb6aaa074ff",
+              "sha256": "9e4533bd26a3c705c5a0d6fbb3a69ff5eda34321612b75574d260ad6c5104171",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "d9a8dff7edce2d1b15ed4769886d9a2a",
+      "pilot": false,
+      "request_sha256": "14c03dc84043d6252ccea3f35c96887ef5a3c0b5d2e9b4f5ac65779a4da1c0f6",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "53dba4241b22d5039c9c119871c7c8b4",
+      "pilot": false,
+      "request_sha256": "b8eb73dedd42becfd406d47d7a6d0dd31b0b68c57ca1d17d06355556953f1955",
+      "eligible": 1,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "6957689e94027467",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "6957689e94027467",
+          "Instruction Non-compliance"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "71917e6623f58908",
+          "target": "6957689e94027467",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "6957689e94027467",
+              "sha256": "6ea595ab42cb7f2f8c6bceeefacd52f198c1163808fcad8983405d9d5e3e0d56",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "71917e6623f58908",
+              "sha256": "990af9df16acbaa27c8041ce437e018ad1f766f450eb3b349def69e179996c8c",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "4a8d094e92433f1ba1da21f602c417d9",
+      "pilot": false,
+      "request_sha256": "3cc72fd548dc41e2dc2d1e1a869e758bcc4a21f8f8db594417eeda3c365986d9",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "f0b66c0a0eca729d",
+          "Tool-related"
+        ],
+        "challenger": [
+          "f0b66c0a0eca729d",
+          "Instruction Non-compliance"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "f0b66c0a0eca729d",
+          "target": "b68066469807ba3d",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "f0b66c0a0eca729d",
+              "sha256": "eaea171cf59112cb329cb2b9661a2d2668d104784ed4f128aa78fe7d9916180d",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "b68066469807ba3d",
+              "sha256": "f1713450dfc26b464f83349ba079fb27d16a6098eda610f85b2161887a0a6fa3",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "041b7f9c8c76c2ca1a8e67c6769267c3",
+      "pilot": false,
+      "request_sha256": "a07c8d87528fd8f89825efffaa367c29413476a3b424a36bb80258cd3f9f6027",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "102c2ef52e979972",
+          "Tool Selection Errors"
+        ],
+        "challenger": [
+          "fb10fb02e8732571",
+          "Tool Selection Errors"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c0",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "fb10fb02e8732571",
+          "target": "102c2ef52e979972",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "fb10fb02e8732571",
+              "sha256": "713df05f9666f014e8fbc39823b78f074bdcf37bcadb2b81bdb94b7ca7d8de39",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "102c2ef52e979972",
+              "sha256": "1af2057b4e68d4295b7226e6a190f88f48d3907d8736ef63705f3e93368bb07a",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "ea313eef484bb042ddb079771359c8e6",
+      "pilot": false,
+      "request_sha256": "4373b68b5c7895280cf2327657086eec881e2ba1e8182907230f2a86b98ecb0f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "f5a297c9b9bc74ca0b1060b1c4c99c0f",
+      "pilot": false,
+      "request_sha256": "813da4525501b65752e58de4b5e5fd529b1cec5e3cbdb209ce460925cdcc214f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "a99faf782e8ad4d5f1ccdfcb7e143b9a",
+      "pilot": false,
+      "request_sha256": "7e9770d5f9939918a1957d3bafc02dc8ea6098797f31c2c7ac2f07083142b812",
+      "eligible": 4,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "36cc14732f96d6b4",
+          "Formatting Errors"
+        ],
+        "challenger": [
+          "f5a520c0147e35d7",
+          "Formatting Errors"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e2",
+          "relation": "repeated",
+          "source": "36cc14732f96d6b4",
+          "target": "f5a520c0147e35d7",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "f5a520c0147e35d7",
+              "sha256": "be4bf7ac72d251e338fbd5fff67a8b0eee7bddc23f108a43b09130f72c125f32",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "36cc14732f96d6b4",
+              "sha256": "f28e2c77a409b48f58dcd06edf668cc2dad4f40ce345d8d4508472c647e3e847",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "pilot": true,
+      "request_sha256": "70a5989a7226533e1aa319996732fecdffb305f17bad4517f1d64ea5b5b42957",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "6d5b91f06e5a7377d4798be65fe46e97",
+      "pilot": false,
+      "request_sha256": "edc71b3cc6d7d5ad4cfcb1e7aac19057cd13868886d932fa7266c9783f3592a7",
+      "eligible": 4,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "b45d97829b561069",
+          "Formatting Errors"
+        ],
+        "challenger": [
+          "b45d97829b561069",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e1",
+          "relation": "propagates",
+          "source": "430e63282bf8add7",
+          "target": "b45d97829b561069",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "430e63282bf8add7",
+              "sha256": "8b735060684f269498825ad33dc99bd53aa7e2730428cc34a86fd813a4bfbe44",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "b45d97829b561069",
+              "sha256": "c22c9ff04ebc089b5760828ab448c6924a9b33c2ae05a5ab049d96d79e5fc338",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "f75d18151ad96809e922a80ebe2a171e",
+      "pilot": false,
+      "request_sha256": "2f0590aa391d13ba820df409e8244eda100c619e04d93820d1123fa0a63874bd",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "b7b3b0e50359d7db",
+          "Instruction Non-compliance"
+        ],
+        "challenger": [
+          "35fc965cd8dd2d4d",
+          "Instruction Non-compliance"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "35fc965cd8dd2d4d",
+          "target": "b7b3b0e50359d7db",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "b7b3b0e50359d7db",
+              "sha256": "a2be039b8a4e4739123b43a713cb85ee02e2fccfee0dbb16513ee2c7b5fd7884",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "35fc965cd8dd2d4d",
+              "sha256": "e006df95db4e2f67f0e37278e0fc0a1e4bfd2f1cef7f06a7b707446a575aff61",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "d857dc7d137db732306e97c3820652bd",
+      "pilot": false,
+      "request_sha256": "26700f4a207e1761f2278d15e8a2f95bfa69abb87a36818d4efcd3a852d17b11",
+      "eligible": 15,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "4c47aafe8e7e66f4",
+          "Tool-related"
+        ],
+        "challenger": [
+          "4c47aafe8e7e66f4",
+          "Formatting Errors"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "a3426c8b1eaa5d7f",
+          "target": "4c47aafe8e7e66f4",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "a3426c8b1eaa5d7f",
+              "sha256": "3e0eef96b468df780ec795c86260184ba2ce6fb4e09a83154daf105ce818698e",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "4c47aafe8e7e66f4",
+              "sha256": "9517a63d202f151634cacbada4f05e1fb093acf7718bf4e20ce538ad30cd65e3",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "5a6c51d59f870513c68745e2e0f9269f",
+      "pilot": false,
+      "request_sha256": "3cf9bac0488d8c64aafdeb3e7c81a706a4146262df8264669fdfc5f5aa2d0cd2",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "62df2a06b647ca730391602dbf62f843",
+      "pilot": true,
+      "request_sha256": "85bdc7e8b3d650067da7c853ed3cbf1ca10d6728387a328c10a0d08a7f278471",
+      "eligible": 3,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "8e793822591b8b4b",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "8e793822591b8b4b",
+          "Tool-related"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "89cfb6cfabe0d392",
+          "target": "8e793822591b8b4b",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "89cfb6cfabe0d392",
+              "sha256": "ff2c555e8daa9c025e8fff158046045df01df4938b460301856f001437b0a709",
+              "fields": [
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "8e793822591b8b4b",
+              "sha256": "ec4408b4094b305967a67bae05146fbab06bf2909a8f9160fd621e4ccaf71426",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "75121379e11c550f3ca58e17c972266b",
+      "pilot": true,
+      "request_sha256": "1800a88a6849520eacdb8945ca1402b71f43641151d34598e0e8a146c31fd4e1",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "18efa24e637b9423f34180d1f2041d3e",
+      "pilot": true,
+      "request_sha256": "750652c8212aa5603c8ffdc8ebd4b150943f093a0d82c72bc9233d6202d7677d",
+      "eligible": 1,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "39ba44d0e0e24cec",
+          "Formatting Errors"
+        ],
+        "challenger": [
+          "39ba44d0e0e24cec",
+          "Tool-related"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "39ba44d0e0e24cec",
+          "target": "37e22d664e20f75b",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "37e22d664e20f75b",
+              "sha256": "562f3a9eeb5782862d293d47402d0268151fd72f5a339a66c4187486974190c6",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "39ba44d0e0e24cec",
+              "sha256": "6d53f730f5ec2a7a7723c64e0b0d7aed61b8409970f4d90058ccd8180b65254a",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "a4af6c6d200e6d19d7f24e1d1d688188",
+      "pilot": false,
+      "request_sha256": "36e4aab6cc281ba0eb1ee046bdbc545d870785c1db33b4080e6fbb219a72dbbf",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "c60ad8608dd94271a6c6805eedfa26a8",
+      "pilot": false,
+      "request_sha256": "82194fb9a9dcf045ae341f394eb1492eca2924e5ee4159489b3f9563208fe75f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "6f0ede30602ae3fe2ced3f9fabb008a6",
+      "pilot": true,
+      "request_sha256": "b2fd37a806ce3a167b5796bacfb6ae29781844ee2dceec525accf012917e599f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "ee9335fbe7329b273a8d922bd3f73b84",
+      "pilot": false,
+      "request_sha256": "919eecae6633a0d40355d62a586fbb329dbed011887b9261e595bf25df458bfc",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "772605f0794b0fa96bc942a8a7736571",
+      "pilot": false,
+      "request_sha256": "358843ef5ba1c8b74220cfa499b589a12c6d72129c6a6c83455262a789c315c8",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "3fdc58c33c5c3f7f",
+          "Poor Information Retrieval"
+        ],
+        "challenger": [
+          "3fdc58c33c5c3f7f",
+          "Resource Abuse"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c6",
+          "edge": "e4",
+          "relation": "repeated",
+          "source": "e1c5c6258dccdb75",
+          "target": "3fdc58c33c5c3f7f",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "e1c5c6258dccdb75",
+              "sha256": "0c4eb17130d81b19453da8f470200ed43ddfca79222dfe213223118acc0da1c1",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "3fdc58c33c5c3f7f",
+              "sha256": "187fa24688a55d7d3a63716f9bdf2e198babb4077d7f01ab1626304384c15985",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "0242ca2533fac5b8b604a9060b3e15d6",
+      "pilot": false,
+      "request_sha256": "793b2afe3e4333ab0e528fb9716ee71b4ff3118f5b79657cc9ed071241c1ed0a",
+      "eligible": 12,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "6eeda98d187843e9",
+          "Incorrect Problem Identification"
+        ],
+        "challenger": [
+          "6eeda98d187843e9",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "beb81b0a2e14f5bc",
+          "target": "6eeda98d187843e9",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "beb81b0a2e14f5bc",
+              "sha256": "4c3311b666c39686094f9435a895dfa9b02973ff006ff871e7538e6ccebb45ba",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "6eeda98d187843e9",
+              "sha256": "803d1a1d2a15f375a52a1d84e3d40152f96f0eaf784580ca67b16b6d1a883fc7",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "396b6aa1ab86eb2e20d27582eb5eebd9",
+      "pilot": false,
+      "request_sha256": "99c17081658c0b1c5a47491cfd18a3d2691d10b6ab1c948659b4754bbd2487cf",
+      "eligible": 3,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "b493dedd77162520",
+          "Resource Abuse"
+        ],
+        "challenger": [
+          "b493dedd77162520",
+          "Formatting Errors"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e3",
+          "relation": "repeated",
+          "source": "03e1520c8a9cb436",
+          "target": "b493dedd77162520",
+          "quotes": [
+            {
+              "handle": "q6",
+              "span": "b493dedd77162520",
+              "sha256": "f28e2c77a409b48f58dcd06edf668cc2dad4f40ce345d8d4508472c647e3e847",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q7",
+              "span": "03e1520c8a9cb436",
+              "sha256": "9da92c6b2878e523429f2288e55e553e1cb0b65a01ca84f689d75162eb46d54f",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "387546b0d3e81503bd8d392c6f1b6b25",
+      "pilot": true,
+      "request_sha256": "c400b57fbe5bfc0d7e6011453807435722117e57a0eed32f2d02558a93013724",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "27a6c5ebc3311542156fdde857a0035f",
+      "pilot": false,
+      "request_sha256": "f1c4b7b53ed513f5199ead9fcde2feb3f0fa7efd00ef46afa5479050e50d2796",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "3acaa3150977e199eddb95c64f2ada2e",
+      "pilot": false,
+      "request_sha256": "d96d5f62664d4b4565a20a6dd52a3f19b11c99c4882b93de48e5f5cb6152b347",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "0f7835a775576d05",
+          "Language-only"
+        ],
+        "challenger": [
+          "deb68332ba7156d4",
+          "Language-only"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c12",
+          "edge": "e5",
+          "relation": "propagates",
+          "source": "0f7835a775576d05",
+          "target": "deb68332ba7156d4",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "deb68332ba7156d4",
+              "sha256": "1c1c52b4d909abf1d1354eaeee6d8484b6ec9bb999a2280fcf7bb943e6b87e29",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "0f7835a775576d05",
+              "sha256": "1613a83dda6d44753115d8850de95d44d2f9512b75c258776342e1355892aa84",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "2cb6924caac94b32d2bf4b40bdf4ab51",
+      "pilot": false,
+      "request_sha256": "d32c5f7ae45408ac1c265d4604a35b411948ac2a0e6205503bb98f31b401315e",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "0140b3f657eddf76ca82f72c49ac8e58",
+      "pilot": false,
+      "request_sha256": "a782f41eb36290909926f4ffbd18810a3bf9c5dc2668866e0d8f7cc6916ad976",
+      "eligible": 3,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "c61d5bf1a2e2908d",
+          "Poor Information Retrieval"
+        ],
+        "challenger": [
+          "40965fa603bb5de2",
+          "Poor Information Retrieval"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "c61d5bf1a2e2908d",
+          "target": "40965fa603bb5de2",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "c61d5bf1a2e2908d",
+              "sha256": "23219ad33368a293d8ff521392972f1517c954cebd360b567487eeb3324b3010",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "40965fa603bb5de2",
+              "sha256": "a7ffbcf23a45efdcbb4bf5a2e6473c75c573db0a862729063471adec98d5b374",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "6cc6dc35a28bbed6cfd873756094bc16",
+      "pilot": false,
+      "request_sha256": "25de941921b58df2002f0e2ce08dda10b8bef903cf27eb384704202c74b9804f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "a96c6811716c0473b86a23321db79c34",
+      "pilot": false,
+      "request_sha256": "ce5a26e45a8bd1ce79bcc1b9bf80d23f84e83945958c54e7fdbed03b356bb372",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "a32806e19bac45a34d3712ccc433ec9d",
+      "pilot": false,
+      "request_sha256": "9121f6a4796511bab3cb9f0225c467be19edc4c988dd31619d492fa12111e748",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "f9db3720190db110",
+          "Poor Information Retrieval"
+        ],
+        "challenger": [
+          "f9db3720190db110",
+          "Formatting Errors"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c0",
+          "edge": "e0",
+          "relation": "repeated",
+          "source": "f9db3720190db110",
+          "target": "6dc9c89e699ae34f",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "f9db3720190db110",
+              "sha256": "6a64add87c96a4cec2e41834d9004ee78f1b4c01b8cac32c096beda0567543e3",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "6dc9c89e699ae34f",
+              "sha256": "5a0c2da56bc249ade8e201dffbb602f8542c003ae4ead1d75a8ab3a0495e68cd",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "e7d5dd0d36db95a40a4fbe258edd0aba",
+      "pilot": false,
+      "request_sha256": "397c17c585b73e3b6c6b6c598ad504d90a32e3cb5ef9d92a18e005affe84dc35",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "cac8b6b2d84841d9a5177e399f0595b4",
+      "pilot": false,
+      "request_sha256": "0a1eee055d61c96561c1287aeb867c309bcd8885e0be6e40fb5d179788970e95",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "4514626d62ed350ee7878c03f51bbe68",
+      "pilot": true,
+      "request_sha256": "0f881636bb4df0ebbaf6d949ae77521e23258c915c2ec895da7e11c21a4f1a08",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "209e08c99311db29",
+          "Instruction Non-compliance"
+        ],
+        "challenger": [
+          "09d8bb5901a88eec",
+          "Instruction Non-compliance"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "09d8bb5901a88eec",
+          "target": "209e08c99311db29",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "09d8bb5901a88eec",
+              "sha256": "8ce5fc0d1cc687ef82b537e3c58b9364112a72c3df510915ec614ae0f2aaa3f8",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "209e08c99311db29",
+              "sha256": "40b6fbc78fd871d9543ddcab0c1d88ffbf59c4d6cb9e67c142b96ac71fa0c039",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "d2868d12880a41ad5ed1fb3bb39159d5",
+      "pilot": false,
+      "request_sha256": "935f91593908cf72db061d2856071dea475d908bf0d954222fea39a947f1b0b8",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "6e64c2e543327a7c2f2ce3d26ced94d1",
+      "pilot": false,
+      "request_sha256": "9861edb9f7d1767b6f1c8bf5582fe21c5eeedc9f80a9114b8bd1fc46fdc1dc11",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "912feeb84a135c09",
+          "Tool-related"
+        ],
+        "challenger": [
+          "e399aa27e024a138",
+          "Tool-related"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c0",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "e399aa27e024a138",
+          "target": "912feeb84a135c09",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "e399aa27e024a138",
+              "sha256": "9517a63d202f151634cacbada4f05e1fb093acf7718bf4e20ce538ad30cd65e3",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "912feeb84a135c09",
+              "sha256": "41960c2932531364445540671a5b85ea1a6d2c392f23638a0b98e0bbaea25afe",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "911e853f02d03e976dbf0c16f653ab57",
+      "pilot": false,
+      "request_sha256": "cb5c061f30f13b413bdfe949c0bb1bffde525ee4a8718f3a6b45b18c5670eeda",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "9b37ea0b7c905284",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "413b6414163ffe50",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c5",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "413b6414163ffe50",
+          "target": "9b37ea0b7c905284",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "413b6414163ffe50",
+              "sha256": "26deec75951c34b8c66725e0af89218b9b8c6397150073cf50f86c12b5cf9359",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "9b37ea0b7c905284",
+              "sha256": "820278a1d1817790f06c62eef8908db6c686fc2224159d8ae45951e6b522dce7",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "4ae16319f0de44a7d1e84595b41ae08d",
+      "pilot": false,
+      "request_sha256": "22c718c3f50fed30145e759bebf69294f339e792eedb54a39c4ed0c86587e28c",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "2c77a8feec544cc61a00a387ad792a13",
+      "pilot": false,
+      "request_sha256": "4652592f4805220eeed40a70b03fdb12e70d9835d905248f2b9dc75fd39ee3bd",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "2962cf167c0233a0",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "80e65adf9d2f5c9c",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c1",
+          "edge": "e0",
+          "relation": "repeated",
+          "source": "2962cf167c0233a0",
+          "target": "80e65adf9d2f5c9c",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "2962cf167c0233a0",
+              "sha256": "67e17624f329a9c61e1f13de4b4feca7f87fc3e0a57a468fb750ed56056822a2",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "80e65adf9d2f5c9c",
+              "sha256": "b9ee4c4d6afb9b30cff88f7ee5eb4788c334997aa25a25d729738972b6adc344",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "9cd6dc7c0af658a87f603b488950f409",
+      "pilot": true,
+      "request_sha256": "866770322d064e40ce1fe65879c6b425dcc9ce97db61290f28721f3b935cc819",
+      "eligible": 6,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "e4962edb725a7f6a",
+          "Tool Selection Errors"
+        ],
+        "challenger": [
+          "e4962edb725a7f6a",
+          "Formatting Errors"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c5",
+          "edge": "e1",
+          "relation": "propagates",
+          "source": "e4962edb725a7f6a",
+          "target": "e86c06b075e0cb96",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "e4962edb725a7f6a",
+              "sha256": "b56cfcfc65965b1c15882c5a0744bfb97d81ec7e3cc16ff3bdfafb46b26c7136",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "e86c06b075e0cb96",
+              "sha256": "d082d674d2652a2c30ea929473638cba9251d555106f0ddd95aaccbbc1ab3ae6",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "d7f2f823ff4d4d8bbec1039c6c302a06",
+      "pilot": true,
+      "request_sha256": "213610abb6cc6e11df8232b7f576e2826b6dd14e4ab14d4586cd23b20d4363f6",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "b69bcf49516121f03e5809cbd776c21f",
+      "pilot": false,
+      "request_sha256": "8183f51af26a2d073833b7c67b8cc33a5923d91e4e85eb6f5c538add29fe4223",
+      "eligible": 1,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "12ff5e630f98b5c7",
+          "Language-only"
+        ],
+        "challenger": [
+          "12ff5e630f98b5c7",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "1a687a09f6c8bf30",
+          "target": "12ff5e630f98b5c7",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "1a687a09f6c8bf30",
+              "sha256": "38b806d5a44434aca25a0e51a0d49e2b2a32258f726132ffd762d5e5630c7b55",
+              "fields": [
+                "output.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "12ff5e630f98b5c7",
+              "sha256": "738c36eeafb57426050237e38415bca7efbd89a589774228351e03117443574e",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "41bbc898aa7de0f31d2382ff57700a76",
+      "pilot": false,
+      "request_sha256": "baadfe91ec0659b42b44bd999e1818116004c83dee2ac7f0a33138aec0f34343",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "e491d73ca2fd8a2a6f8984feb1c408a3",
+      "pilot": false,
+      "request_sha256": "3122e61d428c0c053cc5b378fb9591c89c234b7d9fbad4724c159ab4fdb4d205",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "2587bf7909184d68",
+          "Instruction Non-compliance"
+        ],
+        "challenger": [
+          "2587bf7909184d68",
+          "Context Handling Failures"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c7",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "2587bf7909184d68",
+          "target": "143950914a3517de",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "143950914a3517de",
+              "sha256": "862d510c38915cf5ed0e6d2699b1e2d6a4a9f9d5165530ac1162300df13c602a",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "2587bf7909184d68",
+              "sha256": "9a3135230fd558df4f30eb8e5c769c82856b81a4148b1012a53729ecc5de656f",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "2209204b631e26f4cee4dc3dd995608c",
+      "pilot": false,
+      "request_sha256": "9bfc252683237553921ed5ce2594324d6f8f56133dfe1ae9b7a396ab29b5dd94",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "56fc5d10735b77f7",
+          "Incorrect Problem Identification"
+        ],
+        "challenger": [
+          "56fc5d10735b77f7",
+          "Tool Selection Errors"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c5",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "56fc5d10735b77f7",
+          "target": "8cbd10b1acfef5ce",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "56fc5d10735b77f7",
+              "sha256": "ea23c20d831598dd2ac39bb0b20f447adb0419f5ab7a239e1427141a6d92c2aa",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "8cbd10b1acfef5ce",
+              "sha256": "d113a4773d9e2ecfa614b06cfc410462473285ce1717bed3ba2366dfe63d504f",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "e6ca28af6722fc00fc7294d1b291bea4",
+      "pilot": false,
+      "request_sha256": "e72f7c6f0b3f0bb509b12184244f53ade3657bc731206ac8a0cb73318a8aa529",
+      "eligible": 2,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "2fe845fe5abeb2f7",
+          "Language-only"
+        ],
+        "challenger": [
+          "2fe845fe5abeb2f7",
+          "Tool Output Misinterpretation"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "2fe845fe5abeb2f7",
+          "target": "e4c0d9a2ddb5a121",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "2fe845fe5abeb2f7",
+              "sha256": "24be4a9022b03b2350dc09fcaa50fa408944c40a2b7a012cf2ad1108f24708ac",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "e4c0d9a2ddb5a121",
+              "sha256": "c5f49113b878013f1b37e9c23f1cb7400680a2a1c1fc47c41d9acdc28d247da9",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "5f3a0a7fc572f49630c069e4e5a64ae3",
+      "pilot": false,
+      "request_sha256": "3a9be3cb3d9f5f1cb0e5b60e39c1f0a4d48e2b7c86ef15bd329eeaf86d2e7bb4",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "1dd91d388cb4889e6c1f5ea5ca06bce6",
+      "pilot": false,
+      "request_sha256": "0f8a25bc062a2805584b06b000c50778bf73e75e7d8557e3355b652e73b6f820",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "bcaad76af172d10d2c7e4c257bf20d27",
+      "pilot": false,
+      "request_sha256": "b4161fe2f3f66194bc40097fb2df62d49b15a448e57a6e1f5738b34253f73349",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "4bb02127e72a8263",
+          "Language-only"
+        ],
+        "challenger": [
+          "c8633c034e56232b",
+          "Language-only"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c5",
+          "edge": "e5",
+          "relation": "repeated",
+          "source": "4bb02127e72a8263",
+          "target": "c8633c034e56232b",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "c8633c034e56232b",
+              "sha256": "319158baf7ce876763eb166f1c6c9b14982974e2bcd7659b0f5833a3b6954671",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "4bb02127e72a8263",
+              "sha256": "bd3e7399f9be4a1778de8eee30fcda32488c32350ecda4831e49a2a06c48d6b5",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "a7017f40866dd77c6c0c0e98bad17f69",
+      "pilot": false,
+      "request_sha256": "21b3fa9c42ea1b56c75ba65e33c42975ab4c89ce862ed5a35c48d8cee8b2e4f5",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "2b2be2b9044ae2b9",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "abb81cc4ada52eda",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c0",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "2b2be2b9044ae2b9",
+          "target": "abb81cc4ada52eda",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "abb81cc4ada52eda",
+              "sha256": "a7d839e4c3c3e67fc94163698daaea1be6e678d8da5416e2364158d3906dbc6d",
+              "fields": [
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "2b2be2b9044ae2b9",
+              "sha256": "156b6b5c89ce0ad6e037a215f9cb37de0faad46c33bf6bd851d1a276a813ef0b",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "331aece579d942bb4c345a86c86efb83",
+      "pilot": false,
+      "request_sha256": "059f67120d0a211e89fabdfe11165ddc135bb7c44eb9a4b189b6ad0366a297f8",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "ef0207e4427fe22aeb1c2105932b74d7",
+      "pilot": false,
+      "request_sha256": "4a050e39258e2c3f99b881fcbead7cb8c33dbacb48bd30fd1adc3521e7738051",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "33cedc57294f33839f1acc3ee5182788",
+      "pilot": false,
+      "request_sha256": "b7d9968e856fb59aa8425b1f1c190c1ef914f1f619895e21cf44b1850faed939",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "5ec1cd43eb8ae4094e93a4892ff0f06f",
+      "pilot": false,
+      "request_sha256": "1bdb7f399cbc746db01ac8b593f0b2cbe9b5646f514902d63ccc84b41ef33a65",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "eb42da715add1437eced9e494b0f62f7",
+      "pilot": false,
+      "request_sha256": "dcd32dfcac5526e3821256e8b3b3351b78c447c0396ae6c95411a5a1e969711f",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "b5576ffca7ad7cce0fc34b5aad7fc543",
+      "pilot": false,
+      "request_sha256": "efd82169eb3603a8a6e11b743c48a6b7f100b0fc737193a92d575eecd7a8d683",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "fa31e4af04a2469c88d6e8845e8aac69",
+      "pilot": false,
+      "request_sha256": "82fef85cffc8bdec00a949f044f0a7bf37e36af78a6bdbc193e725fbe1c8ae6b",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "1427b326e21963a1228647ad8dff2bf4",
+      "pilot": false,
+      "request_sha256": "74fb74c756ca1030d75afd6d245cce3d736fc48d07e80ce793fb3ef0f5d7d0ff",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "88e4ce6a659df42a4146331fff36417c",
+      "pilot": false,
+      "request_sha256": "1ca1ce5e5540f2a55af3dfed9183b8e72403ef63a331f8e81fcf5269b724cb53",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "72877db591837666d500b459fb3cf29d",
+      "pilot": false,
+      "request_sha256": "2110506ca3a21547f2d792ce3d672d6fce329fae8ca8b60d97df648b63944522",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "b159cbc7eb989d874a0337cbee8a373c",
+      "pilot": false,
+      "request_sha256": "464267454feabb3a5240c36a9d6a358ded2f1c1b8064750a9f46e2158f7d9120",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "d67a8ae853c0b8ed0e55f7fafe4e2f64",
+      "pilot": false,
+      "request_sha256": "ce532853cd25cbc8aa6d49b4d45c197b5948ba8c370e522ef28d1c864eb29a9e",
+      "eligible": 5,
+      "operations": [
+        "reclassify",
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "dc63c344d10012bc",
+          "Tool-related"
+        ],
+        "challenger": [
+          "dc63c344d10012bc",
+          "Tool Selection Errors"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c8",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "dc63c344d10012bc",
+          "target": "5ebaa8aa05dbce52",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "dc63c344d10012bc",
+              "sha256": "c151ef63ac0fa3d3490069cba8dbeb01d813b6496dd1e51df8d6b2310f51ddbe",
+              "fields": [
+                "input.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "5ebaa8aa05dbce52",
+              "sha256": "9a2960b27ec505d8cde51eab5dec7eb389597c147604ca7d7b53c8d53669dcd8",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "fb3333ca30eb8af56d4f31839ca9e317",
+      "pilot": false,
+      "request_sha256": "9862997972bdd9b694dea1c4e360bd858f08d885cc2b62d65fd2d61c6c1dea9f",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "70b3aba0d448d567",
+          "Language-only"
+        ],
+        "challenger": [
+          "0c6962008334fa02",
+          "Language-only"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "0c6962008334fa02",
+          "target": "70b3aba0d448d567",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "70b3aba0d448d567",
+              "sha256": "27f2a4434581091e8429683594ea1f61465612e5c14e4e764f6392dff320e232",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "0c6962008334fa02",
+              "sha256": "667ae1a7b1205818badcd4e9dcb90952a588da6495266a2e2fccd29c1dcc554f",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "7c98d39b2699d41fa913f8fbe60c04ed",
+      "pilot": false,
+      "request_sha256": "dc14491a41c718bdbd4d2cb219168d5a6021a15b5769379b43aa0533c15893b2",
+      "eligible": 2,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "b01b56176aa9b6e1",
+          "Instruction Non-compliance"
+        ],
+        "challenger": [
+          "61e98fc9b25b0d99",
+          "Instruction Non-compliance"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c6",
+          "edge": "e5",
+          "relation": "repeated",
+          "source": "61e98fc9b25b0d99",
+          "target": "b01b56176aa9b6e1",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "61e98fc9b25b0d99",
+              "sha256": "c78e3be7431aa3ec45fa34be7e0618d4e1b64d1359b317a3d54e1ad979aa0757",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "b01b56176aa9b6e1",
+              "sha256": "44609228185acf085986e00e4c04863d439cdc7b9482ad2da9b8311cb2cabb6e",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "5e5dc94e090341c564d582f551a0cddb",
+      "pilot": true,
+      "request_sha256": "065924ca303c5bdf51b517709b73287b10943e0f3c40c86b08708de673cc18f1",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "b7f8fcd484777f9d330f24a2ff30dd25",
+      "pilot": false,
+      "request_sha256": "f3dc320b63a9a7f9a1630b10483b1b6089c86cf24f3dc48e5f44e3a7317a11ca",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "719cde67b4850f79",
+          "Language-only"
+        ],
+        "challenger": [
+          "ac494914ad84d3af",
+          "Language-only"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c5",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "719cde67b4850f79",
+          "target": "ac494914ad84d3af",
+          "quotes": [
+            {
+              "handle": "q4",
+              "span": "719cde67b4850f79",
+              "sha256": "d82dabfa63c4563cc7170e19db4d529ec8fe2fcb1e9a82999939a7ac36f5c22d",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q5",
+              "span": "ac494914ad84d3af",
+              "sha256": "c0ed06ce7d690bae809a3d4d0d7496d24e62454b74019bd791ca08093e3e9721",
+              "fields": [
+                "input.value",
+                "tool.name",
+                "tool.description",
+                "tool.parameters"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "96be1bf61f2915e52ec59173b9bd9828",
+      "pilot": false,
+      "request_sha256": "8662d4778d17a6dfe4ba468f8a44d913480166d8c522f9a7de4ce922e61e4327",
+      "eligible": 1,
+      "operations": [
+        "relocate"
+      ],
+      "selected": {
+        "incumbent": [
+          "4d143befe9806d8b",
+          "Goal Deviation"
+        ],
+        "challenger": [
+          "663466a8f53b9973",
+          "Goal Deviation"
+        ],
+        "operation": "relocate",
+        "evidence": {
+          "comparison": "c3",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "663466a8f53b9973",
+          "target": "4d143befe9806d8b",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "663466a8f53b9973",
+              "sha256": "40a893f7145a9f45f8646734a30e034ae4c3b5655d801acb93b1a38bce4005b2",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "4d143befe9806d8b",
+              "sha256": "a77de7100d02a1bece6cea51112b91533f12efdc187213613cdb84c933a3f59d",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "876eb108c8650d4ada63a8d39aa1e96c",
+      "pilot": false,
+      "request_sha256": "1ac0ce26018f67c08d064cc88ddd09aab57e00ae24c4c78eb34679fb0784bc90",
+      "eligible": 3,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "74f03cee038d8b77",
+          "Environment Setup Errors"
+        ],
+        "challenger": [
+          "74f03cee038d8b77",
+          "Instruction Non-compliance"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c2",
+          "edge": "e0",
+          "relation": "propagates",
+          "source": "74f03cee038d8b77",
+          "target": "5d7fdf27d9d94318",
+          "quotes": [
+            {
+              "handle": "q0",
+              "span": "74f03cee038d8b77",
+              "sha256": "0d83831aabc6155d9019fe17198a239c72052758d7bcab321eb135e5626481e1",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q1",
+              "span": "5d7fdf27d9d94318",
+              "sha256": "eaeb189f48f254bdb3812251a4450c19e8a50252afcd36bd2050ed1778aab20c",
+              "fields": [
+                "input.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "9ec7d4a8ab8c74ab56361ef29d1b1660",
+      "pilot": false,
+      "request_sha256": "5965f7589884648020b07cbbf22a8811cc3ca751aaaa937a956df83c3e6cf028",
+      "eligible": 2,
+      "operations": [
+        "reclassify"
+      ],
+      "selected": {
+        "incumbent": [
+          "eae0cb563ba13b61",
+          "Language-only"
+        ],
+        "challenger": [
+          "eae0cb563ba13b61",
+          "Tool-related"
+        ],
+        "operation": "reclassify",
+        "evidence": {
+          "comparison": "c4",
+          "edge": "e2",
+          "relation": "propagates",
+          "source": "e86251f7d99a842f",
+          "target": "eae0cb563ba13b61",
+          "quotes": [
+            {
+              "handle": "q2",
+              "span": "e86251f7d99a842f",
+              "sha256": "5bd2632863fbc911738f58990490647f9624e522ea12fda237db83870161dd5c",
+              "fields": [
+                "input.value",
+                "output.value"
+              ]
+            },
+            {
+              "handle": "q3",
+              "span": "eae0cb563ba13b61",
+              "sha256": "217eec71693f02e88feb2a7d17dc333bb1baa845279d8af570f975f4280757a4",
+              "fields": [
+                "output.value"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "case": "ae345023ab5e1c09d49c2b2c6e311877",
+      "pilot": true,
+      "request_sha256": "4b214682d15c46a6194f02301e2c4ea4f844f903e1e9b80dbb8140f3802b21c8",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "b241cb7deedf9646f01fa15095ed96d2",
+      "pilot": false,
+      "request_sha256": "71801f02e4e8965bdac657ecde07cff62d7fcf38fa949a4539493b4e5207c952",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "0ebe673d64647ec44c370638b82d3c78",
+      "pilot": false,
+      "request_sha256": "87290ffc6ade381ad38b57f6e18feaca9a57c8f045093c692539de526a20a6e2",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "99f6b447779ba86b3cff2caede832d59",
+      "pilot": false,
+      "request_sha256": "0803730b39a2fcddcbba8754af7b60659e9725451857885d890e745589074c37",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    },
+    {
+      "case": "f510c80d120dc75e4259704184ee802d",
+      "pilot": false,
+      "request_sha256": "07839349c120192e548d9297e144b165e5a96b3a6042f5f09e363f6957b60841",
+      "eligible": 0,
+      "operations": [],
+      "selected": null
+    }
+  ]
+}

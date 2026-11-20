@@ -1,0 +1,12 @@
+{
+  "incident": "atomic replacement of the reservation failed before outbound HTTP construction",
+  "case": "512475a321c616e45337da3575f6a185",
+  "draw": "H",
+  "request": "5692a242b7fb693135d896a5b8098a1cea84623728472eb59db584aff1ce7158",
+  "canonical_journal": "0604c9b1944008900095c751bc9ed8725c84d74f4a465f4485ad798c42c2a007",
+  "pending_journal": "08992b9a63c6e132af07e5ff45cae7fcaa50f8564a755f64211eb5bb47ea7e84",
+  "transport": "a51550202a7301359ad641bba5203f3d9695e2e6c48fc0a3c34681a74ba8c1b1",
+  "old_journal_calls": 0,
+  "controlled_http_attempts": 0,
+  "recovery": "Keep both original files at the same location under unsent-prefixed names; allow the first genuine dispatch. Process the two draws at different times for each trace. Reuse only verified completed current-draw replies."
+}

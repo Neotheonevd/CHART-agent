@@ -1,0 +1,16 @@
+{
+  "study": "Retail conditional removal of four decision rules",
+  "registered_before_reading_independent_verification_results": true,
+  "reference": "The complete, independently generated verification cohort of the 40 ordered official Retail tasks",
+  "components": ["moving_zip", "write_priority", "cancel_motive", "write_preconditions"],
+  "outcome": "Official strict task success after real environment execution. Report wins and losses for every removal, task IDs, actual first-divergent request, and separated paid/shared usage.",
+  "rule": "For each removal start all 40 cases with the original inputs. While successive requests have the same role and canonical SHA-256 as the full version, reuse its recorded response. On first divergence draw every remaining agent, user and judge response anew for this variant, even if a later request matches. Aggregate logical budgets include all shared responses.",
+  "versions": {
+    "moving_zip": "Disable only the relocation-specific identity lookup response.",
+    "write_priority": "Disable only the question about which of an order's incompatible return and exchange should execute first.",
+    "cancel_motive": "Disable only the cancellation-reason confirmation based on a prior payment-and-reorder motive.",
+    "write_preconditions": "Disable only pre-dispatch rejection of proposed writes conflicting with observed order state or item identity."
+  },
+  "selection": "Every test ID is included. The request-sharing logic uses no labels, verdicts or reference scores. All four variants run regardless of the independent arms' final scores.",
+  "inference": "These are common-prefix counterfactual comparisons on previously inspected tasks. Fresh suffixes remain stochastic. Unchanged paths alone do not prove out-of-sample usefulness."
+}

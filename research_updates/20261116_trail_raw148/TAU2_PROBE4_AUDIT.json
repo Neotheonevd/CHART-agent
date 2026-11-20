@@ -1,0 +1,264 @@
+{
+  "passed": true,
+  "scope": "All4 prior native telecom failure prefixes, controlled repair. Fresh network inspection versus status recap, then unchanged native LLMAgent. Not first-pass/SOTA/unseen generalization or learned RSI.",
+  "scheduled": 8,
+  "scored": 8,
+  "arms": {
+    "network_probe": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 1
+    },
+    "status_recap": {
+      "scheduled": 4,
+      "scored": 4,
+      "solved": 0
+    }
+  },
+  "paired": {
+    "wins": [
+      "task_97ff8a8c6c8b577d"
+    ],
+    "losses": [],
+    "ties": 3
+  },
+  "physical_calls": 39,
+  "known_tokens": 339970,
+  "unknown": 0,
+  "actual_cost_cny": null,
+  "roles": {
+    "user": 23,
+    "agent": 16
+  },
+  "cases": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "network_probe",
+      "exact_native_replay": true,
+      "reward": 1.0,
+      "calls": 8,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "check_network_status",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 2,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 1,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_1": 0.0
+      },
+      "fresh_probe_executed": true,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "status_recap",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 4,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "network_probe",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 5,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "check_network_status",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": true,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "status_recap",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 4,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "network_probe",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 5,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "check_network_status",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": true,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "status_recap",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 4,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "network_probe",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 5,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "check_network_status",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": true,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "status_recap",
+      "exact_native_replay": true,
+      "reward": 0.0,
+      "calls": 4,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    }
+  ],
+  "no_rejected_skill_deployed": true,
+  "original_native_replay_all": true,
+  "protocol_sha256": "1387e69d818422e7266e3dfe1bf1ac931333a205a03120633c08ed9bd21d318e",
+  "branches_sha256": "eb3d6ef8b957ef7f7c9f3e2ef2a9868381d726c77eb2cecd87251b9b785e3173",
+  "costs_by_arm": {
+    "network_probe": {
+      "calls": 23,
+      "tokens": 195602
+    },
+    "status_recap": {
+      "calls": 16,
+      "tokens": 144368
+    }
+  },
+  "limitations": [
+    "Four exposed selected failures; one continuation per arm. No first-pass score, SOTA, independent generalization or learned RSI gain.",
+    "Matched resource caps are not identical realized consumption. Both arms have additional continuation budget beyond their frozen failed prefix.",
+    "Action deletions rerun original native tools with later action choices fixed, up to12 state-changing actions. They do not establish adaptive counterfactuals, minimal sets or unique blame.",
+    "Probe execution and temporal order are observed; one paired trial cannot establish the observation as the unique cause of policy change."
+  ]
+}

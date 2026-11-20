@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "earlier_run": "who_operation_recurrence184_20261118_01",
+  "tests": [
+    "same published case predictions",
+    "independent 79/184 historical export rescored case by case",
+    "repeated numeric filenames across groups",
+    "all abstentions and missing blocks stay in denominator",
+    "duplicate/unknown header and incompatible format fail",
+    "mismatched identity, missing and repeated case fail"
+  ],
+  "cohort_file_sha256": "3dce71fa5508609fd647a4bb74cc58e68bc48b406f2c3e5c586c44a1fc0cc653",
+  "historical_reference_kind": "our own frozen cross79 control",
+  "compared": {
+    "n": 184,
+    "counts": {
+      "candidate": {
+        "actor": 118,
+        "step": 83,
+        "joint": 80
+      },
+      "incoming": {
+        "actor": 118,
+        "step": 82,
+        "joint": 79
+      }
+    },
+    "paired": {
+      "wins": [
+        "Algorithm-Generated-64"
+      ],
+      "losses": [],
+      "ties": 183,
+      "exact_p": 1.0
+    }
+  },
+  "partner_prediction_files_received": false,
+  "remote_calls": 0
+}

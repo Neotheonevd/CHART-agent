@@ -1,0 +1,60 @@
+{
+  "cases": 40,
+  "failed_database": 2,
+  "failed_nl": 0,
+  "failures": 2,
+  "per_failure": [
+    {
+      "actual_write_attempts": [
+        "cancel_pending_order"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "cancel_reason",
+          "id_hash": "541a8b92b8932445",
+          "kind": "different_value",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "e5c0722a1e6b8a9f8949890e7f6c05892d0a08386a8fc559d73f7b7ee715efcd",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "calculate",
+        "cancel_pending_order"
+      ],
+      "predicted_db_sha": "21cfffcc9974c77e13c790ad0035d5afd2676bc70d5b10388f3801dee7d28bba",
+      "task": "38"
+    },
+    {
+      "actual_write_attempts": [
+        "modify_pending_order_items",
+        "return_delivered_order_items",
+        "return_delivered_order_items"
+      ],
+      "db_match": false,
+      "differences": [
+        {
+          "field": "items",
+          "id_hash": "ad7299e17dcf5e05",
+          "kind": "different_list_members",
+          "table": "orders"
+        },
+        {
+          "field": "payment_history",
+          "id_hash": "ad7299e17dcf5e05",
+          "kind": "different_list_members",
+          "table": "orders"
+        }
+      ],
+      "expected_db_sha": "1af6e2cc79b3269e48afc34defd97506284156cbfc07926950dac9200855849c",
+      "failed_assertions": 0,
+      "missed_action_names": [
+        "modify_pending_order_items"
+      ],
+      "predicted_db_sha": "301f5152f86e581f535e7717e74f1ceffaa9bcc786058a59e4df7fd6cb11b144",
+      "task": "100"
+    }
+  ],
+  "scope": "Post-score official state comparison. All changes are measured on the saved SDK trajectory; no provider calls."
+}

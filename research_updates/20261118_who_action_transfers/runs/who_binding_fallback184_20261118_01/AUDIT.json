@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "n": 184,
+  "exact_parent_ledgers": 184,
+  "verified_three_per_case": 184,
+  "resources": {
+    "supported_then_project": {
+      "calls": 520,
+      "tokens": 2811635,
+      "resolved": 184,
+      "routes": {
+        "retained": 177,
+        "full": 5,
+        "full_then_original_speaker": 2
+      }
+    },
+    "early_repair": {
+      "calls": 515,
+      "tokens": 2725222,
+      "resolved": 184,
+      "routes": {
+        "retained": 177,
+        "restore_seed": 1,
+        "local_only": 3,
+        "full": 1,
+        "local_only_then_original_speaker": 2
+      }
+    },
+    "one_read": {
+      "calls": 514,
+      "tokens": 2722245,
+      "resolved": 184,
+      "routes": {
+        "retained": 177,
+        "restore_seed": 1,
+        "local_only": 3,
+        "full": 1,
+        "local_only_then_original_speaker": 2
+      }
+    },
+    "projection_only": {
+      "calls": 513,
+      "tokens": 2719205,
+      "resolved": 182,
+      "routes": {
+        "retained": 177,
+        "project_known_step": 7
+      }
+    },
+    "no_projection": {
+      "calls": 520,
+      "tokens": 2811635,
+      "resolved": 182,
+      "routes": {
+        "retained": 177,
+        "full": 7
+      }
+    },
+    "parent": {
+      "calls": 513,
+      "tokens": 2719205,
+      "resolved": 182,
+      "routes": {
+        "retained": 184
+      }
+    },
+    "frozen76": {
+      "calls": 513,
+      "tokens": 2719205,
+      "resolved": 182,
+      "routes": {
+        "retained": 184
+      }
+    }
+  },
+  "protocol_sha256": "73e3bfd683f54393a4b2b29e466c54f39a5fb877c86165f6396df1e0d36a3dc5",
+  "predictions_sha256": "a7d0779e3d0460926bd4ec93cbe174c8c563ce63a4f5ef952d8e9b64038b451b",
+  "physical_new_calls": 0,
+  "new_cost_cny": 0,
+  "historical_billed_cny": null
+}

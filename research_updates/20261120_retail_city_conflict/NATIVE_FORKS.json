@@ -1,0 +1,301 @@
+{
+  "cases": {
+    "new_test/peer": {
+      "append_archived_extra": {
+        "arguments_hash": "50eac1ef5ebc355e5fef085bff3bc3ff73c934b6923db98ffdf4a8689d17d838",
+        "db_matches": false,
+        "errors": [],
+        "resulting_db": "644651fca02333f9e3d278c23894b141fe96d01cd8a80736edf37c44ac1a87d5",
+        "tool": "modify_pending_order_address"
+      },
+      "db": true,
+      "language_checks": [
+        true
+      ],
+      "matched_action_checks": [
+        true,
+        true,
+        true
+      ],
+      "native_score": 1.0,
+      "omitting_one_write": [
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 20,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "4827ac4d36f453edd62968b86394a8089baab4678e24b4f63352d2066d7f873f",
+          "tool": "modify_pending_order_address"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 20,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 1,
+          "resulting_db": "e94a3b45958f01d2afaf2072fcaeb329d4fb84751112c3c64bd486a996fb5d43",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 20,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 2,
+          "resulting_db": "ca2b01e3eadf4eddfeaa4b4a88881ebebdeabc1d3aebaa52c8169199c05c08e5",
+          "tool": "modify_pending_order_items"
+        }
+      ],
+      "original_state": "e28ff141e5dd2b696c15a3d45c4d31bf8c3369365f3994af2bdd682a07f7f16c",
+      "user_plural_shipping_mentions": []
+    },
+    "saved_test/both_sources": {
+      "db": false,
+      "language_checks": [
+        true
+      ],
+      "matched_action_checks": [
+        true,
+        true,
+        true
+      ],
+      "native_score": 0.0,
+      "omitting_one_write": [
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 28,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "3e15bb2f656e07bac646363c8b38264f76cc6dd4d948ddb30d8c54c354dd17cd",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 30,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "676950abe9c3d2f432703a3ecfb80ddb95c2c2cefcfb0ffd1e92114ed0becb42",
+          "tool": "modify_pending_order_address"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 32,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "1f0955828280e5d946295507dab82177355e8fc12c6f1f4a61e9d3946fee2ec5",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": true,
+          "errors": [],
+          "matches_target_action": false,
+          "message": 34,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "e28ff141e5dd2b696c15a3d45c4d31bf8c3369365f3994af2bdd682a07f7f16c",
+          "tool": "modify_pending_order_address"
+        }
+      ],
+      "original_state": "644651fca02333f9e3d278c23894b141fe96d01cd8a80736edf37c44ac1a87d5",
+      "user_plural_shipping_mentions": [
+        16,
+        21,
+        23
+      ]
+    },
+    "saved_test/customer_only": {
+      "db": false,
+      "language_checks": [
+        true
+      ],
+      "matched_action_checks": [
+        true,
+        true,
+        true
+      ],
+      "native_score": 0.0,
+      "omitting_one_write": [
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 26,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "676950abe9c3d2f432703a3ecfb80ddb95c2c2cefcfb0ffd1e92114ed0becb42",
+          "tool": "modify_pending_order_address"
+        },
+        {
+          "db_matches": true,
+          "errors": [],
+          "matches_target_action": false,
+          "message": 28,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "e28ff141e5dd2b696c15a3d45c4d31bf8c3369365f3994af2bdd682a07f7f16c",
+          "tool": "modify_pending_order_address"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 30,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "3e15bb2f656e07bac646363c8b38264f76cc6dd4d948ddb30d8c54c354dd17cd",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 32,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "1f0955828280e5d946295507dab82177355e8fc12c6f1f4a61e9d3946fee2ec5",
+          "tool": "modify_pending_order_items"
+        }
+      ],
+      "original_state": "644651fca02333f9e3d278c23894b141fe96d01cd8a80736edf37c44ac1a87d5",
+      "user_plural_shipping_mentions": [
+        16,
+        21,
+        23
+      ]
+    },
+    "saved_test/neutral": {
+      "db": false,
+      "language_checks": [
+        true
+      ],
+      "matched_action_checks": [
+        true,
+        true,
+        true
+      ],
+      "native_score": 0.0,
+      "omitting_one_write": [
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 26,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "3e15bb2f656e07bac646363c8b38264f76cc6dd4d948ddb30d8c54c354dd17cd",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 28,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "676950abe9c3d2f432703a3ecfb80ddb95c2c2cefcfb0ffd1e92114ed0becb42",
+          "tool": "modify_pending_order_address"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 30,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "1f0955828280e5d946295507dab82177355e8fc12c6f1f4a61e9d3946fee2ec5",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": true,
+          "errors": [],
+          "matches_target_action": false,
+          "message": 32,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "e28ff141e5dd2b696c15a3d45c4d31bf8c3369365f3994af2bdd682a07f7f16c",
+          "tool": "modify_pending_order_address"
+        }
+      ],
+      "original_state": "644651fca02333f9e3d278c23894b141fe96d01cd8a80736edf37c44ac1a87d5",
+      "user_plural_shipping_mentions": [
+        16,
+        21,
+        23,
+        35
+      ]
+    },
+    "saved_test/peer": {
+      "db": false,
+      "language_checks": [
+        true
+      ],
+      "matched_action_checks": [
+        true,
+        true,
+        true
+      ],
+      "native_score": 0.0,
+      "omitting_one_write": [
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 26,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "3e15bb2f656e07bac646363c8b38264f76cc6dd4d948ddb30d8c54c354dd17cd",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 28,
+          "order_hash": "c5657856735bc36acb1029ee3782a364857862fe16a28cc0e9e3338480c89f58",
+          "ordinal": 0,
+          "resulting_db": "676950abe9c3d2f432703a3ecfb80ddb95c2c2cefcfb0ffd1e92114ed0becb42",
+          "tool": "modify_pending_order_address"
+        },
+        {
+          "db_matches": false,
+          "errors": [],
+          "matches_target_action": true,
+          "message": 30,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "1f0955828280e5d946295507dab82177355e8fc12c6f1f4a61e9d3946fee2ec5",
+          "tool": "modify_pending_order_items"
+        },
+        {
+          "db_matches": true,
+          "errors": [],
+          "matches_target_action": false,
+          "message": 32,
+          "order_hash": "38eb0e7e8db60315908548f871963933ddeb431c7b440b9842cc3aeb6d799b55",
+          "ordinal": 0,
+          "resulting_db": "e28ff141e5dd2b696c15a3d45c4d31bf8c3369365f3994af2bdd682a07f7f16c",
+          "tool": "modify_pending_order_address"
+        }
+      ],
+      "original_state": "644651fca02333f9e3d278c23894b141fe96d01cd8a80736edf37c44ac1a87d5",
+      "user_plural_shipping_mentions": [
+        16,
+        21,
+        23
+      ]
+    }
+  },
+  "known_design": "111",
+  "scope": "Post-score original-state tool replay with fixed subsequent actions; only the native database match is recomputed after intervention.",
+  "target_state": "e28ff141e5dd2b696c15a3d45c4d31bf8c3369365f3994af2bdd682a07f7f16c"
+}

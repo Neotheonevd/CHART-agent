@@ -1,0 +1,1732 @@
+{
+  "passed": true,
+  "n": 184,
+  "pairs": {
+    "route": {
+      "primary": {
+        "wins": [
+          "Hand-Crafted-12"
+        ],
+        "losses": [
+          "Algorithm-Generated-10",
+          "Algorithm-Generated-87",
+          "Algorithm-Generated-98",
+          "Algorithm-Generated-117",
+          "Hand-Crafted-43"
+        ],
+        "ties": 178
+      },
+      "changed_predictions": [
+        {
+          "case": "Algorithm-Generated-5",
+          "before": null,
+          "after": [
+            "Gaming_Awards_Expert",
+            1
+          ],
+          "before_status": "completed_invalid",
+          "after_status": "judger_retained",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-10",
+          "before": [
+            "Validation_Expert",
+            5
+          ],
+          "after": [
+            "Validation_Expert",
+            2
+          ],
+          "before_status": "committed",
+          "after_status": "judger_retained",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": "preserved",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-11",
+          "before": [
+            "InformationVerification_Expert",
+            2
+          ],
+          "after": [
+            "DataAnalysis_Expert",
+            4
+          ],
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-14",
+          "before": [
+            "Ali_Khan_Shows_and_New_Mexican_Cuisine_Expert",
+            0
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-15",
+          "before": [
+            "Verification_Expert",
+            6
+          ],
+          "after": [
+            "Boggle_Board_Expert",
+            4
+          ],
+          "before_status": "committed",
+          "after_status": "handoff_unverified",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": null,
+          "graph": "unresolved",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "before": [
+            "MarineBiology_Expert",
+            0
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-21",
+          "before": [
+            "MusicHistorian_Expert",
+            1
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "before": [
+            "Computer_terminal",
+            1
+          ],
+          "after": null,
+          "before_status": "handoff_unverified",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "before": [
+            "Baseball_Expert",
+            0
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-87",
+          "before": [
+            "Music_Critic_Expert",
+            1
+          ],
+          "after": [
+            "Music_Critic_Expert",
+            6
+          ],
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": null,
+          "graph": "invalid",
+          "graph_reason": "unbound_node"
+        },
+        {
+          "case": "Algorithm-Generated-98",
+          "before": [
+            "Probability_Expert",
+            1
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "before": [
+            "HistoricalWeatherData_Expert",
+            0
+          ],
+          "after": [
+            "Statistics_Expert",
+            6
+          ],
+          "before_status": "reader_did_not_support_switch",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": "reselected",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-117",
+          "before": [
+            "JSON_Expert",
+            0
+          ],
+          "after": [
+            "Debugging_Expert",
+            1
+          ],
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": null,
+          "graph": "invalid",
+          "graph_reason": "unbound_node"
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "before": [
+            "WebSurfer",
+            4
+          ],
+          "after": null,
+          "before_status": "handoff_unverified",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-12",
+          "before": [
+            "WebSurfer",
+            12
+          ],
+          "after": [
+            "Assistant",
+            16
+          ],
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-43",
+          "before": [
+            "Assistant",
+            12
+          ],
+          "after": [
+            "WebSurfer",
+            8
+          ],
+          "before_status": "committed",
+          "after_status": "unbound_judgment",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-49",
+          "before": [
+            "Assistant",
+            12
+          ],
+          "after": [
+            "Orchestrator",
+            13
+          ],
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-50",
+          "before": [
+            "Orchestrator",
+            5
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        }
+      ],
+      "format_sensitivity": {
+        "n": 173,
+        "parent_joint": 71,
+        "candidate_joint": 68,
+        "excluded": [
+          "Algorithm-Generated-5",
+          "Algorithm-Generated-14",
+          "Algorithm-Generated-17",
+          "Algorithm-Generated-21",
+          "Algorithm-Generated-25",
+          "Algorithm-Generated-40",
+          "Algorithm-Generated-76",
+          "Algorithm-Generated-98",
+          "Hand-Crafted-4",
+          "Hand-Crafted-46",
+          "Hand-Crafted-50"
+        ],
+        "meaning": "Posthoc same-case format-failure sensitivity only. Primary184 score is unchanged and all losses remain reported."
+      },
+      "oracle_diagnostic": {
+        "nonexecutable_seed_fields_match": 0,
+        "raw_seed_fields_match_but_official_parser_miss": 1,
+        "executable_seed_correct": 70,
+        "alternative_correct": 28,
+        "correct_alternative_when_seed_wrong": 28,
+        "frozen_seed_or_proposed_alternative_joint": 98,
+        "correct_alternative_later": 18,
+        "correct_alternative_earlier": 10
+      },
+      "missed_correct_alternatives_by_gate": {
+        "handoff_unverified": 7,
+        "judger_retained": 14,
+        "reader_did_not_support_switch": 2,
+        "incumbent_constraint_preserved": 2
+      },
+      "missed_correct_alternative_cases": [
+        {
+          "case": "Algorithm-Generated-25",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-27",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": "own_decision",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-30",
+          "status": "reader_did_not_support_switch",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-39",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-52",
+          "status": "incumbent_constraint_preserved",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-62",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": "own_decision",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-66",
+          "status": "reader_did_not_support_switch",
+          "alternative_position": "earlier",
+          "relation": "unchanged_input",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-67",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-78",
+          "status": "incumbent_constraint_preserved",
+          "alternative_position": "later",
+          "relation": "unchanged_input",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-85",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-92",
+          "status": "handoff_unverified",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-93",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-96",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-119",
+          "status": "handoff_unverified",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-121",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-5",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": "own_decision",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-8",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-12",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-28",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-34",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-52",
+          "status": "handoff_unverified",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        }
+      ],
+      "oracle_warning": "This uses attribution labels only after prediction sealing to diagnose proposal coverage. It is an unattainable selection oracle, not a model score or permitted runtime selector."
+    },
+    "coverage": {
+      "primary": {
+        "wins": [
+          "Algorithm-Generated-103",
+          "Hand-Crafted-12"
+        ],
+        "losses": [
+          "Algorithm-Generated-10",
+          "Algorithm-Generated-87",
+          "Algorithm-Generated-98",
+          "Algorithm-Generated-117",
+          "Hand-Crafted-43"
+        ],
+        "ties": 177
+      },
+      "changed_predictions": [
+        {
+          "case": "Algorithm-Generated-5",
+          "before": null,
+          "after": [
+            "Gaming_Awards_Expert",
+            1
+          ],
+          "before_status": "completed_invalid",
+          "after_status": "judger_retained",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-10",
+          "before": [
+            "Validation_Expert",
+            5
+          ],
+          "after": [
+            "Validation_Expert",
+            2
+          ],
+          "before_status": "committed",
+          "after_status": "judger_retained",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": "preserved",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-11",
+          "before": [
+            "InformationVerification_Expert",
+            2
+          ],
+          "after": [
+            "DataAnalysis_Expert",
+            4
+          ],
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-14",
+          "before": [
+            "Ali_Khan_Shows_and_New_Mexican_Cuisine_Expert",
+            0
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-15",
+          "before": [
+            "Verification_Expert",
+            6
+          ],
+          "after": [
+            "Boggle_Board_Expert",
+            4
+          ],
+          "before_status": "committed",
+          "after_status": "handoff_unverified",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": null,
+          "graph": "unresolved",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-17",
+          "before": [
+            "MarineBiology_Expert",
+            0
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-21",
+          "before": [
+            "MusicHistorian_Expert",
+            1
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-25",
+          "before": [
+            "Computer_terminal",
+            1
+          ],
+          "after": null,
+          "before_status": "handoff_unverified",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-76",
+          "before": [
+            "Baseball_Expert",
+            0
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-87",
+          "before": [
+            "Music_Critic_Expert",
+            1
+          ],
+          "after": [
+            "Music_Critic_Expert",
+            6
+          ],
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": null,
+          "graph": "invalid",
+          "graph_reason": "unbound_node"
+        },
+        {
+          "case": "Algorithm-Generated-98",
+          "before": [
+            "Probability_Expert",
+            1
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-103",
+          "before": [
+            "Eateries_Expert",
+            7
+          ],
+          "after": [
+            "DataVerification_Expert",
+            3
+          ],
+          "before_status": "committed",
+          "after_status": "judger_retained",
+          "before_joint": false,
+          "after_joint": true,
+          "relation": "unchanged_input",
+          "handoff": "preserved",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-112",
+          "before": [
+            "HistoricalWeatherData_Expert",
+            0
+          ],
+          "after": [
+            "Statistics_Expert",
+            6
+          ],
+          "before_status": "reader_did_not_support_switch",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": "reselected",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Algorithm-Generated-117",
+          "before": [
+            "JSON_Expert",
+            0
+          ],
+          "after": [
+            "Debugging_Expert",
+            1
+          ],
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "changed_input",
+          "handoff": null,
+          "graph": "invalid",
+          "graph_reason": "unbound_node"
+        },
+        {
+          "case": "Hand-Crafted-4",
+          "before": [
+            "WebSurfer",
+            4
+          ],
+          "after": null,
+          "before_status": "handoff_unverified",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-12",
+          "before": [
+            "WebSurfer",
+            12
+          ],
+          "after": [
+            "Assistant",
+            16
+          ],
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-43",
+          "before": [
+            "Assistant",
+            12
+          ],
+          "after": [
+            "WebSurfer",
+            8
+          ],
+          "before_status": "committed",
+          "after_status": "unbound_judgment",
+          "before_joint": true,
+          "after_joint": false,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-49",
+          "before": [
+            "Assistant",
+            12
+          ],
+          "after": [
+            "Orchestrator",
+            13
+          ],
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": "own_decision",
+          "handoff": "neutral_proposal",
+          "graph": "bound",
+          "graph_reason": null
+        },
+        {
+          "case": "Hand-Crafted-50",
+          "before": [
+            "Orchestrator",
+            5
+          ],
+          "after": null,
+          "before_status": "judger_retained",
+          "after_status": "completed_invalid",
+          "before_joint": false,
+          "after_joint": false,
+          "relation": null,
+          "handoff": null,
+          "graph": null,
+          "graph_reason": null
+        }
+      ],
+      "format_sensitivity": {
+        "n": 173,
+        "parent_joint": 71,
+        "candidate_joint": 69,
+        "excluded": [
+          "Algorithm-Generated-5",
+          "Algorithm-Generated-14",
+          "Algorithm-Generated-17",
+          "Algorithm-Generated-21",
+          "Algorithm-Generated-25",
+          "Algorithm-Generated-40",
+          "Algorithm-Generated-76",
+          "Algorithm-Generated-98",
+          "Hand-Crafted-4",
+          "Hand-Crafted-46",
+          "Hand-Crafted-50"
+        ],
+        "meaning": "Posthoc same-case format-failure sensitivity only. Primary184 score is unchanged and all losses remain reported."
+      },
+      "oracle_diagnostic": {
+        "nonexecutable_seed_fields_match": 0,
+        "raw_seed_fields_match_but_official_parser_miss": 1,
+        "executable_seed_correct": 70,
+        "alternative_correct": 28,
+        "correct_alternative_when_seed_wrong": 28,
+        "frozen_seed_or_proposed_alternative_joint": 98,
+        "correct_alternative_later": 18,
+        "correct_alternative_earlier": 10
+      },
+      "missed_correct_alternatives_by_gate": {
+        "handoff_unverified": 7,
+        "judger_retained": 14,
+        "reader_did_not_support_switch": 2,
+        "incumbent_constraint_preserved": 2
+      },
+      "missed_correct_alternative_cases": [
+        {
+          "case": "Algorithm-Generated-25",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-27",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": "own_decision",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-30",
+          "status": "reader_did_not_support_switch",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-36",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-39",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-52",
+          "status": "incumbent_constraint_preserved",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-56",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-62",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": "own_decision",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-66",
+          "status": "reader_did_not_support_switch",
+          "alternative_position": "earlier",
+          "relation": "unchanged_input",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-67",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-78",
+          "status": "incumbent_constraint_preserved",
+          "alternative_position": "later",
+          "relation": "unchanged_input",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-85",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": "preserved"
+        },
+        {
+          "case": "Algorithm-Generated-92",
+          "status": "handoff_unverified",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-93",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-96",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-99",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-119",
+          "status": "handoff_unverified",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Algorithm-Generated-121",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-5",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": "own_decision",
+          "reader_direction": "incumbent",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-8",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-12",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-28",
+          "status": "judger_retained",
+          "alternative_position": "earlier",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-33",
+          "status": "judger_retained",
+          "alternative_position": "later",
+          "relation": null,
+          "reader_direction": null,
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-34",
+          "status": "handoff_unverified",
+          "alternative_position": "later",
+          "relation": "own_decision",
+          "reader_direction": "alternative",
+          "handoff": null
+        },
+        {
+          "case": "Hand-Crafted-52",
+          "status": "handoff_unverified",
+          "alternative_position": "earlier",
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "handoff": null
+        }
+      ],
+      "oracle_warning": "This uses attribution labels only after prediction sealing to diagnose proposal coverage. It is an unattainable selection oracle, not a model score or permitted runtime selector."
+    }
+  },
+  "invalid_new_reader_responses": [
+    {
+      "stage": "cases\\Algorithm-Generated-14\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 402,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "13943ac7d733fecf158c49da6840352035cbbd6a7594d261cd524f823b38c666"
+    },
+    {
+      "stage": "cases\\Algorithm-Generated-17\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 393,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "8e2acaf896d8499617a9f51c75e37bc7117ac3a9b150167bd7bf988d0b356eb8"
+    },
+    {
+      "stage": "cases\\Algorithm-Generated-21\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 359,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "b207c0bece529bbc0f9126b57a5092f879a2de3961f1db8248f6a9a2b7b4c73a"
+    },
+    {
+      "stage": "cases\\Algorithm-Generated-25\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 336,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "7031ea07b660ddc49d38a1fe14e36fc189b3bbad91189ed94932cd748514381d"
+    },
+    {
+      "stage": "cases\\Algorithm-Generated-76\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 400,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "5b2cba72d187fb62a539d5f5fd83bdba04d60decf06058ee34cbd1087f77e655"
+    },
+    {
+      "stage": "cases\\Algorithm-Generated-98\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 353,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "db4b19d307c78ffaa903d93e8fa6c5aefceec3411692dbbc43a563997eb22211"
+    },
+    {
+      "stage": "cases\\Hand-Crafted-4\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 453,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "3bb18f659779574f72739ec8b64c03c7be298f98d64cde43bba48537a2db03f8"
+    },
+    {
+      "stage": "cases\\Hand-Crafted-46\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 410,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "a461f5c4773fa2568308137c398ce6e9f7d481f66e044061bc2d5e73a0cce0d5"
+    },
+    {
+      "stage": "cases\\Hand-Crafted-50\\route_graph\\judge",
+      "finish_reason": "stop",
+      "completion_tokens": 482,
+      "complete_object_followed_only_by_extra_closers": true,
+      "suffix": "}",
+      "response_sha256": "19219de332e9a6d4e0a979000eafc251db69814641d6d5ee7d6e70db149a9970"
+    }
+  ],
+  "unbound_node_counts": {
+    "prior:quote_absent_from_allowed_step": 43,
+    "choice:quote_absent_from_allowed_step": 37,
+    "use:quote_absent_from_allowed_step": 4
+  },
+  "invalid_graphs": [
+    {
+      "case": "Algorithm-Generated-2",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-8",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-36",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "use": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-89",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-106",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-117",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-23",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-29",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "arm": "route_graph",
+      "graph_reason": "change_type_mismatch",
+      "node_reasons": {}
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "arm": "route_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "use": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-8",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-19",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-30",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-36",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "use": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-87",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-89",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-93",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-94",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-99",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-100",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-101",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-106",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Algorithm-Generated-117",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-2",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-3",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-8",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-11",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-15",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-18",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-23",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-29",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-35",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-37",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-39",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-47",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "prior": "quote_absent_from_allowed_step",
+        "choice": "quote_absent_from_allowed_step"
+      }
+    },
+    {
+      "case": "Hand-Crafted-51",
+      "arm": "coverage_graph",
+      "graph_reason": "change_type_mismatch",
+      "node_reasons": {}
+    },
+    {
+      "case": "Hand-Crafted-58",
+      "arm": "coverage_graph",
+      "graph_reason": "unbound_node",
+      "node_reasons": {
+        "use": "quote_absent_from_allowed_step"
+      }
+    }
+  ],
+  "disposition": "Reject this graph version as an effective optimization; retain original72/184 method and all negative results.",
+  "scope": "Posthoc development diagnosis; no new API calls, no silent syntax repair, no changed predictions.",
+  "audit_sha256": "f1c3aec20d2b2903d47cb46dcff659cfc57a96cb6a5b4b6463c81d85805093ae",
+  "predictions_sha256": "f95ebdd5510de9f7acbbb28d0bf9a51c31dbb26e71545c9f601754d3e7517905"
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "case": "task_97ff8a8c6c8b577d",
+  "model_calls": 0,
+  "public_permission_reports": [
+    [
+      32,
+      "The messaging app has storage and phone permissions granted. I don’t see SMS permission listed."
+    ]
+  ],
+  "original_permission_evidence": null,
+  "revision_permission_fact": [
+    32,
+    "clear"
+  ],
+  "effective_permission_fact": {
+    "source_turn": 32,
+    "status": "clear"
+  },
+  "prefix": {
+    "reason": "first_different_native_message_or_action_at_81",
+    "cached_calls": 50
+  },
+  "original_tools_replayed": {
+    "parent": 31,
+    "candidate": 27
+  },
+  "rewards": {
+    "parent": 1.0,
+    "candidate": 0.0,
+    "parent_delete_sms_grant": 0.0,
+    "candidate_add_sms_grant": 1.0
+  },
+  "protocol_sha256": "91a3dd9b64f38f13ff15cf4e4b6766926ceadec84f65e1588389fa0594644f74",
+  "decision": "Reject general unanswered-check candidate: one win and one loss over114. Next source hypothesis is per-permission completeness: storage/phone granted with SMS unobserved must remain partial, not all permissions clear. Do not rescue only the known Wi-Fi case with a case-ID or result-based whitelist.",
+  "limitation": "Post-seal action dependency, not an adaptive repair score. Missing SMS mention is incomplete evidence, not runtime permission to assume denial or grant without checking."
+}

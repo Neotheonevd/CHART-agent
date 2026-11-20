@@ -1,0 +1,21 @@
+{
+  "original_auditor_sha256": "ed43b81932d4a8235fa64666e224486d9da7259c514ae9a26ea78a40ace2da33",
+  "amended_auditor_sha256": "43f4edd6847123fcd4a175d0107ff6e755911f9823952728f33cc59ea7f9cbb4",
+  "protocol_sha256": "2e7ca5487ce2eeca251a64d85f5e46b53debb2efb1a6d3700d8f1899bdd61af4",
+  "predictions_sha256": "105dff8b4c4f1f8533a419954239ea241d2c35225d19c34a03a0dbb42f1356c4",
+  "differences": [
+    {
+      "case": "Hand-Crafted-46",
+      "differences": {
+        "error_type": [
+          "ValueError",
+          "JSONDecodeError"
+        ]
+      }
+    }
+  ],
+  "new_model_calls": 0,
+  "original_failure": "Final control equality check at audit.py:134; raw request/response checks passed before this comparison.",
+  "correction": "Only omit error_type when comparing two completed-invalid predictions. The inherited invalid-cache dispatcher raises ValueError while the original JSON parser raised JSONDecodeError. Both keep the exact same COMPLETE invalid wire response and unresolved prediction. Original pinned code, protocol and predictions remain unchanged.",
+  "unchanged_checks": "All original wire hashes/usage/requests, invalid JSON proof, original algorithm replay, retained failure outcomes, budgets and source pins are still required. Any other differing metadata rejects the audit."
+}

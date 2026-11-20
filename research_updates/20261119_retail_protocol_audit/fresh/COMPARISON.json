@@ -1,0 +1,620 @@
+{
+  "actual_cost_cny": null,
+  "archive_sha256": "f0588a555d1431dd10b318c5447de228cc2e66b929e3349922d0821a1954e01f",
+  "archived_activations": {
+    "27": [
+      "first_write_blocks_alternative"
+    ],
+    "38": [
+      "confirm_stated_cancellation_motive"
+    ],
+    "39": [
+      "account_zip_may_predate_move"
+    ]
+  },
+  "archived_counts": {
+    "native": {
+      "calls": 648,
+      "successes": 39,
+      "tokens": 2998833
+    },
+    "repair": {
+      "calls": 644,
+      "successes": 40,
+      "tokens": 2999000
+    }
+  },
+  "arms": {
+    "native": {
+      "activations": {},
+      "calls": 652,
+      "cases": 40,
+      "cases_requiring_nl": 11,
+      "failed_database": 8,
+      "failed_nl": 0,
+      "fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 652
+      },
+      "roles": {
+        "agent": {
+          "calls": 405,
+          "completion_tokens": 50345,
+          "prompt_cache_hit_tokens": 2566772,
+          "prompt_cache_miss_tokens": 160218,
+          "prompt_tokens": 2726990,
+          "total_tokens": 2777335
+        },
+        "judge": {
+          "calls": 11,
+          "completion_tokens": 1169,
+          "prompt_cache_hit_tokens": 2688,
+          "prompt_cache_miss_tokens": 38878,
+          "prompt_tokens": 41566,
+          "total_tokens": 42735
+        },
+        "user": {
+          "calls": 236,
+          "completion_tokens": 9948,
+          "prompt_cache_hit_tokens": 156024,
+          "prompt_cache_miss_tokens": 53791,
+          "prompt_tokens": 209815,
+          "total_tokens": 219763
+        }
+      },
+      "scored_nl": 15,
+      "successes": 32,
+      "terminated": {
+        "user_stop": 40
+      },
+      "tokens": 3039833
+    },
+    "verification": {
+      "activations": {
+        "27": [
+          "local_repair_dispute"
+        ],
+        "38": [
+          "confirm_stated_cancellation_motive"
+        ],
+        "39": [
+          "account_zip_may_predate_move"
+        ],
+        "86": [
+          "local_repair_dispute"
+        ]
+      },
+      "calls": 653,
+      "cases": 40,
+      "cases_requiring_nl": 11,
+      "failed_database": 2,
+      "failed_nl": 0,
+      "fingerprints": {
+        "bc19ba97cbe016479903222bb1578db6": 653
+      },
+      "roles": {
+        "agent": {
+          "calls": 402,
+          "completion_tokens": 52477,
+          "prompt_cache_hit_tokens": 2540287,
+          "prompt_cache_miss_tokens": 164650,
+          "prompt_tokens": 2704937,
+          "total_tokens": 2757414
+        },
+        "judge": {
+          "calls": 11,
+          "completion_tokens": 1179,
+          "prompt_cache_hit_tokens": 1536,
+          "prompt_cache_miss_tokens": 42790,
+          "prompt_tokens": 44326,
+          "total_tokens": 45505
+        },
+        "user": {
+          "calls": 240,
+          "completion_tokens": 11237,
+          "prompt_cache_hit_tokens": 169080,
+          "prompt_cache_miss_tokens": 56437,
+          "prompt_tokens": 225517,
+          "total_tokens": 236754
+        }
+      },
+      "scored_nl": 15,
+      "successes": 38,
+      "terminated": {
+        "user_stop": 40
+      },
+      "tokens": 3039673
+    }
+  },
+  "change_from_archive": {
+    "native": {
+      "both_failure": [
+        "27"
+      ],
+      "both_success": [
+        "9",
+        "12",
+        "17",
+        "18",
+        "26",
+        "33",
+        "36",
+        "39",
+        "40",
+        "42",
+        "45",
+        "49",
+        "51",
+        "53",
+        "55",
+        "60",
+        "61",
+        "62",
+        "64",
+        "65",
+        "68",
+        "70",
+        "71",
+        "77",
+        "79",
+        "86",
+        "90",
+        "94",
+        "97",
+        "100",
+        "101",
+        "102"
+      ],
+      "gained": [],
+      "lost": [
+        "5",
+        "32",
+        "38",
+        "56",
+        "74",
+        "108",
+        "111"
+      ],
+      "net": -7
+    },
+    "verification": {
+      "both_failure": [],
+      "both_success": [
+        "5",
+        "9",
+        "12",
+        "17",
+        "18",
+        "26",
+        "27",
+        "32",
+        "33",
+        "36",
+        "39",
+        "40",
+        "42",
+        "45",
+        "49",
+        "51",
+        "53",
+        "55",
+        "56",
+        "60",
+        "61",
+        "62",
+        "64",
+        "65",
+        "68",
+        "70",
+        "71",
+        "74",
+        "77",
+        "79",
+        "86",
+        "90",
+        "94",
+        "97",
+        "101",
+        "102",
+        "108",
+        "111"
+      ],
+      "gained": [],
+      "lost": [
+        "38",
+        "100"
+      ],
+      "net": -2
+    }
+  },
+  "first_draw": {
+    "cases": 40,
+    "distinct_fingerprint": 0,
+    "distinct_initial_user_response_on_shared_request": 27,
+    "shared_first_request": 40
+  },
+  "new_calls": 1305,
+  "new_reported_tokens": 6079506,
+  "paired_archive": {
+    "both_failure": [],
+    "both_success": [
+      "5",
+      "9",
+      "12",
+      "17",
+      "18",
+      "26",
+      "32",
+      "33",
+      "36",
+      "38",
+      "39",
+      "40",
+      "42",
+      "45",
+      "49",
+      "51",
+      "53",
+      "55",
+      "56",
+      "60",
+      "61",
+      "62",
+      "64",
+      "65",
+      "68",
+      "70",
+      "71",
+      "74",
+      "77",
+      "79",
+      "86",
+      "90",
+      "94",
+      "97",
+      "100",
+      "101",
+      "102",
+      "108",
+      "111"
+    ],
+    "gained": [
+      "27"
+    ],
+    "lost": [],
+    "net": 1
+  },
+  "paired_fresh": {
+    "both_failure": [
+      "38"
+    ],
+    "both_success": [
+      "9",
+      "12",
+      "17",
+      "18",
+      "26",
+      "33",
+      "36",
+      "39",
+      "40",
+      "42",
+      "45",
+      "49",
+      "51",
+      "53",
+      "55",
+      "60",
+      "61",
+      "62",
+      "64",
+      "65",
+      "68",
+      "70",
+      "71",
+      "77",
+      "79",
+      "86",
+      "90",
+      "94",
+      "97",
+      "101",
+      "102"
+    ],
+    "gained": [
+      "5",
+      "27",
+      "32",
+      "56",
+      "74",
+      "108",
+      "111"
+    ],
+    "lost": [
+      "100"
+    ],
+    "net": 6
+  },
+  "per_task": [
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "5"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "9"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "12"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "17"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "18"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "26"
+    },
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": false,
+      "old_verification": true,
+      "task": "27"
+    },
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "32"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "33"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "36"
+    },
+    {
+      "new_native": false,
+      "new_verification": false,
+      "old_native": true,
+      "old_verification": true,
+      "task": "38"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "39"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "40"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "42"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "45"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "49"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "51"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "53"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "55"
+    },
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "56"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "60"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "61"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "62"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "64"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "65"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "68"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "70"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "71"
+    },
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "74"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "77"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "79"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "86"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "90"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "94"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "97"
+    },
+    {
+      "new_native": true,
+      "new_verification": false,
+      "old_native": true,
+      "old_verification": true,
+      "task": "100"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "101"
+    },
+    {
+      "new_native": true,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "102"
+    },
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "108"
+    },
+    {
+      "new_native": false,
+      "new_verification": true,
+      "old_native": true,
+      "old_verification": true,
+      "task": "111"
+    }
+  ],
+  "protocol_sha256": "81b1752806eacf9df35b4ea4bba63f0f54e306e2b5dfbd55c3ac68de098308f8"
+}

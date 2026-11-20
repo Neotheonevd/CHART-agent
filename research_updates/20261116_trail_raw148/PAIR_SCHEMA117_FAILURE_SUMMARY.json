@@ -1,0 +1,586 @@
+{
+  "gold_pair_buckets": {
+    "reported_location_category_mismatch": 196,
+    "joint_hit": 123,
+    "source_read_but_location_unreported": 73,
+    "visible_location_not_read_or_reported": 189
+  },
+  "macro_joint_mass": {
+    "reported_location_category_mismatch": 0.37025972602895674,
+    "joint_hit": 0.22389958095086296,
+    "source_read_but_location_unreported": 0.13176666638205095,
+    "visible_location_not_read_or_reported": 0.24843300099710355
+  },
+  "edit_outcomes": {
+    "source_location_mismatch": 3,
+    "accepted": 8,
+    "paired_witness_mismatch": 1
+  },
+  "cases_with_nonempty_gold": 114,
+  "cases_with_empty_gold": 3,
+  "category_confusions": [
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Language-only",
+      "count": 10
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 6
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Language-only",
+      "count": 6
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Tool-related",
+      "count": 6
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only",
+      "count": 6
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Goal Deviation",
+      "count": 5
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Language-only",
+      "count": 5
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Language-only",
+      "count": 5
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Language-only",
+      "count": 5
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only",
+      "count": 5
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Language-only | Tool-related",
+      "count": 5
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Formatting Errors",
+      "count": 4
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only",
+      "count": 4
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Formatting Errors",
+      "count": 4
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Tool-related",
+      "count": 3
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Resource Abuse",
+      "count": 3
+    },
+    {
+      "gold": "Resource Abuse",
+      "predicted": "Poor Information Retrieval",
+      "count": 3
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 3
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Formatting Errors",
+      "count": 3
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Goal Deviation | Language-only",
+      "count": 2
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Goal Deviation | Language-only | Tool-related",
+      "count": 2
+    },
+    {
+      "gold": "Language-only",
+      "predicted": "Tool-related",
+      "count": 2
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Goal Deviation",
+      "count": 2
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 2
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Tool-related",
+      "count": 2
+    },
+    {
+      "gold": "Tool Output Misinterpretation",
+      "predicted": "Language-only",
+      "count": 2
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Goal Deviation | Language-only",
+      "count": 2
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Language-only",
+      "count": 2
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Incorrect Problem Identification | Language-only | Tool-related",
+      "count": 2
+    },
+    {
+      "gold": "Resource Abuse",
+      "predicted": "Formatting Errors",
+      "count": 2
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Tool Selection Errors",
+      "count": 2
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Task Orchestration",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Task Orchestration",
+      "count": 1
+    },
+    {
+      "gold": "Language-only",
+      "predicted": "Incorrect Problem Identification",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Incorrect Problem Identification",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Incorrect Problem Identification",
+      "count": 1
+    },
+    {
+      "gold": "Environment Setup Errors",
+      "predicted": "Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Tool Definition Issues",
+      "predicted": "Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Resource Abuse",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Incorrect Problem Identification | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Resource Abuse",
+      "predicted": "Incorrect Problem Identification | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Incorrect Problem Identification | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Context Handling Failures",
+      "count": 1
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Tool Selection Errors",
+      "count": 1
+    },
+    {
+      "gold": "task orchestration errors",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Tool Output Misinterpretation",
+      "predicted": "Goal Deviation | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Goal Deviation | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Authentication Errors",
+      "predicted": "Service Errors",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Formatting Errors | Resource Abuse",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Resource Not Found | Tool Selection Errors",
+      "count": 1
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Tool Definition Issues",
+      "count": 1
+    },
+    {
+      "gold": "Resource Exhaustion",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Timeout Issues",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Resource Abuse",
+      "count": 1
+    },
+    {
+      "gold": "Resource Exhaustion",
+      "predicted": "Resource Abuse",
+      "count": 1
+    },
+    {
+      "gold": "Timeout Issues",
+      "predicted": "Resource Abuse",
+      "count": 1
+    },
+    {
+      "gold": "Language-only",
+      "predicted": "Tool Output Misinterpretation | Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Instruction Non-compliance",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Poor Information Retrieval",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Instruction Non-compliance | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Goal Deviation",
+      "count": 1
+    },
+    {
+      "gold": "Poor Information Retrieval",
+      "predicted": "Goal Deviation | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Formatting Errors | Goal Deviation | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Goal Deviation | Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Tool Output Misinterpretation",
+      "predicted": "Language-only | Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Language-only",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Authentication Errors",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Tool Output Misinterpretation | Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only | Poor Information Retrieval",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only | Poor Information Retrieval",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Goal Deviation | Incorrect Problem Identification",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Poor Information Retrieval",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Incorrect Problem Identification | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Poor Information Retrieval",
+      "predicted": "Incorrect Problem Identification | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Instruction Non-compliance | Resource Abuse",
+      "count": 1
+    },
+    {
+      "gold": "Environment Setup Errors",
+      "predicted": "Language-only | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Poor Information Retrieval",
+      "predicted": "Language-only | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Instruction Non-compliance | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Instruction Non-compliance | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Instruction Non-compliance | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Language-only",
+      "predicted": "Instruction Non-compliance | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Instruction Non-compliance | Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Environment Setup Errors",
+      "predicted": "Tool Selection Errors",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Tool Selection Errors",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Tool Output Misinterpretation",
+      "predicted": "Formatting Errors",
+      "count": 1
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Goal Deviation | Instruction Non-compliance | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Tool Output Misinterpretation",
+      "predicted": "Instruction Non-compliance",
+      "count": 1
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Tool Selection Errors",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Tool Selection Errors",
+      "count": 1
+    },
+    {
+      "gold": "Tool-related",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Environment Setup Errors",
+      "predicted": "Formatting Errors | Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Resource Abuse",
+      "predicted": "Tool Output Misinterpretation",
+      "count": 1
+    },
+    {
+      "gold": "Resource Abuse",
+      "predicted": "Language-only | Tool-related",
+      "count": 1
+    },
+    {
+      "gold": "Incorrect Problem Identification",
+      "predicted": "Goal Deviation",
+      "count": 1
+    },
+    {
+      "gold": "Tool Output Misinterpretation",
+      "predicted": "Incorrect Problem Identification | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Goal Deviation",
+      "predicted": "Formatting Errors | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Goal Deviation | Incorrect Problem Identification | Instruction Non-compliance",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Goal Deviation | Incorrect Problem Identification | Instruction Non-compliance",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Goal Deviation",
+      "count": 1
+    },
+    {
+      "gold": "Task Orchestration",
+      "predicted": "Goal Deviation | Language-only",
+      "count": 1
+    },
+    {
+      "gold": "Context Handling Failures",
+      "predicted": "Environment Setup Errors | Incorrect Problem Identification",
+      "count": 1
+    },
+    {
+      "gold": "Formatting Errors",
+      "predicted": "Environment Setup Errors | Incorrect Problem Identification",
+      "count": 1
+    },
+    {
+      "gold": "Tool Selection Errors",
+      "predicted": "Goal Deviation | Language-only | Tool-related",
+      "count": 1
+    }
+  ],
+  "new_model_calls": 0,
+  "labels_only_after_prediction_seal": true,
+  "limit": "Posthoc development diagnostic, not proof of attainable accuracy or a label-driven inference rule. Matched source location is not itself semantic or causal correctness."
+}

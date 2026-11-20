@@ -1,0 +1,29 @@
+{
+  "n": 184,
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "code": {
+    "scripts/who_decision_delivery_20261118/trial.py": "083482e4f22f3ee3091a8a37983a3d58c1d239b190c28f2ff3a79e29ccb161b2",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/decision_delivery.py": "2e6d5b153688c1193e7ebe25fa282175cf6b471e0f116356c89c7b15855b83c1",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_decision_delivery.py": "a9ed21a569bdbb298eb767b1c99763b188426ef72c7434bd78b8168c1bfb8165"
+  },
+  "previous": {
+    "PROTOCOL.json": "56344efc6bf143820d9b75ffd49d6e892a9178ade9206558d121d5ca6a83c8cb",
+    "PROTOCOL_FROZEN.json": "426900306e92b16c5b36cb33952e6f5074985d5a35de1d346f40a765ca95cd26",
+    "PREDICTIONS.json": "ea69b0854fb717a1d6231da78942c72152a2ae5d264a343257dde42dd21df026",
+    "PREDICTIONS_FROZEN.json": "963d5b5784c8df88f04ef98cc25c58dc35cd43a938d78cd1e70d1d64ea0c824e",
+    "AUDIT.json": "a5bee22f857fabe2bd54a6a80b05dca5a369b270427ae1398edb2e97fcf90712",
+    "DONE.json": "14857ae7c452f5fee3abd13517d179f95f397d8c3af1957e7d3aff2896561daf"
+  },
+  "arms": [
+    "phase_aware",
+    "protect_all_copies",
+    "no_copy_test",
+    "all_observed_attempts",
+    "parent"
+  ],
+  "primary": "phase_aware paired against no_copy_test and the frozen owned-action parent. Official actor, step, joint, discordant IDs and two-sided exact paired p.",
+  "trigger": "Given a supported owned browser-action nomination, compare the incumbent and challenger on the original planning record. If the same actor appears on a decision and its exact decoded dispatch, require the diagnosed action phase to support moving to that copy. The action diagnosis comes from the recorded model seed. Preserve the positive concrete scope and repeated-action paths.",
+  "comparators": "Protect all validated copies, ignore the phase comparison, include browser attempts with no immediate planning assessment, and preserve the native parent. Reproduce every decision of the preceding relaxed browser condition without a feedback-text ranking.",
+  "exposure": "Exploratory follow-up motivated by the prior 184-case paired outcomes and a verified copied instruction. The cohort and the earlier discordant examples have been inspected. No inference input contains an official answer, a correctness flag, a public case allowlist or a fitted cutoff.",
+  "controls": "All 184 public cases, same seed and post-seed physical receipts, same per-case token limits and same model responses. No new model calls. Seal all answers before scoring. Re-run each primary decision separately and source-check the actual text, attribution and ledger."
+}

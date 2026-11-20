@@ -1,0 +1,71 @@
+{
+  "n": 184,
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "schedules": {
+    "spare_indexed": [
+      0,
+      "indexed"
+    ],
+    "eighth_indexed": [
+      8,
+      "indexed"
+    ],
+    "eighth_original": [
+      8,
+      "original"
+    ],
+    "quarter_indexed": [
+      4,
+      "indexed"
+    ],
+    "eighth_alternate": [
+      8,
+      "alternate"
+    ],
+    "eighth_learned": [
+      8,
+      "learned"
+    ]
+  },
+  "rules": [
+    "retain",
+    "coordinate",
+    "anchored",
+    "exclusive",
+    "actor_anchored",
+    "blind_alone"
+  ],
+  "primary": "eighth_indexed_anchored",
+  "code": {
+    "scripts/who_third_blind_20261118/trial.py": "ae71360cea5a457a12937cd11bc91ee79761136b862a971e31ed9fa0c7dd2eaf",
+    "scripts/who_third_blind_20261118/test_blind.py": "c0fa83f93c338d50c75942c66ba23e747dcbbd3dfcdfa7026934dcddcb8e1d14",
+    "scripts/deploy_who_blind_third.py": "679761ca2e6542c71bcb96474f93795c01289261562e952f4e7258e27db9d4b5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_third_blind.py": "b1727a804e2d5bfdc38a19f62764746efe10949d60edd06b8643af0ff0dcc974",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_proposal_roles.py": "c7768034da324b4e9bd828bd74b9a4f4fb6718008960022a2fa2ce3f1ce66a11",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/independent_nomination.py": "11e38297fbe70cd811325816667af84ac4a9c987325f335f9598b516b1667de8",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/outcome_review.py": "6e65d0f8dfc1a46f378c6e3f8e77ee6e812d03f1489a215b91c9fb64617d2515",
+    "scripts/who_grouped_budget_20261118/grouped_trial.py": "975b7545abc2345812bb10d310ccbc9da539a3d1ec76d65e8b5a43cdc09ae1db",
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_cohort_budget.py": "7830df82d388125e3da7d441fd3a104cc64a2c929cb902097bf1f2d0284462d5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_model_io.py": "d628e83611018623245901fb81ff0f5741261a4720742b8aaa7ab589693e9302"
+  },
+  "candidates": "20ed89070b25c2b868fe45014723bc887d77ee4c37cbcd0f03497386c1d3e0c9",
+  "reference": "1231cdc4889038764e50cec3957bfd1a89b43ea1abe9c6c2f510402b5da53997",
+  "upstream": "50a81c3cdf3550e09cc65a523d17e3ab3174f70a5414ac199091977ab28c30f8",
+  "design": "Before scoring, run the native 83 workflow anew from actual DeepSeek replies. An independent full-trajectory request sees just the public question, supplied task answer and transcript, with or without event numbers. It never sees the incumbent, the proposed third coordinates, the seed rationale or their ordering. It shares the model and public trace with the first diagnosis. Candidate items are taken only from the earned seed and proposal. Eligibility and priority never use gold, a previous score or availability of responses.",
+  "decision": "Primary requires a registered exact actor/step among third candidates plus a four-token phrase or typed literal shared by the independent rationale and an authored action at that step. Stricter confirmation requires that witness to be absent from the task and all other events. Controls remove action agreement, remove candidate restriction, use exclusive same-actor evidence to recover a wrong step number, or retain every incumbent on identical requests.",
+  "budgets": "Issue all seeds, then reserve either zero, one eighth (primary) or one quarter of both actually remaining phase resources. Give the original online planner the balance. Release all remaining resources for at most one new full read per eligible trajectory. Enforce original call and token limits per case and phase using actual pre-dispatch reservations. No unused reserve is counted as spend. The first alternative policy simply uses any resources left after the full native run. Within a queue prioritize independent seed-and-proposal sources, then explicit claims, then original input order.",
+  "learning": "Compare fixed numbered and original presentations to alternating by completed read. A separate arm alternates during calibration then freezes the format maximizing smoothed trace-grounded confirmations. Neither cost nor a confirmed quote is an attribution label; report transfer to joint accuracy.",
+  "panel": "For mechanism diagnosis independently read both formats for every authored third-candidate case on the original 83 path, even if its native cap is exhausted. Explicitly account for both additional receipts and report actual single-format and two-format decisions and all-budget limitations separately. The diagnostic panel is outside the matched deployment budgets.",
+  "exposure": "All 184 trajectories are previously used for development. The seven previously uncovered true third positions and the 85-case error category were reported earlier. Neither their identities nor any correctness flag are available to inference. A preflight counted available call slots for all 53 eligible trajectories without opening either new view, then froze this design.",
+  "grouped": "Pre-specify independent from-empty reruns of the primary indexed eighth reserve and spare-only reference on all three existing frozen whole-question partitions. Report complete and evaluation results without combining the overlapping partitions."
+}

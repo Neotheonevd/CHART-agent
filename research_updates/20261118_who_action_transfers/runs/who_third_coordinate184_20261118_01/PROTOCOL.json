@@ -1,0 +1,34 @@
+{
+  "n": 184,
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "arms": [
+    "reference83",
+    "dual_diagnosis",
+    "one_diagnosis",
+    "no_action_check",
+    "role_first",
+    "hypothesis_first",
+    "nearest_same_actor"
+  ],
+  "code": {
+    "scripts/who_adjudication_factors_20261118/nominate.py": "e755e1e03eb7b726a62c2120d627c0d28d657fd9c20c9be4a2c106e41e1703eb",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_proposal_roles.py": "c7768034da324b4e9bd828bd74b9a4f4fb6718008960022a2fa2ce3f1ce66a11",
+    "scripts/who_adjudication_factors_20261118/test_roles.py": "0b8aed02434dc7523c6198eb0946efe2087b02a0af1463ef0d10a7ea2ecd42aa",
+    "scripts/deploy_who_terminal_rejection.py": "6ee903fd3d789c18c8ed59e31ac607eb0b3106706f7a1fecb19a9e47261dbc4a",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_task_family_memory.py": "ce8a1caa6b18e1367abc8a75d01b94206cd1628e92290423f88a82e74d2b58f4"
+  },
+  "reference": "1231cdc4889038764e50cec3957bfd1a89b43ea1abe9c6c2f510402b5da53997",
+  "motivation": "409eab3b21ddda69f6ede690e46ef15b82fe6f3b9a415cc0b65e5e46996b5831",
+  "design": "Run the published 83 workflow in chronological order on all 184 cases. Reuse only its actually billed initial diagnosis and proposal, including its reading pivot, consumer coordinate and explicit coordinate mentions in its hypothesis or the seed reason. Exclude seed, originally proposed alternative and final incumbent. A new action can affect the final verdict only if its quote is bound at the new step through the native registrar. Record all legal extra coordinates even when unauthored or ambiguous, and separately count those with an authored source.",
+  "interventions": "The primary requires two explicit, affirmative responsibility claims at the same individual third step, one in each admitted model response, plus distinctive action overlap with the original trace. Tests include one claim with a reading role or seed mention, removal of the action overlap, simply trusting a role or a textual reference, and substituting a nearest other authored step of the same actor. The two replies are correlated views from the same model. Neither a reading location nor a quoted step reference is itself evidence of blame.",
+  "exposure": "Designed after observing that 85 of the 101 deployed misses had neither a correct seed nor a correct nominated alternative. A label-free preflight examined metadata and five proposals' textual format. Those case identities and all attribution labels are excluded from the policy. First seal all predictions and ledger paths, then use official parser to quantify additional candidate coverage and true/false switches."
+}

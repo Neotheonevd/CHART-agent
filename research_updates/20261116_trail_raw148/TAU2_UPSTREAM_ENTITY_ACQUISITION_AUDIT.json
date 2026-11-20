@@ -1,0 +1,122 @@
+{
+  "passed": true,
+  "upstream_commit": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "source": "src\\upstream_3166604\\v28_upgrade\\v28_rsi\\tau2_dialogue.py",
+  "sha256": "3c5259205abe42de509c6d7bfcf8c737c9937430a71704c703c64ca584f82994",
+  "git_blob": "76efa86173cf185ff08d1718ca8fbeb9dba9eea5",
+  "cases": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "scripted_reads": 0,
+      "upstream_verified_line_before": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      },
+      "upstream_verified_line_after": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      }
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "scripted_reads": 4,
+      "upstream_verified_line_before": null,
+      "upstream_verified_line_after": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      }
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "scripted_reads": 0,
+      "upstream_verified_line_before": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      },
+      "upstream_verified_line_after": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      }
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "scripted_reads": 0,
+      "upstream_verified_line_before": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      },
+      "upstream_verified_line_after": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      }
+    }
+  ],
+  "new_api_calls": 0,
+  "conclusion": "Upstream already verifies phone/line correspondence. New bounded acquisition supplies missing native receipts consumed by the unchanged upstream verifier. This is an acquisition implementation contribution, not novelty of entity binding and not proof of improved upstream end-to-end score.",
+  "next": "Finish the frozen8-case independent primitive comparison, then adapt and validate the complete current collaborator agent on the original native protocol. Compare new changes directly against that stronger implementation; do not propose re-adding its existing missing-line lookup as novelty. Current4-case gains and8-case comparison remain valid only against their declared simpler controls.",
+  "followup_full_call_chain_audit": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "upstream_existing_verified_line": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      },
+      "upstream_existing_missing_line_reads": []
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "upstream_existing_verified_line": null,
+      "upstream_existing_missing_line_reads": [
+        "L1002",
+        "L1003"
+      ]
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "upstream_existing_verified_line": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      },
+      "upstream_existing_missing_line_reads": []
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "upstream_existing_verified_line": {
+        "customer_id": "C1001",
+        "line_id": "L1002"
+      },
+      "upstream_existing_missing_line_reads": []
+    }
+  ],
+  "source_files": {
+    "src/upstream_3166604/v28_upgrade/v28_rsi/tau2_dialogue_stopping.py": "c9659ab363532d861fc2e4e47b89227098885db80551d4b8c8bbe1e4042c4c6b",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/tau2_dialogue_planner_feedback.py": "a5cc40e3fcb9a50fc9e213d8d96e7cf4d219b0e2206565f34b9dcbdd77936d36"
+  },
+  "corrected_conclusion": "Full upstream call-chain ALREADY automates missing-line reads through line_lookup and PlannerFeedbackAgent, besides verifying phone/line receipts. The94 failure prefix yields L1002/L1003 from that unchanged existing lookup function. Our isolated acquisition study does NOT demonstrate a new feature absent in the collaborator.",
+  "unchanged_full_upstream_agent_offline_check": {
+    "passed": true,
+    "profile": "ceri_graph_abc",
+    "initial_experience": "empty",
+    "native_actions": [
+      {
+        "name": "get_details_by_id",
+        "arguments": {
+          "id": "L1002"
+        }
+      },
+      {
+        "name": "get_details_by_id",
+        "arguments": {
+          "id": "L1003"
+        }
+      }
+    ],
+    "model_calls": 0,
+    "events": [
+      {
+        "decision": "verify_line",
+        "lookups": 2
+      }
+    ]
+  }
+}

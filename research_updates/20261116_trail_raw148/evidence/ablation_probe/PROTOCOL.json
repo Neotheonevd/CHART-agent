@@ -1,0 +1,482 @@
+{
+  "role_call_caps": {
+    "agent": 60,
+    "user": 60,
+    "judge": 2
+  },
+  "role_token_caps": {
+    "agent": 1200000,
+    "user": 1200000,
+    "judge": 100000
+  },
+  "max_native_calls": 122,
+  "max_native_tokens": 2500000,
+  "n": 114,
+  "code": {
+    "src\\tau2_permission_live_20261117\\study.py": "5bbee12ce80d9dead0adc2ce84ecdb607aefbda72ac34507bc9a184d6ae129bd",
+    "src\\tau2_permission_completeness_v2_20261117\\integration.py": "6027943d9d53a6602bd47f060b62dbc0979c07abdc1dfaf9d9b75d6bbb5e6ebc",
+    "src\\tau2_permission_completeness_v2_20261117\\permissions.py": "645069c7f4a0811177f9eefa548c457f569ada336333c5391684e4b03cb7c558",
+    "src\\tau2_permission_completeness_v2_20261117\\probe.py": "d4b82e343ee23930d1332b742d6361d2992023dd09e0df8cc427d1974bdd1a08",
+    "src\\tau2_permission_completeness_v2_20261117\\test_permissions.py": "8038d31072e901bfba9333311f19674432d6c7958b8262246833c7926793c49a",
+    "src\\tau2_unanswered_live_20261117\\coupled.py": "18e12ff7d824d7cde4fd6f23c32e8e8ccd5c67c3d420693af4f306f466fd5522",
+    "src\\tau2_unanswered_check_20261117\\bounded_followup.py": "f91a0ba1b869b94e345a6363fd27fe94f1671a252f1e8fc63b39a8f8a2b8ba91",
+    "src\\tau2_permission_progress_20261117\\progress.py": "cc9cc341884b82f82ffec115a97ebf82be10c56fdefb90d23bfe205d0bc75128",
+    "src\\tau2_permission_progress_20261117\\targeted_live.py": "17fa3d602bf3058b3ee8cf90b2cf2c66d8da56bc9a7bde56d649f305cfb60935",
+    "src\\tau2_permission_progress_20261117\\test_progress.py": "48656237b6e5de37f2c7da855920277a7b99935e2de25ea51adce3ffecb216bf",
+    "src\\tau2_progress_full114_20261117\\full_study.py": "ad7d5d0413de9485fe96dc67d6572e2ea8ed82c8446f4e3bf3aef45e8c9952ce",
+    "src\\tau2_progress_full114_20261117\\test_replay.py": "a5681a991e007efe450c4f34b35411d316e16f9c86122c29c18315da62be0516",
+    "src\\tau2_permission_obligation_20261117\\obligation.py": "f3b4abf9980b2901cc224fee14050c21cbaf08a5b37ebc1a4368e3d9706dec92",
+    "src\\tau2_permission_obligation_20261117\\study_obligation.py": "25f8e26ef161716bea2b6881761f4a29eb856b113842550fa73bac03155e2b7c",
+    "src\\tau2_permission_obligation_20261117\\test_obligation.py": "b78190226799d8d1f8e079a02b24c07c70997d8393f296aba58dcce0092614e4",
+    "src\\tau2_independent_ablation_20261117\\policies.py": "0f98b2412699607a4241fc4543bea0ec06935d898e00d2ab90a0a1ca0cf3b0f4",
+    "src\\tau2_independent_ablation_20261117\\test_policies.py": "6945f82705cf051d376165916a92e57009f318823d6fcf8b4560fce5002e2a87",
+    "src\\tau2_independent_ablation_20261117\\probe_ablations.py": "c6c5c68d6ddb3b47881613f091962fde5ce4b925d769903c0d354272578367c7"
+  },
+  "variants": [
+    "full",
+    "no_permission_facts",
+    "no_unanswered_followup",
+    "no_progress_guard",
+    "no_permission_action"
+  ],
+  "flags": {
+    "full": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "no_permission_facts": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "no_unanswered_followup": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "no_progress_guard": [
+      true,
+      true,
+      false,
+      true
+    ],
+    "no_permission_action": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  "mechanism_names": [
+    "permission_facts",
+    "unanswered_followup",
+    "progress_guard",
+    "permission_action"
+  ],
+  "references": {
+    "runs\\tau2_permission_obligation114_live_20261117_01\\OFFLINE_AUDIT.json": "c2621ce1833699ae414e60be1651be010f588f3194d7311b3ccf21cdd42a49cf",
+    "runs\\tau2_permission_obligation114_live_20261117_01\\SUMMARY.json": "7d801b6247d16d7d2c058ed7ccd08f8daddd81e9cd01ef552878297c501c645e",
+    "runs\\tau2_permission_obligation114_live_20261117_01\\STUDY_FROZEN.json": "893cb6fd6ebbacce1d3b663c9071ba18413eab4156605f9be28b6cd075d4c459",
+    "runs\\tau2_progress_full114_live_20261117_01\\OFFLINE_AUDIT.json": "869f5f5d60ae423e3cea8db35929f7dd325613ca6168a2a6eac8e37d42641c2e",
+    "runs\\tau2_progress_full114_live_20261117_01\\SUMMARY.json": "579a956c6536a8ef5a786f9c5c530703d86c6082a5a502fb865024d29299e3e7",
+    "runs\\tau2_progress_full114_live_20261117_01\\STUDY_FROZEN.json": "1cd31dfcef245887fc20d06f200671cab9e6187d79b88a06b6e3e85b94be434c",
+    "runs\\tau2_permission_completeness114_live_20261117_01\\STOP_STUDY_FROZEN.json": "f632967e3538bc4d3ed77e7b2e1851673046e6f500ba9d0d392cd31a1256dfd0",
+    "runs\\tau2_permission_progress_regression1_20261117_01\\FROZEN.json": "cf0f396aa2363bc0b11f303ae8990c6982cbdeecf686e03507683eef0fa77fe4",
+    "runs\\tau2_full_ceri114_compat_20261117_01\\OFFLINE_AUDIT.json": "07efb278dfaf342fc87b97030acb2e6ec9e7e40528e50080379df9b07759b502"
+  },
+  "reference_options": [
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_5dd2c48310354345\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_2ab55949613d5917\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_25e67b464860a22e\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_7a9e2e593b0cfb46\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_88e3142c370899dd\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_bf009913eef5f0ce\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_44cef0fa269f41d5\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_9f1414206d835ed6\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_779212b045f0d9cb\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_b78e5544a4e4869d\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_cf33234745dc1efd\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_52b4b12a5622c73a\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_34eff2ba1c9e46e0\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_ceb48d6b504d5397\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_ed7ddc26a2191eab\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_9b4e8461c122aebf\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_d7a5af25dfc1793c\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_a9a6ab1f63db63b8\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_eb796dbe93c8771b\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_2011b0da54a01f60\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_d29a1dc0ea85bf9a\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8f913d371bb3f56a\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_5dae801a3529e494\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_2aed9d914b19521d\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_94d47fedac1ecf7c\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_a2a9bd5afed13a6c\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_4392871a609ca398\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_7238fc9fecd1a1fc\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_c99b66d7770a9c66\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_dce8d5b879530ef0\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_9ade1d7b5bd58854\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_7a23e24c579427ec\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_dc7d5707b8426927\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_0de5869a0be1e775\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_a6900aac7a63ca3d\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_9bc7c365f7295678\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_c34bda5f90d8878a\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_6daabc6d05eccca5\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_01dcf0b37bc022b8\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_e5e8080eb433a0cd\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_d97ee06038d15d20\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_31a8763c970ab3dc\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_0d9cf7969189b2ae\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8fddbc8ea5aae013\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_81bd24a70f2149a5\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8c73dc9d27edb52b\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_7eca1c9bf123c462\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_4ec83e9cae8cb60b\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_0163b9a67743d535\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_e01048ec7cfc9509\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_294b4a26df76728a\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8af4d7d8944c0f4e\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_c963c6c25f4a7a19\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_720a1a2e618fe5eb\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_7078f97b73c91cf3\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_27d460917d0529d9\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_0c74eb0f125a891d\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_ccb1f366efe3acf4\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_dd05bfd089c09cd7\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_419035b118a50b91\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_b0c4b6fd174262a3\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_98975e9a34860d33\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_e0bbddfedf8d3be0\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_3893a23231aac18a\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_5e4cc06d5235b3c8\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_2ec351be4496fb08\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_c68610810124a722\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_1b3ddc08dc91a37c\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_8f25add485c2ce3d",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8f25add485c2ce3d\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_7059ac148306e422",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_7059ac148306e422\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_f75a6e19f096f31b\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_e69a03f75a6ff894\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_2c3247b42e3b650b\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_6934ada0526118ea\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_78b24e95189353e4\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_d84279db5ce09539",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_d84279db5ce09539\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_3b8b904996e86846\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_b75254b84e96d106\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_8d0711e23c540602",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8d0711e23c540602\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_655551db4bbbd720",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_655551db4bbbd720\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_e20f2a6e585a6886\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_941ff6baaa1aeefb",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_941ff6baaa1aeefb\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_0a1d39201f41fcea\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_obligation114_live_20261117_01\\task_d9c7ca300a94fcf5",
+      "runs\\tau2_progress_full114_live_20261117_01\\task_d9c7ca300a94fcf5",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_d9c7ca300a94fcf5\\full_learning",
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_d9c7ca300a94fcf5"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_07c8b2e141bdc3ff\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_336f6dc8998592bd\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_5566ab2efadbfb72",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_5566ab2efadbfb72\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_037e5ed2662417be",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_037e5ed2662417be\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_d6e11f77b97ade4a\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_c30ba31e9f81cb2a",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_c30ba31e9f81cb2a\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_c5a3dca0f0e82fd0",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_c5a3dca0f0e82fd0\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_bb2cfe7d30f22324",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_bb2cfe7d30f22324\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_668d215607c22155",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_668d215607c22155\\full_learning",
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_668d215607c22155"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_562fcd6904837f53",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_562fcd6904837f53\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_b5db3a3318c2086e",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_b5db3a3318c2086e\\full_learning"
+    ],
+    [
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_4740f93100a8d777\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_fa5b932dedf52877",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_fa5b932dedf52877\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_39958e0a3cf3e793",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_39958e0a3cf3e793\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_e59ba563b2d5b3a3",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_e59ba563b2d5b3a3\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_completeness114_live_20261117_01\\task_89681c70f58cce60",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_89681c70f58cce60\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_progress_regression1_20261117_01\\task_6d464a8d9c99158b",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_6d464a8d9c99158b\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_0bf32c3e33f77f21",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_0bf32c3e33f77f21\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_efbb79a212d8cbf7",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_efbb79a212d8cbf7\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_1bdd1fa6a67b0f5c",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_1bdd1fa6a67b0f5c\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_25c3df65ab9de74f",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_25c3df65ab9de74f\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_1960430951e453bd",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_1960430951e453bd\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_a6ede7a7dadecdf7",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_a6ede7a7dadecdf7\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_obligation114_live_20261117_01\\task_8f0e7317eaa65689",
+      "runs\\tau2_progress_full114_live_20261117_01\\task_8f0e7317eaa65689",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_8f0e7317eaa65689\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_obligation114_live_20261117_01\\task_6857410b2bbd61cd",
+      "runs\\tau2_progress_full114_live_20261117_01\\task_6857410b2bbd61cd",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_6857410b2bbd61cd\\full_learning"
+    ],
+    [
+      "runs\\tau2_permission_obligation114_live_20261117_01\\task_97ff8a8c6c8b577d",
+      "runs\\tau2_progress_full114_live_20261117_01\\task_97ff8a8c6c8b577d",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_97ff8a8c6c8b577d\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_034c244c0cd288fe",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_034c244c0cd288fe\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_707f18ce1d836480",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_707f18ce1d836480\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_22efb30e61ce6e16",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_22efb30e61ce6e16\\full_learning"
+    ],
+    [
+      "runs\\tau2_progress_full114_live_20261117_01\\task_571c52b01d6ba6b6",
+      "runs\\tau2_full_ceri114_compat_20261117_01\\task_571c52b01d6ba6b6\\full_learning"
+    ]
+  ],
+  "new_model_calls": 0,
+  "parser_contract": "The exact public per-permission observation parser remains shared infrastructure for semantic progress and bounded action selection. no_permission_facts restores only upstream planner facts/report_facts/permission graph evidence. no_progress_guard retains observed state for the independent action selector but removes both redundant-probe suppression guards.",
+  "independent_removal": "Each arm disables exactly one mechanism relative to the same full114 candidate. full is an equality canary; no_permission_action also has a previous complete113 reference. No cumulative deletion and no label-conditioned policy selection.",
+  "source_order": "Full candidate path; progress-only candidate path; original full-learning path; completed prior permission-correction path; completed targeted progress path. Deduplicate exact folders, retain first wholly matching path, regardless of reward.",
+  "checkpoint": "Original full-learning before-task state for each arm/case. Candidate feedback recorded separately, not propagated across these conditional comparisons.",
+  "live_budget_rule": "Later live study must freeze every changed arm/case before calls. A precisely replayed known local role-call/token cap is an absorbing failure for task completion under that cap; never retry it. Native ALL remains null when no native terminal trajectory exists. Unknown transport/evaluator/local errors stop the study. Keep denominators114 and report native-scored coverage separately.",
+  "distinction": "Engineering mechanism ablations only. Core explanation-graph/local-competition/RSI removals and chronological learning validation remain separate required work.",
+  "limitations": "Public development cohort already exposed. Exact historical-response coupling is not independent sampling or a fresh online RSI/SOTA score."
+}

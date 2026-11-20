@@ -1,0 +1,62 @@
+{
+  "paper": "https://arxiv.org/html/2610.17724v1#A4.SS3",
+  "author_repo": "rsanayei/Sauron",
+  "revision": "4b65f4e4b13735966c05bad86cf8c94e4243b9a0",
+  "parent_commit": "1fc67e3fa8a436499263e40ebfa7372f64d69660",
+  "benchmark": "patronus-ai/trail-benchmark@0ffbed9db859b4a66250dc783fa4dccf86869595",
+  "cases": [
+    "3f05ba33cd4ae18ccba6db9a5749c16f",
+    "d857dc7d137db732306e97c3820652bd"
+  ],
+  "cohort": "smallest two SHA-256 hashes in the predeclared confirm77, salt sauron-gaia-feasibility-v1:",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "max_output": 4096,
+  "roles": "same model for planning, worker and faithfulness",
+  "source_code": {
+    "gaia_adapter.py": "e5c6d7bc1d5cc437c470716ed292d5f34d59718a84eb68e276297df94ef6147c",
+    "inspect_adapter.py": "c046fd70faf792461f12234b40be7be63bfdf191a20693cbc1959082613e2b77",
+    "probe.py": "589b5a00ede19f38ac141cc4fe7a21c5418d81db8937c41883df7a4c836a9166"
+  },
+  "source_registry_sha256": "cb013a336305b57737601f95b43b4a12383fcc0e228d7524823b4eddadb2298d",
+  "offline_check_sha256": "91e40b20cb79ed2a4e81e822f99d20dda04f9000fd599ffebb54314efcf8b316",
+  "author_run_cap": {
+    "calls": 2000,
+    "tokens": 16000000
+  },
+  "comparison_cap": {
+    "calls": 7,
+    "tokens": 360000
+  },
+  "adaptation": "Independently reconstructed D.3 input adapter, 21 absence criteria, same public agent-span allowlist as CERI. Two short descriptions supplement the locally registered 19 definitions. The author repository contains its generic verifier and examples but not the TRAIL-specific adapter used to report Table 3.",
+  "setup": "Original author cluster planner, gist, workers, faithfulness checks, consistency and binary finalization. Static author scheduling, one concurrent cluster/check per task, native budget scale 1, undiscounted token clock. Tasks run separately from an empty output directory. Original DeepSeek input strings and tool outputs are available through source-only trace inspection. No arbitrary code, state, artifact, or external tools.",
+  "criteria": "Before the global seventh-call ceiling, record verdicts the author runtime actually accepted at that point. Unfinalized and unsupported cases abstain. Then continue the same sample within the declared larger cap, retaining all 21 criteria. No independent sample is claimed for the seven-call snapshot. Per-case spending includes planner, verifier and finalizer. An unresolved transport is not retried.",
+  "scoring": "Freeze both traces before opening their labels. Map cited verified evidence atoms in confirmed unmet criteria to recorded event IDs or explicitly linked tool-call locations. Missing-only placeholders and unsupported verdicts do not establish errors. Report official native and symmetric author D.3 normalization. Same-case CERI comparison uses both already registered I/J draws. Two traces do not establish a GAIA leaderboard result.",
+  "raw_data": "Only projected identifiers, hashes, counts, verified predictions, aggregate effects and adapter code shared; original prompt/reply bodies and API identifiers stay local.",
+  "previous_registration": "0fe2116927098f5843f695d16ec35f2592e71790",
+  "correction": "TRANSPORT_CORRECTION.json",
+  "initial_snapshots": {
+    "3f05ba33cd4ae18ccba6db9a5749c16f": "fbfe58272648c5947b8da1dc094f708b82d4dab8ba77b8c5a39767b12a39f80c",
+    "d857dc7d137db732306e97c3820652bd": "e059afd66dbee1acaaf0a4bfbf11df7070d4d3c6893b434bf64d055f500b2182"
+  },
+  "initial_registration": "0fe2116927098f5843f695d16ec35f2592e71790",
+  "initial_cap": {
+    "calls": 180,
+    "tokens": 1200000
+  },
+  "continuation_code": "34d3152f555bfed5fa496f4b7ea396c4046d955e614150aaac7fd72913dd0ce2",
+  "reason": "One of the two fixed traces reached the registered aggregate token guard with 1/21 accepted criterion decisions. Both initial experiments have been sealed and replayed. Retain both original seven-call and 1.2M-budget outputs. Run the same original model sessions to completion, verifying and reusing every original response by exact wire body before sending an additional request. Both fixed traces are included. No annotations have been opened specifically for this pilot before the new condition was registered.",
+  "fork_code": "817081b4f3c3ad2859970e666e719652001ee9e0bddceb1357591b7a1237dd8d",
+  "first_denied_hash": {
+    "3f05ba33cd4ae18ccba6db9a5749c16f": null,
+    "d857dc7d137db732306e97c3820652bd": "57c84e23c0169fde4a0cb11cccd383d91dc17ad24b6d9f13c83d0126a9863bd8"
+  },
+  "initial_common_calls": {
+    "3f05ba33cd4ae18ccba6db9a5749c16f": 59,
+    "d857dc7d137db732306e97c3820652bd": 83
+  },
+  "initial_continuation_physical_requests": 0,
+  "cap_boundaries_sha256": "0fd188834f3a8b403c8e703022ffb3c002617e2eff7d5147d60ceb35c4b2b798",
+  "mechanism": "The native worker pool can run later smaller cluster requests after a larger request meets the task token cap. A dry replay preserving the first cap reconstructed all 150 original responses and the denied-request hashes. The first native-completion attempt assumed a single chronological prefix and stopped without sending a new request. Replay the exact common prefix to the first denied request; after this fork reuse a recorded response only for byte-identical input and occurrence, regardless of its old position. Report logical and physical usage separately. Cohort, rubric, caps and seven-call snapshot are unchanged. The invalid intermediate output is excluded."
+}

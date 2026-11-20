@@ -1,0 +1,79 @@
+{
+  "task_97ff8a8c6c8b577d:entity_graph": {
+    "valid": [
+      "e1",
+      "e2",
+      "e15",
+      "e18"
+    ],
+    "invalid": [],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_97ff8a8c6c8b577d:flat_facts": {
+    "valid": [],
+    "invalid": [
+      "lookup:m4t0",
+      "matching_observed_line_phone"
+    ],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_94d47fedac1ecf7c:entity_graph": {
+    "valid": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e8"
+    ],
+    "invalid": [],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_94d47fedac1ecf7c:flat_facts": {
+    "valid": [],
+    "invalid": [
+      "has_line:C1001->L1001",
+      "has_line:C1001->L1002",
+      "has_line:C1001->L1003",
+      "uses_plan:L1001->P1001",
+      "lookup_customer_by_phone:555-123-2002->C1001"
+    ],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_39958e0a3cf3e793:flat_facts": {
+    "valid": [],
+    "invalid": [
+      "lookup:m4t0",
+      "matching_observed_line_phone"
+    ],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_39958e0a3cf3e793:entity_graph": {
+    "valid": [
+      "e7",
+      "e10",
+      "e13",
+      "e5"
+    ],
+    "invalid": [],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_22efb30e61ce6e16:entity_graph": {
+    "valid": [
+      "e2",
+      "e4",
+      "e5",
+      "e10",
+      "e13"
+    ],
+    "invalid": [],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  },
+  "task_22efb30e61ce6e16:flat_facts": {
+    "valid": [],
+    "invalid": [
+      "uses_plan:line:L1002->plan:P1002",
+      "matching_observed_line_phone:555-123-2002->line:L1002"
+    ],
+    "interpretation": "Optional adjacency citations are audit metadata. They never authorize a tool or establish a fact; original plan text remains fallible."
+  }
+}

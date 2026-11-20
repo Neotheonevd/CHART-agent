@@ -1,0 +1,33 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_clean_factorial_20261118/core_trial.py": "26c1c67b05dce3de62a4f9b600aadbe9f4db0eaea4edd2aecea6259574008fc7",
+    "scripts/who_clean_factorial_20261118/test_core.py": "8b3bd1755205c5dba5181e8b4934362a5aba1df67e3d969777fb8b19b138775c",
+    "scripts/who_dynamic_wire_20261118/wire_study.py": "bb14a3345a9454fe5a1314f067f892bdeb421d8cdc74f52b4c86bba0ecb52a0a",
+    "scripts/who_dynamic_wire_20261118/retained_entry.py": "66cdfb74a4256c01fdfd284b64a30461a2ed9e9fa3ef6fc7f9c8a39818054706",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_review_experience.py": "5db4eec0e7ecd5790bad8baddf0d9a2386ea3287a71b321e1526404eb6809f59",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_task_family_memory.py": "ce8a1caa6b18e1367abc8a75d01b94206cd1628e92290423f88a82e74d2b58f4"
+  },
+  "training_ids_sha256": "6de48a369b3cd0474efcc36d0d40f1c3342f9bfc21ff502f17c56aeeb771df95",
+  "arms": [
+    "c0_p0_m0",
+    "c0_p0_m1",
+    "c0_p1_m0",
+    "c0_p1_m1",
+    "c1_p0_m0",
+    "c1_p0_m1",
+    "c1_p1_m0",
+    "c1_p1_m1",
+    "reference80",
+    "original48",
+    "matched_count",
+    "relaxed_full",
+    "relaxed_no_planner",
+    "relaxed_no_component"
+  ],
+  "design": "Full two-by-two-by-two intervention on the historical per-case native 80/184 engine. c enables comparison of the two explanations in the actual final prompt and acceptance decision. p enables learned selection of direct versus fact review. m enables the learned component-level veto of alternative hypotheses. Separate evaluation explicitly disables direct review; this structural interaction is part of the mechanism. Each arm keeps the same seed and at most three follow-ups / 200000 post-seed tokens per case.",
+  "calibration": "Fit using only the 29 original calibration cases whose exact question/reference never occurs among the 136 evaluation cases. For each admitted training case realize both native review heads and an independent, source-registered indexed diagnosis on actual DeepSeek envelopes. Count training requests and token costs separately and net of overlapping inference calls. All 48 calibration predictions stay at the same native baseline for every arm.",
+  "controls": "Compare the original 48, the clean 29, and a frozen outcome-blind 29-case group-count-matched subset. Native update changes a head or veto at a two-vote margin. Secondary exploratory lower-margin rule requires at least three qualifying votes and an untied one-vote gap; separately remove each memory. Training uses diagnostic witnesses, never official attribution labels.",
+  "missing": "No substitutions for missing archived responses. For an incomplete arm publish its completed prefixes, exact request keys and bounds, and omit a single full-cohort score. Do not count a missing historical wire as an empirically wrong answer.",
+  "scope": "Public developmental replay, original 184 denominator and original evaluation 136 retained. Different resource unit than the 82/83 budgeted cohort allocator. No provider bill or fresh repeat claimed."
+}

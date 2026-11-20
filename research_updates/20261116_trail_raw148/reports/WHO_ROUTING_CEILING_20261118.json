@@ -1,0 +1,51 @@
+{
+  "n": 184,
+  "passed": true,
+  "new_calls": 0,
+  "scores_sha256": "3e0e7a45ef156d4b65a354d38290a10bc6cde6f5c90b55d6506cbd29ba8a45b4",
+  "both_right": 68,
+  "only_compact": 4,
+  "only_expanded": 4,
+  "neither_right": 108,
+  "fixed_feature_policies": [
+    {
+      "mapping": {
+        "all_represented": "compact",
+        "missing_original_step": "compact"
+      },
+      "joint": 72
+    },
+    {
+      "mapping": {
+        "all_represented": "compact",
+        "missing_original_step": "expanded"
+      },
+      "joint": 71
+    },
+    {
+      "mapping": {
+        "all_represented": "expanded",
+        "missing_original_step": "compact"
+      },
+      "joint": 73
+    },
+    {
+      "mapping": {
+        "all_represented": "expanded",
+        "missing_original_step": "expanded"
+      },
+      "joint": 72
+    }
+  ],
+  "fixed_feature_max": 73,
+  "arbitrary_casewise_selection_upper_bound": 76,
+  "reported_external_reference": 79,
+  "additional_correct_cases_needed_to_tie_beyond_union": 3,
+  "holdout_wins": 4,
+  "holdout_losses": 2,
+  "holdout_ties": 130,
+  "exact_two_sided_sign_p": 0.6875,
+  "holdout_logical_token_change": 0.07599929219510937,
+  "limitations": "A post-score mathematical bound on the two archived completed output options. It is not an executable selector or a new score. New proposals, Reader evidence or decisions can change the bound. The external79 uses unshared raw historical traces; retain the protocol distinction.",
+  "interpretation": "Changing when to use these same two final outputs cannot by itself reach79 on these184 frozen cases. Spend the next experiments on generating or adjudicating different candidates."
+}

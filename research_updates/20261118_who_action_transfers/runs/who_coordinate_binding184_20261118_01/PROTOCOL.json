@@ -1,0 +1,42 @@
+{
+  "code": {
+    "scripts/who_coordinate_binding_20261118/binding_trial.py": "229e0243b94a76edd51446956c7768a077da68116412fce02640f6f978f48b32",
+    "scripts/who_independent_nomination_20261118/study.py": "b8ef6296427f7bc4b924ab013f0ed2f8f33898f0f46a92fd8a09122df654718e",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/coordinate_binding.py": "a7ffa9a4e32962c6a839dc6a4cc1bdc6bbad366dde17b065e86422fa1b5ea71b",
+    "scripts/who_decision_delivery_20261118/trial.py": "083482e4f22f3ee3091a8a37983a3d58c1d239b190c28f2ff3a79e29ccb161b2",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/independent_nomination.py": "11e38297fbe70cd811325816667af84ac4a9c987325f335f9598b516b1667de8",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/distinguishing_actions.py": "5193b491cf714c4a66b8feeddd6c2fec8416f1c9445a9ae63bd5aa854f6fc08f",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_coordinate_binding.py": "558c040fac95f635ab0ef8ceec6f1c920e2a8acfa138bfb6d6ceff11f42acec6"
+  },
+  "inputs": {
+    "PROTOCOL.json": "38bcb1c7e9f49a57659cb27914b307de6e8af6d47c7ef9dda0dc65b692767895",
+    "PREDICTIONS.json": "a8e3b3b9c4204d6a18791ae2a3940eeb22224fa2d66a51155c0903e97c1ef4a6",
+    "AUDIT.json": "89a88c0b32ee6313e1c6f36dd7cac1b8c55ad2f1d7b1a0c55be1a0c88ad7192f",
+    "DONE.json": "b6522eb2d608e17bb28e935a78697c564c2f9b86656515efa8ec679f2d692f71",
+    "indexed/COHORT.json": "e7f91d202cb9b6d055dcca3f2b9600fcc659e4690505e24bf532a9d89d9a5270",
+    "indexed/PROTOCOL.json": "a9990ee3c4bd480dddd86fbaafc0dd61b8b8976cc159c9efe285e67bd602564a",
+    "indexed/PROTOCOL_FROZEN.json": "3b76f59a4f8efbd9e32eeaf436575569e6b930121b8fdd6768f7f7c546a8788e",
+    "indexed/PREDICTIONS_FROZEN.json": "cfd6ec2d5f58fe6ec1a08cff94a1cf560ebbf4b0ab4d5e901e0a6bdd7c2098cd",
+    "original/COHORT.json": "2b6d9db71c71e109b27ec7a7f38f8adda1a74136614bd39faf5296de9d1b15d2",
+    "original/PROTOCOL.json": "cd527611161b4b18b043608e03a8034dae890e99d70d8685f4fd2f656c8aae71",
+    "original/PROTOCOL_FROZEN.json": "1ffbdfbb5bcb7e6aa6db211080c0dcf63385ef3f326fee8315814a92106ba0da",
+    "original/PREDICTIONS_FROZEN.json": "79b91c895d12c9951320c265873b6223245e74466205c9372ce2acee755e4197"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "n": 184,
+  "arms": [
+    "full",
+    "local_only",
+    "independent_only",
+    "require_agreement",
+    "step_owner",
+    "restore_seed",
+    "parent",
+    "frozen76"
+  ],
+  "primary": "Compare full final validation against the frozen 78/184 candidate across every public case. Both who and when must match under the official parser. Measure local-only and independent-only arms, require corroboration, preserve reported step with its observed speaker, and recover a bound seed.",
+  "mechanism": "Retain every already registered final pair. For a missing answer or mismatched speaker, compare the owner at the reported step with the action singled out among the diagnosed actor's turns. For a specifically length-truncated response only, two complete JSON fields and a complete first diagnostic sentence may offer evidence; neither coordinate is silently shifted. Register accepted changes against source characters and the producer of the nominated event. Abstain on unresolved pairs.",
+  "allocation": "After the original runtime, open the numbered and then the original-format independent response only for an unbound output and only if its full admission reservation fits the existing 3 post-seed calls and 200000 post-seed tokens per case. The initial request is separately counted. All comparison arms share the charged observations in the matched comparison. Also independently re-run a deployable local-only policy using exactly the original per-case charges.",
+  "exposure": "Seven missing or physically incompatible outputs were identified using original speaker records only. This is a reused public development cohort. Official attribution labels do not enter validation, candidate selection or allocation. Freeze all outputs and check independent entry before scoring.",
+  "provider": "Archived DeepSeek replies, zero new network requests. Median spend cannot be inferred from logical tokens."
+}

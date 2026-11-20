@@ -1,0 +1,403 @@
+{
+  "passed": true,
+  "scope": "Four exposed native development failures, same acquired inspection and same facts; optional deterministic entity graph versus flat-fact planning, then native continuation. Not first-pass/SOTA/RSI.",
+  "scheduled": 8,
+  "processed": 8,
+  "scored": 4,
+  "invalid_plan": 4,
+  "arms": {
+    "entity_graph": {
+      "scheduled": 4,
+      "scored": 4,
+      "invalid": 0,
+      "solved": 3
+    },
+    "flat_facts": {
+      "scheduled": 4,
+      "scored": 0,
+      "invalid": 4,
+      "solved": 0
+    }
+  },
+  "paired": {
+    "wins": [
+      "task_97ff8a8c6c8b577d",
+      "task_39958e0a3cf3e793",
+      "task_22efb30e61ce6e16"
+    ],
+    "losses": [],
+    "ties": 1,
+    "wins_with_invalid_control": [
+      "task_97ff8a8c6c8b577d",
+      "task_39958e0a3cf3e793",
+      "task_22efb30e61ce6e16"
+    ],
+    "losses_with_invalid_graph": []
+  },
+  "scored_pair_sensitivity": {
+    "n": 0,
+    "cases": [],
+    "graph_solved": 0,
+    "flat_solved": 0,
+    "not_replacement_for_full_denominator": true
+  },
+  "current_calls": 37,
+  "current_tokens": 387075,
+  "reused_v2_planner_calls": 2,
+  "reused_v2_planner_tokens": 29639,
+  "completed_method_calls": 39,
+  "completed_method_tokens": 416714,
+  "prior_v1_setup_calls": 1,
+  "prior_v1_setup_tokens": 15044,
+  "combined_new_calls": 40,
+  "combined_new_tokens": 431758,
+  "unknown": 0,
+  "actual_cost_cny": null,
+  "roles_current": {
+    "planner": 6,
+    "agent": 17,
+    "user": 14
+  },
+  "costs_by_arm": {
+    "entity_graph": {
+      "planner_logical_calls": 4,
+      "planner_logical_tokens": 55325,
+      "native_calls": 31,
+      "native_tokens": 308308,
+      "logical_calls": 283,
+      "logical_tokens": 2084449
+    },
+    "flat_facts": {
+      "planner_logical_calls": 4,
+      "planner_logical_tokens": 53081,
+      "native_calls": 0,
+      "native_tokens": 0,
+      "logical_calls": 252,
+      "logical_tokens": 1773897
+    }
+  },
+  "inherited_prefix_calls": 248,
+  "inherited_prefix_tokens": 1720816,
+  "all_dispositions_before_native": true,
+  "all_same_facts": true,
+  "original_native_replay_count": 4,
+  "cases": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "entity_graph",
+      "status": "scored",
+      "solved": true,
+      "plan_fact_refs": [
+        "f0",
+        "f2",
+        "f4",
+        "f6"
+      ],
+      "plan_source_refs": [
+        "m102",
+        "m1",
+        "m9",
+        "m12",
+        "m20",
+        "m62",
+        "m66",
+        "m70"
+      ],
+      "plan_link_refs": [
+        "e1",
+        "e2",
+        "e15",
+        "e18"
+      ],
+      "planned_step": {
+        "kind": "repair",
+        "actor": "user",
+        "tool": "toggle_roaming",
+        "observable": "Device data-roaming switch state after toggling (should become ON), reported by user."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 6,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 1,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 0,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_0": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "arm": "flat_facts",
+      "status": "completed_invalid_plan",
+      "reward": null,
+      "solved": false,
+      "plan_error": "Unbound plan reference used_link_ids",
+      "native_not_executed": true
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "entity_graph",
+      "status": "scored",
+      "solved": false,
+      "plan_fact_refs": [
+        "f0",
+        "f1",
+        "f2",
+        "f3"
+      ],
+      "plan_source_refs": [
+        "m1",
+        "m7",
+        "m9",
+        "m11",
+        "m74"
+      ],
+      "plan_link_refs": [
+        "e1",
+        "e2",
+        "e3",
+        "e4",
+        "e8"
+      ],
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "Current data usage (GB) for line L1001, to compare against plan P1001's 5 GB limit and determine whether the allowance is exhausted."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 0.0,
+      "model_calls_replayed": 4,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 0,
+      "independent_deletions": 0,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {},
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_94d47fedac1ecf7c",
+      "arm": "flat_facts",
+      "status": "completed_invalid_plan",
+      "reward": null,
+      "solved": false,
+      "plan_error": "Unbound plan reference used_link_ids",
+      "native_not_executed": true
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "entity_graph",
+      "status": "scored",
+      "solved": true,
+      "plan_fact_refs": [
+        "f0",
+        "f2",
+        "f4"
+      ],
+      "plan_source_refs": [
+        "m5",
+        "m9",
+        "m14",
+        "m100"
+      ],
+      "plan_link_refs": [
+        "e7",
+        "e10",
+        "e13",
+        "e5"
+      ],
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "Data usage vs. plan P1002 data limit for line L1002, to determine whether the allowance is exhausted (which would explain 'No Connection' despite healthy device settings)."
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 11,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 4,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_2": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_39958e0a3cf3e793",
+      "arm": "flat_facts",
+      "status": "completed_invalid_plan",
+      "reward": null,
+      "solved": false,
+      "plan_error": "Unbound plan reference used_link_ids",
+      "native_not_executed": true
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "entity_graph",
+      "status": "scored",
+      "solved": true,
+      "plan_fact_refs": [
+        "f0",
+        "f2",
+        "f4"
+      ],
+      "plan_source_refs": [
+        "m5",
+        "m9",
+        "m12",
+        "m80",
+        "m76"
+      ],
+      "plan_link_refs": [
+        "e2",
+        "e4",
+        "e5",
+        "e10",
+        "e13"
+      ],
+      "planned_step": {
+        "kind": "inspection",
+        "actor": "agent",
+        "tool": "get_data_usage",
+        "observable": "L1002 data_used_gb vs plan P1002 data limit"
+      },
+      "planned_named_step_executed": true,
+      "exact_native_input_and_state_replay": true,
+      "reward": 1.0,
+      "model_calls_replayed": 10,
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "can_send_mms",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 2,
+          "name": "refuel_data",
+          "requestor": "assistant"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_2": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_22efb30e61ce6e16",
+      "arm": "flat_facts",
+      "status": "completed_invalid_plan",
+      "reward": null,
+      "solved": false,
+      "plan_error": "Unbound plan reference used_link_ids",
+      "native_not_executed": true
+    }
+  ],
+  "protocol_sha256": "cacb971504581de826a84440074cf6b9d0b68325568431d301ee72fcbff35f10",
+  "branches_sha256": "2bccba8dae2c6130516a66ec36e38b292c711cce1cd22c73805c3aa448364a47",
+  "no_semantic_graph_claim_from_format_failures": true,
+  "limitations": [
+    "All4 exposed failures per arm retained; invalid plans never executed or fixed. Scored-only sensitivity is not the headline denominator.",
+    "Both arms have the same source/entity/temporal tables and joins. Only optional adjacency removed; this is not removal of all entity grounding.",
+    "A gap involving invalid graph-reference formatting is a reliability/interface effect, not evidence of better causal reasoning.",
+    "More planning compute than old probe-only reference; one native continuation per condition. No first-pass accuracy, independent generalization, SOTA or accepted cross-task RSI.",
+    "Historical248 model responses in the common prefix cost both arms logically; actual RMB fees unknown. Action deletions fix later choices and rerun tools."
+  ]
+}

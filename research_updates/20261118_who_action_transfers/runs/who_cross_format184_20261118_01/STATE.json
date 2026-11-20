@@ -1,0 +1,50 @@
+{
+  "components": {
+    "indexed": {
+      "unbound": {
+        "use_text": 0,
+        "use_number": 0,
+        "use_text_rule": false
+      },
+      "conflict": {
+        "use_text": 0,
+        "use_number": 1,
+        "use_text_rule": false
+      }
+    },
+    "original": {
+      "unbound": {
+        "use_text": 11,
+        "use_number": 0,
+        "use_text_rule": true
+      },
+      "conflict": {
+        "use_text": 0,
+        "use_number": 0,
+        "use_text_rule": false
+      }
+    }
+  },
+  "planning": {
+    "agrees": {
+      "observed": 23,
+      "changed": 0,
+      "read_second": false
+    },
+    "same_actor": {
+      "observed": 11,
+      "changed": 1,
+      "read_second": true
+    },
+    "different_actor": {
+      "observed": 10,
+      "changed": 2,
+      "read_second": true
+    },
+    "missing": {
+      "observed": 2,
+      "changed": 0,
+      "read_second": false
+    }
+  }
+}

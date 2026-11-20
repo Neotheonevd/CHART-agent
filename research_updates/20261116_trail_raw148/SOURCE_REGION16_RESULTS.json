@@ -1,0 +1,590 @@
+{
+  "n": 16,
+  "scores": {
+    "annotated": {
+      "n": 16,
+      "weighted_category_f1": 0.37101571268237926,
+      "location_accuracy": 0.7211309523809524,
+      "location_category_joint": 0.25,
+      "per_category": {
+        "Language-only": {
+          "f1": 0.6666666666666666,
+          "support": 6,
+          "tp": 5,
+          "fp": 4,
+          "fn": 1
+        },
+        "Tool-related": {
+          "f1": 0.4,
+          "support": 2,
+          "tp": 2,
+          "fp": 6,
+          "fn": 0
+        },
+        "Poor Information Retrieval": {
+          "f1": 0.25,
+          "support": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        "Incorrect Memory Usage": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Tool Output Misinterpretation": {
+          "f1": 0.25,
+          "support": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        "Incorrect Problem Identification": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "Tool Selection Errors": {
+          "f1": 0.36363636363636365,
+          "support": 7,
+          "tp": 2,
+          "fp": 2,
+          "fn": 5
+        },
+        "Formatting Errors": {
+          "f1": 0.4,
+          "support": 5,
+          "tp": 2,
+          "fp": 3,
+          "fn": 3
+        },
+        "Instruction Non-compliance": {
+          "f1": 0.5454545454545454,
+          "support": 6,
+          "tp": 3,
+          "fp": 2,
+          "fn": 3
+        },
+        "Tool Definition Issues": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Environment Setup Errors": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Rate Limiting": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Authentication Errors": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Service Errors": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Resource Not Found": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Resource Exhaustion": {
+          "f1": 0.0,
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "Timeout Issues": {
+          "f1": 0.0,
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "Context Handling Failures": {
+          "f1": 0.0,
+          "support": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "Resource Abuse": {
+          "f1": 0.25,
+          "support": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        "Goal Deviation": {
+          "f1": 0.6666666666666666,
+          "support": 10,
+          "tp": 7,
+          "fp": 4,
+          "fn": 3
+        },
+        "Task Orchestration": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      },
+      "pair_precision_supplementary": 0.1759672619047619
+    },
+    "parent": {
+      "n": 16,
+      "weighted_category_f1": 0.37101571268237926,
+      "location_accuracy": 0.7211309523809524,
+      "location_category_joint": 0.25,
+      "per_category": {
+        "Language-only": {
+          "f1": 0.6666666666666666,
+          "support": 6,
+          "tp": 5,
+          "fp": 4,
+          "fn": 1
+        },
+        "Tool-related": {
+          "f1": 0.4,
+          "support": 2,
+          "tp": 2,
+          "fp": 6,
+          "fn": 0
+        },
+        "Poor Information Retrieval": {
+          "f1": 0.25,
+          "support": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        "Incorrect Memory Usage": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Tool Output Misinterpretation": {
+          "f1": 0.25,
+          "support": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        "Incorrect Problem Identification": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        },
+        "Tool Selection Errors": {
+          "f1": 0.36363636363636365,
+          "support": 7,
+          "tp": 2,
+          "fp": 2,
+          "fn": 5
+        },
+        "Formatting Errors": {
+          "f1": 0.4,
+          "support": 5,
+          "tp": 2,
+          "fp": 3,
+          "fn": 3
+        },
+        "Instruction Non-compliance": {
+          "f1": 0.5454545454545454,
+          "support": 6,
+          "tp": 3,
+          "fp": 2,
+          "fn": 3
+        },
+        "Tool Definition Issues": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Environment Setup Errors": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Rate Limiting": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Authentication Errors": {
+          "f1": 0.0,
+          "support": 2,
+          "tp": 0,
+          "fp": 0,
+          "fn": 2
+        },
+        "Service Errors": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Resource Not Found": {
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "Resource Exhaustion": {
+          "f1": 0.0,
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "Timeout Issues": {
+          "f1": 0.0,
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "Context Handling Failures": {
+          "f1": 0.0,
+          "support": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3
+        },
+        "Resource Abuse": {
+          "f1": 0.25,
+          "support": 1,
+          "tp": 1,
+          "fp": 6,
+          "fn": 0
+        },
+        "Goal Deviation": {
+          "f1": 0.6666666666666666,
+          "support": 10,
+          "tp": 7,
+          "fp": 4,
+          "fn": 3
+        },
+        "Task Orchestration": {
+          "f1": 0.0,
+          "support": 4,
+          "tp": 0,
+          "fp": 1,
+          "fn": 4
+        }
+      },
+      "pair_precision_supplementary": 0.1759672619047619
+    }
+  },
+  "paired": {
+    "improved": 0,
+    "worsened": 0,
+    "unchanged": 16,
+    "mean_delta": 0.0,
+    "lost_correct_pairs": 0
+  },
+  "expand": false,
+  "decision": "do_not_expand",
+  "per_case": [
+    {
+      "case": "9e67afe0ff4eca1558073c2e5cfbf876",
+      "processed": true,
+      "annotated": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 7
+      },
+      "parent": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 7
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "62df2a06b647ca730391602dbf62f843",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 8
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 8
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "d7f2f823ff4d4d8bbec1039c6c302a06",
+      "processed": true,
+      "annotated": {
+        "joint": 0.16666666666666666,
+        "location": 0.2,
+        "predicted_errors": 8
+      },
+      "parent": {
+        "joint": 0.16666666666666666,
+        "location": 0.2,
+        "predicted_errors": 8
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 2
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 2
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "processed": true,
+      "annotated": {
+        "joint": 0.3333333333333333,
+        "location": 0.4,
+        "predicted_errors": 12
+      },
+      "parent": {
+        "joint": 0.3333333333333333,
+        "location": 0.4,
+        "predicted_errors": 12
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "5e5dc94e090341c564d582f551a0cddb",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 1
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 1
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "18efa24e637b9423f34180d1f2041d3e",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 4
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 4
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "9cd6dc7c0af658a87f603b488950f409",
+      "processed": true,
+      "annotated": {
+        "joint": 0.6666666666666666,
+        "location": 1.0,
+        "predicted_errors": 7
+      },
+      "parent": {
+        "joint": 0.6666666666666666,
+        "location": 1.0,
+        "predicted_errors": 7
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "4514626d62ed350ee7878c03f51bbe68",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 3
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 3
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "6f0ede30602ae3fe2ced3f9fabb008a6",
+      "processed": true,
+      "annotated": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 4
+      },
+      "parent": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 4
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "75121379e11c550f3ca58e17c972266b",
+      "processed": true,
+      "annotated": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 3
+      },
+      "parent": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 3
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "ae345023ab5e1c09d49c2b2c6e311877",
+      "processed": true,
+      "annotated": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 5
+      },
+      "parent": {
+        "joint": 0.5,
+        "location": 1.0,
+        "predicted_errors": 5
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 14
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 1.0,
+        "predicted_errors": 15
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "387546b0d3e81503bd8d392c6f1b6b25",
+      "processed": true,
+      "annotated": {
+        "joint": 0.0,
+        "location": 0.2,
+        "predicted_errors": 7
+      },
+      "parent": {
+        "joint": 0.0,
+        "location": 0.2,
+        "predicted_errors": 7
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "processed": true,
+      "annotated": {
+        "joint": 0.5,
+        "location": 0.5714285714285714,
+        "predicted_errors": 14
+      },
+      "parent": {
+        "joint": 0.5,
+        "location": 0.5714285714285714,
+        "predicted_errors": 14
+      },
+      "lost_correct_pairs": []
+    },
+    {
+      "case": "d277cf50c742ad43ddf128587f59b363",
+      "processed": true,
+      "annotated": {
+        "joint": 0.3333333333333333,
+        "location": 0.6666666666666666,
+        "predicted_errors": 10
+      },
+      "parent": {
+        "joint": 0.3333333333333333,
+        "location": 0.6666666666666666,
+        "predicted_errors": 10
+      },
+      "lost_correct_pairs": []
+    }
+  ],
+  "actual_new_usage": {
+    "physical_calls": 16,
+    "known_tokens": 107754,
+    "unknown_reserved_tokens": 0,
+    "rejected_unmetered_reserved_tokens": 0,
+    "cache_reuses": 144,
+    "actual_cost_cny": null
+  },
+  "charged_prefix_calls": 144,
+  "charged_prefix_tokens": 1135463,
+  "equivalent_calls": 160,
+  "equivalent_known_plus_reserved_tokens": 1243217,
+  "activity": {
+    "cases": 16,
+    "accepted_edits": 0,
+    "proposed_edits": 0,
+    "empty_proposals": 16
+  },
+  "protocol_sha256": "493a6f9e1d9015a5c932dce8f1b7ed2c4e0040235c8594ef1efb2ec1cb3bbad6",
+  "prediction_sha256": "fd93022926dc875b2c88d4f11555ca9b9fc299fd75d05ccc915977eeaaf48bc7",
+  "audit_sha256": "11782ecbd81c846358efe4a42d74a6edbc3e08452bc3fdc32bcaf0215145eb22",
+  "scope": "Fixed16previouslydevelopment-exposed cases. One-step sameevidence/currentpolicy comparison; no newRSI, whole117score, unseen generalization orSOTAclaim. All16 retained; CNYunknown."
+}

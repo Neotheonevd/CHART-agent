@@ -1,0 +1,61 @@
+{
+  "scope": "Bounded read-only identity acquisition on all4 exposed native failure prefixes; unchanged flat plan and original native continuation. Controlled development repair, not first-pass/SOTA/learned RSI.",
+  "hypothesis": "Plans identify mismatched lines but free execution neglects acquisition. A bounded actual customer/line read policy may close this gap without changing repair permissions.",
+  "parent": "F:\\projects\\asi\\ceri-research\\runs\\tau2_entity_graph4_20261117_04",
+  "parent_audit_sha256": "8d3959c9be7837489c6d1f6cc3ccf37db61ecdda629d99a5267f8d05cefb03ff",
+  "n": 4,
+  "arms": [
+    "line_resolver",
+    "flat_reference"
+  ],
+  "selection": "Same all4 previously fixed failures; activation solely agent-visible unresolved identity, never reward/task ID. All scheduled cases retained.",
+  "intervention": "Only if one reported phone has a completed customer lookup but not a complete unique observed line match: fresh get_customer_by_phone, then get_details_by_id for every fresh listed line, max8. Exact same role/tools/native environment. No guessed IDs, scripted mutations or rewriting model tool calls. Ambiguous/incomplete stays unresolved. Native agent receives new actual receipts and a deterministic source-binding record.",
+  "control": "Exact previously frozen flat-facts plan and native agent. Control inputs unchanged, so reuse all4 completed cached native branches. Candidate nonactivation must reproduce every original request/tool result/reward exactly; reuse only those proven unchanged paths.",
+  "evidence_difference": "Same initial history, model, access rights and caps. Candidate may acquire extra native read evidence; this is an acquisition-policy removal, not a same-observation representation ablation. Added query results and source-binding notice change together.",
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "new_planner_calls": 0,
+  "max_native_calls": 130,
+  "max_native_tokens": 1500000,
+  "max_native_role_calls": {
+    "agent": 64,
+    "user": 64,
+    "judge": 2
+  },
+  "max_steps": 200,
+  "max_errors": 10,
+  "seed": 300,
+  "max_scripted_reads_per_case": 9,
+  "max_new_calls": 130,
+  "cohort_sha256": "011d7abdf40cf7680714e9ecf10b34c2d4206980534dd7c3ae8de9d666058f9f",
+  "cache_manifest_sha256": "e3e5be2ba7ea7d44bfcfc3a15526913d5d564b9c6cbbeea9399d5ec3b7500fc6",
+  "frozen_files": {
+    "PREFLIGHT.json": "682acf12b9dbe386462150080e98561aa9cc9568be3e8ee6e302baf3e2646d22",
+    "PREFIX_COSTS.json": "19620b99058f0cb677afc29488af7683a4ca10ebe4c1c4307bcc53c0d1cb88e4",
+    "NATIVE_SOURCE_PINS.json": "a6ca641b51e0e806fd2c5fc2cf61b9c64c753786d9b7500f22565897303f496b",
+    "PLANNING_DISPOSITIONS.json": "4796f044db0c7f280ddd83ae6bfe22c00a7b555bcfbc96841f224e40e7ff9be0"
+  },
+  "code": {
+    "src\\tau2_line_resolver_20261117\\audit_resolver.py": "5c8761492cd1507a23b3eeff7d76df8e49eb898ebaab701aea819dedb23a93cf",
+    "src\\tau2_line_resolver_20261117\\line_resolver.py": "2635378b7a5d1b512976c481c035b9eb9c037b21020cd1998152ba635af6e5e9",
+    "src\\tau2_line_resolver_20261117\\resolver_native.py": "cf2d1176217d92b901a40aa10bdc2fa0b5fad730eb4f9868aa1554b741c61560",
+    "src\\tau2_line_resolver_20261117\\study_resolver.py": "e2af72add0ff2d0b5c3c9f866d773c1ef82782fe31d6c281b82d39f22ed500cf",
+    "src\\tau2_line_resolver_20261117\\test_resolver.py": "336bbde3c6a05a9ff1fda8c49a9cdf27f5ee2b811eae6067f2f55b9895fd1c4d",
+    "src\\tau2_native_live_20261116\\native_bridge.py": "62ca30e4d0027ed5d942727cee91b5a4ad30d5495b3b9f3136598cfec502be86",
+    "src\\tau2_native_live_20261116\\native_transport.py": "ad6e35d7a936dbec2fe35b81293519b7020ce60aeb1386b46baf0399a14c43dc",
+    "src\\tau2_native_live_20261116\\run_native.py": "e37689bc380883df131ef8f562a4980282c3d92e138216b138c0685ecf9f0e55",
+    "src\\tau2_native_live_20261116\\run_repair.py": "4d8229978abf618a5f47a6957cf0fc5b5309829bf7a8d42acbb758f65a8ca3ea",
+    "src\\tau2_native_live_20261116\\repair_view.py": "cef9eef1220f0c8d0b675f0fa5b5557bdb0e5883258688e0ce0a5546abbd9138",
+    "src\\tau2_native_live_20261116\\audit_native.py": "83ee62c6e215c34c8f027d7b0aff8efd8dd36f1ab8e25262e259ddd21ee5c100",
+    "src\\tau2_native_live_20261116\\audit_repair.py": "9e5bd177d2d2faa36cc16c4a1f68ed2d6acc90d186358a28ec926e8f407b0ee3"
+  },
+  "provenance_sha256": "eed34a70493249337aa86806dca6ad50d451f09be147c2c42d0f5ec6bafcc04d",
+  "privacy": "Only official public synthetic tau2 fixtures and generated benchmark messages. Public Git hashes and all4 original tasks verified; no real customer records or unrelated user files.",
+  "freeze": "Implementation, all4 cases, prior plans, trigger/preflight and exact no-op proofs frozen before new model responses. No plan regeneration, no outcome-dependent activation.",
+  "accounting": "All new responses physically once. Shared prefix/planner and cached unchanged native responses charged logically per arm; additional deterministic native reads reported separately. No CNY estimate.",
+  "evaluation": "Original native ALL after full trajectory seal, original private evaluator task withheld from inference.",
+  "stop": "Any non-scored branch/UNKNOWN/rejection/overrun/local failure stops new dispatch; reservations retained and no automatic retry.",
+  "next": "Report all4 and dynamic subject/actual actions. Regardless of this small exposed cohort, return to prospectively selected different official tasks before generalization or RSI claims.",
+  "actual_cost_cny": null
+}

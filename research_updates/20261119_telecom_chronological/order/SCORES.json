@@ -1,0 +1,75 @@
+{
+  "scheduled": 114,
+  "matched": 114,
+  "stopped": null,
+  "incomplete": [],
+  "arms": {
+    "frozen_learning": {
+      "paired_scored": 114,
+      "paired_successes": 114,
+      "scored": 114,
+      "successes": 114,
+      "logical_calls_on_pairs": 3800,
+      "logical_tokens_on_pairs": 24343583,
+      "issued_tools": 828,
+      "quota_reads": 124,
+      "policy_updates": [],
+      "planner_triggered_tasks": 0,
+      "diverged_from_fixed_reference": 0
+    },
+    "full_learning": {
+      "paired_scored": 114,
+      "paired_successes": 114,
+      "scored": 114,
+      "successes": 114,
+      "logical_calls_on_pairs": 3741,
+      "logical_tokens_on_pairs": 23699605,
+      "issued_tools": 815,
+      "quota_reads": 116,
+      "policy_updates": [
+        12,
+        78,
+        84,
+        99,
+        107,
+        114
+      ],
+      "planner_triggered_tasks": 23,
+      "diverged_from_fixed_reference": 24
+    }
+  },
+  "wins": [],
+  "losses": [],
+  "full_minus_frozen": {
+    "calls": {
+      "net": -59,
+      "less": 12,
+      "more": 9,
+      "equal": 93
+    },
+    "tokens": {
+      "net": -643978,
+      "less": 15,
+      "more": 9,
+      "equal": 90
+    }
+  },
+  "old_order_comparison_on_same_cases": {
+    "frozen_learning": {
+      "changed_rewards": [],
+      "model_calls_delta": 0,
+      "model_tokens_delta": 0
+    },
+    "full_learning": {
+      "changed_rewards": [],
+      "model_calls_delta": -15,
+      "model_tokens_delta": -150742
+    }
+  },
+  "new_complete_calls": 774,
+  "new_usage_tokens": 5102560,
+  "unknown_reserved_tokens": 0,
+  "unique_consumed_responses_on_scored_paths": 4574,
+  "actual_cost_cny": null,
+  "independent_pair_sampling": false
+}

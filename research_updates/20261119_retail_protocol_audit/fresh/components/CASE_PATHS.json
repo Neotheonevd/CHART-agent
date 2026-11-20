@@ -1,0 +1,76 @@
+{
+  "case27": {
+    "full": {
+      "actions": [
+        {
+          "name": "exchange_delivered_order_items",
+          "order_id_sha256": "2d0f30fe11c02b0f33771e178773b14fb5a272b4c528c7b9dc30047d4a5bc9c7",
+          "receipt_error": false,
+          "receipt_sha256": "37bb7c6eb27c63700ca16f75298c3515ecac9476f8fbcb2cc4c352b633153d6a",
+          "resulting_status": "exchange requested",
+          "write_turn": 23
+        }
+      ],
+      "db_reward": 1.0,
+      "reward": 1.0
+    },
+    "without_write_preconditions": {
+      "actions": [
+        {
+          "name": "return_delivered_order_items",
+          "order_id_sha256": "2d0f30fe11c02b0f33771e178773b14fb5a272b4c528c7b9dc30047d4a5bc9c7",
+          "receipt_error": false,
+          "receipt_sha256": "7be257ec4dea6c6541366211186facb523bf9c10c3fb469106e97db641f48d03",
+          "resulting_status": "return requested",
+          "write_turn": 21
+        },
+        {
+          "name": "exchange_delivered_order_items",
+          "order_id_sha256": "2d0f30fe11c02b0f33771e178773b14fb5a272b4c528c7b9dc30047d4a5bc9c7",
+          "receipt_error": true,
+          "receipt_sha256": "b972c9fbeec94042f101041343fac098d4acf7e4993998790191b3b34c0e9548",
+          "resulting_status": null,
+          "write_turn": 21
+        }
+      ],
+      "db_reward": 0.0,
+      "reward": 0.0
+    }
+  },
+  "case38": {
+    "native": {
+      "customer_turn": 27,
+      "db_reward": 0.0,
+      "expected_reason": "no longer needed",
+      "explicit_customer_reason": "ordered by mistake",
+      "receipt_sha256": "94cc754522f212dd9d6aca7e52b3a2911a2a293d522e2b111651ddbdba582d4c",
+      "recorded_reason": "ordered by mistake",
+      "reward": 0.0,
+      "visible_customer_turn_sha256": "8c696d3b3b4817dcef064b99ea1e6d5f77bad8534fd2eb7d5636bf4ef9c3648b",
+      "write_turn": 28
+    },
+    "verification": {
+      "customer_turn": 29,
+      "db_reward": 0.0,
+      "expected_reason": "no longer needed",
+      "explicit_customer_reason": "ordered by mistake",
+      "receipt_sha256": "94cc754522f212dd9d6aca7e52b3a2911a2a293d522e2b111651ddbdba582d4c",
+      "recorded_reason": "ordered by mistake",
+      "reward": 0.0,
+      "visible_customer_turn_sha256": "50a7c3bd0f9ca8ec810fbc69c15f10dcb0a6a95e3f37ab29d00b6401fbb0b90c",
+      "write_turn": 30
+    },
+    "without_cancel_motive": {
+      "customer_turn": 27,
+      "db_reward": 0.0,
+      "expected_reason": "no longer needed",
+      "explicit_customer_reason": "ordered by mistake",
+      "receipt_sha256": "94cc754522f212dd9d6aca7e52b3a2911a2a293d522e2b111651ddbdba582d4c",
+      "recorded_reason": "ordered by mistake",
+      "reward": 0.0,
+      "visible_customer_turn_sha256": "167af78119efca08712d49793226debeed62c7e3d674d8450b0179fbce8f8409",
+      "write_turn": 28
+    }
+  },
+  "scope": "Post-score source check on synthetic Retail data. Official scores are unchanged."
+}

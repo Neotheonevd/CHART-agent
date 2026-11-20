@@ -1,0 +1,28 @@
+{
+  "code": {
+    "scripts/who_grouped_budget_20261118/grouped_trial.py": "975b7545abc2345812bb10d310ccbc9da539a3d1ec76d65e8b5a43cdc09ae1db",
+    "scripts/who_grouped_budget_20261118/splits.py": "ff964b8f98a4693cbffbfa9984ea6dd49b32dc56d238ed53ea859d780ce96b7d",
+    "scripts/who_grouped_budget_20261118/test_splits.py": "33009b4c485e78835d9ae51a8fce6575ad1ff80b5e3f1062e77308f5f7fa8abb",
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_review_allocation.py": "f2901ddc66d32863e1c97bd325177beacfbd2a4969b6830ae188c4caecaa90c2",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_cohort_budget.py": "7830df82d388125e3da7d441fd3a104cc64a2c929cb902097bf1f2d0284462d5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_rejected_claims.py": "3c5ee9fb1878eddb5db103abf7d1df47c420bfa398ac793e262312bf84cc71fa"
+  },
+  "n": 184,
+  "groups": "d15863f3e6e1cd2aeb51e8fa1398d12f5ada99af422d301ffdf6ab29331e39fa",
+  "partitions_sha256": "aac923b59cd391915514fff6d14cf00024de4152a39858cb2bf4a3a655510f77",
+  "design": "Primary closest partition minimizes the total number of cases moved relative to original 48/136 while keeping both team calibration totals exactly 24. Never split a byte-identical question and reference. Use a deterministic SHA-256 tie-break. Two other label-free assignments use independently salted whole-family priorities; their 184-case sets overlap, so no significance is inferred across splits.",
+  "model": "Rerun the current native online evidence-value and price allocator from zero, then freeze it after calibration, remove its value/price learning, use original row order, and remove proof-based pruning separately. Original input order within phases stays fixed. On the online arm also compute the terminal-rejection candidate with native quote registration. No training on attribution labels anywhere.",
+  "budgets": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "budget_scope": "Use the original absolute per-phase call and token limits on every partition, including all initial diagnoses, as well as the native three-post-request and 200000-post-token limit per case. Every case remains in the denominator. Family grouping can change strategy, task mix and expenditure; compare ablations within a partition.",
+  "output": "All 184 official coordinates per arm/partition, calibration and evaluation marginals and joint, equal-question-weighted accuracy, allocated calls/tokens, and cross-partition per-case flips. The known design example of the 83 policy is reported separately. Developmental stress test using genuine cached model responses, no fresh independent episodes."
+}

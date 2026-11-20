@@ -1,0 +1,126 @@
+{
+  "all_stock_empty_reward_flips": [
+    {
+      "ordinal": 8,
+      "arms": {
+        "stock": {
+          "calls": 43,
+          "reward": 0.0,
+          "reward_basis": [
+            "ENV_ASSERTION"
+          ],
+          "final_checks": [
+            {
+              "name": "assert_mobile_data_status",
+              "met": false
+            },
+            {
+              "name": "assert_internet_speed",
+              "met": false
+            },
+            {
+              "name": "assert_data_refueling_amount",
+              "met": false
+            }
+          ]
+        },
+        "empty": {
+          "calls": 10,
+          "reward": 1.0,
+          "reward_basis": [
+            "ENV_ASSERTION"
+          ],
+          "final_checks": [
+            {
+              "name": "assert_mobile_data_status",
+              "met": true
+            },
+            {
+              "name": "assert_internet_speed",
+              "met": true
+            },
+            {
+              "name": "assert_data_refueling_amount",
+              "met": true
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "all_transfer_empty_divergent_suffixes": [
+    {
+      "ordinal": 17,
+      "arms": {
+        "empty": {
+          "calls": 34,
+          "tokens": 197679,
+          "roles": {
+            "user": 23,
+            "agent": 11
+          },
+          "reward": 1.0,
+          "tool_actions_sha256": "91c96da54afe4760314ed4610ccefbfe44f9b525f1d963af4508b718b6866279"
+        },
+        "transfer": {
+          "calls": 25,
+          "tokens": 144307,
+          "roles": {
+            "user": 16,
+            "agent": 9
+          },
+          "reward": 1.0,
+          "tool_actions_sha256": "91c96da54afe4760314ed4610ccefbfe44f9b525f1d963af4508b718b6866279"
+        },
+        "no_apn": {
+          "calls": 34,
+          "tokens": 197722,
+          "roles": {
+            "user": 23,
+            "agent": 11
+          },
+          "reward": 1.0,
+          "tool_actions_sha256": "91c96da54afe4760314ed4610ccefbfe44f9b525f1d963af4508b718b6866279"
+        }
+      },
+      "decisions": [
+        {
+          "decision": "apply_graph_commitment",
+          "target": "finish_apn_reset",
+          "failed_retest": 14,
+          "pending": 20
+        },
+        {
+          "decision": "apply_graph_commitment",
+          "target": "verify_goal_after_apn",
+          "failed_retest": 14,
+          "pending": 20
+        }
+      ],
+      "witness_events": [
+        {
+          "decision": "apply_graph_commitment",
+          "training_ordinals": [
+            85,
+            99,
+            101,
+            102,
+            109,
+            110
+          ]
+        },
+        {
+          "decision": "apply_graph_commitment",
+          "training_ordinals": [
+            85,
+            99,
+            101,
+            102,
+            109,
+            110
+          ]
+        }
+      ]
+    }
+  ]
+}

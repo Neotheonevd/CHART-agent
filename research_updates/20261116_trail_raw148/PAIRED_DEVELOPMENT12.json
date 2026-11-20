@@ -1,0 +1,902 @@
+{
+  "scope": "Exposed development cases only",
+  "cases": [
+    {
+      "case": "gaia_33cedc57294f33839f1acc3ee5182788",
+      "domain": "GAIA",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 3
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.16666666666666666,
+        "predicted_errors": 3
+      },
+      "owner_graph": {
+        "case": "gaia_33cedc57294f33839f1acc3ee5182788",
+        "domain": "GAIA",
+        "changes": [
+          {
+            "error_index": 2,
+            "category": "Formatting Errors",
+            "from_span": "f8fe2894d84c55bf",
+            "to_span": "36bd5d742a16227f",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 2",
+              "child_parent_span_id": "f8fe2894d84c55bf",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.16666666666666666,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.16666666666666666,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "gaia_041b7f9c8c76c2ca1a8e67c6769267c3",
+      "domain": "GAIA",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 2
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 2
+      },
+      "owner_graph": {
+        "case": "gaia_041b7f9c8c76c2ca1a8e67c6769267c3",
+        "domain": "GAIA",
+        "changes": [
+          {
+            "error_index": 1,
+            "category": "Formatting Errors",
+            "from_span": "3219260ddec30a04",
+            "to_span": "1832b9469b9b862d",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 2",
+              "child_parent_span_id": "3219260ddec30a04",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.5,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.5,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "gaia_1dd91d388cb4889e6c1f5ea5ca06bce6",
+      "domain": "GAIA",
+      "joint_delta": 0.2,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 4
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.2,
+        "location": 0.5,
+        "predicted_errors": 4
+      },
+      "owner_graph": {
+        "case": "gaia_1dd91d388cb4889e6c1f5ea5ca06bce6",
+        "domain": "GAIA",
+        "changes": [
+          {
+            "error_index": 1,
+            "category": "Tool Selection Errors",
+            "from_span": "ab11b3e956805758",
+            "to_span": "c47eaba10fb47203",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 1",
+              "child_parent_span_id": "ab11b3e956805758",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.5,
+          "joint": 0.2
+        },
+        "owner_graph": {
+          "location": 1.0,
+          "joint": 0.4
+        }
+      }
+    },
+    {
+      "case": "gaia_7c98d39b2699d41fa913f8fbe60c04ed",
+      "domain": "GAIA",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.3333333333333333,
+        "location": 0.5,
+        "predicted_errors": 2
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.3333333333333333,
+        "location": 0.5,
+        "predicted_errors": 2
+      },
+      "owner_graph": {
+        "case": "gaia_7c98d39b2699d41fa913f8fbe60c04ed",
+        "domain": "GAIA",
+        "changes": [],
+        "identity": {
+          "location": 0.5,
+          "joint": 0.3333333333333333
+        },
+        "owner_graph": {
+          "location": 0.5,
+          "joint": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "case": "gaia_2c77a8feec544cc61a00a387ad792a13",
+      "domain": "GAIA",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 3
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 4
+      },
+      "owner_graph": {
+        "case": "gaia_2c77a8feec544cc61a00a387ad792a13",
+        "domain": "GAIA",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Tool Selection Errors",
+            "from_span": "2962cf167c0233a0",
+            "to_span": "c85874e8576e990b",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 1",
+              "child_parent_span_id": "2962cf167c0233a0",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 1,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "80e65adf9d2f5c9c",
+            "to_span": "b805a65f5153c7de",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 2",
+              "child_parent_span_id": "80e65adf9d2f5c9c",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 2,
+            "category": "Resource Abuse",
+            "from_span": "e15ae97a250e44e8",
+            "to_span": "bf9eaed854ca6d4d",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 4",
+              "child_parent_span_id": "e15ae97a250e44e8",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 3,
+            "category": "Language-only",
+            "from_span": "08d4ebb1b466a52d",
+            "to_span": "b312dd6a2aeb3347",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 5",
+              "child_parent_span_id": "08d4ebb1b466a52d",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.0,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.5,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "gaia_a7017f40866dd77c6c0c0e98bad17f69",
+      "domain": "GAIA",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 3
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.5,
+        "predicted_errors": 4
+      },
+      "owner_graph": {
+        "case": "gaia_a7017f40866dd77c6c0c0e98bad17f69",
+        "domain": "GAIA",
+        "changes": [],
+        "identity": {
+          "location": 0.5,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.5,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "swe_bench_68b2aa2892a6fb749227d827c7463806",
+      "domain": "SWE Bench",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 4
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 3
+      },
+      "owner_graph": {
+        "case": "swe_bench_68b2aa2892a6fb749227d827c7463806",
+        "domain": "SWE Bench",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Formatting Errors",
+            "from_span": "b9ae775070e4ab50",
+            "to_span": "470d94fb6d7dd8de",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 19",
+              "child_parent_span_id": "b9ae775070e4ab50",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 1,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "fbee514da852e201",
+            "to_span": "a66d576370183271",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 17",
+              "child_parent_span_id": "fbee514da852e201",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.0,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.2222222222222222,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "swe_bench_fa4a1e7a2eb87324ae399ad7efe5be5e",
+      "domain": "SWE Bench",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 1
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 2
+      },
+      "owner_graph": {
+        "case": "swe_bench_fa4a1e7a2eb87324ae399ad7efe5be5e",
+        "domain": "SWE Bench",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Formatting Errors",
+            "from_span": "4476ab1f4ccd8fce",
+            "to_span": "f69aad4d9c76a1bb",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 10",
+              "child_parent_span_id": "4476ab1f4ccd8fce",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 1,
+            "category": "Instruction Non-compliance",
+            "from_span": "2ce1a0818f34cc32",
+            "to_span": "5827b6fea97794a2",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 16",
+              "child_parent_span_id": "2ce1a0818f34cc32",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.0,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.0,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "swe_bench_2102eea2af6327834c8bd97b1488474c",
+      "domain": "SWE Bench",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 6
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 12
+      },
+      "owner_graph": {
+        "case": "swe_bench_2102eea2af6327834c8bd97b1488474c",
+        "domain": "SWE Bench",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "0eec476a52c817f8",
+            "to_span": "36b1c6c7218394ab",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 1",
+              "child_parent_span_id": "0eec476a52c817f8",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 1,
+            "category": "Tool Selection Errors",
+            "from_span": "5466f9e0c3ad1f99",
+            "to_span": "5bece2d7ecc150bb",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 2",
+              "child_parent_span_id": "5466f9e0c3ad1f99",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 2,
+            "category": "Tool Selection Errors",
+            "from_span": "fb537fd9154b002d",
+            "to_span": "ad039bdd07594f1d",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 3",
+              "child_parent_span_id": "fb537fd9154b002d",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 3,
+            "category": "Tool Selection Errors",
+            "from_span": "59f1aa47b0f48c80",
+            "to_span": "0aa2861eaa91d564",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 4",
+              "child_parent_span_id": "59f1aa47b0f48c80",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 4,
+            "category": "Tool Selection Errors",
+            "from_span": "3b95ddddfc4125e5",
+            "to_span": "9650ad2b97f927c9",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 5",
+              "child_parent_span_id": "3b95ddddfc4125e5",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 5,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "3278e03497d056cd",
+            "to_span": "4a18d9a9dde4450d",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 6",
+              "child_parent_span_id": "3278e03497d056cd",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 6,
+            "category": "Instruction Non-compliance",
+            "from_span": "e91cf30953714cb5",
+            "to_span": "82392870c55e0136",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 7",
+              "child_parent_span_id": "e91cf30953714cb5",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 7,
+            "category": "Formatting Errors",
+            "from_span": "e91cf30953714cb5",
+            "to_span": "82392870c55e0136",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 7",
+              "child_parent_span_id": "e91cf30953714cb5",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 8,
+            "category": "Instruction Non-compliance",
+            "from_span": "690dce4ebd0b7beb",
+            "to_span": "18c2dc5557b0d0c7",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 8",
+              "child_parent_span_id": "690dce4ebd0b7beb",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 9,
+            "category": "Formatting Errors",
+            "from_span": "690dce4ebd0b7beb",
+            "to_span": "18c2dc5557b0d0c7",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 8",
+              "child_parent_span_id": "690dce4ebd0b7beb",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 10,
+            "category": "Instruction Non-compliance",
+            "from_span": "749170cf7d6ef9f0",
+            "to_span": "b1f950dee4491b4f",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 9",
+              "child_parent_span_id": "749170cf7d6ef9f0",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 11,
+            "category": "Formatting Errors",
+            "from_span": "749170cf7d6ef9f0",
+            "to_span": "b1f950dee4491b4f",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 9",
+              "child_parent_span_id": "749170cf7d6ef9f0",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.0,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 1.0,
+          "joint": 0.08333333333333333
+        }
+      }
+    },
+    {
+      "case": "swe_bench_790482a54f9837ee5bcd410b9d7595b9",
+      "domain": "SWE Bench",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 2
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 3
+      },
+      "owner_graph": {
+        "case": "swe_bench_790482a54f9837ee5bcd410b9d7595b9",
+        "domain": "SWE Bench",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Formatting Errors",
+            "from_span": "d4f67b00cc88ee31",
+            "to_span": "27bd362bb995c892",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 8",
+              "child_parent_span_id": "d4f67b00cc88ee31",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 1,
+            "category": "Formatting Errors",
+            "from_span": "ea62a1de7c2b2434",
+            "to_span": "19ff84af5c3e9263",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 13",
+              "child_parent_span_id": "ea62a1de7c2b2434",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 2,
+            "category": "Formatting Errors",
+            "from_span": "e56e2c2f8c9e19b7",
+            "to_span": "82ee9bee8970dd78",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 14",
+              "child_parent_span_id": "e56e2c2f8c9e19b7",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.0,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.16666666666666666,
+          "joint": 0.125
+        }
+      }
+    },
+    {
+      "case": "swe_bench_83bce802f0f19098f351cf9dcd6d88e7",
+      "domain": "SWE Bench",
+      "joint_delta": 0.0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 2
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0.0,
+        "location": 0.0,
+        "predicted_errors": 2
+      },
+      "owner_graph": {
+        "case": "swe_bench_83bce802f0f19098f351cf9dcd6d88e7",
+        "domain": "SWE Bench",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Formatting Errors",
+            "from_span": "c3e9bb078708f98d",
+            "to_span": "89fc4e4b3cdfefa7",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 17",
+              "child_parent_span_id": "c3e9bb078708f98d",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0.0,
+          "joint": 0.0
+        },
+        "owner_graph": {
+          "location": 0.0,
+          "joint": 0.0
+        }
+      }
+    },
+    {
+      "case": "swe_bench_a18532f8923099230c813bf79515d33b",
+      "domain": "SWE Bench",
+      "joint_delta": 0,
+      "raw": {
+        "status": "parsed",
+        "joint": 0,
+        "location": 0,
+        "predicted_errors": 3
+      },
+      "packed": {
+        "status": "parsed",
+        "joint": 0,
+        "location": 0,
+        "predicted_errors": 4
+      },
+      "owner_graph": {
+        "case": "swe_bench_a18532f8923099230c813bf79515d33b",
+        "domain": "SWE Bench",
+        "changes": [
+          {
+            "error_index": 0,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "12f06bbd79916737",
+            "to_span": "63ab18fb4cdeb8e8",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 2",
+              "child_parent_span_id": "12f06bbd79916737",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 1,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "b1e53c1a0933c362",
+            "to_span": "e73aaeae70210a38",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 5",
+              "child_parent_span_id": "b1e53c1a0933c362",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 2,
+            "category": "Tool Output Misinterpretation",
+            "from_span": "b1dd7bb5c26d3d40",
+            "to_span": "460748cc59b0179f",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 6",
+              "child_parent_span_id": "b1dd7bb5c26d3d40",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          },
+          {
+            "error_index": 3,
+            "category": "Incorrect Problem Identification",
+            "from_span": "9845631d0c6ae0b4",
+            "to_span": "8a8e973c5eb407f6",
+            "rule": "Step wrapper -> unique direct LLM child with nonempty output",
+            "evidence": {
+              "parent_span_name": "Step 9",
+              "child_parent_span_id": "9845631d0c6ae0b4",
+              "child_span_name": "LiteLLMModel.__call__",
+              "output_field_names": [
+                "output.mime_type",
+                "output.value"
+              ]
+            },
+            "limitation": "Structural source ownership only; no semantic entailment, outcome causality or gold correctness assumed."
+          }
+        ],
+        "identity": {
+          "location": 0,
+          "joint": 0
+        },
+        "owner_graph": {
+          "location": 0,
+          "joint": 0
+        }
+      }
+    }
+  ]
+}

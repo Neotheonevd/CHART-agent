@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-18",
+  "main_commit": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "research_parent": "9391a5cf18ba2690582f0f9e41fc4035d2063e04",
+  "study": "runs/who_cross_format184_20261118_01",
+  "retained_run": "runs/who_binding_fallback184_20261118_01",
+  "retained_arm": "early_repair",
+  "all_joint": {"full":79,"fixed_planning":79,"strict_coordinates":79,"direct_vote":79,"all_removed":79,"first_only":80,"retained80":80,"frozen76":76},
+  "evaluation_joint": {"full":62,"fixed_planning":62,"strict_coordinates":62,"direct_vote":62,"all_removed":62,"first_only":63,"retained80":63,"frozen76":60},
+  "score_exposure": "Repeated public development. All arms share 48 calibration cases and use a frozen deployment policy on 136. No benchmark attribution labels in training or inference.",
+  "summary": "Who&When 双视图裁决在公开开发集上得到 79/184，保留 80/184 的原方案。136 条部署样本中 0 胜、1 负。学习停读使部署逻辑请求从 626 次减至 584 次。动作定位改变了 7 条候选，解释对比改变了 1 条裁决，两者均未增加联合正确数。本轮使用归档响应，新增 API 调用为零。",
+  "next_hypothesis": "Test whether original request-to-result provenance can distinguish an initiating faulty operation from another actor repeating it. Measure candidate coverage and both corrected errors and regressions prospectively across the assigned cohort.",
+  "formal_comparison": "Collaborator manuscript Who&When 79/184. Frozen per-case handoff, billing reconciliation and new-run authorization as specified by the active research objective remain pending."
+}

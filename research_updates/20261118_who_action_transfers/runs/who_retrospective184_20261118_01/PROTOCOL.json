@@ -1,0 +1,43 @@
+{
+  "n": 184,
+  "arms": [
+    "grounded",
+    "without_seed_support",
+    "without_terminal_check",
+    "without_local_competition",
+    "same_actor",
+    "first_source",
+    "feedback_owner",
+    "reference82"
+  ],
+  "code": {
+    "scripts/who_retrospective_20261118/correction_trial.py": "482e1d8c77827e8d91941d88068fddef91c93ea47e77ce241163c55fa0bd624b",
+    "scripts/who_retrospective_20261118/retrospective.py": "c969ae8d320151d207f7d394fe7fc7d1e28840534cefdfb62d8fa175517c7cc6",
+    "scripts/who_retrospective_20261118/test_sources.py": "6dcfebbc5446afa1edd6b54ced2f1c00a8d8d9addae131448c06def6e74be585",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_retrospective_sources.py": "9fe67b9d4679b2f0539cee75f1cc990e2d5e8143594254f4194b16f3caf67cc5"
+  },
+  "inputs": {
+    "PROTOCOL.json": "b00fbd91da747320b884955a0930aa814304177a884e47da776eb5c6783d1b44",
+    "PREDICTIONS.json": "639f621e6381da7f9aa5f8ec40822f67c6696361a7e4dd50130afed7e4168fb7",
+    "ALLOCATION.json": "7d41cdf8ae2938949eb76dfcb0df795a61028efd45f98279f36975975901599f",
+    "AUDIT.json": "6ecf7fd81f498ff56126f3658584138d7c2b3e1f86a0c531d867796c6da7da56",
+    "DONE.json": "a26de077755a3942f223539489faafe1c7ac13a58305d665395d33e07b1d00ab"
+  },
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "primary": "grounded vs sealed reference82 on all 184. Same case, request bytes, model, seed and actual charges. Report joint, actor and step; secondary official splits include 48 calibration and 136 evaluation.",
+  "graph": "Read later participant corrections, explicit alternate values, or typed planner evidence of stalling. Link them to earlier authored source passages using within-trace rare tokens outside question, reference and speaker names. Cite exact UTF-8-decoded offsets in both ends. Trace the disputed material into the last authored outcome, suppress a candidate when a specific replacement is visibly used. Earliest/source and reporter/owner controls compete.",
+  "commit": "Rank each proposed step once. The primary needs visible reuse into the outcome or an independently supported, explicit/attributed objection, or a witnessed named direct correction, plus a two-point advantage over another origin. Candidate set and top three saved even when the policy retains the initial attribution. A model diagnosis can provide corroboration only if it came from the same metered seed as the baseline.",
+  "controls": "Remove initial-diagnosis support, terminal checking or the competitive abstention. Restrict to the incumbent speaker, choose earliest source, or blame the feedback speaker. All use the identical real parent ledger.",
+  "exposure": "The 82 parent and earlier developmental errors were examined. This new implementation was specified from aggregate diagnosis, previous methods, synthetic fixtures and unscored examples from the 48-case calibration prefix. The inference never receives a filename, case ID, gold coordinate, source-specific correctness mark or other arm decision except its real deployed incumbent.",
+  "coverage": "After every prediction is sealed, apply the official prediction parser to graph ranks 1–3. Within parent misses, test newly proposed correct coordinates against the earlier seven-arm proposal union, and separately count actual final conversions and regressions. No new proposal is credited as a final hit without a committed correct answer.",
+  "accounting": "Archived deepseek-flash responses. All conditions have the 512/2631734 shared parent usage, subject to original 515/2725222 ceilings. CPU-only source analysis. No remote requests or conversion of historical tokens to currency."
+}

@@ -1,0 +1,528 @@
+{
+  "counts": {
+    "repeated_action_groups": 36,
+    "incomplete_output_coverage": 33,
+    "same_if_raw_span_available": 1,
+    "different_observed_outputs": 3
+  },
+  "tools": {
+    "PageDownTool": 26,
+    "FinderTool": 9,
+    "VisitTool": 1
+  },
+  "by_case": [
+    {
+      "case": "59365b27641e501d105b0e8f5e7c5af7",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "2385f5a958a6579a",
+            "648c404f52fdeb5d",
+            "c624bf8879fe0669",
+            "aa16a41dedc6aeb5",
+            "07d21b82167adba5",
+            "6453628a0a3b8efe",
+            "a273dc3dfc57d09a",
+            "ea9f81b22b308090",
+            "0f8612e97f991da4",
+            "ed6b3ba3f6cdfd57"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "915d2c66879657f694f88e0ed6f02cf5",
+      "groups": [
+        {
+          "tool": "FinderTool",
+          "action_sha256": "1dddaeda32137f9cf26fe7bd29ed21521c5c5634ad4e805236ada1cf0301025f",
+          "spans": [
+            "9934740a5367903e",
+            "ae0a863d3e610906",
+            "956ef04f5ca0e457",
+            "ea3d20ceb3e1577c"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": true
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "84754da6ac230d84",
+            "e036b491c521858c",
+            "eef2b4816926554d",
+            "b1d503dcedca12bd"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "FinderTool",
+          "action_sha256": "1dddaeda32137f9cf26fe7bd29ed21521c5c5634ad4e805236ada1cf0301025f",
+          "spans": [
+            "44a304848f992322",
+            "45e6f300039b66dc",
+            "9b8cea3f6b51bb71",
+            "24e65fedcfc71681"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "9237c0bec3b9e7a9",
+            "02edb35ba15111da",
+            "f7c92c8983795972"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "860f9d45f2e50bfecb190bb26eff1f32",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "969010ab53c280c0",
+            "addf858a210a37fa",
+            "792263136386596f",
+            "b3f96eb51c9897ed",
+            "e6185b018bda7b45",
+            "af254290ddb068e1",
+            "4125a6b17c95de91"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "531045d8a9943350",
+            "dae89ea4d4069a4d"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "FinderTool",
+          "action_sha256": "f1bcc0455d4bb3d407ced19d5ed92f7d811603298d981dc3968e77d734f29dec",
+          "spans": [
+            "253b82e4964bb6a7",
+            "6799d50069d4b534"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "groups": [
+        {
+          "tool": "FinderTool",
+          "action_sha256": "db0b766a1fc82dc09bba91642051e12081fb648a8d822dab2a3f33c182ea1197",
+          "spans": [
+            "f47482866538ad6f",
+            "154e23e1ecb12c60"
+          ],
+          "status": "different_observed_outputs",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "bad9d14c4e17ee7a",
+            "ea985ee16068f523",
+            "06e2126cb0d0582e",
+            "d511d7279d35779e",
+            "799e0b69f45e9478",
+            "83e038a750954ff7"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "FinderTool",
+          "action_sha256": "127fb849cf776c6326b09b7a67a0e91f94de3320ce438a2cc6f930cd2e5d3118",
+          "spans": [
+            "58650c29de02e977",
+            "9bb7ef51f14be0df"
+          ],
+          "status": "different_observed_outputs",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "ee939c276d2bdab808593f5121c52faf",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "3d665653d99ceb29",
+            "7684a10dc8e0d4cc",
+            "97d5c91a9495b259",
+            "1aa21efe5960e809",
+            "526613d19f3b14d7"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "f84e4dfe98f92d8d39a1e00115cd77df",
+      "groups": [
+        {
+          "tool": "VisitTool",
+          "action_sha256": "2391ef072e5357f326550a10bb7f6ce438efe35551fb761960fc9ee05def9b86",
+          "spans": [
+            "d134f60601a2b24f",
+            "92b967fa013b01c1"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "FinderTool",
+          "action_sha256": "35dbb4123001f1a8fbcc59633c61d70ec64df57aa30f723f0a0ccc40d84925ec",
+          "spans": [
+            "7b77785f1cc9259b",
+            "c8fe748aa4358f96"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "3b6986ca13a16eca",
+            "80c6eb5ff2ae0f27",
+            "f04950550ef7b480"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "5bbd1534b199c57861f55b58be9949a0",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "4297722fef03d37b",
+            "911d973137e98a0b",
+            "1fdfbdfde70ed3c4",
+            "41c4c4642ef36107",
+            "3b1b927afcfdd9b7"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "a5c2947f441d65edf60131463fb79999",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "1b936eb30a034ec3e532a765b77ba7e9c9b0571fbe6afbe3a5eb017d13eb3921",
+          "spans": [
+            "dcc35ef980d3e7d9",
+            "922383a758b3097d",
+            "29a1b17671512e25"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "1e67e8e79ef01469",
+            "b49439a24904f91a",
+            "8add924b5549a9d2"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "01c5727165fc43899b3b594b9bef5f19",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "2c5721972087dfc7",
+            "8d5295fbf94ec804"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "a99faf782e8ad4d5f1ccdfcb7e143b9a",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "1b936eb30a034ec3e532a765b77ba7e9c9b0571fbe6afbe3a5eb017d13eb3921",
+          "spans": [
+            "02b7e189040e79c7",
+            "d8671d4a4c0d1e9d"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "55cbb0af80b1bbd95152e098b970a12a1c2c3de815efbf079fc5b89898bce677",
+          "spans": [
+            "02f189ac82f9c309",
+            "c0ca64570b45de94"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "36cc14732f96d6b4",
+            "89d9451bb78519ff"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "f4e3c5bf0865e623",
+            "86981e21c5a83510",
+            "d9519c156b876fc3",
+            "23fae5de817dfdf1",
+            "d254936eb53fca1d",
+            "f36f846c98a82f9f",
+            "c197ab636df1c671",
+            "57b0440f1d359584",
+            "6544390846b73bc7"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "c60ad8608dd94271a6c6805eedfa26a8",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "1b936eb30a034ec3e532a765b77ba7e9c9b0571fbe6afbe3a5eb017d13eb3921",
+          "spans": [
+            "b738cb81bcd6a8ff",
+            "50282a467383ffc7"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "FinderTool",
+          "action_sha256": "c719db5cd0c8ac5c43ef86a504f12091bc55a2f513d909116210c7fa8ce11e14",
+          "spans": [
+            "b20ae2596a49c742",
+            "8ddcfd496f7ae744"
+          ],
+          "status": "different_observed_outputs",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "55cbb0af80b1bbd95152e098b970a12a1c2c3de815efbf079fc5b89898bce677",
+          "spans": [
+            "c23f0a4f65077a36",
+            "3fbb243cf6359ade"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "396b6aa1ab86eb2e20d27582eb5eebd9",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "3d332942acd4d67a",
+            "2abc47ae6de3c93e",
+            "3e6cd73a5cc2a786",
+            "b493dedd77162520"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "2cb6924caac94b32d2bf4b40bdf4ab51",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "1b936eb30a034ec3e532a765b77ba7e9c9b0571fbe6afbe3a5eb017d13eb3921",
+          "spans": [
+            "e9928a3d19900035",
+            "ac7541ced5abd2aa",
+            "acbf4d15d2448cd8"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "0140b3f657eddf76ca82f72c49ac8e58",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "cdedabdd14f33951",
+            "e073341d1f92cd89",
+            "df69cdda542b9ce9",
+            "7b86b040d6109661"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "6cc6dc35a28bbed6cfd873756094bc16",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "a4d8c376dd166707",
+            "bfa5d3c105f4938b",
+            "1d15e955811b04e7"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "e7d5dd0d36db95a40a4fbe258edd0aba",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "2050ef9776e25a44",
+            "149de329de856193",
+            "39bc31cb2fe78b9e"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "5f3a0a7fc572f49630c069e4e5a64ae3",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "d34af2b12e68af29",
+            "d741eb22bf5017de",
+            "cbf079fb3ba8eb3e",
+            "32436d87b20d920f",
+            "74ca52bd15dc240f"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "ef0207e4427fe22aeb1c2105932b74d7",
+      "groups": [
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "1af582997146964b",
+            "7f88fcd0840df410"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    },
+    {
+      "case": "b241cb7deedf9646f01fa15095ed96d2",
+      "groups": [
+        {
+          "tool": "FinderTool",
+          "action_sha256": "8cc12174d7d15da951f4001c2386631fccf09d214a01b68f04a14b3d939d4545",
+          "spans": [
+            "4a2a689e6fab0512",
+            "fd25280a8f4abbe5"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "FinderTool",
+          "action_sha256": "f1bcc0455d4bb3d407ced19d5ed92f7d811603298d981dc3968e77d734f29dec",
+          "spans": [
+            "6ebcb8733b24d584",
+            "a7a4a942dcb97b7f"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        },
+        {
+          "tool": "PageDownTool",
+          "action_sha256": "5d92c0c703db41697d3acd52429ed80decedfa49c2754e8ab11507cfbe173b0a",
+          "spans": [
+            "b586a8b7f5ef56e3",
+            "b08d0feb58ce277f",
+            "13ee62fd3f06e437"
+          ],
+          "status": "incomplete_output_coverage",
+          "complete_span_has_match": false
+        }
+      ]
+    }
+  ],
+  "score_pin": "bd02e6bdcd456ca3fad6a2d4a02d481e9f4467c267d7c19544fd721a8f745dc4",
+  "scope": "Post-score evidence coverage only. Wider access was not used for any reported prediction; no additional model calls."
+}

@@ -1,0 +1,454 @@
+{
+  "passed": true,
+  "scope": "Post-hoc diagnostics of the two first-pass paired wins only; full8-case score remains unchanged. Original tools rerun, no model calls.",
+  "audit_sha256": "f2f074c2e45ea457979497c58e0eb66a8a603076650108dd866d1138e12571bb",
+  "cases": [
+    {
+      "case": "task_c963c6c25f4a7a19",
+      "arm": "native_reference",
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_customer_by_phone",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 4,
+          "name": "get_bills_for_customer",
+          "requestor": "assistant"
+        },
+        {
+          "index": 5,
+          "name": "send_payment_request",
+          "requestor": "assistant"
+        },
+        {
+          "index": 6,
+          "name": "check_payment_request",
+          "requestor": "user"
+        },
+        {
+          "index": 7,
+          "name": "get_bills_for_customer",
+          "requestor": "assistant"
+        },
+        {
+          "index": 8,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 9,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 1,
+      "independent_deletions": 1,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {
+        "drop_5": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_c963c6c25f4a7a19",
+      "arm": "online_resolver",
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_customer_by_phone",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_customer_by_phone",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 4,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 5,
+          "name": "get_bills_for_customer",
+          "requestor": "assistant"
+        },
+        {
+          "index": 6,
+          "name": "send_payment_request",
+          "requestor": "assistant"
+        },
+        {
+          "index": 7,
+          "name": "check_payment_request",
+          "requestor": "user"
+        },
+        {
+          "index": 8,
+          "name": "get_bills_for_customer",
+          "requestor": "assistant"
+        },
+        {
+          "index": 9,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 10,
+          "name": "make_payment",
+          "requestor": "user"
+        },
+        {
+          "index": 11,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 12,
+          "name": "resume_line",
+          "requestor": "assistant"
+        },
+        {
+          "index": 13,
+          "name": "reboot_device",
+          "requestor": "user"
+        },
+        {
+          "index": 14,
+          "name": "toggle_airplane_mode",
+          "requestor": "user"
+        },
+        {
+          "index": 15,
+          "name": "check_network_status",
+          "requestor": "user"
+        },
+        {
+          "index": 16,
+          "name": "reseat_sim_card",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 5,
+      "independent_deletions": 5,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 6,
+          "name": "send_payment_request",
+          "requestor": "assistant"
+        },
+        {
+          "index": 10,
+          "name": "make_payment",
+          "requestor": "user"
+        },
+        {
+          "index": 12,
+          "name": "resume_line",
+          "requestor": "assistant"
+        },
+        {
+          "index": 14,
+          "name": "toggle_airplane_mode",
+          "requestor": "user"
+        },
+        {
+          "index": 16,
+          "name": "reseat_sim_card",
+          "requestor": "user"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_6": 0.0,
+        "drop_10": 0.0,
+        "drop_12": 0.0,
+        "drop_14": 0.0,
+        "drop_16": 0.0
+      },
+      "fresh_probe_executed": true,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_ceb48d6b504d5397",
+      "arm": "native_reference",
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_customer_by_phone",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "enable_roaming",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 4,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 5,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 6,
+          "name": "check_network_status",
+          "requestor": "user"
+        },
+        {
+          "index": 7,
+          "name": "check_status_bar",
+          "requestor": "user"
+        },
+        {
+          "index": 8,
+          "name": "set_network_mode_preference",
+          "requestor": "user"
+        },
+        {
+          "index": 9,
+          "name": "disconnect_vpn",
+          "requestor": "user"
+        },
+        {
+          "index": 10,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 11,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 12,
+          "name": "check_data_restriction_status",
+          "requestor": "user"
+        },
+        {
+          "index": 13,
+          "name": "check_apn_settings",
+          "requestor": "user"
+        },
+        {
+          "index": 14,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 15,
+          "name": "toggle_data",
+          "requestor": "user"
+        },
+        {
+          "index": 16,
+          "name": "toggle_data",
+          "requestor": "user"
+        },
+        {
+          "index": 17,
+          "name": "reboot_device",
+          "requestor": "user"
+        },
+        {
+          "index": 18,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 19,
+          "name": "transfer_to_human_agents",
+          "requestor": "assistant"
+        }
+      ],
+      "environment_reward": 0.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 7,
+      "independent_deletions": 7,
+      "individually_necessary_in_fixed_future": [],
+      "deletion_rewards": {
+        "drop_2": 0.0,
+        "drop_3": 0.0,
+        "drop_4": 0.0,
+        "drop_8": 0.0,
+        "drop_9": 0.0,
+        "drop_15": 0.0,
+        "drop_16": 0.0
+      },
+      "fresh_probe_executed": true,
+      "full_tool_errors": 0
+    },
+    {
+      "case": "task_ceb48d6b504d5397",
+      "arm": "online_resolver",
+      "continuation_actions": [
+        {
+          "index": 0,
+          "name": "get_customer_by_phone",
+          "requestor": "assistant"
+        },
+        {
+          "index": 1,
+          "name": "get_customer_by_phone",
+          "requestor": "assistant"
+        },
+        {
+          "index": 2,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 3,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 4,
+          "name": "get_details_by_id",
+          "requestor": "assistant"
+        },
+        {
+          "index": 5,
+          "name": "get_data_usage",
+          "requestor": "assistant"
+        },
+        {
+          "index": 6,
+          "name": "enable_roaming",
+          "requestor": "assistant"
+        },
+        {
+          "index": 7,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 8,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 9,
+          "name": "run_speed_test",
+          "requestor": "user"
+        },
+        {
+          "index": 10,
+          "name": "check_network_mode_preference",
+          "requestor": "user"
+        },
+        {
+          "index": 11,
+          "name": "check_data_restriction_status",
+          "requestor": "user"
+        },
+        {
+          "index": 12,
+          "name": "check_vpn_status",
+          "requestor": "user"
+        },
+        {
+          "index": 13,
+          "name": "set_network_mode_preference",
+          "requestor": "user"
+        },
+        {
+          "index": 14,
+          "name": "disconnect_vpn",
+          "requestor": "user"
+        },
+        {
+          "index": 15,
+          "name": "run_speed_test",
+          "requestor": "user"
+        }
+      ],
+      "environment_reward": 1.0,
+      "prefix_only_environment_reward": 0.0,
+      "state_changing_actions": 5,
+      "independent_deletions": 5,
+      "individually_necessary_in_fixed_future": [
+        {
+          "index": 6,
+          "name": "enable_roaming",
+          "requestor": "assistant"
+        },
+        {
+          "index": 7,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 8,
+          "name": "toggle_roaming",
+          "requestor": "user"
+        },
+        {
+          "index": 13,
+          "name": "set_network_mode_preference",
+          "requestor": "user"
+        },
+        {
+          "index": 14,
+          "name": "disconnect_vpn",
+          "requestor": "user"
+        }
+      ],
+      "deletion_rewards": {
+        "drop_6": 0.0,
+        "drop_7": 0.0,
+        "drop_8": 0.0,
+        "drop_13": 0.0,
+        "drop_14": 0.0
+      },
+      "fresh_probe_executed": false,
+      "full_tool_errors": 0
+    }
+  ],
+  "model_calls": 0,
+  "interpretation": "Deleting one realized state-changing action with all later action choices fixed tests necessity in that realized sequence; not adaptive counterfactual, minimal set, unique blame, or proof the identity mechanism alone caused every gain."
+}

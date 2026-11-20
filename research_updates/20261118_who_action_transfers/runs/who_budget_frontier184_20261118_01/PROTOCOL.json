@@ -1,0 +1,36 @@
+{
+  "arms": [
+    "frontier",
+    "frozen48",
+    "no_learning",
+    "without_grounding",
+    "finish_started",
+    "cost_only",
+    "frontier90",
+    "frontier110"
+  ],
+  "n": 184,
+  "code": {
+    "scripts/who_budget_frontier_20261118/frontier_trial.py": "d83e67dcfaad36f95d6bd04c4d7c3c4343e6a31421449dfe11279a201322c399",
+    "scripts/who_budget_frontier_20261118/frontier.py": "0eacbce6e65171b5609538eaabed11d4e8b3503c7b2739c6fdd58e6d2a096049",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_frontier_experience.py": "ccbea8349c148c743a2dca4902647225fa95d624274921b23b2342ff13df0ebf"
+  },
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "predecessor_protocol": "b00fbd91da747320b884955a0930aa814304177a884e47da776eb5c6783d1b44",
+  "reference": "bc75a8c5ceaf27971daf3c1fe741ce38749b83eab511cee4e59ab16aa30a8260",
+  "primary": "frontier versus original 80 under both original phase caps, with 90% and 110% as prespecified sensitivities.",
+  "dispatch": "Secure all seed diagnoses. Compare the next unsent proposal, Reader or final judge across all eligible cases after each response. Use only the visible trace, initial diagnosis, concrete request and earlier budgeted replies. Rank by estimated supported decision changes per remaining token, then original cohort order. Enforce minimum calls and wire reservations before admission. Keep the registered initial outcome if a case cannot finish and count every partial call.",
+  "learning": "The outcome proxy is a changed source-bound final coordinate, independent of correctness. Update only on completed paths. Calibrating on the first 48 counts against their phase allowance. Test removing experience, freezing it after 48, removing source grounding, prioritizing a started case, and using cost only.",
+  "audit": "Freeze all arms and ordered dispatches before applying benchmark labels. Rerun every arm from independently indexed raw response bytes with filesystem and network restrictions. Reconstruct the original 80 per-case decisions and exact fee sequences. Include all cases and report 48/136 separately.",
+  "exposure": "This is the same repeatedly studied public development cohort; results and changes for the legacy 80 and 81 arms were known. This scheduling family was specified before reading joint counts from the separately sealed cohort allocator. No case IDs or label lookups enter routing.",
+  "accounting": "Meter historical deepseek-flash usage. No paid call. Each split separately caps calls and tokens. Fractional limits round down for both resources."
+}

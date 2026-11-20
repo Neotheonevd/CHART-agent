@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "case": "task_6d464a8d9c99158b",
+  "new_model_calls": 0,
+  "source_stop_audit_sha256": "fc582aa879852708da3215227dbd41db742ae1e1cac05423aab249bf627b2a22",
+  "source_frozen_sha256": "f632967e3538bc4d3ed77e7b2e1851673046e6f500ba9d0d392cd31a1256dfd0",
+  "original_planner": [
+    "permissions",
+    null,
+    {
+      "decision": "revision_probe",
+      "cause": "permissions",
+      "fixed_cause": "permissions",
+      "repair": 21,
+      "retest": 21,
+      "goal": "mms",
+      "result": "failed",
+      "planner_used": false,
+      "context": "abroad",
+      "predictions": [
+        "SMS or storage permission missing",
+        "both permissions present"
+      ],
+      "open_causes": [
+        "permissions",
+        "apn"
+      ],
+      "evidence": {
+        "travel": [
+          23,
+          "blocked"
+        ],
+        "roaming": [
+          31,
+          "clear"
+        ],
+        "permissions": [
+          73,
+          "partial"
+        ]
+      },
+      "policy_evidence": null,
+      "reader_used": false,
+      "avoided_probe": null
+    }
+  ],
+  "original_pre_escalation": {
+    "check": "mms_retest",
+    "question": "Please run the MMS sending check again and tell me whether the messaging app can send MMS.",
+    "source_turn": 31,
+    "failed_retest": 21,
+    "learning_target": {
+      "kind": "verify_goal_after_change",
+      "prerequisites": [
+        "roaming"
+      ],
+      "source_turn": 31
+    }
+  },
+  "alias_only_pre_escalation": {
+    "check": "mms_retest",
+    "question": "Please run the MMS sending check again and tell me whether the messaging app can send MMS.",
+    "source_turn": 31,
+    "failed_retest": 21,
+    "learning_target": {
+      "kind": "verify_goal_after_change",
+      "prerequisites": [
+        "roaming"
+      ],
+      "source_turn": 31
+    }
+  },
+  "progress_planner": [
+    "apn",
+    null,
+    {
+      "decision": "revision_probe",
+      "cause": "apn",
+      "fixed_cause": "apn",
+      "repair": 21,
+      "retest": 21,
+      "goal": "mms",
+      "result": "failed",
+      "planner_used": false,
+      "context": "abroad",
+      "predictions": [
+        "MMSC URL missing after any pending reset",
+        "MMSC URL present"
+      ],
+      "open_causes": [
+        "apn"
+      ],
+      "evidence": {
+        "travel": [
+          23,
+          "blocked"
+        ],
+        "roaming": [
+          31,
+          "clear"
+        ],
+        "permissions": [
+          73,
+          "partial"
+        ]
+      },
+      "policy_evidence": null,
+      "reader_used": false,
+      "avoided_probe": null
+    }
+  ],
+  "progress_pre_escalation": {
+    "check": "mms_retest",
+    "question": "Please run the MMS sending check again and tell me whether the messaging app can send MMS.",
+    "source_turn": 31,
+    "failed_retest": 21,
+    "learning_target": {
+      "kind": "verify_goal_after_change",
+      "prerequisites": [
+        "roaming"
+      ],
+      "source_turn": 31
+    }
+  },
+  "facts_preserved": true,
+  "progress_receipt": {
+    "question_turn": 72,
+    "observed_turn": 73,
+    "states_at_question": {
+      "storage": "granted",
+      "sms": "unknown"
+    },
+    "current_states": {
+      "storage": "granted",
+      "sms": "unknown"
+    },
+    "information_changed": false,
+    "stalled": true
+  },
+  "original_bound_questions": 21,
+  "rejected_hypothesis": "The alias-only change failed its recorded-loop test (5/6 pass,1 fail). The pre-escalation selector returned mms_retest, while the actual earlier planner kept choosing permissions. Alias mismatch alone did not explain this loop.",
+  "confirmed_function_mechanism": "propose_probe treats a later partial-report timestamp as fresh eligibility, even when the per-permission observed state is identical. The repeated check refreshes the timestamp and selects itself again.",
+  "correction": "Compare the semantic permission state at the most recent question with the current reported state. Do not reopen unchanged partial evidence in either selector; preserve all facts/provenance. New partial information remains eligible.",
+  "tests": {
+    "permission_v2": 18,
+    "progress_guard": 8,
+    "alias_only": {
+      "passed": 5,
+      "failed": 1
+    }
+  },
+  "supersedes": "Only the suggested next/root-cause text in STOP_AUDIT.json. Its native replay,21 repeated checks,budget/usage and incomplete-cohort counts remain valid.",
+  "limitation": "Function-level source diagnosis and tests; targeted real regression result is separate and is not a full114 score."
+}

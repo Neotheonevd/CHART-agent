@@ -1,0 +1,14 @@
+这是可审阅的研究快照，不是已接入主系统的生产模块。
+
+先读 REPORT.zh-CN.txt，再看 RESULTS.json 和 PAIRED_DEVELOPMENT12.json。NEXT_EXPERIMENT.json 是尚未执行的下一批计划。
+
+src 保留本轮实际执行的独立研究目录结构。脚本从该包根目录下的 inputs/、runs/、reports/ 取材料。完整请求、响应和官方数据没有上传，因此不能把此包当作一键完整复现交付。所需官方输入版本、提示词及评分器哈希在 SOURCE_PINS.json。复评须先取得对应原始数据和响应账本，严格校验哈希；不得把摘要转成伪造逐例预测。
+
+无损打包核心：src/trail_lossless_pack_20261116/pack.py，无外部依赖，pack/unpack/compact 可单独调用。test_pack.py 可直接验证完整值还原。
+定位候选：resolve_source_owner.py 的 resolve 函数；当前只改变唯一模型子节点的地点，不产生新错误或改类别。三个 test_source_owner.py 用例核验外部工具错误、歧义和缺少证据时不乱改。该脚本主入口含本轮开发评测所需的独立目录引用，不是任意项目的一键命令。
+
+评测需要 numpy/scipy/scikit-learn/python-dotenv；离线 token 预估还需 tokenizers 及官方 tokenizer 资产。当前获许可环境是 common_env。配置用 COREX_ENV_FILE 指向已有 DeepSeek 环境文件；不提供、复制或提交密钥。只有明确 live 入口才发送真实评测请求。连接未知不自动重发，已知上下文拒绝不伪造usage。
+
+本包没有原始基准源码或其他论文实现；评分工具在运行时要求取得官方原文件并校验固定Git blob。论文来源保留链接，未经审查的外部脚本不得直接执行。
+
+上传文本统一为LF换行；transport.py本地原为CRLF。SOURCE_PINS的sha256记录仓库内容，original_local_sha256记录实际运行源文件，二者不应混用。逻辑未改动；原始运行协议和预测封存哈希仍指向本地原始材料。

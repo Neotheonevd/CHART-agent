@@ -1,0 +1,965 @@
+{
+  "actual_cny": null,
+  "adopt_for_success": false,
+  "contrasts": {
+    "archive_A": {
+      "experience_vs_neutral": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "experience_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "experience_vs_policy": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "neutral_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "policy_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      }
+    },
+    "archive_B": {
+      "experience_vs_neutral": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "experience_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "experience_vs_policy": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "neutral_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "policy_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      }
+    },
+    "archive_validation": {
+      "experience_vs_neutral": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 1,
+          "ties": 36,
+          "wins": [
+            "104"
+          ]
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "experience_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "experience_vs_policy": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "neutral_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [
+            "104"
+          ],
+          "net": -1,
+          "ties": 36,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "policy_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      }
+    },
+    "fresh_test": {
+      "experience_vs_neutral": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "experience_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "experience_vs_policy": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "neutral_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      },
+      "policy_vs_peer": {
+        "all": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 40,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {
+            "assistant": 1
+          },
+          "losses": [],
+          "net": 0,
+          "ties": 39,
+          "wins": []
+        }
+      }
+    },
+    "fresh_validation": {
+      "experience_vs_neutral": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "experience_vs_peer": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "experience_vs_policy": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "neutral_vs_peer": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      },
+      "policy_vs_peer": {
+        "all": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 37,
+          "wins": []
+        },
+        "outside_design": {
+          "first_difference": {},
+          "losses": [],
+          "net": 0,
+          "ties": 36,
+          "wins": []
+        }
+      }
+    }
+  },
+  "credit_learning": false,
+  "fresh_outside_design_net": {
+    "experience_vs_neutral": 0,
+    "experience_vs_peer": 0,
+    "experience_vs_policy": 0,
+    "neutral_vs_peer": 0,
+    "policy_vs_peer": 0
+  },
+  "gates": {
+    "net_gain_vs_neutral_on_fresh_outside_design": false,
+    "net_gain_vs_peer_on_fresh_outside_design": false,
+    "net_gain_vs_policy_on_fresh_outside_design": false,
+    "no_group_loses_to_peer": true
+  },
+  "resources": {
+    "new_completion": 131424,
+    "new_prompt": 6161445,
+    "new_responses": 1300,
+    "new_tokens": 6292869,
+    "original_peer_completion": 191320,
+    "original_peer_prompt": 9078252,
+    "original_peer_responses": 1965,
+    "original_peer_tokens": 9269572
+  },
+  "resources_by_group": {
+    "archive_A": {
+      "new_completion": 1509,
+      "new_prompt": 70674,
+      "new_responses": 11,
+      "new_tokens": 72183,
+      "original_peer_completion": 62125,
+      "original_peer_prompt": 3013107,
+      "original_peer_responses": 662,
+      "original_peer_tokens": 3075232
+    },
+    "archive_B": {
+      "new_completion": 1630,
+      "new_prompt": 78208,
+      "new_responses": 12,
+      "new_tokens": 79838,
+      "original_peer_completion": 64675,
+      "original_peer_prompt": 3142175,
+      "original_peer_responses": 682,
+      "original_peer_tokens": 3206850
+    },
+    "archive_validation": {
+      "new_completion": 2008,
+      "new_prompt": 220302,
+      "new_responses": 26,
+      "new_tokens": 222310,
+      "original_peer_completion": 64520,
+      "original_peer_prompt": 2922970,
+      "original_peer_responses": 621,
+      "original_peer_tokens": 2987490
+    },
+    "fresh_test": {
+      "new_completion": 64083,
+      "new_prompt": 3057034,
+      "new_responses": 663,
+      "new_tokens": 3121117
+    },
+    "fresh_validation": {
+      "new_completion": 62194,
+      "new_prompt": 2735227,
+      "new_responses": 588,
+      "new_tokens": 2797421
+    }
+  },
+  "totals": {
+    "archive_A": {
+      "experience": {
+        "address_after_item": 0,
+        "address_before_item": 6,
+        "calls": 664,
+        "cases_after_item": [],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 235,
+        "repeated_questions": 19,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 39,
+        "tokens": 3092044
+      },
+      "neutral": {
+        "address_after_item": 0,
+        "address_before_item": 5,
+        "calls": 663,
+        "cases_after_item": [],
+        "cases_open_at_item": [
+          "97"
+        ],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 235,
+        "repeated_questions": 19,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 39,
+        "tokens": 3083526
+      },
+      "peer": {
+        "address_after_item": 0,
+        "address_before_item": 5,
+        "calls": 662,
+        "cases_after_item": [],
+        "cases_open_at_item": [
+          "97"
+        ],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 235,
+        "repeated_questions": 19,
+        "reviews": 0,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 39,
+        "tokens": 3075232
+      },
+      "policy": {
+        "address_after_item": 0,
+        "address_before_item": 6,
+        "calls": 664,
+        "cases_after_item": [],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 235,
+        "repeated_questions": 19,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 39,
+        "tokens": 3092033
+      }
+    },
+    "archive_B": {
+      "experience": {
+        "address_after_item": 0,
+        "address_before_item": 5,
+        "calls": 683,
+        "cases_after_item": [],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 240,
+        "repeated_questions": 12,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 38,
+        "tokens": 3215116
+      },
+      "neutral": {
+        "address_after_item": 1,
+        "address_before_item": 4,
+        "calls": 683,
+        "cases_after_item": [
+          "97"
+        ],
+        "cases_open_at_item": [
+          "97"
+        ],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 240,
+        "repeated_questions": 12,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 38,
+        "tokens": 3214858
+      },
+      "peer": {
+        "address_after_item": 1,
+        "address_before_item": 4,
+        "calls": 682,
+        "cases_after_item": [
+          "97"
+        ],
+        "cases_open_at_item": [
+          "97"
+        ],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 240,
+        "repeated_questions": 12,
+        "reviews": 0,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 38,
+        "tokens": 3206850
+      },
+      "policy": {
+        "address_after_item": 0,
+        "address_before_item": 5,
+        "calls": 683,
+        "cases_after_item": [],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 240,
+        "repeated_questions": 12,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 38,
+        "tokens": 3215103
+      }
+    },
+    "archive_validation": {
+      "experience": {
+        "address_after_item": 0,
+        "address_before_item": 3,
+        "calls": 622,
+        "cases_after_item": [],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "104"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 1,
+        "questions": 216,
+        "repeated_questions": 16,
+        "reviews": 1,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 33,
+        "tokens": 3000321
+      },
+      "neutral": {
+        "address_after_item": 0,
+        "address_before_item": 2,
+        "calls": 619,
+        "cases_after_item": [],
+        "cases_open_at_item": [
+          "104"
+        ],
+        "cases_reviewed": [
+          "104"
+        ],
+        "changed_review": 1,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 215,
+        "repeated_questions": 16,
+        "reviews": 1,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 32,
+        "tokens": 2971297
+      },
+      "peer": {
+        "address_after_item": 1,
+        "address_before_item": 2,
+        "calls": 621,
+        "cases_after_item": [
+          "104"
+        ],
+        "cases_open_at_item": [
+          "104"
+        ],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 216,
+        "repeated_questions": 16,
+        "reviews": 0,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 33,
+        "tokens": 2987490
+      },
+      "policy": {
+        "address_after_item": 0,
+        "address_before_item": 3,
+        "calls": 621,
+        "cases_after_item": [],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "104"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 1,
+        "questions": 216,
+        "repeated_questions": 16,
+        "reviews": 1,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 33,
+        "tokens": 2985489
+      }
+    },
+    "fresh_test": {
+      "experience": {
+        "address_after_item": 2,
+        "address_before_item": 4,
+        "calls": 654,
+        "cases_after_item": [
+          "111"
+        ],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 229,
+        "repeated_questions": 5,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 33,
+        "tokens": 3066502
+      },
+      "neutral": {
+        "address_after_item": 2,
+        "address_before_item": 3,
+        "calls": 653,
+        "cases_after_item": [
+          "111"
+        ],
+        "cases_open_at_item": [
+          "97"
+        ],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 229,
+        "repeated_questions": 5,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 33,
+        "tokens": 3058086
+      },
+      "peer": {
+        "address_after_item": 2,
+        "address_before_item": 3,
+        "calls": 652,
+        "cases_after_item": [
+          "111"
+        ],
+        "cases_open_at_item": [
+          "97"
+        ],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 1,
+        "question_after_review": 0,
+        "questions": 229,
+        "repeated_questions": 5,
+        "reviews": 0,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 33,
+        "tokens": 3049845
+      },
+      "policy": {
+        "address_after_item": 2,
+        "address_before_item": 4,
+        "calls": 654,
+        "cases_after_item": [
+          "111"
+        ],
+        "cases_open_at_item": [],
+        "cases_reviewed": [
+          "97"
+        ],
+        "changed_review": 1,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 229,
+        "repeated_questions": 5,
+        "reviews": 1,
+        "scheduled": 40,
+        "scored": 40,
+        "success": 33,
+        "tokens": 3066471
+      }
+    },
+    "fresh_validation": {
+      "experience": {
+        "address_after_item": 1,
+        "address_before_item": 1,
+        "calls": 588,
+        "cases_after_item": [
+          "104"
+        ],
+        "cases_open_at_item": [],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 206,
+        "repeated_questions": 8,
+        "reviews": 0,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 31,
+        "tokens": 2797421
+      },
+      "neutral": {
+        "address_after_item": 1,
+        "address_before_item": 1,
+        "calls": 588,
+        "cases_after_item": [
+          "104"
+        ],
+        "cases_open_at_item": [],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 206,
+        "repeated_questions": 8,
+        "reviews": 0,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 31,
+        "tokens": 2797421
+      },
+      "peer": {
+        "address_after_item": 1,
+        "address_before_item": 1,
+        "calls": 588,
+        "cases_after_item": [
+          "104"
+        ],
+        "cases_open_at_item": [],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 206,
+        "repeated_questions": 8,
+        "reviews": 0,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 31,
+        "tokens": 2797421
+      },
+      "policy": {
+        "address_after_item": 1,
+        "address_before_item": 1,
+        "calls": 588,
+        "cases_after_item": [
+          "104"
+        ],
+        "cases_open_at_item": [],
+        "cases_reviewed": [],
+        "changed_review": 0,
+        "open_at_item": 0,
+        "question_after_review": 0,
+        "questions": 206,
+        "repeated_questions": 8,
+        "reviews": 0,
+        "scheduled": 37,
+        "scored": 37,
+        "success": 31,
+        "tokens": 2797421
+      }
+    }
+  },
+  "unavailable": []
+}

@@ -1,0 +1,978 @@
+{
+  "benchmark": "TRAIL-GAIA",
+  "n": 117,
+  "new_api_calls": 0,
+  "evidence": "Post-scoring paired development diagnostic on fixed reported trajectories.",
+  "baseline_joint": 0.22176282881411083,
+  "candidate_joint": 0.223899580950863,
+  "mean_delta_percentage_points": 0.21367521367521367,
+  "paired_cases": {
+    "wins": 1,
+    "ties": 116,
+    "losses": 0
+  },
+  "cases_changing_reported_pairs": 15,
+  "unique_pair_changes_within_trajectories": {
+    "added_correct": 1,
+    "added_unmatched": 7,
+    "removed_correct": 0,
+    "removed_unmatched": 8
+  },
+  "leave_one_trace_out": {
+    "min_delta_pp": 0.0,
+    "max_delta_pp": 0.21551724137931033,
+    "omissions_erasing_gain": [
+      "2209204b631e26f4cee4dc3dd995608c"
+    ]
+  },
+  "input_sha256": {
+    "runs/trail_pair_schema117_20261117_01/PREDICTIONS.json": "d22a7ec3473c5c4160e81437e2ded7e405ad3e7fff20310e377d2d2a6b8b9304",
+    "runs/trail_pair_schema117_20261117_01/SCORES.json": "a0368f77358af41dae37e8f3c3bd8802ee5203fc3b8a209ca3aa5a9009692d7d",
+    "runs/trail_pair_schema117_20261117_01/COHORT.json": "e062ef3a708643aacd8518501d98f3a1f03d2dbbbe8c0847e661dce2d7199a20",
+    "runs/trail_pair_schema117_20261117_01/FROZEN.json": "6ec0863b894512e294398466542205f0614e88045541dff60950198ec3a942d4",
+    "runs/trail_collaborator117_20261117_01/PREDICTIONS.json": "f8b692c0df1496ea66566bdb944e4dbf21ec2167734b77b39b2e6dead6569fa5",
+    "runs/trail_collaborator117_20261117_01/SCORES.json": "aed2bce1adb26765e6831a6de31a4e8dffebdfc774d2f6d33e997ad6b3fdf6ef",
+    "runs/trail_collaborator117_20261117_01/COHORT.json": "e062ef3a708643aacd8518501d98f3a1f03d2dbbbe8c0847e661dce2d7199a20",
+    "runs/trail_collaborator117_20261117_01/FROZEN.json": "a193b22c6fea6c52f9544a76588baef22a7dd7b6381c9c24b4bd98f7d0a0fbfc",
+    "runs/trail_official_raw_full148_merged_20261116_01/scoring_labels/ACQUISITION_COMPLETE.json": "dd327a1985a64a138db476b3d17148a41cd65ec02ad3eedd2e129819d50d3e2c",
+    "runs/trail_official_raw_full148_merged_20261116_01/scoring_labels/SYNTAX_NORMALIZATION.json": "7abbcca1197877e3a75f435a22cc91db213ccfcd98e5b198d0347d81edbc1d10"
+  },
+  "per_case": [
+    {
+      "case": "88c63c780aba1f23c3c5345aa340d7e2",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "9e67afe0ff4eca1558073c2e5cfbf876",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b810534e7915119254ea6977a72493ae",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "672d36d8ecc4816738433c75136eb99d",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "59365b27641e501d105b0e8f5e7c5af7",
+      "gold_pairs": 13,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "512475a321c616e45337da3575f6a185",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "aa76e85e274bb7187a186c5ed9c90b43",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "915d2c66879657f694f88e0ed6f02cf5",
+      "gold_pairs": 12,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "fcdcb46c7df316b571138b53bd3c822a",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "3f05ba33cd4ae18ccba6db9a5749c16f",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "3637c5845140adbf29c565923c20e94d",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5dc4cf8d5175f2782f46265456998d39",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "bc9c8f8dc13a51d0cd6762bd325ab17e",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "41b597524173272503073a0799ac523c",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "f2de3b74884dc2312bb0fbf7c9867a9c",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "0035f455b3ff2295167a844f04d85d34",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "860f9d45f2e50bfecb190bb26eff1f32",
+      "gold_pairs": 10,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "f04b425c107f7b972209528a46c407d9",
+      "gold_pairs": 11,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "dbc070b918d4a052c0b686081408fb52",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b1f9b9baefa4c69d1d848e35c130e29d",
+      "gold_pairs": 14,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "21f0c6c8d76ac61f4388f36ddffe1c38",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "dcb89b6b049d424caf4c3e5fcd22c84c",
+      "gold_pairs": 8,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "3215fc75e81bdb73706a4fb37b66427f",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "ee939c276d2bdab808593f5121c52faf",
+      "gold_pairs": 9,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "f84e4dfe98f92d8d39a1e00115cd77df",
+      "gold_pairs": 10,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5b5a35053775cbf29701c171e6675853",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a041b8d88e3fedcc7d387da328f8a3b4",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "f39aec9b8a61fd2aaed5849cc00bc165",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "08be1639c58e086cf0bb8c269039973d",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "4c79c8ba0cf1e8fcb1c408d53016c560",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "d277cf50c742ad43ddf128587f59b363",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "7bf0addde339e4cac9dd3b772232a7e0",
+      "gold_pairs": 8,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5bbd1534b199c57861f55b58be9949a0",
+      "gold_pairs": 13,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "7ee8e8df6e8cd101d9af8a4a4f6ceedb",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "63ac9e03bf750e58eecbc5b148d8d215",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b93b2145c5e2022c56bc2a50d5e94d8a",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "2713fa0aa73f0c5a8b480f026c21a547",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "cbefff615c15f4de61bd0ffd1ce97d2e",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "85c14ced5177cdad83f1f1f898a1c6c7",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a5c2947f441d65edf60131463fb79999",
+      "gold_pairs": 8,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "25c8275651013fe8398ef0f735eb0912",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "01c5727165fc43899b3b594b9bef5f19",
+      "gold_pairs": 8,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "0adc4f3b99d9564d32811e913cc9d248",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "d9a8dff7edce2d1b15ed4769886d9a2a",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "53dba4241b22d5039c9c119871c7c8b4",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "4a8d094e92433f1ba1da21f602c417d9",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "041b7f9c8c76c2ca1a8e67c6769267c3",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "ea313eef484bb042ddb079771359c8e6",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "f5a297c9b9bc74ca0b1060b1c4c99c0f",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a99faf782e8ad4d5f1ccdfcb7e143b9a",
+      "gold_pairs": 11,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "14be0e98b825d2da5665e2e10f6cc927",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "6d5b91f06e5a7377d4798be65fe46e97",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "f75d18151ad96809e922a80ebe2a171e",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "d857dc7d137db732306e97c3820652bd",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5a6c51d59f870513c68745e2e0f9269f",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "62df2a06b647ca730391602dbf62f843",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "75121379e11c550f3ca58e17c972266b",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "18efa24e637b9423f34180d1f2041d3e",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a4af6c6d200e6d19d7f24e1d1d688188",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "c60ad8608dd94271a6c6805eedfa26a8",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "6f0ede30602ae3fe2ced3f9fabb008a6",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "ee9335fbe7329b273a8d922bd3f73b84",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "772605f0794b0fa96bc942a8a7736571",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "0242ca2533fac5b8b604a9060b3e15d6",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "396b6aa1ab86eb2e20d27582eb5eebd9",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "387546b0d3e81503bd8d392c6f1b6b25",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "27a6c5ebc3311542156fdde857a0035f",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "3acaa3150977e199eddb95c64f2ada2e",
+      "gold_pairs": 7,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "2cb6924caac94b32d2bf4b40bdf4ab51",
+      "gold_pairs": 9,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "0140b3f657eddf76ca82f72c49ac8e58",
+      "gold_pairs": 8,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "6cc6dc35a28bbed6cfd873756094bc16",
+      "gold_pairs": 7,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a96c6811716c0473b86a23321db79c34",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a32806e19bac45a34d3712ccc433ec9d",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "e7d5dd0d36db95a40a4fbe258edd0aba",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "cac8b6b2d84841d9a5177e399f0595b4",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "4514626d62ed350ee7878c03f51bbe68",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "d2868d12880a41ad5ed1fb3bb39159d5",
+      "gold_pairs": 0,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "6e64c2e543327a7c2f2ce3d26ced94d1",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "911e853f02d03e976dbf0c16f653ab57",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "4ae16319f0de44a7d1e84595b41ae08d",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "2c77a8feec544cc61a00a387ad792a13",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "9cd6dc7c0af658a87f603b488950f409",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "d7f2f823ff4d4d8bbec1039c6c302a06",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b69bcf49516121f03e5809cbd776c21f",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "41bbc898aa7de0f31d2382ff57700a76",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "e491d73ca2fd8a2a6f8984feb1c408a3",
+      "gold_pairs": 7,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "2209204b631e26f4cee4dc3dd995608c",
+      "gold_pairs": 4,
+      "added_correct": 1,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "e6ca28af6722fc00fc7294d1b291bea4",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5f3a0a7fc572f49630c069e4e5a64ae3",
+      "gold_pairs": 13,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "1dd91d388cb4889e6c1f5ea5ca06bce6",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "bcaad76af172d10d2c7e4c257bf20d27",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "a7017f40866dd77c6c0c0e98bad17f69",
+      "gold_pairs": 3,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "331aece579d942bb4c345a86c86efb83",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "ef0207e4427fe22aeb1c2105932b74d7",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 1
+    },
+    {
+      "case": "33cedc57294f33839f1acc3ee5182788",
+      "gold_pairs": 7,
+      "added_correct": 0,
+      "added_unmatched": 1,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5ec1cd43eb8ae4094e93a4892ff0f06f",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "eb42da715add1437eced9e494b0f62f7",
+      "gold_pairs": 8,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b5576ffca7ad7cce0fc34b5aad7fc543",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "fa31e4af04a2469c88d6e8845e8aac69",
+      "gold_pairs": 0,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "1427b326e21963a1228647ad8dff2bf4",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "88e4ce6a659df42a4146331fff36417c",
+      "gold_pairs": 7,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "72877db591837666d500b459fb3cf29d",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b159cbc7eb989d874a0337cbee8a373c",
+      "gold_pairs": 7,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "d67a8ae853c0b8ed0e55f7fafe4e2f64",
+      "gold_pairs": 2,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "fb3333ca30eb8af56d4f31839ca9e317",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "7c98d39b2699d41fa913f8fbe60c04ed",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "5e5dc94e090341c564d582f551a0cddb",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b7f8fcd484777f9d330f24a2ff30dd25",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "96be1bf61f2915e52ec59173b9bd9828",
+      "gold_pairs": 5,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "876eb108c8650d4ada63a8d39aa1e96c",
+      "gold_pairs": 10,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "9ec7d4a8ab8c74ab56361ef29d1b1660",
+      "gold_pairs": 6,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "ae345023ab5e1c09d49c2b2c6e311877",
+      "gold_pairs": 4,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "b241cb7deedf9646f01fa15095ed96d2",
+      "gold_pairs": 9,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "0ebe673d64647ec44c370638b82d3c78",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "99f6b447779ba86b3cff2caede832d59",
+      "gold_pairs": 1,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    },
+    {
+      "case": "f510c80d120dc75e4259704184ee802d",
+      "gold_pairs": 0,
+      "added_correct": 0,
+      "added_unmatched": 0,
+      "removed_correct": 0,
+      "removed_unmatched": 0
+    }
+  ]
+}

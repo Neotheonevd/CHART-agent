@@ -1,0 +1,47 @@
+{
+  "files": {
+    "src/trail_pair_schema117_20261117/analyze_pair.py": {
+      "local_sha256": "4bc20dd890ef3372789c049b689ad43da530ae829fee01826db65c30052650ae",
+      "uploaded_sha256": "4bc20dd890ef3372789c049b689ad43da530ae829fee01826db65c30052650ae",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_pair_schema117_20261117/audit_pair.py": {
+      "local_sha256": "040124ea2d1883038452979bf78af6ff03e18a15fa7a2df4c3375d0ac2035ffc",
+      "uploaded_sha256": "040124ea2d1883038452979bf78af6ff03e18a15fa7a2df4c3375d0ac2035ffc",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_pair_schema117_20261117/diagnose_misses.py": {
+      "local_sha256": "61ae406f80e6f20b17ec79c428b8df2fa6f2df5eafd7da409fb1676c433fb9a3",
+      "uploaded_sha256": "61ae406f80e6f20b17ec79c428b8df2fa6f2df5eafd7da409fb1676c433fb9a3",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_pair_schema117_20261117/replay_pair.py": {
+      "local_sha256": "75bcfc373a80c1c4f732ca52bb3491039f9a925f2d4c497e51f1a367197473f0",
+      "uploaded_sha256": "75bcfc373a80c1c4f732ca52bb3491039f9a925f2d4c497e51f1a367197473f0",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_pair_schema117_20261117/study_pair.py": {
+      "local_sha256": "691d6a06ef38259f986bdfcda4543951ffb02255edace51307348516f99015b5",
+      "uploaded_sha256": "691d6a06ef38259f986bdfcda4543951ffb02255edace51307348516f99015b5",
+      "validation": "live_inference"
+    },
+    "src/trail_pair_schema117_20261117/test_cache_boundary.py": {
+      "local_sha256": "833986e054b1519e931bc1b8ef8fea788efaa24d37b9c23fdcf7168e36977055",
+      "uploaded_sha256": "833986e054b1519e931bc1b8ef8fea788efaa24d37b9c23fdcf7168e36977055",
+      "validation": "offline_boundary_test"
+    },
+    "src/trail_bound_source117_20261117/bound_source_candidate.py": {
+      "local_sha256": "da469e4cb5736079d4a8e0533d117ce891a27cb6aca610e5f0e1045423658277",
+      "uploaded_sha256": "da469e4cb5736079d4a8e0533d117ce891a27cb6aca610e5f0e1045423658277",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_bound_source117_20261117/test_bound_source.py": {
+      "local_sha256": "ad14ac43d3a712dbf9a5d2390cd43814b07e6ebf7ccf05b5bd5c2a6422ab3984",
+      "uploaded_sha256": "ad14ac43d3a712dbf9a5d2390cd43814b07e6ebf7ccf05b5bd5c2a6422ab3984",
+      "validation": "offline_only_not_live_evaluated"
+    }
+  },
+  "dependency": "Requires prior published collaborator runtime, fixedmain source, shared TRAIL helpers, official data and local verified response caches. Raw requests/responses are deliberately not included. Handoff is not a one-command full reproduction bundle.",
+  "evidence": "Pair-schema correction has a234-call117-case conditional live comparison. Bound-source candidate has5offline tests only, no live score.",
+  "local_artifact": "runs/trail_pair_schema117_20261117_01"
+}

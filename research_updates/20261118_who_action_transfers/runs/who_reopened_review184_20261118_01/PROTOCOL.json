@@ -1,0 +1,24 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_reopened_review_20261118/followup.py": "087e1a01dd14926f19ff2ed75678ef782838709d23499eed3c1c2ce6912faa41",
+    "scripts/who_reopened_review_20261118/reopen.py": "19085f0e93f083a36918223c72a67bbd4dec88b604e62afb6bba2d40ba07e0a4"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "parent_score_sha256": "9d08c6a3838d6b3a6b526439dfa201c4a6cd72b4b443a7602b317ca1bf39d1d8",
+  "parent_protocol_sha256": "eaccd2d7a93274aa6ce434052f1c8e5f0f0d7ccf1aeca007d33a4aa905d79e1c",
+  "arms": [
+    "reopen_expanded",
+    "reopen_compact",
+    "reopen_compact_routed",
+    "reopen_linked",
+    "learned",
+    "retained80"
+  ],
+  "partial": "reopen_expanded_routed",
+  "primary": "reopen_expanded versus retained80. Keep the originally active cases' actual responses and decisions unchanged by design. Open only if the original public seed triggers its repeated-state skip.",
+  "contrasts": "Use expanded versus compact proposal, restrict reopening to an observed omitted link, or use the original terminal-based final reviewer on the compact proposal. The expanded plus terminal-based condition may emit previously unseen final requests. For that condition expose every outstanding request and known prefix; use worst/best binary score bounds over ALL missing cases.",
+  "planner": "Calibration compares real compact and expanded routes on eligible cases only. Rank Reader evidence 2 for a terminal-supported directed edge, 1 for a directed edge, 0 otherwise. Preserved handoffs score zero. Learn separately with/without a missing-source mark. Skip below two cases with usable evidence, otherwise use compact unless expansion has a two-vote net margin. Freeze for the suffix.",
+  "exposure": "Follow-up specified after seeing the source-guided primary lose one of 184 and unconditional expansion gain four/lose eight. Published prior ablation indicated the single regression remained when skipping all reopening. No new case list, official answer or model correctness is an inference or training input. All 184 cases have development exposure.",
+  "budget": "One seed, at most three additional calls, 200000 post-seed used plus reserved tokens. Full wire hashes and physical receipts required. Conditional historical replay; no new remote calls."
+}

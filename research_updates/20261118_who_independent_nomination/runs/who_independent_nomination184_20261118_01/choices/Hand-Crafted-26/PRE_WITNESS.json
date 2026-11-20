@@ -1,0 +1,36 @@
+{
+  "case": "Hand-Crafted-26",
+  "mode": "independent",
+  "seed": {
+    "agent": "WebSurfer",
+    "step": 8
+  },
+  "proposal": {
+    "agent": "Orchestrator",
+    "step": 13
+  },
+  "indexed": {
+    "step": 16,
+    "agent": "FileSurfer"
+  },
+  "third": true,
+  "admit_unnumbered": true,
+  "unnumbered_request": "3a6a09645d05f71a109801b0fa3e863d56098ac807995bce9b61b09df99ad705",
+  "unnumbered_reserve": 32295,
+  "prefix": [
+    {
+      "stage": "before",
+      "request": "0fe079243c9c89c4f6083264a7e180edf1808469403d32d9d3a057b70a474e98",
+      "response": "815b065d37eff0424b44d427d571d355f4699858235212fa8985d68b0267d252",
+      "tokens": 5862,
+      "reserve": 24038
+    },
+    {
+      "stage": "indexed",
+      "request": "5b382552e23c6fdecd897bdebe76b8e2e84e17fc362276edfe2762e5c4d164a9",
+      "response": "3bfc4d675954639ebb4045a09d878c8f2dca5918b7c7c5f30f73b07bd5d56841",
+      "reserve": 32615,
+      "tokens": 8051
+    }
+  ]
+}

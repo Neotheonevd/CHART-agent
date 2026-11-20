@@ -1,0 +1,39 @@
+{
+  "paper": "https://arxiv.org/html/2610.17724v1#A4.SS3",
+  "author_repo": "rsanayei/Sauron",
+  "revision": "4b65f4e4b13735966c05bad86cf8c94e4243b9a0",
+  "parent_commit": "1fc67e3fa8a436499263e40ebfa7372f64d69660",
+  "benchmark": "patronus-ai/trail-benchmark@0ffbed9db859b4a66250dc783fa4dccf86869595",
+  "cases": [
+    "3f05ba33cd4ae18ccba6db9a5749c16f",
+    "d857dc7d137db732306e97c3820652bd"
+  ],
+  "cohort": "smallest two SHA-256 hashes in the predeclared confirm77, salt sauron-gaia-feasibility-v1:",
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "thinking": "disabled",
+  "max_output": 4096,
+  "roles": "same model for planning, worker and faithfulness",
+  "source_code": {
+    "gaia_adapter.py": "e5c6d7bc1d5cc437c470716ed292d5f34d59718a84eb68e276297df94ef6147c",
+    "inspect_adapter.py": "c046fd70faf792461f12234b40be7be63bfdf191a20693cbc1959082613e2b77",
+    "probe.py": "589b5a00ede19f38ac141cc4fe7a21c5418d81db8937c41883df7a4c836a9166"
+  },
+  "source_registry_sha256": "cb013a336305b57737601f95b43b4a12383fcc0e228d7524823b4eddadb2298d",
+  "offline_check_sha256": "91e40b20cb79ed2a4e81e822f99d20dda04f9000fd599ffebb54314efcf8b316",
+  "author_run_cap": {
+    "calls": 180,
+    "tokens": 1200000
+  },
+  "comparison_cap": {
+    "calls": 7,
+    "tokens": 360000
+  },
+  "adaptation": "Independently reconstructed D.3 input adapter, 21 absence criteria, same public agent-span allowlist as CERI. Two short descriptions supplement the locally registered 19 definitions. The author repository contains its generic verifier and examples but not the TRAIL-specific adapter used to report Table 3.",
+  "setup": "Original author cluster planner, gist, workers, faithfulness checks, consistency and binary finalization. Static author scheduling, one concurrent cluster/check per task, native budget scale 1, undiscounted token clock. Tasks run separately from an empty output directory. Original DeepSeek input strings and tool outputs are available through source-only trace inspection. No arbitrary code, state, artifact, or external tools.",
+  "criteria": "Before the global seventh-call ceiling, record verdicts the author runtime actually accepted at that point. Unfinalized and unsupported cases abstain. Then continue the same sample within the declared larger cap, retaining all 21 criteria. No independent sample is claimed for the seven-call snapshot. Per-case spending includes planner, verifier and finalizer. An unresolved transport is not retried.",
+  "scoring": "Freeze both traces before opening their labels. Map cited verified evidence atoms in confirmed unmet criteria to recorded event IDs or explicitly linked tool-call locations. Missing-only placeholders and unsupported verdicts do not establish errors. Report official native and symmetric author D.3 normalization. Same-case CERI comparison uses both already registered I/J draws. Two traces do not establish a GAIA leaderboard result.",
+  "raw_data": "Only projected identifiers, hashes, counts, verified predictions, aggregate effects and adapter code shared; original prompt/reply bodies and API identifiers stay local.",
+  "previous_registration": "0fe2116927098f5843f695d16ec35f2592e71790",
+  "correction": "TRANSPORT_CORRECTION.json"
+}

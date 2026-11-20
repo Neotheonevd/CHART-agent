@@ -1,0 +1,2527 @@
+{
+  "n": 184,
+  "scores": {
+    "route_parent": {
+      "agent": 111,
+      "step": 77,
+      "joint": 72,
+      "parsed": 181
+    },
+    "route_origin": {
+      "agent": 106,
+      "step": 73,
+      "joint": 68,
+      "parsed": 181
+    },
+    "coverage_parent": {
+      "agent": 111,
+      "step": 77,
+      "joint": 72,
+      "parsed": 181
+    },
+    "coverage_origin": {
+      "agent": 106,
+      "step": 73,
+      "joint": 68,
+      "parsed": 181
+    }
+  },
+  "pairs": {
+    "route": {
+      "eligible_count": 24,
+      "raw_status": {
+        "responsibility_inherited": 22,
+        "still_material": 2
+      },
+      "modes": {
+        "observed_propagation": 22,
+        "independent_choice": 2
+      },
+      "host_status": {
+        "committed": 19,
+        "judger_retained": 2,
+        "unbound_incumbent_use": 3
+      },
+      "applied_findings": {
+        "responsibility_inherited": 19,
+        "None": 5
+      },
+      "changed_predictions": [
+        {
+          "case": "Algorithm-Generated-13",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 7
+          },
+          "after": {
+            "agent": "ArtHistory_Expert",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 7,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 7,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-16",
+          "before": {
+            "agent": "Narration_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Video_Analyst_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-28",
+          "before": {
+            "agent": "DataVerification_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "Historian_Expert",
+            "step": 7
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 7
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 7,
+          "consumer_step": 8,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-34",
+          "before": {
+            "agent": "Locomotive_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "CSVProcessing_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-41",
+          "before": {
+            "agent": "Tizin_Translation_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "TizinGrammar_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-52",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "ISBNCheckDigit_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "before": {
+            "agent": "API_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "API_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-92",
+          "before": {
+            "agent": "PythonDebugging_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "PythonDebugging_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-105",
+          "before": {
+            "agent": "Local_Knowledge_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "Fitness_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 5,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "ProblemSolving_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-119",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Geometry_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-122",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 9
+          },
+          "after": {
+            "agent": "Accessibility_Expert",
+            "step": 1
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 1
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 1,
+          "consumer_step": 9,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-125",
+          "before": {
+            "agent": "MartialArts_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "NYC_Local_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-1",
+          "before": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 4
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 4,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 8
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-36",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 88
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 8
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 88,
+            "alternative": 8
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 8,
+          "consumer_step": 88,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-55",
+          "before": {
+            "agent": "Assistant",
+            "step": 36
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 36,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 36,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-57",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 16
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 16,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 16,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        }
+      ],
+      "all_eligible_cases": [
+        {
+          "case": "Algorithm-Generated-13",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 7
+          },
+          "after": {
+            "agent": "ArtHistory_Expert",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 7,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 7,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-16",
+          "before": {
+            "agent": "Narration_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Video_Analyst_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-28",
+          "before": {
+            "agent": "DataVerification_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "Historian_Expert",
+            "step": 7
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 7
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 7,
+          "consumer_step": 8,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-34",
+          "before": {
+            "agent": "Locomotive_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "CSVProcessing_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-41",
+          "before": {
+            "agent": "Tizin_Translation_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "TizinGrammar_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-44",
+          "before": {
+            "agent": "GraphicDesign_Expert",
+            "step": 9
+          },
+          "after": {
+            "agent": "GraphicDesign_Expert",
+            "step": 9
+          },
+          "changed": false,
+          "before_status": "judger_retained",
+          "after_status": "judger_retained",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 6
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 6,
+          "consumer_step": 9,
+          "original_handoff": null,
+          "judger_status": "still_material",
+          "incumbent_mode": "independent_choice",
+          "applied_finding": null
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "before": {
+            "agent": "PublicationData_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "PublicationData_Expert",
+            "step": 1
+          },
+          "changed": false,
+          "before_status": "handoff_unverified",
+          "after_status": "unbound_incumbent_use",
+          "before_joint": true,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": null
+        },
+        {
+          "case": "Algorithm-Generated-52",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "ISBNCheckDigit_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "before": {
+            "agent": "API_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "API_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-90",
+          "before": {
+            "agent": "Federico_Lauria_Expert",
+            "step": 3
+          },
+          "after": {
+            "agent": "Federico_Lauria_Expert",
+            "step": 3
+          },
+          "changed": false,
+          "before_status": "handoff_unverified",
+          "after_status": "unbound_incumbent_use",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 3,
+            "alternative": 1
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 1,
+          "consumer_step": 3,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": null
+        },
+        {
+          "case": "Algorithm-Generated-92",
+          "before": {
+            "agent": "PythonDebugging_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "PythonDebugging_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-105",
+          "before": {
+            "agent": "Local_Knowledge_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "Fitness_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 5,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "ProblemSolving_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-119",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Geometry_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-122",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 9
+          },
+          "after": {
+            "agent": "Accessibility_Expert",
+            "step": 1
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 1
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 1,
+          "consumer_step": 9,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-125",
+          "before": {
+            "agent": "MartialArts_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "NYC_Local_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-1",
+          "before": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 4
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 4,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 8
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-32",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": false,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "unbound_incumbent_use",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 9,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": null
+        },
+        {
+          "case": "Hand-Crafted-36",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 88
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 8
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 88,
+            "alternative": 8
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 8,
+          "consumer_step": 88,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-48",
+          "before": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "changed": false,
+          "before_status": "judger_retained",
+          "after_status": "judger_retained",
+          "before_joint": true,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "still_material",
+          "incumbent_mode": "independent_choice",
+          "applied_finding": null
+        },
+        {
+          "case": "Hand-Crafted-55",
+          "before": {
+            "agent": "Assistant",
+            "step": 36
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 36,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 36,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-57",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 16
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 16,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 16,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        }
+      ],
+      "exact_discordant_two_sided_p": 0.34375,
+      "wins": [
+        "Algorithm-Generated-52",
+        "Algorithm-Generated-92",
+        "Algorithm-Generated-119"
+      ],
+      "losses": [
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-34",
+        "Algorithm-Generated-41",
+        "Algorithm-Generated-72",
+        "Algorithm-Generated-115",
+        "Algorithm-Generated-125",
+        "Hand-Crafted-6"
+      ],
+      "ties": 174
+    },
+    "coverage": {
+      "eligible_count": 24,
+      "raw_status": {
+        "responsibility_inherited": 22,
+        "still_material": 2
+      },
+      "modes": {
+        "observed_propagation": 22,
+        "independent_choice": 2
+      },
+      "host_status": {
+        "committed": 19,
+        "judger_retained": 2,
+        "unbound_incumbent_use": 3
+      },
+      "applied_findings": {
+        "responsibility_inherited": 19,
+        "None": 5
+      },
+      "changed_predictions": [
+        {
+          "case": "Algorithm-Generated-13",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 7
+          },
+          "after": {
+            "agent": "ArtHistory_Expert",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 7,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 7,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-16",
+          "before": {
+            "agent": "Narration_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Video_Analyst_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-28",
+          "before": {
+            "agent": "DataVerification_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "Historian_Expert",
+            "step": 7
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 7
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 7,
+          "consumer_step": 8,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-34",
+          "before": {
+            "agent": "Locomotive_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "CSVProcessing_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-41",
+          "before": {
+            "agent": "Tizin_Translation_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "TizinGrammar_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-52",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "ISBNCheckDigit_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "before": {
+            "agent": "API_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "API_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-92",
+          "before": {
+            "agent": "PythonDebugging_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "PythonDebugging_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-105",
+          "before": {
+            "agent": "Local_Knowledge_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "Fitness_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 5,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "ProblemSolving_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-119",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Geometry_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-122",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 9
+          },
+          "after": {
+            "agent": "Accessibility_Expert",
+            "step": 1
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 1
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 1,
+          "consumer_step": 9,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-125",
+          "before": {
+            "agent": "MartialArts_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "NYC_Local_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-1",
+          "before": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 4
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 4,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 8
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-36",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 88
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 8
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 88,
+            "alternative": 8
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 8,
+          "consumer_step": 88,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-55",
+          "before": {
+            "agent": "Assistant",
+            "step": 36
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 36,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 36,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-57",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 16
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 16,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 16,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        }
+      ],
+      "all_eligible_cases": [
+        {
+          "case": "Algorithm-Generated-13",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 7
+          },
+          "after": {
+            "agent": "ArtHistory_Expert",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 7,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 7,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-16",
+          "before": {
+            "agent": "Narration_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Video_Analyst_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-28",
+          "before": {
+            "agent": "DataVerification_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "Historian_Expert",
+            "step": 7
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 7
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 7,
+          "consumer_step": 8,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-34",
+          "before": {
+            "agent": "Locomotive_Expert",
+            "step": 4
+          },
+          "after": {
+            "agent": "CSVProcessing_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-41",
+          "before": {
+            "agent": "Tizin_Translation_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "TizinGrammar_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-44",
+          "before": {
+            "agent": "GraphicDesign_Expert",
+            "step": 9
+          },
+          "after": {
+            "agent": "GraphicDesign_Expert",
+            "step": 9
+          },
+          "changed": false,
+          "before_status": "judger_retained",
+          "after_status": "judger_retained",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 6
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 6,
+          "consumer_step": 9,
+          "original_handoff": null,
+          "judger_status": "still_material",
+          "incumbent_mode": "independent_choice",
+          "applied_finding": null
+        },
+        {
+          "case": "Algorithm-Generated-45",
+          "before": {
+            "agent": "PublicationData_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "PublicationData_Expert",
+            "step": 1
+          },
+          "changed": false,
+          "before_status": "handoff_unverified",
+          "after_status": "unbound_incumbent_use",
+          "before_joint": true,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": null
+        },
+        {
+          "case": "Algorithm-Generated-52",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "ISBNCheckDigit_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-72",
+          "before": {
+            "agent": "API_Expert",
+            "step": 8
+          },
+          "after": {
+            "agent": "API_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-90",
+          "before": {
+            "agent": "Federico_Lauria_Expert",
+            "step": 3
+          },
+          "after": {
+            "agent": "Federico_Lauria_Expert",
+            "step": 3
+          },
+          "changed": false,
+          "before_status": "handoff_unverified",
+          "after_status": "unbound_incumbent_use",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 3,
+            "alternative": 1
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 1,
+          "consumer_step": 3,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": null
+        },
+        {
+          "case": "Algorithm-Generated-92",
+          "before": {
+            "agent": "PythonDebugging_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "PythonDebugging_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-105",
+          "before": {
+            "agent": "Local_Knowledge_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "Fitness_Expert",
+            "step": 3
+          },
+          "changed": true,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 5,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-115",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 1
+          },
+          "after": {
+            "agent": "ProblemSolving_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 1,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 1,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-119",
+          "before": {
+            "agent": "VerificationExpert",
+            "step": 4
+          },
+          "after": {
+            "agent": "Geometry_Expert",
+            "step": 0
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 0
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 0,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-122",
+          "before": {
+            "agent": "Verification_Expert",
+            "step": 9
+          },
+          "after": {
+            "agent": "Accessibility_Expert",
+            "step": 1
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 1
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 1,
+          "consumer_step": 9,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Algorithm-Generated-125",
+          "before": {
+            "agent": "MartialArts_Expert",
+            "step": 5
+          },
+          "after": {
+            "agent": "NYC_Local_Expert",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-1",
+          "before": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 2
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 2
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 2,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-6",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "changed": true,
+          "before_status": "judger_retained",
+          "after_status": "committed",
+          "before_joint": true,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 5,
+            "alternative": 4
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 4,
+          "consumer_step": 5,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-10",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 8
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 5
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 8,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 8,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-32",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": false,
+          "before_status": "incumbent_constraint_preserved",
+          "after_status": "unbound_incumbent_use",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 9,
+            "alternative": 5
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 5,
+          "consumer_step": 9,
+          "original_handoff": "preserved",
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": null
+        },
+        {
+          "case": "Hand-Crafted-36",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 88
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 8
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 88,
+            "alternative": 8
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 8,
+          "consumer_step": 88,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-48",
+          "before": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "after": {
+            "agent": "WebSurfer",
+            "step": 4
+          },
+          "changed": false,
+          "before_status": "judger_retained",
+          "after_status": "judger_retained",
+          "before_joint": true,
+          "after_joint": true,
+          "pair": {
+            "incumbent": 4,
+            "alternative": 3
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 3,
+          "consumer_step": 4,
+          "original_handoff": null,
+          "judger_status": "still_material",
+          "incumbent_mode": "independent_choice",
+          "applied_finding": null
+        },
+        {
+          "case": "Hand-Crafted-55",
+          "before": {
+            "agent": "Assistant",
+            "step": 36
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 36,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 36,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        },
+        {
+          "case": "Hand-Crafted-57",
+          "before": {
+            "agent": "Orchestrator",
+            "step": 16
+          },
+          "after": {
+            "agent": "Orchestrator",
+            "step": 9
+          },
+          "changed": true,
+          "before_status": "handoff_unverified",
+          "after_status": "committed",
+          "before_joint": false,
+          "after_joint": false,
+          "pair": {
+            "incumbent": 16,
+            "alternative": 9
+          },
+          "relation": "changed_input",
+          "reader_direction": "alternative",
+          "producer_step": 9,
+          "consumer_step": 16,
+          "original_handoff": null,
+          "judger_status": "responsibility_inherited",
+          "incumbent_mode": "observed_propagation",
+          "applied_finding": "responsibility_inherited"
+        }
+      ],
+      "exact_discordant_two_sided_p": 0.34375,
+      "wins": [
+        "Algorithm-Generated-52",
+        "Algorithm-Generated-92",
+        "Algorithm-Generated-119"
+      ],
+      "losses": [
+        "Algorithm-Generated-28",
+        "Algorithm-Generated-34",
+        "Algorithm-Generated-41",
+        "Algorithm-Generated-72",
+        "Algorithm-Generated-115",
+        "Algorithm-Generated-125",
+        "Hand-Crafted-6"
+      ],
+      "ties": 174
+    }
+  },
+  "malformed_new_responses": [],
+  "new_calls": 24,
+  "new_tokens": 129330,
+  "unknown": 0,
+  "actual_cost_cny": null,
+  "audit_sha256": "37a0427aface0d20a80eb3b532923d0d80689a3656e9f86ebd9c34ccdc778278",
+  "predictions_sha256": "220093c4c8e12840ab7aa620f31a9a35105f6d15d9db527091eee0e30be0dbca",
+  "bounds": "Post-seal diagnosis on exposed development tasks; exact cached controls are not independent samples. No gold labels enter inference or eligibility. Two parent paths are correlated comparisons, not two replications."
+}

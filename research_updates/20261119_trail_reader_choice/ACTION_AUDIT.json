@@ -1,0 +1,834 @@
+{
+  "I": {
+    "by_verdict": {
+      "upstream_origin": {
+        "accepted_edits": 13,
+        "add_unannotated_span": 8,
+        "add_wrong_category_at_gold_span": 2,
+        "drop_unannotated_span": 3,
+        "add_true": 1
+      },
+      "downstream_change": {
+        "accepted_edits": 1,
+        "add_unannotated_span": 1
+      },
+      "independent": {
+        "accepted_edits": 10,
+        "add_unannotated_span": 10,
+        "add_wrong_category_at_gold_span": 3,
+        "add_true": 1
+      }
+    },
+    "by_category": {
+      "Poor Information Retrieval": {
+        "add_unannotated_span": 3
+      },
+      "Formatting Errors": {
+        "add_unannotated_span": 8,
+        "add_true": 2,
+        "add_wrong_category_at_gold_span": 2,
+        "drop_unannotated_span": 1
+      },
+      "Resource Abuse": {
+        "add_unannotated_span": 2,
+        "add_wrong_category_at_gold_span": 1
+      },
+      "Instruction Non-compliance": {
+        "add_unannotated_span": 1
+      },
+      "Incorrect Problem Identification": {
+        "add_wrong_category_at_gold_span": 1,
+        "add_unannotated_span": 2
+      },
+      "Tool-related": {
+        "drop_unannotated_span": 1,
+        "add_unannotated_span": 1
+      },
+      "Language-only": {
+        "drop_unannotated_span": 1,
+        "add_unannotated_span": 1
+      },
+      "Authentication Errors": {
+        "add_unannotated_span": 1
+      },
+      "Incorrect Memory Usage": {
+        "add_wrong_category_at_gold_span": 1
+      }
+    },
+    "cases": [
+      {
+        "case": "bc9c8f8dc13a51d0cd6762bd325ab17e",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 156,
+            "target_atom": 182,
+            "actions": [
+              [
+                "add",
+                "ad730fa1b4dbd4b6",
+                "Poor Information Retrieval",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 2,
+            "verdict": "downstream_change",
+            "source_atom": 189,
+            "target_atom": 201,
+            "actions": [
+              [
+                "add",
+                "6ffa7bd904748983",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "860f9d45f2e50bfecb190bb26eff1f32",
+        "edits": [
+          {
+            "relation": 1,
+            "verdict": "independent",
+            "source_atom": 205,
+            "target_atom": 202,
+            "actions": [
+              [
+                "add",
+                "969010ab53c280c0",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 2,
+            "verdict": "independent",
+            "source_atom": 206,
+            "target_atom": 207,
+            "actions": [
+              [
+                "add",
+                "531045d8a9943350",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 7,
+            "verdict": "independent",
+            "source_atom": 203,
+            "target_atom": 204,
+            "actions": [
+              [
+                "add",
+                "792263136386596f",
+                "Resource Abuse",
+                "unannotated_span"
+              ],
+              [
+                "add",
+                "addf858a210a37fa",
+                "Resource Abuse",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "ee939c276d2bdab808593f5121c52faf",
+        "edits": [
+          {
+            "relation": 2,
+            "verdict": "independent",
+            "source_atom": 155,
+            "target_atom": 145,
+            "actions": [
+              [
+                "add",
+                "5d9e67d2719b3b2c",
+                "Formatting Errors",
+                "unannotated_span"
+              ],
+              [
+                "add",
+                "7f7afbee0c96e5e4",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "5bbd1534b199c57861f55b58be9949a0",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "independent",
+            "source_atom": 156,
+            "target_atom": 163,
+            "actions": [
+              [
+                "add",
+                "e9a6f46b59bf89d7",
+                "Resource Abuse",
+                "wrong_category_at_gold_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "b93b2145c5e2022c56bc2a50d5e94d8a",
+        "edits": [
+          {
+            "relation": 8,
+            "verdict": "upstream_origin",
+            "source_atom": 156,
+            "target_atom": 159,
+            "actions": [
+              [
+                "add",
+                "b1aba655c9cb3091",
+                "Instruction Non-compliance",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "041b7f9c8c76c2ca1a8e67c6769267c3",
+        "edits": [
+          {
+            "relation": 3,
+            "verdict": "upstream_origin",
+            "source_atom": 52,
+            "target_atom": 71,
+            "actions": [
+              [
+                "add",
+                "1832b9469b9b862d",
+                "Incorrect Problem Identification",
+                "wrong_category_at_gold_span"
+              ]
+            ]
+          },
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 32,
+            "target_atom": 49,
+            "actions": [
+              [
+                "add",
+                "fb10fb02e8732571",
+                "Incorrect Problem Identification",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "14be0e98b825d2da5665e2e10f6cc927",
+        "edits": [
+          {
+            "relation": 9,
+            "verdict": "independent",
+            "source_atom": 116,
+            "target_atom": 117,
+            "actions": [
+              [
+                "add",
+                "59dbf8b88a70757e",
+                "Poor Information Retrieval",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 2,
+            "verdict": "independent",
+            "source_atom": 114,
+            "target_atom": 115,
+            "actions": [
+              [
+                "add",
+                "86981e21c5a83510",
+                "Formatting Errors",
+                "unannotated_span"
+              ],
+              [
+                "add",
+                "d9519c156b876fc3",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "5a6c51d59f870513c68745e2e0f9269f",
+        "edits": [
+          {
+            "relation": 1,
+            "verdict": "upstream_origin",
+            "source_atom": 149,
+            "target_atom": 158,
+            "actions": [
+              [
+                "add",
+                "2461ee5cf20fceda",
+                "Incorrect Problem Identification",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "772605f0794b0fa96bc942a8a7736571",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 142,
+            "target_atom": 76,
+            "actions": [
+              [
+                "drop",
+                "e787a63c9ea3fa77",
+                "Tool-related",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "0140b3f657eddf76ca82f72c49ac8e58",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "independent",
+            "source_atom": 154,
+            "target_atom": 162,
+            "actions": [
+              [
+                "add",
+                "16a89c2dad30aa6f",
+                "Formatting Errors",
+                "true"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "6cc6dc35a28bbed6cfd873756094bc16",
+        "edits": [
+          {
+            "relation": 1,
+            "verdict": "independent",
+            "source_atom": 200,
+            "target_atom": 210,
+            "actions": [
+              [
+                "add",
+                "d30b78ba6f09195d",
+                "Formatting Errors",
+                "wrong_category_at_gold_span"
+              ]
+            ]
+          },
+          {
+            "relation": 2,
+            "verdict": "independent",
+            "source_atom": 189,
+            "target_atom": 199,
+            "actions": [
+              [
+                "add",
+                "029c2fa48adc5d38",
+                "Formatting Errors",
+                "wrong_category_at_gold_span"
+              ],
+              [
+                "add",
+                "bfa5d3c105f4938b",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 178,
+            "target_atom": 188,
+            "actions": [
+              [
+                "add",
+                "93773602d30b0469",
+                "Formatting Errors",
+                "true"
+              ],
+              [
+                "drop",
+                "a4d8c376dd166707",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "d2868d12880a41ad5ed1fb3bb39159d5",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 69,
+            "target_atom": 98,
+            "actions": [
+              [
+                "add",
+                "65ba1793aee33d8b",
+                "Poor Information Retrieval",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "b69bcf49516121f03e5809cbd776c21f",
+        "edits": [
+          {
+            "relation": 3,
+            "verdict": "upstream_origin",
+            "source_atom": 209,
+            "target_atom": 218,
+            "actions": [
+              [
+                "drop",
+                "12ff5e630f98b5c7",
+                "Language-only",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "331aece579d942bb4c345a86c86efb83",
+        "edits": [
+          {
+            "relation": 3,
+            "verdict": "upstream_origin",
+            "source_atom": 99,
+            "target_atom": 61,
+            "actions": [
+              [
+                "add",
+                "d0e6c20470381f10",
+                "Language-only",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "33cedc57294f33839f1acc3ee5182788",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 123,
+            "target_atom": 125,
+            "actions": [
+              [
+                "add",
+                "a9595b8bd5ca185d",
+                "Authentication Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "d67a8ae853c0b8ed0e55f7fafe4e2f64",
+        "edits": [
+          {
+            "relation": 1,
+            "verdict": "upstream_origin",
+            "source_atom": 42,
+            "target_atom": 60,
+            "actions": [
+              [
+                "add",
+                "634212c58b4e20c7",
+                "Incorrect Memory Usage",
+                "wrong_category_at_gold_span"
+              ]
+            ]
+          },
+          {
+            "relation": 2,
+            "verdict": "upstream_origin",
+            "source_atom": 21,
+            "target_atom": 48,
+            "actions": [
+              [
+                "add",
+                "dc63c344d10012bc",
+                "Tool-related",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "J": {
+    "by_verdict": {
+      "downstream_change": {
+        "accepted_edits": 1,
+        "add_unannotated_span": 1
+      },
+      "upstream_origin": {
+        "accepted_edits": 13,
+        "add_unannotated_span": 12,
+        "add_wrong_category_at_gold_span": 1,
+        "drop_unannotated_span": 1
+      },
+      "independent": {
+        "accepted_edits": 2,
+        "add_unannotated_span": 2
+      }
+    },
+    "by_category": {
+      "Goal Deviation": {
+        "add_unannotated_span": 1
+      },
+      "Language-only": {
+        "add_unannotated_span": 2
+      },
+      "Instruction Non-compliance": {
+        "add_unannotated_span": 3
+      },
+      "Formatting Errors": {
+        "add_unannotated_span": 6,
+        "add_wrong_category_at_gold_span": 1
+      },
+      "Tool Output Misinterpretation": {
+        "add_unannotated_span": 1,
+        "drop_unannotated_span": 1
+      },
+      "Resource Not Found": {
+        "add_unannotated_span": 2
+      }
+    },
+    "cases": [
+      {
+        "case": "f2de3b74884dc2312bb0fbf7c9867a9c",
+        "edits": [
+          {
+            "relation": 3,
+            "verdict": "downstream_change",
+            "source_atom": 69,
+            "target_atom": 73,
+            "actions": [
+              [
+                "add",
+                "5ec20f1e680f6d8a",
+                "Goal Deviation",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "5b5a35053775cbf29701c171e6675853",
+        "edits": [
+          {
+            "relation": 1,
+            "verdict": "upstream_origin",
+            "source_atom": 65,
+            "target_atom": 61,
+            "actions": [
+              [
+                "add",
+                "dbc680645e0f8180",
+                "Language-only",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "a041b8d88e3fedcc7d387da328f8a3b4",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 32,
+            "target_atom": 34,
+            "actions": [
+              [
+                "add",
+                "c84a97022e7ad61b",
+                "Instruction Non-compliance",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 1,
+            "verdict": "upstream_origin",
+            "source_atom": 35,
+            "target_atom": 37,
+            "actions": [
+              [
+                "add",
+                "a9d299728df65fab",
+                "Instruction Non-compliance",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "3205fa0cb2135fe671bf7cd0e5a26151",
+        "edits": [
+          {
+            "relation": 4,
+            "verdict": "independent",
+            "source_atom": 181,
+            "target_atom": 136,
+            "actions": [
+              [
+                "add",
+                "9fb2ff86725cd33f",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "85c14ced5177cdad83f1f1f898a1c6c7",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 38,
+            "target_atom": 39,
+            "actions": [
+              [
+                "add",
+                "a55ed7c254190089",
+                "Language-only",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "a99faf782e8ad4d5f1ccdfcb7e143b9a",
+        "edits": [
+          {
+            "relation": 5,
+            "verdict": "independent",
+            "source_atom": 123,
+            "target_atom": 124,
+            "actions": [
+              [
+                "add",
+                "89d9451bb78519ff",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "14be0e98b825d2da5665e2e10f6cc927",
+        "edits": [
+          {
+            "relation": 1,
+            "verdict": "upstream_origin",
+            "source_atom": 112,
+            "target_atom": 113,
+            "actions": [
+              [
+                "add",
+                "f4e3c5bf0865e623",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 5,
+            "verdict": "upstream_origin",
+            "source_atom": 116,
+            "target_atom": 117,
+            "actions": [
+              [
+                "add",
+                "d9519c156b876fc3",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 9,
+            "verdict": "upstream_origin",
+            "source_atom": 118,
+            "target_atom": 119,
+            "actions": [
+              [
+                "add",
+                "d254936eb53fca1d",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 2,
+            "verdict": "upstream_origin",
+            "source_atom": 114,
+            "target_atom": 115,
+            "actions": [
+              [
+                "add",
+                "ca718f45d29f5acb",
+                "Formatting Errors",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "18efa24e637b9423f34180d1f2041d3e",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 46,
+            "target_atom": 50,
+            "actions": [
+              [
+                "add",
+                "39ba44d0e0e24cec",
+                "Formatting Errors",
+                "wrong_category_at_gold_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "a32806e19bac45a34d3712ccc433ec9d",
+        "edits": [
+          {
+            "relation": 3,
+            "verdict": "upstream_origin",
+            "source_atom": 145,
+            "target_atom": 148,
+            "actions": [
+              [
+                "add",
+                "13fca46b9bdbcc4d",
+                "Instruction Non-compliance",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "e7d5dd0d36db95a40a4fbe258edd0aba",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 103,
+            "target_atom": 97,
+            "actions": [
+              [
+                "add",
+                "5bfbe22c7ebfd307",
+                "Tool Output Misinterpretation",
+                "unannotated_span"
+              ],
+              [
+                "drop",
+                "ff2b5f53d0774bec",
+                "Tool Output Misinterpretation",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "case": "41bbc898aa7de0f31d2382ff57700a76",
+        "edits": [
+          {
+            "relation": 0,
+            "verdict": "upstream_origin",
+            "source_atom": 67,
+            "target_atom": 69,
+            "actions": [
+              [
+                "add",
+                "4061983bf659963e",
+                "Resource Not Found",
+                "unannotated_span"
+              ]
+            ]
+          },
+          {
+            "relation": 1,
+            "verdict": "upstream_origin",
+            "source_atom": 50,
+            "target_atom": 66,
+            "actions": [
+              [
+                "add",
+                "c36797b9168c45ff",
+                "Resource Not Found",
+                "unannotated_span"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

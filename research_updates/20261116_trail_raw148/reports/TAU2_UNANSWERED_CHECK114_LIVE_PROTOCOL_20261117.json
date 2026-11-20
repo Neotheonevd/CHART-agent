@@ -1,0 +1,58 @@
+{
+  "n": 114,
+  "parent": "F:\\projects\\asi\\ceri-research\\runs\\tau2_full_ceri114_compat_20261117_01",
+  "impact": "F:\\projects\\asi\\ceri-research\\runs\\tau2_unanswered_check114_impact_20261117_02",
+  "parent_protocol_sha256": "e4adb15caffc61f2fed8498933ad081b7c5b3bd5e0c49ae6a3ae3ff7d2c3c8e7",
+  "parent_audit_sha256": "07efb278dfaf342fc87b97030acb2e6ec9e7e40528e50080379df9b07759b502",
+  "parent_pairs_sha256": "f8294d9c8b6402d1512500ac1d2ba919d25ff8f5ad9848ff013eaff9ec643ee9",
+  "impact_result_sha256": "af97c87a1e342888160001c6d09bf9ba524b289aa6d43cc67eabf92abd1dbae8",
+  "impact_protocol_sha256": "d6c2bf5f490a0bcbb4b0815e8cfeb51ab3f8964307c9128261ee16de1d660483",
+  "preflight_sha256": "962ec42e3a4daeb07097dfded5741d2d8ace61607ef4bc1515f033dd24fd70e7",
+  "code": {
+    "src\\tau2_unanswered_live_20261117\\coupled.py": "18e12ff7d824d7cde4fd6f23c32e8e8ccd5c67c3d420693af4f306f466fd5522",
+    "src\\tau2_unanswered_live_20261117\\study.py": "482fc5ddafa3472dcda5be5f039d6af1e8d0d785eb898df9efa8b51d6a533b49",
+    "src\\tau2_unanswered_live_20261117\\test_coupled.py": "652eb4d44130fb5d7cbb7f82d31411840044a18896b5d210603c8563e8b4a491",
+    "src\\tau2_unanswered_check_20261117\\bounded_followup.py": "f91a0ba1b869b94e345a6363fd27fe94f1671a252f1e8fc63b39a8f8a2b8ba91",
+    "src\\tau2_unanswered_impact_v2_20261117\\impact_v2.py": "5b4924dcbced5ef7e4f3faeae0cceef8490b3453448280b158a280c59f35616e"
+  },
+  "scope": "One focused follow-up for a prior unanswered noncanonical check, all114 fixed tasks. Same original chronological full-learning before-task checkpoint for parent and child. No child feedback propagated across cases; this isolates a hand-coded correction, not a new autonomous RSI run.",
+  "selection": "Every path changed by the predeclared all114 offline probe; independent of parent reward. All unchanged full native paths are exact cached candidate outcomes and retain logical cost.",
+  "coupling": "Starting at native initial state, exact parent model requests/responses and native states are reused only until the first changed native message/action or model request. All later requests are newly generated; cache never reentered. Native UUID draws coupled only as opaque identifiers. This is conditional common-prefix coupling, not independent stochastic replication.",
+  "boundary": "Original source/tools/environment/user/evaluator and model settings unchanged except bounded_followup. Private evaluator task used only for native setup and sealed-result evaluation, never inference/selection.",
+  "changed_indices": [
+    83,
+    86,
+    88,
+    91,
+    96,
+    99,
+    105,
+    107,
+    109
+  ],
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "seed": 300,
+  "max_steps": 200,
+  "max_errors": 10,
+  "role_call_caps": {
+    "agent": 60,
+    "user": 60,
+    "judge": 2
+  },
+  "role_token_caps": {
+    "agent": 1200000,
+    "user": 1200000,
+    "judge": 100000
+  },
+  "max_native_calls": 122,
+  "max_native_tokens": 2500000,
+  "max_new_calls": 1098,
+  "max_changed_cases_per_batch": 8,
+  "accounting": "Cached prefix deducted from role and total budgets. Cached logical cost is not free method compute. Report new physical calls and tokens separately; actual CNY unknown.",
+  "automatic_retry": false,
+  "denominator": "All114, with scored/success/unknown separate. Every changed path must finish or remain unknown. Do not inherit parent success for unrun changed cases.",
+  "limitations": "Already exposed public development benchmark, including a known motivating failure. No unseen/generalization/SOTA claim or independent full-cohort learning-stream claim."
+}

@@ -1,0 +1,25 @@
+{
+  "basis": "Historical completed receipt finish minus start. Four lanes are a simulation in frozen case order. Real concurrency, provider queues, retries and future branching may differ.",
+  "predictions_sha256": "8c62f3198a36aeae556484b0d491f3ab21d6a89896a1909ac6eaf711b68812c5",
+  "arms": {
+    "retained80": {
+      "cases": 184,
+      "calls": 515,
+      "sum_provider_seconds": 827.77,
+      "median_request_seconds": 1.54,
+      "p90_request_seconds": 2.04,
+      "maximum_case_seconds": 10.81,
+      "simulated_four_lanes_seconds": 208.82
+    },
+    "fixed_separate": {
+      "cases": 184,
+      "calls": 515,
+      "sum_provider_seconds": 836.38,
+      "median_request_seconds": 1.57,
+      "p90_request_seconds": 2.04,
+      "maximum_case_seconds": 10.81,
+      "simulated_four_lanes_seconds": 210.88
+    }
+  },
+  "remote_calls": 0
+}

@@ -1,0 +1,45 @@
+{
+  "n": 184,
+  "arms": [
+    "online",
+    "frozen48",
+    "without_value_memory",
+    "without_price_memory",
+    "fixed_priority",
+    "in_order",
+    "without_proof_pruning",
+    "pooled_online",
+    "pooled_fixed",
+    "efficient80",
+    "pruned_all",
+    "original81",
+    "original80"
+  ],
+  "code": {
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693",
+    "scripts/who_cohort_allocation_20261118/cohort_trial.py": "f7c49621ffa3debb42935dc19559ce578cf121fc7a3127aab16c9360fdf30fbe",
+    "scripts/who_cohort_allocation_20261118/test_allocation.py": "6966ae52b7f6a9e79408c8b1f14fd747502b850b586d7483b98a90c3392ce34a",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_cohort_budget.py": "7830df82d388125e3da7d441fd3a104cc64a2c929cb902097bf1f2d0284462d5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_review_allocation.py": "f2901ddc66d32863e1c97bd325177beacfbd2a4969b6830ae188c4caecaa90c2"
+  },
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "previous": "bc75a8c5ceaf27971daf3c1fe741ce38749b83eab511cee4e59ab16aa30a8260",
+  "previous_audit": "bc12541a08e3536e1b50736e1625a0ec6ac1f9e22951340ce92d1d3ee23395b2",
+  "primary": "online versus the frozen retained80 and unconstrained original81 on the identical 184 cases. All initial queries in each phase are completed before reviews. Preserve the original active review path, eliminate unreachable switches and reinvest only its measured slack in previously closed cases. Both calls and tokens have hard caps.",
+  "schedule": "Use the 48/136 split with its original realized budgets, independently for every arm. Check real wire reservations before every dispatch. All 184 remain in the denominator, including a case unable to obtain additional calls. No new opening with fewer than three remaining call positions. Rank by smoothed source-supported alternative probability over estimated token cost, retaining original cohort order for exact ties. Never read future wire usage or correctness.",
+  "pruning": "A Reader can be elided only if there is no structurally possible alternative-supporting ordered/source-bound receipt and a source-bound final comparison in any displayed group. A facts review is elided when its verified direction cannot authorize a switch or the documented handoff was preserved. The direct reviewer can accept an alternative despite a preserved handoff. No synthetic result is inserted. Re-run the remaining registration from the actually admitted prefix.",
+  "feedback": "Start with only role/step consistency and a verbatim task-independent object passed to a later different actor. Update from actually budgeted source-validated edges and returned token usage. Partial budget-denied paths do not teach the updater. Online arms may read earlier deployed receipts in the same phase. frozen48 stops updating after calibration. No separate calibration requests and no attribution labels.",
+  "alternatives": "Remove value learning, token learning or both; process original order; spend without pruning; or pool all valid seed-only cases so compact and expanded reviews compete. efficient80 never reopens. pruned_all tests the complete pruned reopened policy outside the old cohort cap. original80 and original81 verify the physical reference ledgers.",
+  "exposure": "Prior 80/184 and 81/184 and their known discordances have been studied on this development corpus. No case IDs enter the allocator. Mandatory query budget is handled first; a missing archive body is an error, not an outcome. Freeze every arm and its chronological budget/learning trace before applying the official scorer.",
+  "accounting": "Logical usage by physically recorded deepseek-flash return; cohort calls plus input/output tokens. Training costs included. Offline sockets disabled. Unknown/unverified transactions retain reservations. Do not infer a CNY invoice."
+}

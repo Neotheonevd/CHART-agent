@@ -1,0 +1,221 @@
+{
+  "n": 32,
+  "scope": "Actual collaborator state-flow code with explicitly new public bootstrap and fixed routes on previously exposed development32; not historical79 reproduction.",
+  "main": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "arms": [
+    "full",
+    "no_local_competition"
+  ],
+  "source": "F:\\projects\\asi\\ceri-research\\runs\\who_structured_full184_20261116_01",
+  "source_protocol_sha256": "39a6f55a4eb56db4ad92278ab5eb7b5932d352067371cd5205d69474d39a7c09",
+  "code": {
+    "src/trail_collaborator117_20261117/runtime.py": "c205c51062b1d035a1ec5cb6dabdfef1f186449c608b5a3119dca9f6bed7f470",
+    "src/trail_full148_20261116/common.py": "9a7b8b21a9aaf29ea8f9268fd2f8ef0519b730ba3d7585f9d949f821b87ab573",
+    "src/trail_full148_20261116/transport.py": "a51550202a7301359ad641bba5203f3d9695e2e6c48fc0a3c34681a74ba8c1b1",
+    "src/upstream_3166604/upgrade_v2/runtime/http_provider.py": "3e6603519e5ab12c1dff554c714b9ae140a863a483c52fa78fe2ccb321a5ac8e",
+    "src/upstream_3166604/v28_upgrade/draft_rsi/__init__.py": "bf0ffe69d8e6d861a98d6317b0e4fcf15e91d107b9db1e20aa8013cea8e6910f",
+    "src/upstream_3166604/v28_upgrade/draft_rsi/reader_relation.py": "e330d2f788296cc3f3ef321a827e0033a56bef98e03e6668014208478ba028df",
+    "src/upstream_3166604/v28_upgrade/draft_rsi/source_actions.py": "6c5707ad23eb32863db4931ca5df233d9f1624ba7af613ca997719bf72575709",
+    "src/upstream_3166604/v28_upgrade/run_executable_skill_trial.py": "905e8fa54a3f3989519435f75cd5391f1a0f5117588beb402e468e217954d536",
+    "src/upstream_3166604/v28_upgrade/run_skill_stream.py": "a6c609df3e2433da69f6f866203eb606e484fe9cbd74e2024202a868c8e55e9f",
+    "src/upstream_3166604/v28_upgrade/run_three_capability_trial.py": "7d947544272caf0ddcb8d5b94996705e15c453bb7fb72cb626bb7a1d050eb4a1",
+    "src/upstream_3166604/v28_upgrade/run_trail_framework_pilot.py": "54f55cb1a5c2f151832b365d0620b8878029cf117acd297b4ba2dac34606dbc3",
+    "src/upstream_3166604/v28_upgrade/run_trail_role_full.py": "cab3a13f427e0566b08aecbeb8e7f6301ad63d8f65e80e50a5501648dd9f7a34",
+    "src/upstream_3166604/v28_upgrade/run_who184_accumulation.py": "a9486d81c9be0f7543a50970119eb679e8bfd296e3531b641e7c3f9967ffad56",
+    "src/upstream_3166604/v28_upgrade/run_who184_guarded.py": "1174dc292c552fcc4dad0d41eb4f694237388818b594e08543a5064af62aba67",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/__init__.py": "91eab713660313b14e70b09171456ee87ef01890ae31aed20defbef8876c1e8b",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/_vendor/__init__.py": "4282ade1f71525149f4498774d594cc59a9863867830eea295903de0b0f60652",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/_vendor/candidate_v28.py": "6cbd44d65c56c752404a33aca1a2b8472648c57cba3974aee5687a1f28d69014",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/_vendor/corex_anchor_v2.py": "55153334c97714be659ca11c56a29883ddb937444b38b29cbe21a7d9f9e24c5d",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/additive_io.py": "2a86ff366f3745b8d736f4be41d6254bb58108b257a129f862dc2c6adb292504",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/benchmarks.py": "4ba0bf73b38e82b1c1e907b76eb64a77ad848b36c0ebbb2080eb2ecb79bcc878",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/core.py": "4b11804b9dd4d0d9292d2d5bb96be6467cbebc4ac26b9a8d13ca0b8bf3bffe83",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/trail_native.py": "205cef2cd9c445a09a64cfccda475bd2c295e6c4e5f52e927c2a6e7fb1a2661a",
+    "src/upstream_3166604/v28_upgrade/v28_rsi/trail_relations.py": "eb4602c367f56190718b1509f2b12323723a3d63eb3b7706c0438ccea148100f",
+    "src/upstream_3166604/v28_upgrade/who_state_flow.py": "98d51f5a8d96ec2b8709eed85c26e2ac3b6db7a9078844193ef1aa70ae818b73",
+    "src/upstream_3166604/v28_upgrade/who_terminal_attribution.py": "d3299f7191a74158bba06a35cd838b6d662fdb837403c9abd5ce7f73fe1af5ce",
+    "src/who_state_flow_v2_20261117/adapter.py": "d55c185ded1919e136caf28ac2dd54e1facf2be0cf1c1469f649cb97ea3c80dc",
+    "src/who_state_flow_v2_20261117/study_flow.py": "ac3f8d5715b70cd0dc3ced842fdb1baf7c5a92c07c170a56394412c2a04edfa6",
+    "src/who_state_flow_v2_20261117/test_adapter.py": "d72e460f23e34c6970c5f804199b1a57f5247c71fd249270ec5391feb4f4c866",
+    "src/who_structured_20261116/structured_transport.py": "90654baaa2d3debf46a1c4211fdf3dc04f9399fe4eedae6d419a6fb296c14168"
+  },
+  "verified_upstream_git_blobs": [
+    {
+      "path": "upgrade_v2/runtime/http_provider.py",
+      "git_blob": "aedc5e2159950dc7a6ad2c6195259f02e30efc9d",
+      "local_sha256": "3e6603519e5ab12c1dff554c714b9ae140a863a483c52fa78fe2ccb321a5ac8e",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/draft_rsi/__init__.py",
+      "git_blob": "c38078ffb473a6f2f5bdec81be9de5b978fa8c5b",
+      "local_sha256": "bf0ffe69d8e6d861a98d6317b0e4fcf15e91d107b9db1e20aa8013cea8e6910f",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/draft_rsi/reader_relation.py",
+      "git_blob": "ed7840748ce1268d9df1a51a9f7b2f2a1c6bcb7a",
+      "local_sha256": "e330d2f788296cc3f3ef321a827e0033a56bef98e03e6668014208478ba028df",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/draft_rsi/source_actions.py",
+      "git_blob": "b632db724b0b9c5bb47e23395415cc7c82325842",
+      "local_sha256": "6c5707ad23eb32863db4931ca5df233d9f1624ba7af613ca997719bf72575709",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_executable_skill_trial.py",
+      "git_blob": "7e323df7316db54b9034596fb45a6a928d39a5a5",
+      "local_sha256": "905e8fa54a3f3989519435f75cd5391f1a0f5117588beb402e468e217954d536",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_skill_stream.py",
+      "git_blob": "0c1073cfc4e765224d4a5bab569858ab3a2ac776",
+      "local_sha256": "a6c609df3e2433da69f6f866203eb606e484fe9cbd74e2024202a868c8e55e9f",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_three_capability_trial.py",
+      "git_blob": "a170184a61de09cc0868ffbc8a6e7d1bdaa882b3",
+      "local_sha256": "7d947544272caf0ddcb8d5b94996705e15c453bb7fb72cb626bb7a1d050eb4a1",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_trail_framework_pilot.py",
+      "git_blob": "d2433f5281bd7205e57b243182ca65a13830a478",
+      "local_sha256": "54f55cb1a5c2f151832b365d0620b8878029cf117acd297b4ba2dac34606dbc3",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_trail_role_full.py",
+      "git_blob": "31dbbba2d10390a239ec331c4ca64a2c8066a65f",
+      "local_sha256": "cab3a13f427e0566b08aecbeb8e7f6301ad63d8f65e80e50a5501648dd9f7a34",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_who184_accumulation.py",
+      "git_blob": "00e92a240c1f4b2c3fc050e84872e6a791ac149f",
+      "local_sha256": "a9486d81c9be0f7543a50970119eb679e8bfd296e3531b641e7c3f9967ffad56",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/run_who184_guarded.py",
+      "git_blob": "fc6104bcdd101fd11be498e59923a27eb2303a54",
+      "local_sha256": "1174dc292c552fcc4dad0d41eb4f694237388818b594e08543a5064af62aba67",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/__init__.py",
+      "git_blob": "379b27c1a35bdc1fe2b8dcdb9ff4b9611b74a84b",
+      "local_sha256": "91eab713660313b14e70b09171456ee87ef01890ae31aed20defbef8876c1e8b",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/_vendor/__init__.py",
+      "git_blob": "bef4baeb4a06aaffd673337b1e706f5a6c5dcdf8",
+      "local_sha256": "4282ade1f71525149f4498774d594cc59a9863867830eea295903de0b0f60652",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/_vendor/candidate_v28.py",
+      "git_blob": "736cdc2d1b9846a8d74ce1205a65c5fbb6e98558",
+      "local_sha256": "6cbd44d65c56c752404a33aca1a2b8472648c57cba3974aee5687a1f28d69014",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/_vendor/corex_anchor_v2.py",
+      "git_blob": "13122f76fbaa85420e80b7850212125e0e79b91d",
+      "local_sha256": "55153334c97714be659ca11c56a29883ddb937444b38b29cbe21a7d9f9e24c5d",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/additive_io.py",
+      "git_blob": "9495e963a13a24be5f47f587bd15c30def359ccd",
+      "local_sha256": "2a86ff366f3745b8d736f4be41d6254bb58108b257a129f862dc2c6adb292504",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/benchmarks.py",
+      "git_blob": "d251d4cdd9b4a7b2797e45dc3f5a737704bac77d",
+      "local_sha256": "4ba0bf73b38e82b1c1e907b76eb64a77ad848b36c0ebbb2080eb2ecb79bcc878",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/core.py",
+      "git_blob": "97f697b7c6717603d7d69070552c2ffaf4be6a93",
+      "local_sha256": "4b11804b9dd4d0d9292d2d5bb96be6467cbebc4ac26b9a8d13ca0b8bf3bffe83",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/trail_native.py",
+      "git_blob": "c6c57c9f412c1377bc19ecbb7cc5385da225257e",
+      "local_sha256": "205cef2cd9c445a09a64cfccda475bd2c295e6c4e5f52e927c2a6e7fb1a2661a",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/v28_rsi/trail_relations.py",
+      "git_blob": "41447b28fc7dbea7b3f2f9481427d5984afc640f",
+      "local_sha256": "eb4602c367f56190718b1509f2b12323723a3d63eb3b7706c0438ccea148100f",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/who_state_flow.py",
+      "git_blob": "76d98e45ba5f9f076ff851e5b9fda7ec75e7b7f5",
+      "local_sha256": "98d51f5a8d96ec2b8709eed85c26e2ac3b6db7a9078844193ef1aa70ae818b73",
+      "newline_only_normalization_allowed": true
+    },
+    {
+      "path": "v28_upgrade/who_terminal_attribution.py",
+      "git_blob": "4db1cd8acb40bb2c520ef42c7b8b24114d4bc8be",
+      "local_sha256": "d3299f7191a74158bba06a35cd838b6d662fdb837403c9abd5ce7f73fe1af5ce",
+      "newline_only_normalization_allowed": true
+    }
+  ],
+  "policy": {
+    "name": "fixed_public_bootstrap_v1",
+    "reads": 2,
+    "first": "direct candidate full",
+    "second": "direct consumer full; backward consumer full when consumer equals candidate",
+    "learning": false,
+    "historical_route_recovered": false
+  },
+  "cohort_sha256": "019cec84fdf08b794861584573d2b31d41d7cd816f24b417d7684e44a1987c99",
+  "seed_manifest_sha256": "a871e7bc3f85d1d6587729ea35c1dd0981752fd45013e1348cdb6d655059d86b",
+  "split_sha256": "a5f037e849fd5e64ed7a7241d34bbe44fcda97bff883fdf92f1540393af28acd",
+  "unknown_sha256": "a10a4a6b6b0c7ef7a598e19b02c39ec4c3fa70f46725a49ca4f3db3187c1d5f2",
+  "max_new_calls": 116,
+  "max_physical_tokens": 12761022,
+  "recovery": {
+    "source": "F:\\projects\\asi\\ceri-research\\runs\\who_state_flow_dev32_20261117_02",
+    "cache_sha256": "106eff3b148399f1ad500dc6ff34018345a2e5b3229eb780a54fcbd64b12d185",
+    "prior_calls": 12,
+    "prior_known_tokens": 38978,
+    "reason": "Original12requests COMPLETE; stopped on local duplicate cache-accounting key. Only bookkeeping fixed; same inference/policy/32cases. All prior full4 outcomes must replay identically before live."
+  },
+  "per_case_arm": {
+    "new_logical_slots": 3,
+    "known_plus_reserved_tokens": 200000,
+    "directed_read_attempts": 2,
+    "output_per_slot": 2048
+  },
+  "seed_cost": "Add the actual same frozen one-call seed tokens to each arm; cannot be treated as free or regenerated.",
+  "coupling": "Identical full/off proposal and Reader requests reuse exact COMPLETE response with full logical costs. Final requests differ. Up to4 new calls/case,6logical plus2seed slots across both arms.",
+  "intervention": "Original StateFlowCase contrast=True vsFalse, preserving original FACT_SEPARATE prompt and bypass-only host gate. This is the collaborator local-competition bundle ablation, not only one prompt word.",
+  "differences": [
+    "Historical v28 SEED and Reader-route lineage unavailable. Bootstrap v28 card using actual prepare_payload from our frozen one-call incumbent, with empty draft/observations/evidence.",
+    "Explicit two-read fixed route POLICY replaces missing archived learned route. Both arms share it. No learning, shadow route or RSI gain claimed.",
+    "32 existing development IDs kept in prior full184 order, not redrawn by score; original183valid full184 seed is not re-evaluated here.",
+    "DeepSeek alias same but historical weight identity unverified; no claim to recover historical79 predictions."
+  ],
+  "model": "deepseek-flash",
+  "endpoint": "https://api.deepseek.com",
+  "thinking": "disabled",
+  "temperature": 0,
+  "response_format": "json_object",
+  "expansion": "At least one strict paired joint gain over the frozen seed with zero joint losses, and no loss against no_local_competition; otherwise diagnose rather than auto-expand.",
+  "stop": "First UNKNOWN, rejection, overrun or I/O failure stops new dispatch. Existing siblings may finish. No restart/retry. Model invalid COMPLETE output retained as failure, not resent.",
+  "inference_uses_attribution_labels": false,
+  "actual_cost_cny": null
+}

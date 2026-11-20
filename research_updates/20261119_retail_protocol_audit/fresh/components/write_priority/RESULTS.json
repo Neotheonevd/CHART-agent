@@ -1,0 +1,815 @@
+{
+  "cases": 40,
+  "component": "write_priority",
+  "diverged": [],
+  "full_only": [],
+  "full_successes": 38,
+  "logical_calls": 653,
+  "logical_tokens": 3039673,
+  "new_calls": 0,
+  "new_tokens": 0,
+  "per_task": [
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 20,
+      "logical_tokens": 101767,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "5",
+      "visible_sha256": "2b83f93ea653d75eb72eae8e7d222e621935532af1df553bcac1d7afc0110913"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 76536,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "9",
+      "visible_sha256": "01399562aeed195341f638eba72d2bb64648ba5f0a2a5b77d7e83e607b860180"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 13,
+      "logical_tokens": 50887,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "12",
+      "visible_sha256": "278d216558156bae9e70589d7406b23c16b78e78f059a4fb0d8b47cf87d62052"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 12,
+      "logical_tokens": 40854,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "17",
+      "visible_sha256": "dcb12c3c47f7a90e92dc1efe8c7e3b9657937617ea9c424be5c56e54b169a798"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 70663,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "18",
+      "visible_sha256": "903aa6be052437228292951a497af21da5dfbc5d000f19ff3ad18325e214d439"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 13,
+      "logical_tokens": 56465,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "26",
+      "visible_sha256": "5f9b671ceca5b0432f23555688a1c73f98e2746c9c4b067dc0d1702ca7eee952"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [
+        {
+          "kind": "local_repair_dispute",
+          "source_handles": [
+            {
+              "order_state_source": "e12"
+            }
+          ],
+          "unresolved": 0
+        }
+      ],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 19,
+      "logical_tokens": 97585,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "27",
+      "visible_sha256": "5ad2c58422b891f1933f615cadacf3589f84898114462c342b5cb19b64de2319"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 27,
+      "logical_tokens": 128303,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "32",
+      "visible_sha256": "fe574e1bf339d34191163cf6dc752c6134bcee44c51be6779979711e1019cd29"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 11,
+      "logical_tokens": 47309,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "33",
+      "visible_sha256": "2b41642f999648f94690755c2ffde4abe06512c66390eb32fc2c5b7b984436cb"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 18,
+      "logical_tokens": 88146,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "36",
+      "visible_sha256": "16ae2ea3121be63f492d7426dbd5170c8bb7bc16d6eb2a5528b35ceb9151f172"
+    },
+    {
+      "breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [
+        {
+          "condition": "confirm_stated_cancellation_motive",
+          "kind": "decision_boundary",
+          "source_handles": {
+            "motive_source": "e17",
+            "request_source": "e25",
+            "state_source": "e15"
+          }
+        }
+      ],
+      "first_difference": null,
+      "full_success": false,
+      "logical_calls": 24,
+      "logical_tokens": 118910,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 0.0,
+      "same_messages": true,
+      "success": false,
+      "task": "38",
+      "visible_sha256": "9cf40a0020b741bd42ca30bcd394dc268bcb825fe66297efb95e1c45098f6e62"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [
+        {
+          "condition": "account_zip_may_predate_move",
+          "kind": "verification_dispute",
+          "source_handles": {
+            "lookup_source": "e4",
+            "move_source": "e1",
+            "receipt_source": "e5"
+          }
+        }
+      ],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 72143,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "39",
+      "visible_sha256": "9115c2f60d37d9a4d680a62fe0d8ddef61cd45f0b756c15977e059778471fcd6"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 14,
+      "logical_tokens": 51006,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "40",
+      "visible_sha256": "47ec15ded922caa654ba4f09ce3c4117abc4708350dfa65fad58648e438cb3a1"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 21,
+      "logical_tokens": 104584,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "42",
+      "visible_sha256": "649180e7d2a2cda8dc4e6ec70b8c881e4abf73077cdb14919c06c24b83983f50"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 19,
+      "logical_tokens": 79119,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "45",
+      "visible_sha256": "c007aab5b7c3eeef4cec51607368cde5b18e33011870981e1a3d2455c1ab8510"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 11,
+      "logical_tokens": 48105,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "49",
+      "visible_sha256": "effe5e5dfc33c81fe34377602df8cd4e24e2a76c9c6de293dc961eb2dc222472"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 65224,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "51",
+      "visible_sha256": "6a30dec75be7983f10c5b1cc6f5daca28af85476dcccdad663e3d8e91ab5e8ee"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 78840,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "53",
+      "visible_sha256": "d7c095c723d55d6b68656299994beab624b76d84127b2883b9aaaf32dd744243"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 19,
+      "logical_tokens": 106271,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "55",
+      "visible_sha256": "9de47cf9aef4850dd7722bb5e04812f8315542b9e2d9d89fdd43023fe1cef368"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 70960,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "56",
+      "visible_sha256": "18ebac5e44a0df2768cab9b4eccc36909805761745becfc4d5045318efb23f50"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 12,
+      "logical_tokens": 51073,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "60",
+      "visible_sha256": "63c0c4ec2b2c43c9b102e6658e2eddb009581d2f3772a796a9c6ee464d60b9f4"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 11,
+      "logical_tokens": 46737,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "61",
+      "visible_sha256": "78b9888e8f1b2c12611cfb7ec2f2bcda418d2000abf0137fe5ae014e60b7c1b8"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 63990,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "62",
+      "visible_sha256": "57b8200fc6a0dd8015dff3390c8f999d332c1bc7fb6040e83310e03686503936"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 69080,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "64",
+      "visible_sha256": "03136ed7c5d730c25a7cc3538d08bc6bd05ca594e26ef2372d974ba96e9dbf8f"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 8,
+      "logical_tokens": 28675,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "65",
+      "visible_sha256": "3d32edccbe8a703280db39946b28fbbc263ba22e44f9fad5255f536e9c5b10a0"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 60125,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "68",
+      "visible_sha256": "379b07362d5eb85f2ff4f70714f803e0f7e3deb603d88a468fe9dca9c60d71d4"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 18,
+      "logical_tokens": 92442,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "70",
+      "visible_sha256": "8bcb52f6e432c094c6182275deb74d8a617ae7a4842a98f81777cdebc596902b"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 21,
+      "logical_tokens": 111048,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "71",
+      "visible_sha256": "41e4d8f66042f4585680747114dc0d7edee0ae577662d88589b3ec550219ca6d"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 81141,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "74",
+      "visible_sha256": "8cfc607df68bfc4aab03c855967c0a7ccdd6ff75f23bab466989e7f08ca341e3"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 14,
+      "logical_tokens": 56133,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "77",
+      "visible_sha256": "c3740408f7d6ac6d84286ecc638e2067e5fd76dc02e0bf6c6d412405e8a504f4"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 12,
+      "logical_tokens": 56280,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "79",
+      "visible_sha256": "5844a5e23a829bef0ba6a43007a5a25facd8fcf2fc3dc32aca8c742823b8421f"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [
+        {
+          "kind": "local_repair_dispute",
+          "source_handles": [
+            {
+              "order_state_source": "e10"
+            }
+          ],
+          "unresolved": 0
+        }
+      ],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 17,
+      "logical_tokens": 85371,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "86",
+      "visible_sha256": "b8f6c834edbe99ac173c11b73de21c3767903074d5f248035917c68469cdc871"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 71917,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "90",
+      "visible_sha256": "3bbeeaa233d161767e21041bfa19da720e4ed6e67b2ad4b544b68582e7d529b3"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 14,
+      "logical_tokens": 67871,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "94",
+      "visible_sha256": "8c68c507d639f62ca167955611d2ccfc92663a9f7bae8f455c15ab59490378c9"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 12,
+      "logical_tokens": 54381,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "97",
+      "visible_sha256": "38e5e27ea2b48102357ea61ead9a20c7c3a33d849e6d98ce6fba96d762e5ba0d"
+    },
+    {
+      "breakdown": {
+        "DB": 0.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": false,
+      "logical_calls": 19,
+      "logical_tokens": 106033,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 0.0,
+      "same_messages": true,
+      "success": false,
+      "task": "100",
+      "visible_sha256": "475afe120cb82f88786e4e799dfd4445e3a2e2f3d01c25083f1ba73d485406e0"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 18,
+      "logical_tokens": 90036,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "101",
+      "visible_sha256": "46515d4e60dd9765bddbf89acdf303aa1a940422765626e500b81ef9c46d09b4"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 29,
+      "logical_tokens": 143756,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "102",
+      "visible_sha256": "92ea60b17fae20d9b8b82e749ed47f9ffe2c36ba12cc2dd977c383e3701000cf"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 16,
+      "logical_tokens": 64996,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "108",
+      "visible_sha256": "a96c050d2d628afecc80380c41fa4b077d8afb22687f195e517ac1e155d70e80"
+    },
+    {
+      "breakdown": {
+        "DB": 1.0,
+        "NL_ASSERTION": 1.0
+      },
+      "end": "user_stop",
+      "events": [],
+      "first_difference": null,
+      "full_success": true,
+      "logical_calls": 15,
+      "logical_tokens": 84911,
+      "new_calls": 0,
+      "new_tokens": 0,
+      "reward": 1.0,
+      "same_messages": true,
+      "success": true,
+      "task": "111",
+      "visible_sha256": "0245d4b41d77eeedee56912c0bea4da6b226c42f1ed0288646e36aafe8e8beb2"
+    }
+  ],
+  "removed_only": [],
+  "role_counts": {},
+  "strict_successes": 38
+}

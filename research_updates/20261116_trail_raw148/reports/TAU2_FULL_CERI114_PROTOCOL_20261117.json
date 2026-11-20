@@ -1,0 +1,91 @@
+{
+  "scope": "All114 official Telecom tasks in official file order: unmodified current collaborator CarrierExecutionAgent and PlannerExperience, online public-trajectory cross-task learning versus identical source with cross-task observe disabled. New native full-cohort run, not exact reproduction of unshared historical logs.",
+  "n": 114,
+  "scheduled_branches": 228,
+  "arms": [
+    "full_learning",
+    "frozen_learning"
+  ],
+  "profile": "ceri_graph_abc",
+  "upstream_commit": "3166604ac0eaee0b6456e4a378c4aa02a7987c62",
+  "native_commit": "40f46d3540dc95aca145ddecb0464fdd9a1e8c15",
+  "cohort_sha256": "6d677397192bc734ff03c210e9518a9f1ae1df1b4e551593b9d91fc3ed0afa42",
+  "official_tasks_sha256": "192a2c143b3b512c37c3775fdf6c5040c33717388620c38b140c731dc6153cd7",
+  "frozen_files": {
+    "UPSTREAM_SOURCE_PINS.json": "fbe09159d655efab936873562ed2f4635d7a1bf263fa64d44066f21c79e6bc8d",
+    "NATIVE_SOURCE_PINS.json": "a6ca641b51e0e806fd2c5fc2cf61b9c64c753786d9b7500f22565897303f496b",
+    "KNOWN_PREFIX.json": "51431e999cfaaa99a60e958e5dc93c6824dac5fc47710f96f03b71cdcdea3d5f",
+    "TEXT_INTERFACE_COMPAT.json": "0ba76048e424694d03bf0036c3ec8265be9273d8e90944f8b7c38ea160dfa8a8"
+  },
+  "code": {
+    "src\\tau2_full_ceri_compat_20261117\\adapter.py": "51ed51539b5df81fc2ad27e00fa8084957033eba9c85c122901215bade2afd33",
+    "src\\tau2_full_ceri_compat_20261117\\audit_full.py": "75964ed01cb4ce1cf08417fa022a0bc3a7595a4279cd666d52012df03962a9af",
+    "src\\tau2_full_ceri_compat_20261117\\study_full.py": "46522f324448ef3bbb1ff9a48cefe93c644dd383245b90a5a9a43a1209bd4df4",
+    "src\\tau2_full_ceri_compat_20261117\\test_adapter.py": "ede7e577c0ec185c908d6de3fb78f9c7a8940d2696b225e94a43505450e83119",
+    "src\\tau2_full_ceri_compat_20261117\\text_agent_compat.py": "51d3bf5aedd282c0f4e3f884e14278c8af9e5b2f39dc83d5b94166990d3108e1",
+    "src\\tau2_native_live_20261116\\native_bridge.py": "62ca30e4d0027ed5d942727cee91b5a4ad30d5495b3b9f3136598cfec502be86",
+    "src\\tau2_native_live_20261116\\native_transport.py": "ad6e35d7a936dbec2fe35b81293519b7020ce60aeb1386b46baf0399a14c43dc",
+    "src\\tau2_native_live_20261116\\run_native.py": "e37689bc380883df131ef8f562a4980282c3d92e138216b138c0685ecf9f0e55",
+    "src\\tau2_native_live_20261116\\run_repair.py": "4d8229978abf618a5f47a6957cf0fc5b5309829bf7a8d42acbb758f65a8ca3ea",
+    "src\\tau2_native_live_20261116\\repair_view.py": "cef9eef1220f0c8d0b675f0fa5b5557bdb0e5883258688e0ce0a5546abbd9138",
+    "src\\tau2_native_live_20261116\\audit_native.py": "83ee62c6e215c34c8f027d7b0aff8efd8dd36f1ab8e25262e259ddd21ee5c100",
+    "src\\tau2_native_live_20261116\\audit_repair.py": "9e5bd177d2d2faa36cc16c4a1f68ed2d6acc90d186358a28ec926e8f407b0ee3"
+  },
+  "native_interface_adapter": "CERI expects the newer proposal-only LLMAgent._generate_next_message hook, absent in v0.1.2. Both arms expose the original v0.1.2 generate_next_message body minus its final response append, returning the proposal alone. The collaborator then validates/revises and appends once. No prompts/tools/user/environment/evaluator source or CERI algorithm changed. Exact AST derivation and fallback regression saved. This is an explicit compatibility port, not an exact historical runtime reproduction.",
+  "known_first_response_prefix": {
+    "origin": "F:\\projects\\asi\\ceri-research\\runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning",
+    "calls": 1,
+    "tokens": 3660,
+    "roles": {
+      "user": 1
+    },
+    "role_tokens": {
+      "user": 3660
+    },
+    "files": {
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\api.json": "b87cd64d8a260d9810c3c5966ce9f06d2c4b151dc111624dd59c349346901b47",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\BRIDGE_STATE.json": "efcf8738c9caf5b152a470674966b8f2665555fc0e2b1107273dd4b5ec98f1a1",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\WIRE_RESPONSE_1.json": "323100b0e92de9568b649d9edbccf1979067291deb39295ac8e0825f3dac44b3",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\calls\\call_0001_user\\NATIVE_ARGS.json": "17456bcec933f247990043ff77f9bef9697cb184337690ad35b40382bd187c29",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\calls\\call_0001_user\\NATIVE_MESSAGE.json": "107ff15839de1350f87a909306355b85c4beccc7739a885aea27c6f1f25a72f1",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\calls\\call_0001_user\\REQUEST.json": "3918cb75e398f399efa7f05b3005d9be0a0db70ecaa2ac7eeddc8c7b952eccda",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\network\\calls\\call_0001_user\\RESULT.json": "8d870b76b81de89b4444b9ec57f45585ddabbdcbb77f76bd1b7a2b7fb6733180",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\LOCAL_ERROR.json": "2291a75b457d4c130a1c516469e586416c5e07fc84d81e5058215423fbb54bfa",
+      "runs\\tau2_full_ceri114_20261117_06\\task_5dd2c48310354345\\full_learning\\UUID_TAPE.json": "97e2c6f46203b11bca09883a687b66f360f2ecbc2274ff7bda7d884d5f5454db"
+    },
+    "reason": "Exact complete first user response before local version-interface failure. No failed or unknown response is retried; same model input is required before using this paid prefix."
+  },
+  "source_boundary": "All 93 collaborator Python files, including vendored imports, match exact GitHub blob bytes. No source edits. Only imported source uuid4 generators are scoped to an append-only random-ID tape; exact IDs are replayed for audit, not actions or model outputs. Native tools/environment/user/evaluator source remains unchanged.",
+  "learning": "Separate initially empty streams, same profile and capabilities. Per task current_graphs cleared. Full arm observes only finished visible-trajectory feedback after trajectory seal and before the next task; frozen arm computes but does not observe feedback. Original source excludes private user tools, task IDs and rewards. Full persistent evidence/seen-task guards, policy hashes, events and lineage saved and exactly reconstructed.",
+  "cache": "For every frozen arm, attempt an offline full replay under its own frozen experience using the full-arm complete requests/responses and UUID tape. Reuse only if every model input, actual native message/tool result, terminal score and ID consumption matches. If policy changes any input/action, run a new frozen branch from its original task start. This is exact conditional shared-response reuse, not independent stochastic replication or outcome-selected sampling. Cache comparison uses no network and never fabricates a response.",
+  "ordering": "Official task file order. Full then frozen for each task, fixed before calls; per-arm streams are independent. Outcomes do not tune parameters or select cases.",
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0,
+  "seed": 300,
+  "max_steps": 200,
+  "max_errors": 10,
+  "max_output_tokens": 2048,
+  "role_call_caps": {
+    "agent": 60,
+    "user": 60,
+    "judge": 2
+  },
+  "role_token_caps": {
+    "agent": 1200000,
+    "user": 1200000,
+    "judge": 100000
+  },
+  "max_native_calls": 122,
+  "max_native_tokens": 2500000,
+  "max_new_model_calls": 27816,
+  "max_cases_per_batch": 8,
+  "budget_match": "Agent/user caps60calls and1.2Mtokens each follow current collaborator graph runner. Same caps botharms. Explicit extra judge cap2/100k; source-only model seed is not forwarded to undocumented API. Both initial prompts identical. Historical exact sample/seed/raw responses not shared, so this is a new transparent run.",
+  "denominator": "All114 scheduled perarm. Report completed/scored/success and remaining separately; cache retains cases, stopped/invalid/unsent not silently dropped. Do not convert paired-complete subset to full114 accuracy.",
+  "batch": "Contiguous at most8 new task pairs per invocation. Only terminal audited pairs can rebuild state. Any unfinished batch marker, unresolved source attempt, stopped API or local error prevents new dispatch. No automatic resend. Next batch continues next never-attempted task; does not restart a prior command.",
+  "evaluation": "Original ALL after trajectory seal; evaluator task separate from stripped inference. Feedback never uses score. Source exclusion list for feedback preserved.",
+  "decision": "Measure actual cross-task policy updates, later consumption and same-source learning removal. If all relevant paths reproduce without learning, do not claim RSI gains merely because policy hashes changed. Use full-source failures/efficiency evidence to develop one later candidate.",
+  "limitations": "Public benchmark includes at least 23 previously used local native tasks identified by existing saved task files, plus shared task families and prior collaborator benchmark use. This count is a local-record lower bound, not proof of non-exposure for other tasks. No hidden-test or fresh-task-only claim. Full/frozen source is the collaborator method, not our new invention. Earlier8 resolver results use a different capped protocol and remain historical references, not matched proof over CERI.",
+  "actual_cost_cny": null,
+  "automatic_retry": false
+}

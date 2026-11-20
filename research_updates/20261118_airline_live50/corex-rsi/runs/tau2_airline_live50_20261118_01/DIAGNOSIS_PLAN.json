@@ -1,0 +1,7 @@
+{
+  "sha256": "7f4d5264ea377b5b66c7e22e040671aa287fbdd2939f9244975346b5b1026f34",
+  "reconstruction_sha256": "7a08fdd5049b48b760d3e98113e48f292d931e36957e7340828e4ce5c478657c",
+  "scope": "Check all 50 fresh baseline episodes. Reconstruct every observed tool result; remove each assistant write individually and replay the same later action arguments and conversation. Record beneficial and harmful single deletions, changed downstream tool responses, and differences between missed DB and communication goals. No label or counterfactual enters any policy.",
+  "source": "Align each of the four distributed historical archives on task contents and the current trial seed; show all trial seeds plus differing model/user/commit metadata.",
+  "exposure": "The frozen historical policy and early activation counts were known; new task rewards were not available. Oracle per-task choices only diagnose the limits of suppressing one already attempted write."
+}

@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "checks": {
+    "raw_identity": {
+      "unmodified_gold": {
+        "n": 114,
+        "original": {
+          "weighted_f1": 0.31267571151019563,
+          "location_accuracy": 0.2372807017543859,
+          "joint_accuracy": 0.11704260651629073
+        },
+        "agrees": true
+      },
+      "syntax_normalized_gold": {
+        "n": 115,
+        "original": {
+          "weighted_f1": 0.3138562290011859,
+          "location_accuracy": 0.23811594202898545,
+          "joint_accuracy": 0.1177639751552795
+        },
+        "agrees": true
+      }
+    },
+    "raw_owner": {
+      "unmodified_gold": {
+        "n": 114,
+        "original": {
+          "weighted_f1": 0.31267571151019563,
+          "location_accuracy": 0.4046296296296298,
+          "joint_accuracy": 0.17536335496861807
+        },
+        "agrees": true
+      },
+      "syntax_normalized_gold": {
+        "n": 115,
+        "original": {
+          "weighted_f1": 0.3138562290011859,
+          "location_accuracy": 0.40400966183574893,
+          "joint_accuracy": 0.17557758666454312
+        },
+        "agrees": true
+      }
+    },
+    "packed_identity": {
+      "unmodified_gold": {
+        "n": 122,
+        "original": {
+          "weighted_f1": 0.32410091317058976,
+          "location_accuracy": 0.25204918032786894,
+          "joint_accuracy": 0.1217505854800937
+        },
+        "agrees": true
+      },
+      "syntax_normalized_gold": {
+        "n": 123,
+        "original": {
+          "weighted_f1": 0.3248944711670887,
+          "location_accuracy": 0.2527100271002711,
+          "joint_accuracy": 0.12238675958188157
+        },
+        "agrees": true
+      }
+    },
+    "packed_owner": {
+      "unmodified_gold": {
+        "n": 122,
+        "original": {
+          "weighted_f1": 0.32410091317058976,
+          "location_accuracy": 0.3944267026234241,
+          "joint_accuracy": 0.15398126463700235
+        },
+        "agrees": true
+      },
+      "syntax_normalized_gold": {
+        "n": 123,
+        "original": {
+          "weighted_f1": 0.3248944711670887,
+          "location_accuracy": 0.39393000856415505,
+          "joint_accuracy": 0.15435540069686407
+        },
+        "agrees": true
+      }
+    }
+  },
+  "official_scorer_blob": "4289a1b192996b9c7fe4573db1ae27d5f78a7047",
+  "comparison": "Original main skips missing/invalid; validate its own parsed denominator, not the primary all128 denominator.",
+  "new_model_calls": 0
+}

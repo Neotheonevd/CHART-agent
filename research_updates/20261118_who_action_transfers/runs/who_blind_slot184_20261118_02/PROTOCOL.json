@@ -1,0 +1,90 @@
+{
+  "n": 184,
+  "caps": {
+    "calibration": {
+      "calls": 136,
+      "tokens": 885501
+    },
+    "evaluation": {
+      "calls": 379,
+      "tokens": 1839721
+    }
+  },
+  "code": {
+    "scripts/who_third_blind_20261118/slot_trial.py": "a16566d813f8fb3bd25e91325e5b196e3723ec5e4492058cdb76a26e317a128e",
+    "scripts/who_third_blind_20261118/replace_slot.py": "ebe54996a66722002a8601b31a06b111ccff6c3a5a5cac6a7ddf2bacfaa5fac0",
+    "scripts/deploy_who_blind_third.py": "679761ca2e6542c71bcb96474f93795c01289261562e952f4e7258e27db9d4b5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_third_blind.py": "b1727a804e2d5bfdc38a19f62764746efe10949d60edd06b8643af0ff0dcc974",
+    "scripts/who_cohort_allocation_20261118/allocate.py": "899bf058b5f4e1a0a4607ae6cdd21aa10efa6636f2eb490ecd55800006844693",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_cohort_budget.py": "7830df82d388125e3da7d441fd3a104cc64a2c929cb902097bf1f2d0284462d5",
+    "scripts/who_grouped_budget_20261118/grouped_trial.py": "975b7545abc2345812bb10d310ccbc9da539a3d1ec76d65e8b5a43cdc09ae1db",
+    "scripts/who_third_blind_20261118/test_slot.py": "b9b42afd4be2fce6e765749d14310e9144072c1d78174ddd1faee818080cd021"
+  },
+  "conditions": {
+    "reference83": [
+      "none",
+      "indexed",
+      "retain"
+    ],
+    "paid_final": [
+      "after",
+      "indexed",
+      "blind_alone"
+    ],
+    "paid_final_third": [
+      "after",
+      "indexed",
+      "anchored"
+    ],
+    "paid_final_keep": [
+      "after",
+      "indexed",
+      "retain"
+    ],
+    "paid_final_original": [
+      "after",
+      "original",
+      "blind_alone"
+    ],
+    "paid_reader": [
+      "judge",
+      "indexed",
+      "blind_alone"
+    ],
+    "paid_reader_keep": [
+      "judge",
+      "indexed",
+      "retain"
+    ],
+    "closed_final": [
+      "closed",
+      "indexed",
+      "blind_alone"
+    ],
+    "closed_final_keep": [
+      "closed",
+      "indexed",
+      "retain"
+    ],
+    "seed_only_proposal": [
+      "before",
+      "indexed",
+      "blind_alone"
+    ]
+  },
+  "primary": "paid_final",
+  "partitions": [
+    "original",
+    "closest",
+    "hash_a",
+    "hash_b"
+  ],
+  "prior": "1c13abb811562d5d997278b9106f4ff6fa4c9085e4e38701ca297041e03086c2",
+  "revision": "First frozen implementation stopped in the untouched reference path before producing predictions. The new adapter protects the native checkpoint row and uses a separate public case handle. Conditions and scope are unchanged.",
+  "partitions_digest": "878ff179bb5e6c5dd667f9f3ae0cd019785cb34b777d541e726be3a7a361da9c",
+  "reference": "d22475f746973c434bcf5e132ac0f4b6d89ead9c20bd9a8b726b78a1a223d746",
+  "design": "Prospective follow-up on reused data after the oversized diagnostic panel reached 84 with a single indexed full read and open source-grounded nomination. The identities of that panel's two wins and one loss have previously been scored. No identity, correctness, subsequent bill, archive availability or future candidate enters the policy. All 184 cases remain in every partition.",
+  "dispatch": "On the primary path replace a final request which the unmodified rules would actually send and which is admissible on this live prefix. Decide before dispatch using a trace-authored third option generated solely from already available seed/proposal; the prior final choice is unknown. Ask the candidate-blind numbered full-trajectory prompt only if its own complete reservation fits. For two alternatives also replace the earlier paid Reader, or the first paid proposer using seed text alone. A separate arm adds a read only at a final phase already pruned by native evidence. That arm displaces no paid request locally. Unaffordable substitutes fall through to the original path. No extra scheduled reserve.",
+  "selection": "Primary allows any independently named actor and step with a bound phrase or literal inside its authored action. Comparators insist on the pre-offered third coordinate, retain the current native incumbent despite the same newly earned read, or use a presentation without printed numbers. All selected sources must pass the native registrar before subsequent original ownership and terminal attribution run. The updated physical charges and evidence feed the actual online scheduler.",
+  "verification": "Re-run the original assignment and three pre-existing whole-question-isolated assignments from empty ledgers. The primary, its paid-but-retained comparator, and the original reference run in all four. Verify the reference decisions and ordered fees against the older physical runs. Where the original consumed the same case prefix and reached the intended next request, check the exact digest and reservation of the displaced native body against that receipt. Report other prefixes separately."
+}

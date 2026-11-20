@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "n": 1,
+  "cases": [
+    {
+      "case": "task_97ff8a8c6c8b577d",
+      "references": {
+        "candidate": {
+          "environment_reward": 1.0,
+          "exact_tool_replies": 28
+        },
+        "parent": {
+          "environment_reward": 0.0,
+          "exact_tool_replies": 28
+        }
+      },
+      "deletions": [
+        {
+          "action_index": 23,
+          "requestor": "user",
+          "name": "grant_app_permission",
+          "arguments": {
+            "app_name": "messaging",
+            "permission": "sms"
+          },
+          "environment_reward": 0.0
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "protocol_sha256": "bc895521556fdbfc6ed4169063bde5d25c6b1eef14468a9af6569756b33be806",
+  "source_audit_sha256": "c2621ce1833699ae414e60be1651be010f588f3194d7311b3ccf21cdd42a49cf",
+  "limitation": "Environmental dependency in a realized sequence only. Not an adaptive agent counterfactual, unique attribution, independent policy ablation, or a new benchmark score."
+}

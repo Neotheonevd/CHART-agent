@@ -1,0 +1,39 @@
+{
+  "n": 184,
+  "code": {
+    "scripts/who_graph_deployment_20261118/score.py": "dca8ca4a7c7c655202ebeda859836771e13d4bbd0f4382aee4c622a773f4c185",
+    "scripts/who_graph_deployment_20261118/study.py": "65d4d8dfff217f9c3f2fd0c5225526e9e5d260a921d9bb9115060708dc265182"
+  },
+  "route_code": {
+    "scripts/who_graph_policy_20261118/score.py": "65947e9606d626a9441c64ef6aa8ce78be1c57263708d6200f584aea88257d20",
+    "scripts/who_graph_policy_20261118/study.py": "1dc27bcbb533f054aa6f467d8cab9f002549851f2afc89e3c5e80d5613ff8784",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/graph_strategy.py": "cf5e3ae5df579c79815282261eb3f988096cb0aa940383a6d9740815edeb0905",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_graph_strategy.py": "519a6dfb588f347885f72454590f5a446e4f307637f9b39ebb932821677c3086"
+  },
+  "graph_code": {
+    "scripts/who_graph_competition_20261118/archive.py": "495696ac20b8715839d7502a374fe58c8a27189494b494f347c26e30f45f584f",
+    "scripts/who_graph_competition_20261118/score.py": "47cf17ee7258a9a21bad5b99ba46c927458166d6d4aa4eebcbfa6269d4174840",
+    "scripts/who_graph_competition_20261118/study.py": "cf63f1c7077e81e586f1dc5b7476d1ac07c08abf498804b93ef7be177ac6821f",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/responsibility_graph.py": "50aec9ccc1d6c11c9aae94bbc74fc6738d3f8e6fac7232673436b8f934b600ec",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/paired_responsibility_read.py": "48276d07d9b95db2e6352572a2832b72642173a733ba86f18124ad20f47992cb",
+    "worktrees/followup_20261111/v28_upgrade/tests/test_responsibility_graph.py": "4a8d5f067454ec1fe545d4a7510f7fcb9fab783f46ba584de43f65930f357e4f"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "arms": [
+    "recover",
+    "static_graph",
+    "early_stop",
+    "without_within",
+    "without_local_competition",
+    "stop_at_trigger",
+    "compact"
+  ],
+  "route_study": "d42ce8f12864e31f0fea7e2146e347d85e2570210b9aa38641a5c45803c9736c",
+  "graph_study": "3165a22e8b8a20ed1da3ccf80728b17ecae3edd9c314bb6cff4c6e4d814cf258",
+  "design": "Follow-up to the observed static-routing ablation. Use its exact repeated-literal rule, without any training or blind supervision, on all184 cases including the previous48. Freeze all184 route choices before opening any post-seed response. This is independent execution on exposed development data, not a held-out method selection.",
+  "static": "Use the capped three-stage outcome graph on repeated-state cases; otherwise use compact terminal comparison. static_graph is the direct deployment of the exact preceding static rule.",
+  "primary": "On a graph case, reserve the independent outcome Reader before using its response. If it cannot fit as first query, run compact with the untouched budget. If it yields no bound outcome, skip the graph proposer and factual Reader. Use the two remaining slots for numbered then original independent plaintext nominations. Challenge the seed only when both name the same source-registered pair, as distinct from the seed, and their explanation supplies a verified action excerpt. Stop early when the first agrees with the seed or is unregistered. Retain the seed whenever no admissible second view exists. With a bound outcome run the original capped graph, charging the outcome once.",
+  "controls": "early_stop retains the seed when the independent outcome is absent, without buying the unused slots. stop_at_trigger retains the seed on every graph route and buys no post-seed requests there. without_within disables within-event edges on the primary graph route. without_local_competition removes the original compact/graph local competition, preserving identical conditional recovery. compact is the fixed original control.",
+  "resource": "Every policy including recovery has maximum three post-seed calls and a 200000 known-plus-next-reservation budget. No training calls. Report actual charges, realized joint, gains and losses, and post-hoc overlap of the deployed methods. All signals are regenerated from their exact registered historical request and physical response.",
+  "new_api_calls": 0
+}

@@ -1,0 +1,886 @@
+{
+  "actual_cost_cny": null,
+  "counts": {
+    "native": {
+      "calls": 648,
+      "successes": 39,
+      "tokens": 2998833
+    },
+    "repair": {
+      "calls": 644,
+      "successes": 40,
+      "tokens": 2999000
+    }
+  },
+  "matched_tree": {
+    "data/tau2/domains/retail/db.json": {
+      "match": true,
+      "sha256": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765"
+    },
+    "data/tau2/domains/retail/policy.md": {
+      "match": true,
+      "sha256": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467"
+    },
+    "data/tau2/domains/retail/split_tasks.json": {
+      "match": true,
+      "sha256": "ed0580ec52575b63fbf76568af42490da6ee7783ecb4aa81af46961291358f20"
+    },
+    "data/tau2/domains/retail/tasks.json": {
+      "match": true,
+      "sha256": "8e03ebce7901bd6218e7a7dc3105faa9324091a68058f7fe61c65262868812e8"
+    },
+    "src/tau2/agent/llm_agent.py": {
+      "match": true,
+      "sha256": "d13412ff502859f0ef0492af0128f1b2666be32640057ba8e076d2602af084d8"
+    },
+    "src/tau2/domains/retail/tools.py": {
+      "match": true,
+      "sha256": "34f4fe9702d36f0dd4697700fbcd63d0cf5386e6eb8e7499aaa336243bad8750"
+    },
+    "src/tau2/evaluator/evaluator_nl_assertions.py": {
+      "match": true,
+      "sha256": "cb6b3758cdceb02a726732b4ee1af618affcc08f8ab84b44f060146b8f3ad90a"
+    },
+    "src/tau2/runner/batch.py": {
+      "match": true,
+      "sha256": "a75853aa6a982aaceb1faad4f5c96ec21545795636d68df7dcb59ea0902a39bd"
+    }
+  },
+  "max_steps": 200,
+  "model": "deepseek/deepseek-flash",
+  "official": "937fe68bbcc41b81dd1471dea385224ae0662148",
+  "official_pins": {
+    "data/tau2/domains/retail/db.json": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765",
+    "data/tau2/domains/retail/policy.md": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467",
+    "data/tau2/domains/retail/split_tasks.json": "ed0580ec52575b63fbf76568af42490da6ee7783ecb4aa81af46961291358f20",
+    "data/tau2/domains/retail/tasks.json": "8e03ebce7901bd6218e7a7dc3105faa9324091a68058f7fe61c65262868812e8",
+    "src/tau2/agent/llm_agent.py": "d13412ff502859f0ef0492af0128f1b2666be32640057ba8e076d2602af084d8",
+    "src/tau2/domains/retail/tools.py": "34f4fe9702d36f0dd4697700fbcd63d0cf5386e6eb8e7499aaa336243bad8750",
+    "src/tau2/evaluator/evaluator_nl_assertions.py": "cb6b3758cdceb02a726732b4ee1af618affcc08f8ab84b44f060146b8f3ad90a",
+    "src/tau2/runner/batch.py": "a75853aa6a982aaceb1faad4f5c96ec21545795636d68df7dcb59ea0902a39bd"
+  },
+  "official_tag": "fc0055dc4e0a316c3f83133267fbd6faaa770992",
+  "older_airline_tree": {
+    "data/tau2/domains/retail/db.json": {
+      "match": true,
+      "sha256": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765"
+    },
+    "data/tau2/domains/retail/policy.md": {
+      "match": true,
+      "sha256": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467"
+    },
+    "data/tau2/domains/retail/split_tasks.json": {
+      "match": false,
+      "sha256": null
+    },
+    "data/tau2/domains/retail/tasks.json": {
+      "match": false,
+      "sha256": "76e1fa649a359bef2d2fd30eae834b99d261d84e2e5d364856f6632fdf778dfd"
+    },
+    "src/tau2/agent/llm_agent.py": {
+      "match": false,
+      "sha256": "5b5b404ae261f4cbaf5769cb7b3cec09a1442f28b5975bb72e4dc857ead03742"
+    },
+    "src/tau2/domains/retail/tools.py": {
+      "match": false,
+      "sha256": "7063727dfcaa428d2b78745ed025210312f080506c3d24a7059383945e50613f"
+    },
+    "src/tau2/evaluator/evaluator_nl_assertions.py": {
+      "match": false,
+      "sha256": "f457467669a9df437af17b14a97c06e9c67214a60ddb5a96e7a6c04974ae2c16"
+    },
+    "src/tau2/runner/batch.py": {
+      "match": false,
+      "sha256": null
+    }
+  },
+  "outcomes": {
+    "both_correct": [
+      "5",
+      "9",
+      "12",
+      "17",
+      "18",
+      "26",
+      "32",
+      "33",
+      "36",
+      "38",
+      "39",
+      "40",
+      "42",
+      "45",
+      "49",
+      "51",
+      "53",
+      "55",
+      "56",
+      "60",
+      "61",
+      "62",
+      "64",
+      "65",
+      "68",
+      "70",
+      "71",
+      "74",
+      "77",
+      "79",
+      "86",
+      "90",
+      "94",
+      "97",
+      "100",
+      "101",
+      "102",
+      "108",
+      "111"
+    ],
+    "both_failed": [],
+    "improved": [
+      "27"
+    ],
+    "regressed": []
+  },
+  "peer": "bdffd3ccfeabd8c48f3844e0476269a8298c4bb4",
+  "per_task": [
+    {
+      "native": {
+        "calls": 18,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 84367
+      },
+      "repair": {
+        "calls": 18,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 90334
+      },
+      "task": "5"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 90756
+      },
+      "repair": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 90397
+      },
+      "task": "9"
+    },
+    {
+      "native": {
+        "calls": 13,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 50689
+      },
+      "repair": {
+        "calls": 13,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 50270
+      },
+      "task": "12"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 46289
+      },
+      "repair": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 40800
+      },
+      "task": "17"
+    },
+    {
+      "native": {
+        "calls": 18,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 80912
+      },
+      "repair": {
+        "calls": 18,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 80786
+      },
+      "task": "18"
+    },
+    {
+      "native": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 73545
+      },
+      "repair": {
+        "calls": 11,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 46151
+      },
+      "task": "26"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 0.0,
+        "success": false,
+        "termination": "user_stop",
+        "tokens": 86597
+      },
+      "repair": {
+        "calls": 21,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 117342
+      },
+      "task": "27"
+    },
+    {
+      "native": {
+        "calls": 27,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 128295
+      },
+      "repair": {
+        "calls": 33,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 156972
+      },
+      "task": "32"
+    },
+    {
+      "native": {
+        "calls": 11,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 47434
+      },
+      "repair": {
+        "calls": 11,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 46983
+      },
+      "task": "33"
+    },
+    {
+      "native": {
+        "calls": 20,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 93611
+      },
+      "repair": {
+        "calls": 22,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 100522
+      },
+      "task": "36"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 88934
+      },
+      "repair": {
+        "calls": 20,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 97898
+      },
+      "task": "38"
+    },
+    {
+      "native": {
+        "calls": 15,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 66876
+      },
+      "repair": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 70781
+      },
+      "task": "39"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 49291
+      },
+      "repair": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 43672
+      },
+      "task": "40"
+    },
+    {
+      "native": {
+        "calls": 21,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 105508
+      },
+      "repair": {
+        "calls": 19,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 93207
+      },
+      "task": "42"
+    },
+    {
+      "native": {
+        "calls": 15,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 66460
+      },
+      "repair": {
+        "calls": 15,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 67052
+      },
+      "task": "45"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 75315
+      },
+      "repair": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 75828
+      },
+      "task": "49"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 58983
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 58877
+      },
+      "task": "51"
+    },
+    {
+      "native": {
+        "calls": 13,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 57982
+      },
+      "repair": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 76442
+      },
+      "task": "53"
+    },
+    {
+      "native": {
+        "calls": 20,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 106989
+      },
+      "repair": {
+        "calls": 13,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 65023
+      },
+      "task": "55"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 62363
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 62494
+      },
+      "task": "56"
+    },
+    {
+      "native": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 50179
+      },
+      "repair": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 49674
+      },
+      "task": "60"
+    },
+    {
+      "native": {
+        "calls": 11,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 46752
+      },
+      "repair": {
+        "calls": 11,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 47060
+      },
+      "task": "61"
+    },
+    {
+      "native": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 64475
+      },
+      "repair": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 64181
+      },
+      "task": "62"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 61491
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 62432
+      },
+      "task": "64"
+    },
+    {
+      "native": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 42812
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 48802
+      },
+      "task": "65"
+    },
+    {
+      "native": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 59156
+      },
+      "repair": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 41745
+      },
+      "task": "68"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 82936
+      },
+      "repair": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 82234
+      },
+      "task": "70"
+    },
+    {
+      "native": {
+        "calls": 19,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 91552
+      },
+      "repair": {
+        "calls": 24,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 135275
+      },
+      "task": "71"
+    },
+    {
+      "native": {
+        "calls": 19,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 103062
+      },
+      "repair": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 81677
+      },
+      "task": "74"
+    },
+    {
+      "native": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 49192
+      },
+      "repair": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 48565
+      },
+      "task": "77"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 64644
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 65153
+      },
+      "task": "79"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 83421
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 63759
+      },
+      "task": "86"
+    },
+    {
+      "native": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 71270
+      },
+      "repair": {
+        "calls": 18,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 78605
+      },
+      "task": "90"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 88771
+      },
+      "repair": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 86574
+      },
+      "task": "94"
+    },
+    {
+      "native": {
+        "calls": 12,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 54777
+      },
+      "repair": {
+        "calls": 13,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 62619
+      },
+      "task": "97"
+    },
+    {
+      "native": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 90046
+      },
+      "repair": {
+        "calls": 16,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 91582
+      },
+      "task": "100"
+    },
+    {
+      "native": {
+        "calls": 19,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 99229
+      },
+      "repair": {
+        "calls": 19,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 98658
+      },
+      "task": "101"
+    },
+    {
+      "native": {
+        "calls": 27,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 132145
+      },
+      "repair": {
+        "calls": 25,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 123380
+      },
+      "task": "102"
+    },
+    {
+      "native": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 55457
+      },
+      "repair": {
+        "calls": 14,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 55499
+      },
+      "task": "108"
+    },
+    {
+      "native": {
+        "calls": 17,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 86270
+      },
+      "repair": {
+        "calls": 15,
+        "reward": 1.0,
+        "success": true,
+        "termination": "user_stop",
+        "tokens": 79695
+      },
+      "task": "111"
+    }
+  ],
+  "recorded_interventions": {
+    "27": [
+      "first_write_blocks_alternative"
+    ],
+    "38": [
+      "confirm_stated_cancellation_motive"
+    ],
+    "39": [
+      "account_zip_may_predate_move"
+    ]
+  },
+  "restored_provider_receipts_from_archived_run": 0,
+  "role_cap": 60,
+  "role_token_cap": 1200000,
+  "same_order": true,
+  "scope": "Archive row recomputation and exact upstream source matching; zero new provider calls.",
+  "seed": 626729,
+  "source_files_matched": 44,
+  "split_sizes": {
+    "base": 114,
+    "test": 40,
+    "train": 74
+  },
+  "tag_tree": {
+    "data/tau2/domains/retail/db.json": {
+      "match": true,
+      "sha256": "413a65160adbdb5fde0ffc0015c49b6d70250b10c18128de169b597af7766765"
+    },
+    "data/tau2/domains/retail/policy.md": {
+      "match": true,
+      "sha256": "2c9652afbce57d6e087768d37cda64d31c53d50b3e3225cfdb791bac66466467"
+    },
+    "data/tau2/domains/retail/split_tasks.json": {
+      "match": true,
+      "sha256": "ed0580ec52575b63fbf76568af42490da6ee7783ecb4aa81af46961291358f20"
+    },
+    "data/tau2/domains/retail/tasks.json": {
+      "match": true,
+      "sha256": "8e03ebce7901bd6218e7a7dc3105faa9324091a68058f7fe61c65262868812e8"
+    },
+    "src/tau2/agent/llm_agent.py": {
+      "match": true,
+      "sha256": "d13412ff502859f0ef0492af0128f1b2666be32640057ba8e076d2602af084d8"
+    },
+    "src/tau2/domains/retail/tools.py": {
+      "match": true,
+      "sha256": "34f4fe9702d36f0dd4697700fbcd63d0cf5386e6eb8e7499aaa336243bad8750"
+    },
+    "src/tau2/evaluator/evaluator_nl_assertions.py": {
+      "match": true,
+      "sha256": "cb6b3758cdceb02a726732b4ee1af618affcc08f8ab84b44f060146b8f3ad90a"
+    },
+    "src/tau2/runner/batch.py": {
+      "match": false,
+      "sha256": "649a73d5cd4b373abfaca2bacfcc97693a43da4ef1dbb6b9098f673c7a0161db"
+    }
+  },
+  "test_seen_during_development": true
+}

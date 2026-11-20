@@ -1,0 +1,2827 @@
+{
+  "n": 50,
+  "protocol_sha256": "0bccba875cc30cf237a7ef84aa15f9fc1418b5a9be84c51c14e6d4dbf0e5ccf1",
+  "amendment_sha256": "7f1f3f4cb10cca047ad6f4aeba01219c12a17b4a68f3bb4fdead4a4dc167b4db",
+  "arms": {
+    "native": {
+      "n": 50,
+      "successes": 30.0,
+      "database": 30.0,
+      "communication": 47.0,
+      "triggered": 0,
+      "logical_calls": 823,
+      "logical_tokens": 3919374,
+      "corrected_order": 0
+    },
+    "evidence": {
+      "n": 50,
+      "successes": 30.0,
+      "database": 30.0,
+      "communication": 47.0,
+      "triggered": 0,
+      "logical_calls": 823,
+      "logical_tokens": 3919374,
+      "corrected_order": 50
+    },
+    "neutral": {
+      "n": 50,
+      "successes": 30.0,
+      "database": 30.0,
+      "communication": 47.0,
+      "triggered": 0,
+      "logical_calls": 823,
+      "logical_tokens": 3919374,
+      "corrected_order": 50
+    }
+  },
+  "evidence_vs_native": {
+    "paired": 50,
+    "wins": [],
+    "losses": [],
+    "ties": 50,
+    "descriptive_two_sided_sign_p": 1
+  },
+  "evidence_vs_neutral": {
+    "paired": 50,
+    "wins": [],
+    "losses": [],
+    "ties": 50,
+    "descriptive_two_sided_sign_p": 1
+  },
+  "physical_usage": {
+    "calls": 823,
+    "tokens": 3919374
+  },
+  "roles": {
+    "judge": 50,
+    "agent": 465,
+    "user": 308
+  },
+  "usage_details": {
+    "prompt_tokens": 3830353,
+    "completion_tokens": 89021,
+    "prompt_cache_hit_tokens": 3370620,
+    "prompt_cache_miss_tokens": 459733
+  },
+  "statuses": {
+    "COMPLETE": 823
+  },
+  "models": {
+    "deepseek-flash": 823
+  },
+  "actual_cost_cny": null,
+  "per_task": [
+    {
+      "task": "0",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 11,
+          "tokens": 31964,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8b1e1b063ec32b5a8fb6a21954c11419f6a67dac99f1a5d6cf579e46fee3877d"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 11,
+          "tokens": 31964,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8b1e1b063ec32b5a8fb6a21954c11419f6a67dac99f1a5d6cf579e46fee3877d"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 11,
+          "tokens": 31964,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8b1e1b063ec32b5a8fb6a21954c11419f6a67dac99f1a5d6cf579e46fee3877d"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 12
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 12
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 12
+        }
+      }
+    },
+    {
+      "task": "1",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 51437,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "bfa37b864f9c8ccb03af147b7eef9205a67a0095c95e2f49e94f7df1301487f2"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 51437,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "bfa37b864f9c8ccb03af147b7eef9205a67a0095c95e2f49e94f7df1301487f2"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 51437,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "bfa37b864f9c8ccb03af147b7eef9205a67a0095c95e2f49e94f7df1301487f2"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 20
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        }
+      }
+    },
+    {
+      "task": "2",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 27,
+          "tokens": 110590,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "c43b9736e6e528d6abc65526b5f362767aa3cb01089cba5231d2e2f5a51b8d63"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 27,
+          "tokens": 110590,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "c43b9736e6e528d6abc65526b5f362767aa3cb01089cba5231d2e2f5a51b8d63"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 27,
+          "tokens": 110590,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "c43b9736e6e528d6abc65526b5f362767aa3cb01089cba5231d2e2f5a51b8d63"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 31
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 31
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 31
+        }
+      }
+    },
+    {
+      "task": "3",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 11,
+          "tokens": 38596,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6890b31d32f5e033f1de57b9682b3b285772017a99df95d22a6a4ef64c058a37"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 11,
+          "tokens": 38596,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6890b31d32f5e033f1de57b9682b3b285772017a99df95d22a6a4ef64c058a37"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 11,
+          "tokens": 38596,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6890b31d32f5e033f1de57b9682b3b285772017a99df95d22a6a4ef64c058a37"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 15
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 15
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 15
+        }
+      }
+    },
+    {
+      "task": "4",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 53508,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "cb533a8681924142adaf421389343752b2c1181f72e43a339c2b24c013c3f772"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 53508,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "cb533a8681924142adaf421389343752b2c1181f72e43a339c2b24c013c3f772"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 53508,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "cb533a8681924142adaf421389343752b2c1181f72e43a339c2b24c013c3f772"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 20
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        }
+      }
+    },
+    {
+      "task": "5",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 59536,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "ca013f9ffde964da565c7d4a0609ec025d647bfc306b0d513c02d7c5572fae22"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 59536,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "ca013f9ffde964da565c7d4a0609ec025d647bfc306b0d513c02d7c5572fae22"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 59536,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "ca013f9ffde964da565c7d4a0609ec025d647bfc306b0d513c02d7c5572fae22"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 21
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 21
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 21
+        }
+      }
+    },
+    {
+      "task": "6",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 62670,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "a3a5a9793dfc721ee0bdb83b55170d1b1d1c58eeb785d297616a4c0051e0062f"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 62670,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "a3a5a9793dfc721ee0bdb83b55170d1b1d1c58eeb785d297616a4c0051e0062f"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 62670,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "a3a5a9793dfc721ee0bdb83b55170d1b1d1c58eeb785d297616a4c0051e0062f"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 18
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        }
+      }
+    },
+    {
+      "task": "7",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 20,
+          "tokens": 108511,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "f4b4b55efabda8e6777c209b939e187e2dfc45f9d7e581e4280d96ed10da8bd4"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 20,
+          "tokens": 108511,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "f4b4b55efabda8e6777c209b939e187e2dfc45f9d7e581e4280d96ed10da8bd4"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 20,
+          "tokens": 108511,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "f4b4b55efabda8e6777c209b939e187e2dfc45f9d7e581e4280d96ed10da8bd4"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 31
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 31
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 31
+        }
+      }
+    },
+    {
+      "task": "8",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 63735,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4d7dbf24b3005dffc72592d026409cce201b9944e150a018e295fa245c287b35"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 63735,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4d7dbf24b3005dffc72592d026409cce201b9944e150a018e295fa245c287b35"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 63735,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4d7dbf24b3005dffc72592d026409cce201b9944e150a018e295fa245c287b35"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 22
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        }
+      }
+    },
+    {
+      "task": "9",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 20,
+          "tokens": 117619,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "9d25a2a0adb857eced5fe338c61c682d35b2b982c4e3d96089378002c103692e"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 20,
+          "tokens": 117619,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "9d25a2a0adb857eced5fe338c61c682d35b2b982c4e3d96089378002c103692e"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 20,
+          "tokens": 117619,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "9d25a2a0adb857eced5fe338c61c682d35b2b982c4e3d96089378002c103692e"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 31
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 31
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 31
+        }
+      }
+    },
+    {
+      "task": "10",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 108575,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "fac35d21f33c57144ad2f1ce7d7c7efb8a392f4f289e37a5d7e33dae45c29beb"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 108575,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "fac35d21f33c57144ad2f1ce7d7c7efb8a392f4f289e37a5d7e33dae45c29beb"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 108575,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "fac35d21f33c57144ad2f1ce7d7c7efb8a392f4f289e37a5d7e33dae45c29beb"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 32
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 32
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 32
+        }
+      }
+    },
+    {
+      "task": "11",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 19,
+          "tokens": 94897,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d7883a153b9280b5de6510c6dca40dfee27fd967e5492fcfabdf64065f96ab06"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 19,
+          "tokens": 94897,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d7883a153b9280b5de6510c6dca40dfee27fd967e5492fcfabdf64065f96ab06"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 19,
+          "tokens": 94897,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d7883a153b9280b5de6510c6dca40dfee27fd967e5492fcfabdf64065f96ab06"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 27
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 27
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 27
+        }
+      }
+    },
+    {
+      "task": "12",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 65044,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "bed0e6954ff37a51b63f6e61473fd493d6b8dbbe81b291fcae7bbb94ea988287"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 65044,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "bed0e6954ff37a51b63f6e61473fd493d6b8dbbe81b291fcae7bbb94ea988287"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 65044,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "bed0e6954ff37a51b63f6e61473fd493d6b8dbbe81b291fcae7bbb94ea988287"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 22
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        }
+      }
+    },
+    {
+      "task": "13",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 37423,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "b48f320feb6c51e0a55da8acb7c17b3bb945a7a5478087656145ddfa936a395f"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 37423,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "b48f320feb6c51e0a55da8acb7c17b3bb945a7a5478087656145ddfa936a395f"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 37423,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "b48f320feb6c51e0a55da8acb7c17b3bb945a7a5478087656145ddfa936a395f"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 14
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 14
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 14
+        }
+      }
+    },
+    {
+      "task": "14",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 20,
+          "tokens": 121680,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "300cd36c5a0287c9f53f02babdcb1aa5aa72a70961f8739cf302f58351f52442"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 20,
+          "tokens": 121680,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "300cd36c5a0287c9f53f02babdcb1aa5aa72a70961f8739cf302f58351f52442"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 0.0,
+          "calls": 20,
+          "tokens": 121680,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "300cd36c5a0287c9f53f02babdcb1aa5aa72a70961f8739cf302f58351f52442"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 33
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 33
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 33
+        }
+      }
+    },
+    {
+      "task": "15",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 74223,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "615fe7487b16646ccd12be9870f52728a4524bda8f93351541b6a3c7ebb26c53"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 74223,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "615fe7487b16646ccd12be9870f52728a4524bda8f93351541b6a3c7ebb26c53"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 74223,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "615fe7487b16646ccd12be9870f52728a4524bda8f93351541b6a3c7ebb26c53"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 22
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        }
+      }
+    },
+    {
+      "task": "16",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 56367,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d5f7d197497cca43114034322c1aac3e362bd7759736833bcacc6564c61aa881"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 56367,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d5f7d197497cca43114034322c1aac3e362bd7759736833bcacc6564c61aa881"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 56367,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d5f7d197497cca43114034322c1aac3e362bd7759736833bcacc6564c61aa881"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 18
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        }
+      }
+    },
+    {
+      "task": "17",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 83887,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4e49fce91756008e22702c8334550acb31c3a7998ab62c5f3f582e06cc7f4cdd"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 83887,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4e49fce91756008e22702c8334550acb31c3a7998ab62c5f3f582e06cc7f4cdd"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 83887,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4e49fce91756008e22702c8334550acb31c3a7998ab62c5f3f582e06cc7f4cdd"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 26
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 26
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 26
+        }
+      }
+    },
+    {
+      "task": "18",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 23,
+          "tokens": 226331,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1975869030f6ab699f0f87062f2df841130a6e991288c69a845d3a971f898e0b"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 23,
+          "tokens": 226331,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1975869030f6ab699f0f87062f2df841130a6e991288c69a845d3a971f898e0b"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 23,
+          "tokens": 226331,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1975869030f6ab699f0f87062f2df841130a6e991288c69a845d3a971f898e0b"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 54
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 54
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 54
+        }
+      }
+    },
+    {
+      "task": "19",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 68244,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "12c8fa2ab7955b32e9d3264ed3721996b3ceef3ea1916f216c490698ccc4198c"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 68244,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "12c8fa2ab7955b32e9d3264ed3721996b3ceef3ea1916f216c490698ccc4198c"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 68244,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "12c8fa2ab7955b32e9d3264ed3721996b3ceef3ea1916f216c490698ccc4198c"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 24
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 24
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 24
+        }
+      }
+    },
+    {
+      "task": "20",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 142463,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "e50a95c4a61477d9eac5b5d57c6de376bdb3182efb1c751127379ff230e44e3b"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 142463,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "e50a95c4a61477d9eac5b5d57c6de376bdb3182efb1c751127379ff230e44e3b"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 142463,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "e50a95c4a61477d9eac5b5d57c6de376bdb3182efb1c751127379ff230e44e3b"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 34
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 34
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 34
+        }
+      }
+    },
+    {
+      "task": "21",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 26,
+          "tokens": 177451,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "a8f1b1821ec861761bfa07813d3e3954230c6179497f7fb45a9b9862efc0a6e7"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 26,
+          "tokens": 177451,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "a8f1b1821ec861761bfa07813d3e3954230c6179497f7fb45a9b9862efc0a6e7"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 26,
+          "tokens": 177451,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "a8f1b1821ec861761bfa07813d3e3954230c6179497f7fb45a9b9862efc0a6e7"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 41
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 41
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 41
+        }
+      }
+    },
+    {
+      "task": "22",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 91960,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8806018aa26259cc944f09961d735c7b263fc1b65c671bf510c8f07ef9c970f2"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 91960,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8806018aa26259cc944f09961d735c7b263fc1b65c671bf510c8f07ef9c970f2"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 91960,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8806018aa26259cc944f09961d735c7b263fc1b65c671bf510c8f07ef9c970f2"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 28
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 28
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 28
+        }
+      }
+    },
+    {
+      "task": "23",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 93943,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "c04f907f28d14f7d3eb63aaeb10ebe857fc99fc3880d7e3ef3f641d34326ffe1"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 93943,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "c04f907f28d14f7d3eb63aaeb10ebe857fc99fc3880d7e3ef3f641d34326ffe1"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 93943,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "c04f907f28d14f7d3eb63aaeb10ebe857fc99fc3880d7e3ef3f641d34326ffe1"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 27
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 27
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 27
+        }
+      }
+    },
+    {
+      "task": "24",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 81717,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "491e7dfd2cce932cf49e720a10b50378a2194e7210eefc3219012a06df53578f"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 81717,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "491e7dfd2cce932cf49e720a10b50378a2194e7210eefc3219012a06df53578f"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 81717,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "491e7dfd2cce932cf49e720a10b50378a2194e7210eefc3219012a06df53578f"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 32
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 32
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 32
+        }
+      }
+    },
+    {
+      "task": "25",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 81133,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "fb7a9bb120832e4ca81ebe0b900e5adc5b7314001a77374cba37178ff799cfe8"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 81133,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "fb7a9bb120832e4ca81ebe0b900e5adc5b7314001a77374cba37178ff799cfe8"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 81133,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "fb7a9bb120832e4ca81ebe0b900e5adc5b7314001a77374cba37178ff799cfe8"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 25
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 25
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 25
+        }
+      }
+    },
+    {
+      "task": "26",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 44059,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "0b66ccc265932c2ec10381287e37d4f5ddb56c4769e3c305dee8b912192218ad"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 44059,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "0b66ccc265932c2ec10381287e37d4f5ddb56c4769e3c305dee8b912192218ad"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 44059,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "0b66ccc265932c2ec10381287e37d4f5ddb56c4769e3c305dee8b912192218ad"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 17
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 17
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 17
+        }
+      }
+    },
+    {
+      "task": "27",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 28,
+          "tokens": 210067,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4830a1692c7c3fd9e03a4df566d4583ea3defb035b443f71980ca53b9c69ee7f"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 28,
+          "tokens": 210067,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4830a1692c7c3fd9e03a4df566d4583ea3defb035b443f71980ca53b9c69ee7f"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 28,
+          "tokens": 210067,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "4830a1692c7c3fd9e03a4df566d4583ea3defb035b443f71980ca53b9c69ee7f"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 46
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 46
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 46
+        }
+      }
+    },
+    {
+      "task": "28",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 43934,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "480f22e990f65f71b862c530056575eba7d4400cbb62fe9913e9e9f7b559002b"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 43934,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "480f22e990f65f71b862c530056575eba7d4400cbb62fe9913e9e9f7b559002b"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 43934,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "480f22e990f65f71b862c530056575eba7d4400cbb62fe9913e9e9f7b559002b"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 16
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 16
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 16
+        }
+      }
+    },
+    {
+      "task": "29",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 71939,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "76572d298f72fcaa7f2c8d9b87c33ae2645ccfea9e036dd83c4e38e3fbd74b42"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 71939,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "76572d298f72fcaa7f2c8d9b87c33ae2645ccfea9e036dd83c4e38e3fbd74b42"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 71939,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "76572d298f72fcaa7f2c8d9b87c33ae2645ccfea9e036dd83c4e38e3fbd74b42"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 22
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        }
+      }
+    },
+    {
+      "task": "30",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 53694,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "94d78de988ac8868f54715604e753fb31633be63e333b9757058bf3ec0707378"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 53694,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "94d78de988ac8868f54715604e753fb31633be63e333b9757058bf3ec0707378"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 53694,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "94d78de988ac8868f54715604e753fb31633be63e333b9757058bf3ec0707378"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 18
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        }
+      }
+    },
+    {
+      "task": "31",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 39742,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "9afa9764abb3b88b67b2ea8bc344e05f8638dd1d739998f019634377c9fe6261"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 39742,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "9afa9764abb3b88b67b2ea8bc344e05f8638dd1d739998f019634377c9fe6261"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 39742,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "9afa9764abb3b88b67b2ea8bc344e05f8638dd1d739998f019634377c9fe6261"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 16
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 16
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 16
+        }
+      }
+    },
+    {
+      "task": "32",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 51013,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "59be09bcff3a5e83a2741d11dbb23f2112934bf6ec9d291c7fb0dcb601d5516d"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 51013,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "59be09bcff3a5e83a2741d11dbb23f2112934bf6ec9d291c7fb0dcb601d5516d"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 51013,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "59be09bcff3a5e83a2741d11dbb23f2112934bf6ec9d291c7fb0dcb601d5516d"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 19
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 19
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 19
+        }
+      }
+    },
+    {
+      "task": "33",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 105079,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d0af2a42272d1bb92cfb3513f3739e97ed4a5fc3b3444e1f705b00b7a35c82e9"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 105079,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d0af2a42272d1bb92cfb3513f3739e97ed4a5fc3b3444e1f705b00b7a35c82e9"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 105079,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "d0af2a42272d1bb92cfb3513f3739e97ed4a5fc3b3444e1f705b00b7a35c82e9"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 29
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 29
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 29
+        }
+      }
+    },
+    {
+      "task": "34",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 20,
+          "tokens": 88104,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6f63d6c43224fd16fc14da5109eab512329eb1fa943fc167bc1ed096df15305d"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 20,
+          "tokens": 88104,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6f63d6c43224fd16fc14da5109eab512329eb1fa943fc167bc1ed096df15305d"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 20,
+          "tokens": 88104,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6f63d6c43224fd16fc14da5109eab512329eb1fa943fc167bc1ed096df15305d"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 25
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 25
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 25
+        }
+      }
+    },
+    {
+      "task": "35",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 107666,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "e13d022d2b7cc69c44a730582e63cbca20ec9bab860ca281f996c2aa9616f4cc"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 107666,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "e13d022d2b7cc69c44a730582e63cbca20ec9bab860ca281f996c2aa9616f4cc"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 22,
+          "tokens": 107666,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "e13d022d2b7cc69c44a730582e63cbca20ec9bab860ca281f996c2aa9616f4cc"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 30
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 30
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 30
+        }
+      }
+    },
+    {
+      "task": "36",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 9,
+          "tokens": 25088,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6f91a831fea3a8ed2f692762c3fff656932a4c13d78eaf298ad15ce008099d00"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 9,
+          "tokens": 25088,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6f91a831fea3a8ed2f692762c3fff656932a4c13d78eaf298ad15ce008099d00"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 9,
+          "tokens": 25088,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "6f91a831fea3a8ed2f692762c3fff656932a4c13d78eaf298ad15ce008099d00"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 10
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 10
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 10
+        }
+      }
+    },
+    {
+      "task": "37",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 83406,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "b42b429dd768534c356dba5aeaefd7cb48ad799f14d16b6bde712dd12e911033"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 83406,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "b42b429dd768534c356dba5aeaefd7cb48ad799f14d16b6bde712dd12e911033"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 18,
+          "tokens": 83406,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "b42b429dd768534c356dba5aeaefd7cb48ad799f14d16b6bde712dd12e911033"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 27
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 27
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 27
+        }
+      }
+    },
+    {
+      "task": "38",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 62880,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8ac6a0a832c8fa161ae21847d13aa98074946321f90345c66efca6313538fd32"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 62880,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8ac6a0a832c8fa161ae21847d13aa98074946321f90345c66efca6313538fd32"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 62880,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "8ac6a0a832c8fa161ae21847d13aa98074946321f90345c66efca6313538fd32"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 25
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 25
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 25
+        }
+      }
+    },
+    {
+      "task": "39",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 59887,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "7cb5209400628c00f14b3cfe6ba3bcbaaabc38802ab965e0704cd8823a8c459e"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 59887,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "7cb5209400628c00f14b3cfe6ba3bcbaaabc38802ab965e0704cd8823a8c459e"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 59887,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "7cb5209400628c00f14b3cfe6ba3bcbaaabc38802ab965e0704cd8823a8c459e"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 23
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 23
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 23
+        }
+      }
+    },
+    {
+      "task": "40",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 35914,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "217361875979dad5477898b385e18608f42ef52bed78908aac276386db487bc3"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 35914,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "217361875979dad5477898b385e18608f42ef52bed78908aac276386db487bc3"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 12,
+          "tokens": 35914,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "217361875979dad5477898b385e18608f42ef52bed78908aac276386db487bc3"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 14
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 14
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 14
+        }
+      }
+    },
+    {
+      "task": "41",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 55207,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "5f4bd3737281ab2daa2e819d655bb68f6cacf2ea2e236e8379a5fbdd88fa2c69"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 55207,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "5f4bd3737281ab2daa2e819d655bb68f6cacf2ea2e236e8379a5fbdd88fa2c69"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 13,
+          "tokens": 55207,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "5f4bd3737281ab2daa2e819d655bb68f6cacf2ea2e236e8379a5fbdd88fa2c69"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 22
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 22
+        }
+      }
+    },
+    {
+      "task": "42",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 70571,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1fb9088a06f3b8bec1f7fde469761ae4a717bc7a9fbc179c039339b09f2fda19"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 70571,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1fb9088a06f3b8bec1f7fde469761ae4a717bc7a9fbc179c039339b09f2fda19"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 70571,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1fb9088a06f3b8bec1f7fde469761ae4a717bc7a9fbc179c039339b09f2fda19"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 24
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 24
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 24
+        }
+      }
+    },
+    {
+      "task": "43",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 89732,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "29f8dccd1710e1b10250ac7eebbca33a3ea2e07f83dadf8baf6485e387af4c34"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 89732,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "29f8dccd1710e1b10250ac7eebbca33a3ea2e07f83dadf8baf6485e387af4c34"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 89732,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "29f8dccd1710e1b10250ac7eebbca33a3ea2e07f83dadf8baf6485e387af4c34"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 29
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 29
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 29
+        }
+      }
+    },
+    {
+      "task": "44",
+      "arms": {
+        "native": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 64621,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1c9197d6c335e5405877c39dc6bee21a4237957b7f9c7696068f6ca6a71cf158"
+        },
+        "evidence": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 64621,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1c9197d6c335e5405877c39dc6bee21a4237957b7f9c7696068f6ca6a71cf158"
+        },
+        "neutral": {
+          "reward": 0.0,
+          "db": 0.0,
+          "communication": 1.0,
+          "calls": 14,
+          "tokens": 64621,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "1c9197d6c335e5405877c39dc6bee21a4237957b7f9c7696068f6ca6a71cf158"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 32
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 32
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 32
+        }
+      }
+    },
+    {
+      "task": "45",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 60167,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "3de29bf957be63c1dee8fd5a127e7d49eeb7169b3e6dc0bb893d83c7a4a36e60"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 60167,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "3de29bf957be63c1dee8fd5a127e7d49eeb7169b3e6dc0bb893d83c7a4a36e60"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 17,
+          "tokens": 60167,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "3de29bf957be63c1dee8fd5a127e7d49eeb7169b3e6dc0bb893d83c7a4a36e60"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 19
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 19
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 19
+        }
+      }
+    },
+    {
+      "task": "46",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 9,
+          "tokens": 23732,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "586183b72218cbdf3804ed73e816714d07705c44b02823735606334fd342e2f9"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 9,
+          "tokens": 23732,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "586183b72218cbdf3804ed73e816714d07705c44b02823735606334fd342e2f9"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 9,
+          "tokens": 23732,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "586183b72218cbdf3804ed73e816714d07705c44b02823735606334fd342e2f9"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 10
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 10
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 10
+        }
+      }
+    },
+    {
+      "task": "47",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 60163,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "363a3fee8cb3ff8b8c00c5208bacf2755e518c9988be5d59edf6f971bdd854a5"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 60163,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "363a3fee8cb3ff8b8c00c5208bacf2755e518c9988be5d59edf6f971bdd854a5"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 19,
+          "tokens": 60163,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "363a3fee8cb3ff8b8c00c5208bacf2755e518c9988be5d59edf6f971bdd854a5"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 20
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        }
+      }
+    },
+    {
+      "task": "48",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 58004,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "dc6bbd09824d72e9805f0eca895ae771a51f12aa8394f4d6e35f4612d4821e4a"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 58004,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "dc6bbd09824d72e9805f0eca895ae771a51f12aa8394f4d6e35f4612d4821e4a"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 16,
+          "tokens": 58004,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "dc6bbd09824d72e9805f0eca895ae771a51f12aa8394f4d6e35f4612d4821e4a"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 20
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 20
+        }
+      }
+    },
+    {
+      "task": "49",
+      "arms": {
+        "native": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 51201,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "ac9b2a3bf0c8221f577a2eb0f600244189efb38782f90ee2211fa145cf7640db"
+        },
+        "evidence": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 51201,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "ac9b2a3bf0c8221f577a2eb0f600244189efb38782f90ee2211fa145cf7640db"
+        },
+        "neutral": {
+          "reward": 1.0,
+          "db": 1.0,
+          "communication": 1.0,
+          "calls": 15,
+          "tokens": 51201,
+          "termination": "user_stop",
+          "activated": false,
+          "reasons": [],
+          "distinct_conversation": "ac9b2a3bf0c8221f577a2eb0f600244189efb38782f90ee2211fa145cf7640db"
+        }
+      },
+      "order_proof": {
+        "native": {
+          "original_tool_order_valid": true,
+          "original_order_equal": true,
+          "messages": 18
+        },
+        "evidence": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        },
+        "neutral": {
+          "original_tool_order_valid": false,
+          "original_order_equal": false,
+          "messages": 18
+        }
+      }
+    }
+  ],
+  "all_model_inputs_reproduced": true,
+  "scope": "One fresh paired trial per public Airline task on native v0.1.2; coupled provider returns until divergence."
+}

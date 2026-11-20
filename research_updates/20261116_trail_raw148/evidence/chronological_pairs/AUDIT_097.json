@@ -1,0 +1,2385 @@
+{
+  "passed": true,
+  "complete": false,
+  "own_chronological_chains": true,
+  "paths": 194,
+  "protocol_sha256": "5de33349f7d1b055470b4fe88b20f8ea4e3e94cd5408fdfc23253fae0590727c",
+  "pairs_sha256": "c8453d5fcb21696e7976ac8486f90e1b5d5486f04968a6fc5da4c0b8ca75bfd1",
+  "summary_sha256": "8667a1375e8e526c46288c54c119bbc647537ce4c3fde0e0af1d91cd9a33751a",
+  "summary": {
+    "scheduled_pairs": 114,
+    "completed_pairs": 97,
+    "remaining_pairs": 17,
+    "error": null,
+    "arms": {
+      "full_learning": {
+        "n": 114,
+        "scored": 97,
+        "successes": 97,
+        "logical_calls": 2786,
+        "logical_tokens": 17470984,
+        "policy_updates": 3,
+        "before_differs_from_old": 28,
+        "all_prefix_reused": 97
+      },
+      "frozen_learning": {
+        "n": 114,
+        "scored": 97,
+        "successes": 97,
+        "logical_calls": 2793,
+        "logical_tokens": 17576386,
+        "policy_updates": 0,
+        "before_differs_from_old": 96,
+        "all_prefix_reused": 88
+      }
+    },
+    "learning_pair": {
+      "wins": [],
+      "losses": [],
+      "ties": 97
+    },
+    "original_pair": {
+      "wins": [
+        "task_d9c7ca300a94fcf5"
+      ],
+      "losses": [],
+      "ties": 96
+    },
+    "new_calls": 268,
+    "new_tokens": 1777309,
+    "unknown_reserved_tokens": 0,
+    "chronological_own_state": true,
+    "independently_sampled": false,
+    "actual_cost_cny": null
+  },
+  "per_case": [
+    {
+      "index": 0,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "7dadbed1cb22979290b3681e1b57bec1e0fafcb43c88a962d56527d8b66307b3",
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 0,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "7f79399ba0e723f8dbfad49fc8e8c94a312bfb201592417728333775c38da2cc",
+      "calls": 18,
+      "tokens": 102247,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "7095c75ae8bb4179629eadb19771afe87c590fc925ba21ab84ee935cd418306a",
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 1,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "2eeedfda9c2096f2047068a02e00e0173e371cb247e307208f9bae58709980d2",
+      "calls": 17,
+      "tokens": 99542,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 2,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "848f35b00232934d070d18b20cd5b41e9a9ad86da0680836131afc60a8c2bfce",
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 2,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "cc90cf3339e38fe1a81cbd2c2b3284a96b13f72c573615a523445c4524138669",
+      "calls": 19,
+      "tokens": 114451,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "375362710315c9c3b41286bdbddf19ba282ae8276836d6738018dddf42e26ce6",
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 3,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8b9fb62c41433033d89ac1504f4e9bfab2e0ef7af6e3224513f4f3ff9ef9c708",
+      "calls": 19,
+      "tokens": 114138,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 4,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "cf517d5e0b898d8412fa252430bf3cf3fa8d09af574f2c99287b210a63e9e3cf",
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 4,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "ba21dcacfe4f9006c1db971326fac1fd9117efa2e762d16b5690570c8b981a9a",
+      "calls": 18,
+      "tokens": 105216,
+      "roles": {
+        "user": 11,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "4d3f02cee02f519770cfa72a1d8f7921b37d24deadd80a87978d9921700098dc",
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 5,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "50be11c80d204edc7f5c6f4963bd8419e187322d062b0a6231704e123e0eadbd",
+      "calls": 19,
+      "tokens": 114075,
+      "roles": {
+        "user": 12,
+        "agent": 7
+      }
+    },
+    {
+      "index": 6,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "50a6d02d0eef4237e1dadf72f4add830f3f4c4b99f17801e05d66d219b57f143",
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 6,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "233bdcd37f940b836b0de2994488285af81db74df9c6207ee7f16b79a7339f1c",
+      "calls": 19,
+      "tokens": 116085,
+      "roles": {
+        "user": 11,
+        "agent": 8
+      }
+    },
+    {
+      "index": 7,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "dac16e4fc320001b4691fcd2404e53853fa6894844901cb8df197b3c237073f4",
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 7,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "04ab8f42bc3caaa3f38721df1ce86d89833456937884c88e9c02e0f73d9ba435",
+      "calls": 22,
+      "tokens": 132165,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 8,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "05881e5903a684b616315429e7a52d862a17cebbc2e23e15b64e680b0588c32a",
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 8,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "ca7896c7cb7ced62022e412ed58a1adae7774a07acca3cfe6d1d67add7f139d3",
+      "calls": 24,
+      "tokens": 147423,
+      "roles": {
+        "user": 14,
+        "agent": 10
+      }
+    },
+    {
+      "index": 9,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "97fad6c93a71b2b1e938ad3470af102c7e5b53ab40df2518188dbc2683f21cb0",
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 9,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "9fa504b8fc734a827dab54e5a5915dc6e3caec0a573a152394c5623d32ecae17",
+      "calls": 20,
+      "tokens": 120355,
+      "roles": {
+        "user": 12,
+        "agent": 8
+      }
+    },
+    {
+      "index": 10,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "c85dc285fd68d2cfd4339b3f99eed5bcc23359fe9603fad3563f19a2d8ecc439",
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 10,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "367de466a3861941b8718650e0301aa4b59b5397048218f855643e7f30b58644",
+      "calls": 26,
+      "tokens": 161353,
+      "roles": {
+        "user": 15,
+        "agent": 11
+      }
+    },
+    {
+      "index": 11,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "33941b7755de3f6fd3148980da9e474e3469149bb07710980783b7c1b565ecb1",
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 11,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "3745dfc4d84f493257429fc178a95f0e7fb36363daef453fe5a115253262fb1a",
+      "calls": 22,
+      "tokens": 131727,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 12,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "b04b94dce14479aa2afd3ad1f5dd42d17096081e7fafa709387812aad0980db3",
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 12,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "2ee0928da95c9e1ebb835d612849ceb1918ee805d1511527d0d77728824cf5ef",
+      "calls": 22,
+      "tokens": 128388,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 13,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "2935c91cd2a042b954d505a6b827914ba2d26431f4781b28002057a716a3b150",
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 13,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "3da13f32af01c59688acb997ecf70809d4f090785d6edf8ea2637b3f8c6f083f",
+      "calls": 31,
+      "tokens": 188919,
+      "roles": {
+        "user": 20,
+        "agent": 11
+      }
+    },
+    {
+      "index": 14,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "b086ea7d019ae1d2e2a48d569261b94a4b0eea3b57120ddc7bbac9f5e81ec67a",
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 14,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "3c1fc2dc7b316e8cfac2339fa9bdf813faecbe38654b9aa85779cab39ac934f7",
+      "calls": 20,
+      "tokens": 117854,
+      "roles": {
+        "user": 13,
+        "agent": 7
+      }
+    },
+    {
+      "index": 15,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d7820384f1e043b6163b29c80f3a923f5c8b6cfd386a3c7408bb8602951936fd",
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 15,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "1a7b831f7a489ed691fa4866c4eb9ed8309466fbb23e609eae3844e50080d4ae",
+      "calls": 25,
+      "tokens": 152032,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 16,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "7d73c8d09c9388c6415141dfdbecec6fa896d8c2de1d25989626689bb4bbf9c5",
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 16,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "7612a8862178f14ebd0152f7d62de53f5756c0a216c0b0f0bca7e81a4d75e905",
+      "calls": 22,
+      "tokens": 126526,
+      "roles": {
+        "user": 14,
+        "agent": 8
+      }
+    },
+    {
+      "index": 17,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d6cd7f7dd36493434c60af743f21f630a38e315cce7783aca05533d9cb8450bb",
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 17,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "07acc80e7cfa1dcfecb0033a0264dfd06056d8464e3bd57ccb11ff28a72f52a4",
+      "calls": 25,
+      "tokens": 152303,
+      "roles": {
+        "user": 15,
+        "agent": 10
+      }
+    },
+    {
+      "index": 18,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1291701395aee39488328cf1fc246a6cb44acfb848ec086d1b02ee977645843c",
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 18,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "fa60c34e762271b65e04366d519641da3fcc59bb975ed365b6f5bc43f8d1ca32",
+      "calls": 31,
+      "tokens": 189054,
+      "roles": {
+        "user": 19,
+        "agent": 12
+      }
+    },
+    {
+      "index": 19,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "09d928199c27693f7bca9f46836f4e4d2965be5859f5259f09248b1b976629a7",
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 19,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "d1d80c0cf284063b6cd667993be30724f42894964f46b07c3e8c88d3a301a4e4",
+      "calls": 23,
+      "tokens": 134195,
+      "roles": {
+        "user": 15,
+        "agent": 8
+      }
+    },
+    {
+      "index": 20,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "412d013950b8adf26561b07a145f92dc8f099dd2094ad0509255694fb134a54c",
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 20,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "d57bf8b059e1b996ed5c59b7a4834cbcd56fb310940715f574fdc349f4e60466",
+      "calls": 29,
+      "tokens": 181577,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 21,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "a2d3ef16b4bba91e6906e4b99ab248b146bb08882058161923f619851dc8bc16",
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 21,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "f3b889b86cbe7724bda982fe943ee8c2433bf48dffce78b7ea505682e2c1c685",
+      "calls": 25,
+      "tokens": 152876,
+      "roles": {
+        "user": 16,
+        "agent": 9
+      }
+    },
+    {
+      "index": 22,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1e66a5fb7fd4b3a07e82bfb24c8062cf684b648d6b76c283233b8d843087fb84",
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 22,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "c0dca327d50fe3deb3725ad093e3b8ea81a5eb6be5257f10acb606c524b21fe8",
+      "calls": 29,
+      "tokens": 179011,
+      "roles": {
+        "user": 17,
+        "agent": 12
+      }
+    },
+    {
+      "index": 23,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "ae539362aebf787762197bd25b9270a1c739f303244aa6d139db059488e56444",
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 23,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "53f9fb5826d5d3463c425bdeb8b820adf4016690486cd9fc43b7b299d13b0ef4",
+      "calls": 22,
+      "tokens": 135902,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 24,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "ec3f2cb541c86bae6643c0280cd8499ca538d87b46e0a3e31fb2c7a26d850d76",
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 24,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "629e215c5bc857e73e73ac7e420a861b89df9d4e45335417c96eb1fce191ee58",
+      "calls": 35,
+      "tokens": 217018,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 25,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d4556fa1ce1283142fc89533e5a2dcd9e15fcaa96c69f6dae357d19d709e73da",
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 25,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "f5b8cb1c88fe16b7ef1b7d190cb1d951495cb4856c6ae1fcd9b9ba0c0d2ca190",
+      "calls": 41,
+      "tokens": 267729,
+      "roles": {
+        "user": 25,
+        "agent": 16
+      }
+    },
+    {
+      "index": 26,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "38cf739faf268c5de736c099943f441de677119d08d1b75c953521a045486874",
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 26,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "bef903c95a8c4c973961b65c490ae001cea303944d2dd973b20ab8f441a304b9",
+      "calls": 30,
+      "tokens": 186446,
+      "roles": {
+        "user": 19,
+        "agent": 11
+      }
+    },
+    {
+      "index": 27,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "7e2f3ca1dd80b4448753bd8447b0995828be456069a29271c5a63e4beca03684",
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 27,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "f7f76d8e82ab31ad6fe5cc4a46b1c4b1ca4bdc0929eaf159c9cdc9b74db13d7e",
+      "calls": 34,
+      "tokens": 212234,
+      "roles": {
+        "user": 21,
+        "agent": 13
+      }
+    },
+    {
+      "index": 28,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "8f8cc665d74e092b470d562fe0a1d88f6a2ac90ae6422d1c9bb68663045b6aa4",
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 28,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "0aa7dd76a4e5d8dfed4b374aafd10b6414d330d760bbb6bf358270fbe20acb39",
+      "calls": 33,
+      "tokens": 200661,
+      "roles": {
+        "user": 22,
+        "agent": 11
+      }
+    },
+    {
+      "index": 29,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "b71ee321c4fcc718f23a4eb421ee213740c44ac7aebfec91c8116e24f458b040",
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 29,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "b640a64e393943d3f18a6ef62572d297c6f23290d5eab7f32bc849627ea35455",
+      "calls": 49,
+      "tokens": 311898,
+      "roles": {
+        "user": 32,
+        "agent": 17
+      }
+    },
+    {
+      "index": 30,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d367e9c2f987cfda7d8b86bc4b8a9e7f39f8ac307896d764eba0f9e5bdf6ae5b",
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 30,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "bf49c58e71d106feae36a393decdc24f3cf5f6e11c6902d6710c944f4562d764",
+      "calls": 32,
+      "tokens": 199143,
+      "roles": {
+        "user": 19,
+        "agent": 13
+      }
+    },
+    {
+      "index": 31,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "af72c1fa6d03afde2a6715e9118b6bdca4cca1038e19e2a4371f62f2d368f7d3",
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 31,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "43e4750bfb2cf594cd6e26bf5c6d56bcf2ca02c27ed008e58c5126409fb95fe4",
+      "calls": 31,
+      "tokens": 188825,
+      "roles": {
+        "user": 21,
+        "agent": 10
+      }
+    },
+    {
+      "index": 32,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "405c791d6463cbe06b1b92f3212c70af278df55f36e7060851bbc809e1038a24",
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 32,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "89bd98f4aecabd037b828536abd3aaf58a30d4281f4d321e63a66467d746501a",
+      "calls": 35,
+      "tokens": 218394,
+      "roles": {
+        "user": 23,
+        "agent": 12
+      }
+    },
+    {
+      "index": 33,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "4d0ba6ea6242aef5f451e34f55ef2c87b9b241931c4dabb9193a088c7d23e27b",
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 33,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "3b58f78b557fcf6b01782aea0d7259d68d101134934e6e7688a7571f76d465cc",
+      "calls": 26,
+      "tokens": 151852,
+      "roles": {
+        "user": 18,
+        "agent": 8
+      }
+    },
+    {
+      "index": 34,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1eaf5236c5114912fee07b01b0a20688b336d3de6940b64f9ef5885fb91d7b24",
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 34,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "a327ad42ce0effb0a604a7df29346959aba21a691822de2cd8de48d62fb01317",
+      "calls": 42,
+      "tokens": 267360,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 35,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "561337a302ec4765fae5f6e64dfaf35c09b9af45926a772a7cdf42f754fa907d",
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 35,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "f12aa329d1a9db763baac116ae32a0abd4154bd8f95d00e6a48d0d983cd1b46e",
+      "calls": 36,
+      "tokens": 230231,
+      "roles": {
+        "user": 21,
+        "agent": 15
+      }
+    },
+    {
+      "index": 36,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "ad66970b2865623c51361c71af55fcdfb0e87a25ebd12110a1ae79bf9743bb74",
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 36,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "793071a0035080513d50ab0d82228b1cd5dacf3e11911665801c4d3ae1f248d6",
+      "calls": 10,
+      "tokens": 58884,
+      "roles": {
+        "user": 5,
+        "agent": 5
+      }
+    },
+    {
+      "index": 37,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "0e45902e352dc324fccfe98ada20236388fc8eaf0fc6b065a412dc20ca213e71",
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 37,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "c6ee35010331877df81b859de1af34db1a8adfe9cf3365c6220a47f222418c1c",
+      "calls": 17,
+      "tokens": 97928,
+      "roles": {
+        "user": 10,
+        "agent": 7
+      }
+    },
+    {
+      "index": 38,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "2b144a28dde42f4c35d0dfd33138efe40432163646cf7454169c23e10fe0e142",
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 38,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "e7d9d4a729d4bea071868bcf886f41a9cfaa02d1f3e5469feb3a3bbdaf09a55b",
+      "calls": 22,
+      "tokens": 138240,
+      "roles": {
+        "user": 12,
+        "agent": 10
+      }
+    },
+    {
+      "index": 39,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "32b1888bc586748122c7a10c94f5e5b1d745566d7dc6616e6abb4b57be92a703",
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 39,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "43d00cbaa66fe909006d7fb75ab3bab9af50f12484ec9d29c2738d0a92ef8ab8",
+      "calls": 13,
+      "tokens": 76781,
+      "roles": {
+        "user": 7,
+        "agent": 6
+      }
+    },
+    {
+      "index": 40,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "76a8f908ff995dcff237c63fe83d0bb2f3f4717fdadb710edf565e461b785caa",
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 40,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "34be310e06f295f253cda3aac44a9f5d536a67fc2e0c5c68ef57b9e6c7a21445",
+      "calls": 30,
+      "tokens": 218524,
+      "roles": {
+        "user": 14,
+        "agent": 16
+      }
+    },
+    {
+      "index": 41,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "412a2b87edad80418ce101f8e7b2e284920f2609a13d493c152b112579204292",
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 41,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "d7787b2c5df134d60e8c9246406333fde9be0d08f0edef1cf192fdc20969c2ff",
+      "calls": 16,
+      "tokens": 114517,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 42,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "f065983aa82f721ceb90c51ab1d722e7deb521df08ed316c65f3e08463753625",
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 42,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "c66bac28724a81816c6ee7106dda13872cad02a664a061ed0cba45368bf0326b",
+      "calls": 7,
+      "tokens": 42861,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "9b97f3ded9c099114196b2c54ac8dde32854ae7c81a66e116876df902254fb2c",
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 43,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "6edfc4efce7855ad29aeb074acb2e978bd2926f4e7f7881e6ad267aa0045c2d2",
+      "calls": 7,
+      "tokens": 42820,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 44,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "225da2489bd06bbcc38554fc8aef8ec46da804f3b766821c2ed635598d473322",
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 44,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "0847d6f2b80eb56e57c07311e509e85c094e976c343bb9ec455116d83dfce6a9",
+      "calls": 29,
+      "tokens": 176582,
+      "roles": {
+        "user": 18,
+        "agent": 11
+      }
+    },
+    {
+      "index": 45,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "e22910a2599ce580c7cf656d64a5545159b621aad7a90df18a61ea6aff867f93",
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 45,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "ea8f5568c9783ba9fcde3b3b68b34268940c38613402795bf2a64c15acda8a44",
+      "calls": 7,
+      "tokens": 42840,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 46,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "af5029f808fca91aad7c1512137050f6a89ce19b161a50c5f5e3ff5014e7f13d",
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 46,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "e34fc2702bd4e92ed9d1d94f6911d62792db279239d599205c81b9bcde6d98fb",
+      "calls": 21,
+      "tokens": 125342,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 47,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "419930567fd7ac87df0b3fd4e9bf4203d88a372b831de2f4b087033c7eeff009",
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 47,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "9c8e6eead76d89443c56807493441374223497dbf9d6e4f11f53cddf54bf7e4d",
+      "calls": 53,
+      "tokens": 375256,
+      "roles": {
+        "user": 30,
+        "agent": 23
+      }
+    },
+    {
+      "index": 48,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "8953c8a5e33a3112763b7a9fee5a133feb10ab0296e61c8d79003347c07b012f",
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 48,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8699d64f336ebdc6e1d221ba0b36b332381f331ba5fc8896c9d4310d220cc840",
+      "calls": 18,
+      "tokens": 107009,
+      "roles": {
+        "user": 10,
+        "agent": 8
+      }
+    },
+    {
+      "index": 49,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "c3d58c62f4baa3d17dd1818f83653f4269d6b389f56ce79305072da19bd6e9ef",
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 49,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "c123c03e9040862ee063461d8aac3177eccce49257629724502bf5b0ef893485",
+      "calls": 44,
+      "tokens": 296444,
+      "roles": {
+        "user": 25,
+        "agent": 19
+      }
+    },
+    {
+      "index": 50,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "a9953be6fd9c57a30eb1f81f1cc20404b6e021fe2b5f50dd181ce6b2caac458a",
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 50,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "2981148699b81e6fdb36844913cef4c0d61a6f5f629536768e918911ed9279e9",
+      "calls": 33,
+      "tokens": 200561,
+      "roles": {
+        "user": 20,
+        "agent": 13
+      }
+    },
+    {
+      "index": 51,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "7d4b587d13f72fd47ce32c994dce2e632bc88cce947ef4a747d89da606de8579",
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 51,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "991ea5c8252b03236c349a34c6adb0f13e7ab9582c98afc9e6d70f63a23cbe14",
+      "calls": 16,
+      "tokens": 114458,
+      "roles": {
+        "user": 6,
+        "agent": 10
+      }
+    },
+    {
+      "index": 52,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "136abb0ac4538f07ad2cdb49cf8d37a6902e4fc0812555c05591bc13d5b61632",
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 52,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8dfec6437a786fd67b6140ab75661da29a4584277e4c9967c6bd2f725ca07b19",
+      "calls": 31,
+      "tokens": 219047,
+      "roles": {
+        "user": 15,
+        "agent": 16
+      }
+    },
+    {
+      "index": 53,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1e21931f8bec50b917e62da2b1ddf35157b08b0482b310ff8e694625413f1abb",
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 53,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "cd16def337dcaedd971dcf6abbf71dc620239fce2a1691a6cf3761c5454fbdb5",
+      "calls": 23,
+      "tokens": 156055,
+      "roles": {
+        "user": 11,
+        "agent": 12
+      }
+    },
+    {
+      "index": 54,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "6865f16b53ad630406ec41f3a1815671c645b342b49dbfa4aa18ef93ee8b971c",
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 54,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "88c2ae9e6281e5fc90250d65dd8bedf0de0093de7bef8a3e64c6811f0fc79f0c",
+      "calls": 52,
+      "tokens": 379321,
+      "roles": {
+        "user": 30,
+        "agent": 22
+      }
+    },
+    {
+      "index": 55,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "6ec984e71a50e9e0a707f54870924cb37cb0727897eefd5c07401c9581986b06",
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 55,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8131858b7c6db1a524deecd09d9e8b440c43bc14d663c31d122cc78e90649c85",
+      "calls": 7,
+      "tokens": 42361,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 56,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "0ab1d3f3bfa5efaa029147be2afcd6de7475ebde3df8c92c753708a7de689ae3",
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 56,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "918cb164093c71a7280c64c70b3fae746a6052cbd2dc08dea4b72e34fcc47c74",
+      "calls": 22,
+      "tokens": 127373,
+      "roles": {
+        "user": 13,
+        "agent": 9
+      }
+    },
+    {
+      "index": 57,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "653412cb305dec4fd07c0f1ecc7849a66b3ae1164ee89c40ae68ffbdc5e7ae3b",
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 57,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "d321b8e2f8a0d9c225c77e6d7b9580a82fae3c030357d4fd8b696bcb6de73506",
+      "calls": 32,
+      "tokens": 214229,
+      "roles": {
+        "user": 17,
+        "agent": 15
+      }
+    },
+    {
+      "index": 58,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "e8087ba8c97cec13f54dadeb2d6a1f14bdf089e351d325c6e9b9b9c0139a43ef",
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 58,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "479026fcd24adf95d554c4ceac7e52d8bc51aabb811e08557248cb7b92a18db1",
+      "calls": 7,
+      "tokens": 42790,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 59,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "c1537b05adb27792bb7b945f84d6268c0a17a84be765cb85287541ebb0fc2abc",
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 59,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "16d97fc8e3559bcd29ed1ffdc98ceb63e9c17f5d8a22f05987fe09bdd3fa8f8c",
+      "calls": 30,
+      "tokens": 205717,
+      "roles": {
+        "user": 15,
+        "agent": 15
+      }
+    },
+    {
+      "index": 60,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "2dc6587133b9953b4ccd7125ad642e3c2b299800606752f13620d0d95d330448",
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 60,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "7965d5e174ff7a86400d1928f47515678e5dc28fc3107e9104b0784c61089c8c",
+      "calls": 7,
+      "tokens": 42826,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 61,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d26089b4b101baec4194972f9143c1bf75f30ecb3ba1aa48a103b655d02a22c9",
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 61,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "22be63416a478c6bf78271ae4493e9f7ebc14598eef6759d5e93c573f368ff04",
+      "calls": 28,
+      "tokens": 184220,
+      "roles": {
+        "user": 15,
+        "agent": 13
+      }
+    },
+    {
+      "index": 62,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "12e42fb749ee3db00a6ae97feb6ffcbb592f6efee95c1eeaa61d491c3ec91a40",
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 62,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "0da6a860ecdd630ae4dc8e698c75925a8beb4d028a6c6e7fffbc84be73072fd4",
+      "calls": 7,
+      "tokens": 42836,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 63,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "2820ae9fabf218fa58903b12ed2ec301bb1f2ad6a089f46e98e2e28c9ed5c678",
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 63,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "13c541d568823922a3132584f3e77e4d965d7bd3b851aad66da621ca32217282",
+      "calls": 32,
+      "tokens": 206309,
+      "roles": {
+        "user": 18,
+        "agent": 14
+      }
+    },
+    {
+      "index": 64,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1ecbbb8e210b20fbad16127d1144901c347174e50d2ec2b17978dfdd4e25832f",
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 64,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "e5de8a55959764f114c25ea7c3f8083090f0a0ab19ca820d5778d5d922c893f4",
+      "calls": 7,
+      "tokens": 42788,
+      "roles": {
+        "user": 3,
+        "agent": 4
+      }
+    },
+    {
+      "index": 65,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "3ee0265fded16333db6dc2796774fc3f7084b22055c45a37017d3dac8aa35f5c",
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 65,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "bfff01b47e30e3b5941923f61804d054b8dc4da460d572b1eaf25e74ae24596d",
+      "calls": 24,
+      "tokens": 145187,
+      "roles": {
+        "user": 15,
+        "agent": 9
+      }
+    },
+    {
+      "index": 66,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "f1ba71902d6958d3daef21f1f01a482944e5c4f72240dc46a0272663dba5d77a",
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 66,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "78624437d0b4924104a79f080c619331c8c7637245ede20ca0cb854af6ff23de",
+      "calls": 16,
+      "tokens": 95365,
+      "roles": {
+        "user": 9,
+        "agent": 7
+      }
+    },
+    {
+      "index": 67,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "93162588d98734e7cfea4220e6406e065918d4a3b2fb6fe1f6757ef0883b5811",
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 67,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "73757e40d33d4febe17518bef917112b5fedba925d36d5ad25567d94fd33c9fe",
+      "calls": 15,
+      "tokens": 85314,
+      "roles": {
+        "user": 9,
+        "agent": 6
+      }
+    },
+    {
+      "index": 68,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "9db067bab38d779ddc9884a61cab561918eeef06cc7985abb817981f00a1431a",
+      "calls": 27,
+      "tokens": 156129,
+      "roles": {
+        "user": 19,
+        "agent": 8
+      }
+    },
+    {
+      "index": 68,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "9b94a66385b2223b8825cd17d76858f4358d0cf3f35eef1ae8f1c3b32d80b090",
+      "calls": 27,
+      "tokens": 156129,
+      "roles": {
+        "user": 19,
+        "agent": 8
+      }
+    },
+    {
+      "index": 69,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "0e639c16b212c303abb633258bfd2a4f66cbf7680c7e3337a91caf632146e06f",
+      "calls": 36,
+      "tokens": 227258,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 69,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "bef4986fed4223b1fd2670d4b37c18899e8810c4e459cdcd95c438e1ff5675d6",
+      "calls": 36,
+      "tokens": 227258,
+      "roles": {
+        "user": 22,
+        "agent": 14
+      }
+    },
+    {
+      "index": 70,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "2ad8a6eec64708779162a4ddb73493f8dce4f4ec56957221be88b37e7e8d5aff",
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 70,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "ef0674614ba53a0cc604566b708f3f47c8bebbbf080e30a38bfbff79fe413da7",
+      "calls": 34,
+      "tokens": 214354,
+      "roles": {
+        "user": 23,
+        "agent": 11
+      }
+    },
+    {
+      "index": 71,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "5312a26c42b719a4ca7b54c9e260bd171208d0611f2c9d9fa3c439d98ec85d6c",
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 71,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "9dde95512428306bc8cb8f0d29d5488bd2e669c997cc719760dd188a0a674790",
+      "calls": 42,
+      "tokens": 265518,
+      "roles": {
+        "user": 26,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "c95e3d9a7dd644113b19b04fd2cc749426bfc86e607a1d16303ec8fdfa90505f",
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 72,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "836b4a4063d46c9c8729a0610045f90851f47d6def28f2a56f74d7d3392787ca",
+      "calls": 40,
+      "tokens": 256539,
+      "roles": {
+        "user": 24,
+        "agent": 16
+      }
+    },
+    {
+      "index": 73,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1a5b3fe256e5c01b3869a4aab67a8d31937a2d64617182afeda5c28163fc2d7b",
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 73,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "1f6bcc67bbdf937530850c7ed901b7d7aaffe4b61048bcc01238e7ffb4f84c56",
+      "calls": 28,
+      "tokens": 175313,
+      "roles": {
+        "user": 17,
+        "agent": 11
+      }
+    },
+    {
+      "index": 74,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "4016b29cbe9db18d8bd8e051dab39b0bde4ec1eb7a772505991b4639a94ab7ef",
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 74,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "93760d91b9a29dfe01d8f805864033bab74eba40fb9bd77483e146cf7f5cc127",
+      "calls": 21,
+      "tokens": 125186,
+      "roles": {
+        "user": 12,
+        "agent": 9
+      }
+    },
+    {
+      "index": 75,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "aad2dbba46bc987988909a84eaf5c29767d216fe55e6793e7323a44c99920f95",
+      "calls": 37,
+      "tokens": 240691,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 75,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "b7595913960280f005ffd7427f6887c267492041cf932a1db44f3484a358564c",
+      "calls": 37,
+      "tokens": 240691,
+      "roles": {
+        "user": 21,
+        "agent": 16
+      }
+    },
+    {
+      "index": 76,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "c809b47a1f9358822e2dbcf0f8366d3c8b2744e6e26e9be63252604186dfe1e3",
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 76,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8cb4928b443d39478a5e51add3a1622d6d46e374cf8615b01fe0677e1922b9ec",
+      "calls": 27,
+      "tokens": 168969,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 77,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "93788ca3dbb66d91f37d5e38a8db89e63ed25e38216ee89a3f95bbe80e3dca3d",
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 77,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "7f35cbdbc96615deef43269c70baa92ae1b7f3044c77284d3d51e0bc9ce28c30",
+      "calls": 25,
+      "tokens": 146441,
+      "roles": {
+        "user": 17,
+        "agent": 8
+      }
+    },
+    {
+      "index": 78,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "016dc3eead30c9c2f81ff25b396ddc598a6843716edacdcb44ce1b01fed48960",
+      "calls": 28,
+      "tokens": 171418,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 78,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "ac60720d825988f5a65aff2e64ac945058ec0ab0920d2f1e5a68da5af3438dd5",
+      "calls": 28,
+      "tokens": 171418,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "8c0114ebef5be269be3b3bd9e52543ce2c6727fc34d8fc586fc5325e79743b49",
+      "calls": 28,
+      "tokens": 173083,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 79,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "bc948f102fa1d021cd7971708c3cde5fb9f63eaf253e6c530ae6d5a284f5e02f",
+      "calls": 28,
+      "tokens": 173083,
+      "roles": {
+        "user": 18,
+        "agent": 10
+      }
+    },
+    {
+      "index": 80,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "8bc069b23cdd4fd852b5f9bf17accffd7b0e1575c08e565013aface15516c15c",
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 80,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "6104ce56440f0d1f247f87a13f07761aa9e08bb19e36960f1c23666043a9be45",
+      "calls": 38,
+      "tokens": 230532,
+      "roles": {
+        "user": 26,
+        "agent": 12
+      }
+    },
+    {
+      "index": 81,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "c8a7e8a8807bd135029dbed504120d1b6183f2ed1a2ee720e0c99a2e98272f6a",
+      "calls": 30,
+      "tokens": 182100,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 81,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "94234797dfd48d130df2c6645738cfa3b7cf1f805c2215fa0c5144d323b2ea1d",
+      "calls": 30,
+      "tokens": 182100,
+      "roles": {
+        "user": 20,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "946a502ddb75f3fddcc11c1855dd3573d5da30e205e00cc15f679e6a9310607a",
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 82,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "cca2b9ba8e13f12e92f9751f799b029eccdad4c45db703777d882fd978012113",
+      "calls": 27,
+      "tokens": 166605,
+      "roles": {
+        "user": 17,
+        "agent": 10
+      }
+    },
+    {
+      "index": 83,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "97bc9e828c4875235bf4bd5a9dc83956c5700a10d984c4da54e383b68be8edda",
+      "calls": 53,
+      "tokens": 336237,
+      "roles": {
+        "user": 37,
+        "agent": 16
+      }
+    },
+    {
+      "index": 83,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "2305b2c3b8f16ca6553d1dd6fe3a074f918c1977f3ad589ae0ad359676783fa0",
+      "calls": 58,
+      "tokens": 380669,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 84,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "f3dc10a6a434556ca323b09220607a88ce0675897a25404a30bc514f0b9a7f48",
+      "calls": 46,
+      "tokens": 271766,
+      "roles": {
+        "user": 34,
+        "agent": 12
+      }
+    },
+    {
+      "index": 84,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "136aa52025f4287102c6541b9633fba00e233211907724eafc43d1f8da4fc055",
+      "calls": 43,
+      "tokens": 264473,
+      "roles": {
+        "user": 28,
+        "agent": 15
+      }
+    },
+    {
+      "index": 85,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "3420c731ff8100b30f27630b7c11547236c5c280ae2869e14dd857723f53fe5a",
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 85,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8201e089dc487312d856bbb563a7d29c3b2235608e44fec678977d6b783fbf74",
+      "calls": 46,
+      "tokens": 290059,
+      "roles": {
+        "user": 30,
+        "agent": 16
+      }
+    },
+    {
+      "index": 86,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d0a57b1637945a882cc055b9a2b493de4277718dcff96cb8098d6a09d1ed0018",
+      "calls": 44,
+      "tokens": 275319,
+      "roles": {
+        "user": 30,
+        "agent": 14
+      }
+    },
+    {
+      "index": 86,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "132aea553910891b4f81a137138c9cfc89f703006eddc92371130589df296990",
+      "calls": 48,
+      "tokens": 322747,
+      "roles": {
+        "user": 30,
+        "agent": 18
+      }
+    },
+    {
+      "index": 87,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "84a3f8a14a1bedd981150f0ea3b49b280f47545a6fdf470d697ca25d95f36c64",
+      "calls": 45,
+      "tokens": 264568,
+      "roles": {
+        "user": 33,
+        "agent": 12
+      }
+    },
+    {
+      "index": 87,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "42d0b0d0106dc236181245b5a08188df9fb0b454faac5764f88b9238ad44d1f2",
+      "calls": 45,
+      "tokens": 264568,
+      "roles": {
+        "user": 33,
+        "agent": 12
+      }
+    },
+    {
+      "index": 88,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "d6c9990b4c31ee85b44542f82b1688c4e6991a1e29f0eb96b4b6e01abcf0e4ab",
+      "calls": 65,
+      "tokens": 439979,
+      "roles": {
+        "user": 47,
+        "agent": 18
+      }
+    },
+    {
+      "index": 88,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "66b4a1ec307e87bc3f9b5205c3a95d83801873304004cb2784aa06b7a5217a15",
+      "calls": 46,
+      "tokens": 296537,
+      "roles": {
+        "user": 31,
+        "agent": 15
+      }
+    },
+    {
+      "index": 89,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "4ba5c48ad0bead23ecd30d33f85c45e95400b50cb58f165390d84b984144c360",
+      "calls": 45,
+      "tokens": 269228,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 89,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "4fd0338be342a44bbba3e5b4bf8e1a980417698244aa65d2cbf05e85ca0d1df9",
+      "calls": 45,
+      "tokens": 267906,
+      "roles": {
+        "user": 31,
+        "agent": 14
+      }
+    },
+    {
+      "index": 90,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "7e0235f84f8c1e42fdb6763c5f7a7e8ff8fa5f83de4913860abe7d4898f24378",
+      "calls": 29,
+      "tokens": 174049,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 90,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "1cacb7c97541a6288883794b8fbfc0e9f43b7237806f0a6d79519a788a31fba4",
+      "calls": 29,
+      "tokens": 174049,
+      "roles": {
+        "user": 21,
+        "agent": 8
+      }
+    },
+    {
+      "index": 91,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "2cce83dc61f765cf2ec53a4520849ea781e068a819da8aeb75a8e32816cfc4a0",
+      "calls": 58,
+      "tokens": 389078,
+      "roles": {
+        "user": 39,
+        "agent": 19
+      }
+    },
+    {
+      "index": 91,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "a6c9cbc5fcb42f9c24d23a0e9298b82d495ae6827718cb134ea0b9b9c5b5b9b0",
+      "calls": 68,
+      "tokens": 485946,
+      "roles": {
+        "user": 45,
+        "agent": 23
+      }
+    },
+    {
+      "index": 92,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "5310c6d2ada6aa318b0b85b901804ee76c7d220e5a3f961896bf199437ee33e4",
+      "calls": 46,
+      "tokens": 283453,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 92,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "6630c67460f35eda19505d923170cb01c87ac018b16da2ad46fe13d1fd2750a1",
+      "calls": 46,
+      "tokens": 283453,
+      "roles": {
+        "user": 32,
+        "agent": 14
+      }
+    },
+    {
+      "index": 93,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "1c7ea0f3383cbfcd1586cad6f736d4b908f0ad19fb854fa8438dd8809325542c",
+      "calls": 47,
+      "tokens": 297292,
+      "roles": {
+        "user": 31,
+        "agent": 16
+      }
+    },
+    {
+      "index": 93,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8eceba8450ff6cb0116e226478dae2dca2e06114db2289a73f4dbfb78d645ff0",
+      "calls": 50,
+      "tokens": 311499,
+      "roles": {
+        "user": 35,
+        "agent": 15
+      }
+    },
+    {
+      "index": 94,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "b89b5cd0ec77a6a639e8f57978be96ab2e5144a18911f2829cb24f4e92e51bc5",
+      "calls": 52,
+      "tokens": 322555,
+      "roles": {
+        "user": 35,
+        "agent": 17
+      }
+    },
+    {
+      "index": 94,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "8ee1511d5a6286160640d978c86414d7506ce06f9246112e9867a8f0acfdbd32",
+      "calls": 62,
+      "tokens": 395136,
+      "roles": {
+        "user": 43,
+        "agent": 19
+      }
+    },
+    {
+      "index": 95,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "0404ab6b4c6e9bf8cedbb83ddd1385b991cd2cf3cffcfdc8208042eaf465fa13",
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 95,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "d7682a4410901bf3e6bbb73f9c02cccc8a336bf8b9d8af5bfde75e315739e03d",
+      "calls": 47,
+      "tokens": 285332,
+      "roles": {
+        "user": 35,
+        "agent": 12
+      }
+    },
+    {
+      "index": 96,
+      "arm": "full_learning",
+      "reward": 1.0,
+      "experience_sha256": "01990cf166c2107095d29d1c68bf6def1d163ca0850d00628b03fc1cfdd127c2",
+      "calls": 41,
+      "tokens": 261943,
+      "roles": {
+        "user": 27,
+        "agent": 14
+      }
+    },
+    {
+      "index": 96,
+      "arm": "frozen_learning",
+      "reward": 1.0,
+      "experience_sha256": "4500af8d29c7161490ba1f4e3452122037c3bdde0cbed4f40bc6599e4a80c1a0",
+      "calls": 38,
+      "tokens": 243886,
+      "roles": {
+        "user": 24,
+        "agent": 14
+      }
+    }
+  ]
+}

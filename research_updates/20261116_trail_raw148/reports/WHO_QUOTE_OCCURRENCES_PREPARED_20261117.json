@@ -1,0 +1,59 @@
+{
+  "protocol": {
+    "status": "Prepared only; no new model calls; execution adapter and exact source replay still required before dispatch.",
+    "n": 184,
+    "parents": [
+      "coverage",
+      "route_off"
+    ],
+    "paired_variants": "For each parent compare same original route/Reader/seed against that exact parent plus quote-occurrence metadata in the final judge only.",
+    "selection": "All184 preserved. Trigger only exact Reader quote occurring at both candidate steps in already supplied final source_windows. No labels, scores or case IDs enter trigger.",
+    "changed_by_parent": {
+      "coverage": 15,
+      "route_off": 15
+    },
+    "unique_changed_requests": 16,
+    "max_new_model_calls": 16,
+    "model": "deepseek-flash",
+    "thinking": "disabled",
+    "temperature": 0,
+    "max_output_tokens": 2048,
+    "budget": "Original3 slots/200000 logical tokens perarm retained; charge inherited before/Reader plus actual final. Extra input from metadata is disclosed. No extra trace reads.",
+    "cache": "Exact unchanged requests and algorithm paths only. Identical changed requests across parent routes may share a new result, charged logically to both. No independent-sampling claim.",
+    "stop": "No automatic request retry. Any unknown, authentication/rate-limit or cap issue stops new dispatch; retain status and all denominators.",
+    "parent_predictions_sha256": "94d5229833293f70b2a9bb8eec5f439023c306cf9cec215014ed8d211992732d",
+    "parent_frozen_sha256": "fcda2477ce2b34f4599ad107cd52cdde81450da0836cf01452538d94a41e5e4d",
+    "cohort_sha256": "239870e0f564256df45d6bbc17df874e321287ba27f888c59e2af20a2763313d",
+    "parent_pins_sha256": "2f9213d506f606307b1f330bf92b9484c63db228ae913857bb4f85b2893bad9e",
+    "code": {
+      "src\\who_quote_occurrences_20261117\\occurrences.py": "94bb6a5d280748942aed86dc3d199ddbd9ce08630f91b77cd7381293cb677d2f",
+      "src\\who_quote_occurrences_20261117\\prepare_candidate.py": "aa2e2e62773b57fc07262810c363af1e3770abec178141e0a8e36c835125e841",
+      "src\\who_quote_occurrences_20261117\\scan_existing.py": "23d95a32f177906b76077f387b57809e9162293f0d0711cf2cd30fee4ebda5db",
+      "src\\who_quote_occurrences_20261117\\test_occurrences.py": "ac4d4fce1394304c740bdba6fe630635db0fe46e3ca23718a4560605242a3ba1"
+    },
+    "request_pins": {
+      "0ddfe1b745142c27e1327ce2a511cd4031a6f7b9a0251594cb9d4291450ca12a.json": "c08b28da73b84f0bd50d992b39af387e713002175f2cf59ef014fef65a119a0f",
+      "28dcd341353efd0f3d73948547052c890e194e5ad8aa8a5b578a0d7b0a7b9c08.json": "05359874fe5f8b5bf15fedf8b5b17cf0ed1490b248002a14775b3b30428cf9e1",
+      "2a99e63a7d9b494ed894b8b089fe67b3bd3ff0ff9f5ba60c3b5126ade73e5cfa.json": "8b58b97db367356aa3d8822f0c1c3c9ee6e2d871a75149869a3b90d93e10dd01",
+      "2b63b2c08aef9d72b82cce5046d6110527b40e70691194afa93aca631f06c346.json": "6e31660bf0a54a33dab19362bc21527449027fd71fc75d3b6799c32b916342ed",
+      "2c7bf537d020f15b3925142a5478daf003177df63de8c7aa3c9357de268dcd77.json": "34d5b0860a52b42aeaebd6b2db86312a112799de87c97a54a48797a74c3a1535",
+      "2cb50ce09ee023cbb42dd5ba44107c059214fa055ca924a32d81700bb92ff90c.json": "afe70efabeee54aa083d1fadcc83e791bf430f9f12191befbed5192cde81a856",
+      "41c38487a1a01db406c1aaac2c26ba5168b0da79a46e9f39d02b23ec630cf345.json": "b419af6379ff86a81376b6e37a8318a800123e18afb77450b0dd478adde04eaf",
+      "46489f978be4a4f33c1f47aeb3a11e9b3a9f11baf2e8a7c00ae9d341e7541e85.json": "9e1781d676d88e47bc8e810b7d5726d95d6d7d727803b8019b5565fc4ce096a5",
+      "9303ca83993453dd78c8ab13350b81ef98c8db16f07d16f99a1b30b31743945e.json": "7581a50c411182e46ee01b65e4143e88b91ab9402c7b359633087df59b9b4375",
+      "b9e56b2a16bd5342ddac20091b4868ae435ba069569faeec8d5fff16992fcc9a.json": "3c5fe662dd1f0105c737db7efe99d70c0feb47a5e88807b2d81b8dbdd5a8ff9e",
+      "bd09a3fdc7d8d8ed1467a38dcb811dd77a9e0b9ca70e3e6cbadfdb7c75fcbec6.json": "032ec2e6d585d012b39d99311fb689cfa9f1fc6d010487aafc88b3968355282b",
+      "d052534e32f02b1926368e320cf90072c72db2ead6336444068ff65cda03ea88.json": "2ae8675885ab18fa4669e95cad5902b8ae35868431644c4949280c75beeb4264",
+      "dc2484b07ffa821624e330dcbd57f52bb0aad7a23648d0aba1933fb392a50ef6.json": "ddf434f6da7b051d606cbfcf6fee3704302678ac197f948adf33f01d17361f6f",
+      "dce169a2e543b6bd37f2ce496c77e1546d4e9ed35bc787878a409c7dc14b4893.json": "140a0cac09ba88ad24291e22ad5785bd41be1a94ef0bc9620eafb5964ca2a35c",
+      "eefe7866da4c22d189313960dc6cb6fbbb025c0741f082d08dd654324f17c2cd.json": "6db865208e6cb1b5d33e581507588f6d51861757dd44b855b6ad25d9921c0938",
+      "f2324fdeefe4f6376d6c38361630b14ffe7557a8958151eb0c0979f291958a2b.json": "671b1ab5375c0f0efa554c7c70a4d64a9ee37f26a93cba1a75acd2fb09560462"
+    },
+    "interpretation": "The original and coverage parents both scored72/184 but have different one-win/one-loss cases. Keep them distinct. No selection of the better parent after seeing results; report both paired effects and all184.",
+    "new_calls": 0,
+    "accuracy_gain": null,
+    "development_exposure": "All184 already used for development; not an unseen benchmark claim."
+  },
+  "directory": "F:\\projects\\asi\\ceri-research\\runs\\who_quote_occurrence_preflight184_20261117_01",
+  "protocol_sha256": "5963d9acefc0fea21a214d4cbb4db31a630ccaf38e07157c96ff73eb6d6b15bd"
+}

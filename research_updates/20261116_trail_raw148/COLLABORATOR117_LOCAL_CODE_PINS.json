@@ -1,0 +1,61 @@
+{
+  "files": {
+    "src/trail_collaborator117_20261117/activity.py": {
+      "local_sha256": "ec36ea2947aa237db94dc30a40a291e753d41df0373c75b652438365fd9d9e49",
+      "uploaded_sha256": "ec36ea2947aa237db94dc30a40a291e753d41df0373c75b652438365fd9d9e49",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_collaborator117_20261117/analyze.py": {
+      "local_sha256": "8d7286d3824f0ad205ebd374d9ceb21c87c1ce49d60bdc262c4525ceaf557e16",
+      "uploaded_sha256": "8d7286d3824f0ad205ebd374d9ceb21c87c1ce49d60bdc262c4525ceaf557e16",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_collaborator117_20261117/evaluate_owner.py": {
+      "local_sha256": "313694918d63d8c71454e047639787278baefc8b19e7ecdf6a946498eebd2069",
+      "uploaded_sha256": "313694918d63d8c71454e047639787278baefc8b19e7ecdf6a946498eebd2069",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_collaborator117_20261117/pair_schema_candidate.py": {
+      "local_sha256": "1a52b897086bdafe75d97b87e93cfe39c39c0da87567fda114f6e1c92f73b5b7",
+      "uploaded_sha256": "1a52b897086bdafe75d97b87e93cfe39c39c0da87567fda114f6e1c92f73b5b7",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_collaborator117_20261117/replay.py": {
+      "local_sha256": "5d4c174ed50d6440e903ff6c3d3be15fde717dd90547524ba824d865f5e6feb0",
+      "uploaded_sha256": "5d4c174ed50d6440e903ff6c3d3be15fde717dd90547524ba824d865f5e6feb0",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_collaborator117_20261117/runtime.py": {
+      "local_sha256": "c205c51062b1d035a1ec5cb6dabdfef1f186449c608b5a3119dca9f6bed7f470",
+      "uploaded_sha256": "c205c51062b1d035a1ec5cb6dabdfef1f186449c608b5a3119dca9f6bed7f470",
+      "validation": "live_inference"
+    },
+    "src/trail_collaborator117_20261117/source_owner.py": {
+      "local_sha256": "e6e18af66a7e7339471860e0649aa6de716bfca9de624b801376845dc60fc86b",
+      "uploaded_sha256": "e6e18af66a7e7339471860e0649aa6de716bfca9de624b801376845dc60fc86b",
+      "validation": "offline_real_run_analysis"
+    },
+    "src/trail_collaborator117_20261117/study.py": {
+      "local_sha256": "9bf775acd480b36083eeeef804a5ca1ca685b5d47ee4bc51aff4c9d0b160e472",
+      "uploaded_sha256": "9bf775acd480b36083eeeef804a5ca1ca685b5d47ee4bc51aff4c9d0b160e472",
+      "validation": "live_inference"
+    },
+    "src/trail_collaborator117_20261117/test_pair_schema.py": {
+      "local_sha256": "f4a1f65fab2003c94ff6b74eb75731e30895486842a6e5f407ecf5456afc7a8e",
+      "uploaded_sha256": "f4a1f65fab2003c94ff6b74eb75731e30895486842a6e5f407ecf5456afc7a8e",
+      "validation": "offline_only_not_live_evaluated"
+    },
+    "src/trail_collaborator117_20261117/test_runtime.py": {
+      "local_sha256": "a3be846f93e8c420735b1d3f060aa24290d0070e6cf324188161548f0985f49d",
+      "uploaded_sha256": "a3be846f93e8c420735b1d3f060aa24290d0070e6cf324188161548f0985f49d",
+      "validation": "offline_boundary_test"
+    },
+    "src/trail_collaborator117_20261117/test_source_owner.py": {
+      "local_sha256": "23bedb7860bed53628a3cfb4a38b5ff2342a98fafc136ddf15ddb98cd0579edc",
+      "uploaded_sha256": "23bedb7860bed53628a3cfb4a38b5ff2342a98fafc136ddf15ddb98cd0579edc",
+      "validation": "offline_boundary_test"
+    }
+  },
+  "reproduction": "Restore src/upstream_3166604 from the fixedmaincommit and prior shared helpers/data. Raw run inputs/response caches are not in this publication; package is code and audit handoff, not a complete one-command reproduction bundle.",
+  "report": "Owner didnotimprove; schema candidate has onlyoffline routingvalidation. Do not cite itasnewlivegain."
+}

@@ -1,0 +1,3900 @@
+{
+  "date": "2026-11-16",
+  "scope": "Public TRAIL original raw148 reference, lossless12 development comparison and source-owner graph12 development diagnostic. Not CERI full-system gain, held-out generalization or SOTA.",
+  "baseline_counts": {
+    "scheduled": 148,
+    "attempted": 148,
+    "parsed": 133,
+    "complete_invalid": 2,
+    "input_limit_rejected": 12,
+    "stopped": 1,
+    "unattempted": 0,
+    "error": "Prior unknown status retained",
+    "physical_calls": 148,
+    "known_tokens": 30059320,
+    "unknown_reserved_tokens": 1316384,
+    "rejected_unmetered_reserved_tokens": 77597158,
+    "actual_cost_cny": null
+  },
+  "baseline_scores": {
+    "GAIA": {
+      "all_scheduled": {
+        "n": 117,
+        "weighted_category_f1": 0.29921666491914695,
+        "location_accuracy": 0.25968660968660967,
+        "location_category_joint": 0.125010175010175,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.6055045871559633,
+            "support": 40,
+            "tp": 33,
+            "fp": 36,
+            "fn": 7
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 36,
+            "tp": 0,
+            "fp": 1,
+            "fn": 36
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.2222222222222222,
+            "support": 21,
+            "tp": 3,
+            "fp": 3,
+            "fn": 18
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.34615384615384615,
+            "support": 13,
+            "tp": 9,
+            "fp": 30,
+            "fn": 4
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.14285714285714285,
+            "support": 14,
+            "tp": 3,
+            "fp": 25,
+            "fn": 11
+          },
+          "Tool Selection Errors": {
+            "f1": 0.4383561643835616,
+            "support": 37,
+            "tp": 16,
+            "fp": 20,
+            "fn": 21
+          },
+          "Formatting Errors": {
+            "f1": 0.3870967741935484,
+            "support": 47,
+            "tp": 12,
+            "fp": 3,
+            "fn": 35
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.4470588235294118,
+            "support": 52,
+            "tp": 19,
+            "fp": 14,
+            "fn": 33
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 9,
+            "tp": 0,
+            "fp": 1,
+            "fn": 9
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.10526315789473684,
+            "support": 4,
+            "tp": 1,
+            "fp": 14,
+            "fn": 3
+          },
+          "Resource Exhaustion": {
+            "f1": 1.0,
+            "support": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 21,
+            "tp": 0,
+            "fp": 0,
+            "fn": 21
+          },
+          "Resource Abuse": {
+            "f1": 0.45454545454545453,
+            "support": 29,
+            "tp": 10,
+            "fp": 5,
+            "fn": 19
+          },
+          "Goal Deviation": {
+            "f1": 0.34210526315789475,
+            "support": 62,
+            "tp": 13,
+            "fp": 1,
+            "fn": 49
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 35,
+            "tp": 0,
+            "fp": 0,
+            "fn": 35
+          }
+        }
+      },
+      "parsed_only": {
+        "n": 109,
+        "weighted_category_f1": 0.31649432639582054,
+        "location_accuracy": 0.2787461773700306,
+        "location_category_joint": 0.13418523372651814,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.6111111111111112,
+            "support": 39,
+            "tp": 33,
+            "fp": 36,
+            "fn": 6
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 34,
+            "tp": 0,
+            "fp": 1,
+            "fn": 34
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.25,
+            "support": 18,
+            "tp": 3,
+            "fp": 3,
+            "fn": 15
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.35294117647058826,
+            "support": 12,
+            "tp": 9,
+            "fp": 30,
+            "fn": 3
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.14285714285714285,
+            "support": 14,
+            "tp": 3,
+            "fp": 25,
+            "fn": 11
+          },
+          "Tool Selection Errors": {
+            "f1": 0.4507042253521127,
+            "support": 35,
+            "tp": 16,
+            "fp": 20,
+            "fn": 19
+          },
+          "Formatting Errors": {
+            "f1": 0.42857142857142855,
+            "support": 41,
+            "tp": 12,
+            "fp": 3,
+            "fn": 29
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.4578313253012048,
+            "support": 50,
+            "tp": 19,
+            "fp": 14,
+            "fn": 31
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 8,
+            "tp": 0,
+            "fp": 1,
+            "fn": 8
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.11764705882352941,
+            "support": 2,
+            "tp": 1,
+            "fp": 14,
+            "fn": 1
+          },
+          "Resource Exhaustion": {
+            "f1": 1.0,
+            "support": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 16,
+            "tp": 0,
+            "fp": 0,
+            "fn": 16
+          },
+          "Resource Abuse": {
+            "f1": 0.4878048780487805,
+            "support": 26,
+            "tp": 10,
+            "fp": 5,
+            "fn": 16
+          },
+          "Goal Deviation": {
+            "f1": 0.36619718309859156,
+            "support": 57,
+            "tp": 13,
+            "fp": 1,
+            "fn": 44
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 34,
+            "tp": 0,
+            "fp": 0,
+            "fn": 34
+          }
+        }
+      },
+      "valid": 109,
+      "invalid_or_missing": 8,
+      "unmodified_gold_all_scorable": {
+        "n": 116,
+        "weighted_category_f1": 0.29810172701858784,
+        "location_accuracy": 0.25905172413793104,
+        "location_category_joint": 0.12436371100164204,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.5981308411214953,
+            "support": 39,
+            "tp": 32,
+            "fp": 36,
+            "fn": 7
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 36,
+            "tp": 0,
+            "fp": 1,
+            "fn": 36
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.23076923076923078,
+            "support": 20,
+            "tp": 3,
+            "fp": 3,
+            "fn": 17
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.35294117647058826,
+            "support": 13,
+            "tp": 9,
+            "fp": 29,
+            "fn": 4
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.14634146341463414,
+            "support": 14,
+            "tp": 3,
+            "fp": 24,
+            "fn": 11
+          },
+          "Tool Selection Errors": {
+            "f1": 0.4383561643835616,
+            "support": 37,
+            "tp": 16,
+            "fp": 20,
+            "fn": 21
+          },
+          "Formatting Errors": {
+            "f1": 0.3870967741935484,
+            "support": 47,
+            "tp": 12,
+            "fp": 3,
+            "fn": 35
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.43373493975903615,
+            "support": 51,
+            "tp": 18,
+            "fp": 14,
+            "fn": 33
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 8,
+            "tp": 0,
+            "fp": 1,
+            "fn": 8
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.1111111111111111,
+            "support": 4,
+            "tp": 1,
+            "fp": 13,
+            "fn": 3
+          },
+          "Resource Exhaustion": {
+            "f1": 1.0,
+            "support": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 21,
+            "tp": 0,
+            "fp": 0,
+            "fn": 21
+          },
+          "Resource Abuse": {
+            "f1": 0.45454545454545453,
+            "support": 29,
+            "tp": 10,
+            "fp": 5,
+            "fn": 19
+          },
+          "Goal Deviation": {
+            "f1": 0.3466666666666667,
+            "support": 61,
+            "tp": 13,
+            "fp": 1,
+            "fn": 48
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 35,
+            "tp": 0,
+            "fp": 0,
+            "fn": 35
+          }
+        }
+      },
+      "unmodified_gold_parsed_only": {
+        "n": 108,
+        "weighted_category_f1": 0.3154525073132005,
+        "location_accuracy": 0.27824074074074073,
+        "location_category_joint": 0.1335758377425044,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.6037735849056604,
+            "support": 38,
+            "tp": 32,
+            "fp": 36,
+            "fn": 6
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 34,
+            "tp": 0,
+            "fp": 1,
+            "fn": 34
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.2608695652173913,
+            "support": 17,
+            "tp": 3,
+            "fp": 3,
+            "fn": 14
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.36,
+            "support": 12,
+            "tp": 9,
+            "fp": 29,
+            "fn": 3
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.14634146341463414,
+            "support": 14,
+            "tp": 3,
+            "fp": 24,
+            "fn": 11
+          },
+          "Tool Selection Errors": {
+            "f1": 0.4507042253521127,
+            "support": 35,
+            "tp": 16,
+            "fp": 20,
+            "fn": 19
+          },
+          "Formatting Errors": {
+            "f1": 0.42857142857142855,
+            "support": 41,
+            "tp": 12,
+            "fp": 3,
+            "fn": 29
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.4444444444444444,
+            "support": 49,
+            "tp": 18,
+            "fp": 14,
+            "fn": 31
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 7,
+            "tp": 0,
+            "fp": 1,
+            "fn": 7
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.125,
+            "support": 2,
+            "tp": 1,
+            "fp": 13,
+            "fn": 1
+          },
+          "Resource Exhaustion": {
+            "f1": 1.0,
+            "support": 2,
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 16,
+            "tp": 0,
+            "fp": 0,
+            "fn": 16
+          },
+          "Resource Abuse": {
+            "f1": 0.4878048780487805,
+            "support": 26,
+            "tp": 10,
+            "fp": 5,
+            "fn": 16
+          },
+          "Goal Deviation": {
+            "f1": 0.37142857142857144,
+            "support": 56,
+            "tp": 13,
+            "fp": 1,
+            "fn": 43
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 34,
+            "tp": 0,
+            "fp": 0,
+            "fn": 34
+          }
+        }
+      }
+    },
+    "SWE Bench": {
+      "all_scheduled": {
+        "n": 31,
+        "weighted_category_f1": 0.18885305462057406,
+        "location_accuracy": 0.005376344086021505,
+        "location_category_joint": 0.0,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.0,
+            "support": 10,
+            "tp": 0,
+            "fp": 0,
+            "fn": 10
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.13333333333333333,
+            "support": 8,
+            "tp": 1,
+            "fp": 6,
+            "fn": 7
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.14285714285714285,
+            "support": 1,
+            "tp": 1,
+            "fp": 12,
+            "fn": 0
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.25,
+            "support": 6,
+            "tp": 1,
+            "fp": 1,
+            "fn": 5
+          },
+          "Tool Selection Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Formatting Errors": {
+            "f1": 0.6363636363636364,
+            "support": 27,
+            "tp": 14,
+            "fp": 3,
+            "fn": 13
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.06896551724137931,
+            "support": 26,
+            "tp": 1,
+            "fp": 2,
+            "fn": 25
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "Resource Not Found": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Resource Exhaustion": {
+            "f1": 0.0,
+            "support": 1,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 23,
+            "tp": 0,
+            "fp": 0,
+            "fn": 23
+          },
+          "Resource Abuse": {
+            "f1": 0.13333333333333333,
+            "support": 13,
+            "tp": 1,
+            "fp": 1,
+            "fn": 12
+          },
+          "Goal Deviation": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      },
+      "parsed_only": {
+        "n": 24,
+        "weighted_category_f1": 0.2153612177296388,
+        "location_accuracy": 0.006944444444444444,
+        "location_category_joint": 0.0,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.0,
+            "support": 9,
+            "tp": 0,
+            "fp": 0,
+            "fn": 9
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.14285714285714285,
+            "support": 7,
+            "tp": 1,
+            "fp": 6,
+            "fn": 6
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.14285714285714285,
+            "support": 1,
+            "tp": 1,
+            "fp": 12,
+            "fn": 0
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.25,
+            "support": 6,
+            "tp": 1,
+            "fp": 1,
+            "fn": 5
+          },
+          "Tool Selection Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Formatting Errors": {
+            "f1": 0.7368421052631579,
+            "support": 21,
+            "tp": 14,
+            "fp": 3,
+            "fn": 7
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.09090909090909091,
+            "support": 19,
+            "tp": 1,
+            "fp": 2,
+            "fn": 18
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "Resource Not Found": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Resource Exhaustion": {
+            "f1": 0.0,
+            "support": 1,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 17,
+            "tp": 0,
+            "fp": 0,
+            "fn": 17
+          },
+          "Resource Abuse": {
+            "f1": 0.15384615384615385,
+            "support": 11,
+            "tp": 1,
+            "fp": 1,
+            "fn": 10
+          },
+          "Goal Deviation": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      },
+      "valid": 24,
+      "invalid_or_missing": 7,
+      "unmodified_gold_all_scorable": {
+        "n": 31,
+        "weighted_category_f1": 0.18885305462057406,
+        "location_accuracy": 0.005376344086021505,
+        "location_category_joint": 0.0,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.0,
+            "support": 10,
+            "tp": 0,
+            "fp": 0,
+            "fn": 10
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.13333333333333333,
+            "support": 8,
+            "tp": 1,
+            "fp": 6,
+            "fn": 7
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.14285714285714285,
+            "support": 1,
+            "tp": 1,
+            "fp": 12,
+            "fn": 0
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.25,
+            "support": 6,
+            "tp": 1,
+            "fp": 1,
+            "fn": 5
+          },
+          "Tool Selection Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Formatting Errors": {
+            "f1": 0.6363636363636364,
+            "support": 27,
+            "tp": 14,
+            "fp": 3,
+            "fn": 13
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.06896551724137931,
+            "support": 26,
+            "tp": 1,
+            "fp": 2,
+            "fn": 25
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "Resource Not Found": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Resource Exhaustion": {
+            "f1": 0.0,
+            "support": 1,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 23,
+            "tp": 0,
+            "fp": 0,
+            "fn": 23
+          },
+          "Resource Abuse": {
+            "f1": 0.13333333333333333,
+            "support": 13,
+            "tp": 1,
+            "fp": 1,
+            "fn": 12
+          },
+          "Goal Deviation": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      },
+      "unmodified_gold_parsed_only": {
+        "n": 24,
+        "weighted_category_f1": 0.2153612177296388,
+        "location_accuracy": 0.006944444444444444,
+        "location_category_joint": 0.0,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.0,
+            "support": 9,
+            "tp": 0,
+            "fp": 0,
+            "fn": 9
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.14285714285714285,
+            "support": 7,
+            "tp": 1,
+            "fp": 6,
+            "fn": 6
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.14285714285714285,
+            "support": 1,
+            "tp": 1,
+            "fp": 12,
+            "fn": 0
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.25,
+            "support": 6,
+            "tp": 1,
+            "fp": 1,
+            "fn": 5
+          },
+          "Tool Selection Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Formatting Errors": {
+            "f1": 0.7368421052631579,
+            "support": 21,
+            "tp": 14,
+            "fp": 3,
+            "fn": 7
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.09090909090909091,
+            "support": 19,
+            "tp": 1,
+            "fp": 2,
+            "fn": 18
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0
+          },
+          "Resource Not Found": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Resource Exhaustion": {
+            "f1": 0.0,
+            "support": 1,
+            "tp": 0,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 0
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 17,
+            "tp": 0,
+            "fp": 0,
+            "fn": 17
+          },
+          "Resource Abuse": {
+            "f1": 0.15384615384615385,
+            "support": 11,
+            "tp": 1,
+            "fp": 1,
+            "fn": 10
+          },
+          "Goal Deviation": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 1,
+            "fn": 2
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          }
+        }
+      }
+    },
+    "ALL": {
+      "all_scheduled": {
+        "n": 148,
+        "weighted_category_f1": 0.285827853291552,
+        "location_accuracy": 0.2064189189189189,
+        "location_category_joint": 0.09882561132561132,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.5546218487394958,
+            "support": 50,
+            "tp": 33,
+            "fp": 36,
+            "fn": 17
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 39,
+            "tp": 0,
+            "fp": 1,
+            "fn": 39
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.19047619047619047,
+            "support": 29,
+            "tp": 4,
+            "fp": 9,
+            "fn": 25
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.30303030303030304,
+            "support": 14,
+            "tp": 10,
+            "fp": 42,
+            "fn": 4
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.16,
+            "support": 20,
+            "tp": 4,
+            "fp": 26,
+            "fn": 16
+          },
+          "Tool Selection Errors": {
+            "f1": 0.42105263157894735,
+            "support": 37,
+            "tp": 16,
+            "fp": 23,
+            "fn": 21
+          },
+          "Formatting Errors": {
+            "f1": 0.49056603773584906,
+            "support": 74,
+            "tp": 26,
+            "fp": 6,
+            "fn": 48
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.3508771929824561,
+            "support": 78,
+            "tp": 20,
+            "fp": 16,
+            "fn": 58
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 9,
+            "tp": 0,
+            "fp": 1,
+            "fn": 9
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 3,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.10526315789473684,
+            "support": 4,
+            "tp": 1,
+            "fp": 14,
+            "fn": 3
+          },
+          "Resource Exhaustion": {
+            "f1": 0.8,
+            "support": 3,
+            "tp": 2,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 44,
+            "tp": 0,
+            "fp": 0,
+            "fn": 44
+          },
+          "Resource Abuse": {
+            "f1": 0.3728813559322034,
+            "support": 42,
+            "tp": 11,
+            "fp": 6,
+            "fn": 31
+          },
+          "Goal Deviation": {
+            "f1": 0.3291139240506329,
+            "support": 64,
+            "tp": 13,
+            "fp": 2,
+            "fn": 51
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 37,
+            "tp": 0,
+            "fp": 0,
+            "fn": 37
+          }
+        }
+      },
+      "parsed_only": {
+        "n": 133,
+        "weighted_category_f1": 0.3073958013087715,
+        "location_accuracy": 0.22969924812030074,
+        "location_category_joint": 0.10997135696383817,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.5641025641025641,
+            "support": 48,
+            "tp": 33,
+            "fp": 36,
+            "fn": 15
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 36,
+            "tp": 0,
+            "fp": 1,
+            "fn": 36
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.21052631578947367,
+            "support": 25,
+            "tp": 4,
+            "fp": 9,
+            "fn": 21
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.3076923076923077,
+            "support": 13,
+            "tp": 10,
+            "fp": 42,
+            "fn": 3
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.16,
+            "support": 20,
+            "tp": 4,
+            "fp": 26,
+            "fn": 16
+          },
+          "Tool Selection Errors": {
+            "f1": 0.43243243243243246,
+            "support": 35,
+            "tp": 16,
+            "fp": 23,
+            "fn": 19
+          },
+          "Formatting Errors": {
+            "f1": 0.5531914893617021,
+            "support": 62,
+            "tp": 26,
+            "fp": 6,
+            "fn": 36
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.38095238095238093,
+            "support": 69,
+            "tp": 20,
+            "fp": 16,
+            "fn": 49
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 8,
+            "tp": 0,
+            "fp": 1,
+            "fn": 8
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 3,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.11764705882352941,
+            "support": 2,
+            "tp": 1,
+            "fp": 14,
+            "fn": 1
+          },
+          "Resource Exhaustion": {
+            "f1": 0.8,
+            "support": 3,
+            "tp": 2,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 33,
+            "tp": 0,
+            "fp": 0,
+            "fn": 33
+          },
+          "Resource Abuse": {
+            "f1": 0.4074074074074074,
+            "support": 37,
+            "tp": 11,
+            "fp": 6,
+            "fn": 26
+          },
+          "Goal Deviation": {
+            "f1": 0.35135135135135137,
+            "support": 59,
+            "tp": 13,
+            "fp": 2,
+            "fn": 46
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 36,
+            "tp": 0,
+            "fp": 0,
+            "fn": 36
+          }
+        }
+      },
+      "valid": 133,
+      "invalid_or_missing": 15,
+      "unmodified_gold_all_scorable": {
+        "n": 147,
+        "weighted_category_f1": 0.2845409175807908,
+        "location_accuracy": 0.20555555555555557,
+        "location_category_joint": 0.0981373501781665,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.5470085470085471,
+            "support": 49,
+            "tp": 32,
+            "fp": 36,
+            "fn": 17
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 39,
+            "tp": 0,
+            "fp": 1,
+            "fn": 39
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.1951219512195122,
+            "support": 28,
+            "tp": 4,
+            "fp": 9,
+            "fn": 24
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.3076923076923077,
+            "support": 14,
+            "tp": 10,
+            "fp": 41,
+            "fn": 4
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.16326530612244897,
+            "support": 20,
+            "tp": 4,
+            "fp": 25,
+            "fn": 16
+          },
+          "Tool Selection Errors": {
+            "f1": 0.42105263157894735,
+            "support": 37,
+            "tp": 16,
+            "fp": 23,
+            "fn": 21
+          },
+          "Formatting Errors": {
+            "f1": 0.49056603773584906,
+            "support": 74,
+            "tp": 26,
+            "fp": 6,
+            "fn": 48
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.3392857142857143,
+            "support": 77,
+            "tp": 19,
+            "fp": 16,
+            "fn": 58
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 8,
+            "tp": 0,
+            "fp": 1,
+            "fn": 8
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 3,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.1111111111111111,
+            "support": 4,
+            "tp": 1,
+            "fp": 13,
+            "fn": 3
+          },
+          "Resource Exhaustion": {
+            "f1": 0.8,
+            "support": 3,
+            "tp": 2,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 44,
+            "tp": 0,
+            "fp": 0,
+            "fn": 44
+          },
+          "Resource Abuse": {
+            "f1": 0.3728813559322034,
+            "support": 42,
+            "tp": 11,
+            "fp": 6,
+            "fn": 31
+          },
+          "Goal Deviation": {
+            "f1": 0.3333333333333333,
+            "support": 63,
+            "tp": 13,
+            "fp": 2,
+            "fn": 50
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 37,
+            "tp": 0,
+            "fp": 0,
+            "fn": 37
+          }
+        }
+      },
+      "unmodified_gold_parsed_only": {
+        "n": 132,
+        "weighted_category_f1": 0.30621315452071796,
+        "location_accuracy": 0.22891414141414143,
+        "location_category_joint": 0.10928932178932178,
+        "per_category": {
+          "Language-only": {
+            "f1": 0.5565217391304348,
+            "support": 47,
+            "tp": 32,
+            "fp": 36,
+            "fn": 15
+          },
+          "Tool-related": {
+            "f1": 0.0,
+            "support": 36,
+            "tp": 0,
+            "fp": 1,
+            "fn": 36
+          },
+          "Poor Information Retrieval": {
+            "f1": 0.21621621621621623,
+            "support": 24,
+            "tp": 4,
+            "fp": 9,
+            "fn": 20
+          },
+          "Incorrect Memory Usage": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Tool Output Misinterpretation": {
+            "f1": 0.3125,
+            "support": 13,
+            "tp": 10,
+            "fp": 41,
+            "fn": 3
+          },
+          "Incorrect Problem Identification": {
+            "f1": 0.16326530612244897,
+            "support": 20,
+            "tp": 4,
+            "fp": 25,
+            "fn": 16
+          },
+          "Tool Selection Errors": {
+            "f1": 0.43243243243243246,
+            "support": 35,
+            "tp": 16,
+            "fp": 23,
+            "fn": 19
+          },
+          "Formatting Errors": {
+            "f1": 0.5531914893617021,
+            "support": 62,
+            "tp": 26,
+            "fp": 6,
+            "fn": 36
+          },
+          "Instruction Non-compliance": {
+            "f1": 0.36893203883495146,
+            "support": 68,
+            "tp": 19,
+            "fp": 16,
+            "fn": 49
+          },
+          "Tool Definition Issues": {
+            "f1": 0.0,
+            "support": 3,
+            "tp": 0,
+            "fp": 0,
+            "fn": 3
+          },
+          "Environment Setup Errors": {
+            "f1": 0.0,
+            "support": 7,
+            "tp": 0,
+            "fp": 1,
+            "fn": 7
+          },
+          "Rate Limiting": {
+            "f1": 0.0,
+            "support": 0,
+            "tp": 0,
+            "fp": 3,
+            "fn": 0
+          },
+          "Authentication Errors": {
+            "f1": 0.0,
+            "support": 5,
+            "tp": 0,
+            "fp": 0,
+            "fn": 5
+          },
+          "Service Errors": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 3,
+            "fn": 2
+          },
+          "Resource Not Found": {
+            "f1": 0.125,
+            "support": 2,
+            "tp": 1,
+            "fp": 13,
+            "fn": 1
+          },
+          "Resource Exhaustion": {
+            "f1": 0.8,
+            "support": 3,
+            "tp": 2,
+            "fp": 0,
+            "fn": 1
+          },
+          "Timeout Issues": {
+            "f1": 0.0,
+            "support": 2,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2
+          },
+          "Context Handling Failures": {
+            "f1": 0.0,
+            "support": 33,
+            "tp": 0,
+            "fp": 0,
+            "fn": 33
+          },
+          "Resource Abuse": {
+            "f1": 0.4074074074074074,
+            "support": 37,
+            "tp": 11,
+            "fp": 6,
+            "fn": 26
+          },
+          "Goal Deviation": {
+            "f1": 0.3561643835616438,
+            "support": 58,
+            "tp": 13,
+            "fp": 2,
+            "fn": 45
+          },
+          "Task Orchestration": {
+            "f1": 0.0,
+            "support": 36,
+            "tp": 0,
+            "fp": 0,
+            "fn": 36
+          }
+        }
+      }
+    }
+  },
+  "official_scorer_crosschecks": {
+    "GAIA": {
+      "original": {
+        "weighted_f1": 0.31649432639582054,
+        "location_accuracy": 0.27874617737003055,
+        "joint_accuracy": 0.1341852337265181
+      },
+      "parsed_only_agrees": true,
+      "unmodified_gold_original_scorer": {
+        "n": 108,
+        "weighted_f1": 0.3154525073132005,
+        "location_accuracy": 0.27824074074074073,
+        "joint_accuracy": 0.1335758377425044
+      },
+      "unmodified_gold_agrees": true
+    },
+    "SWE Bench": {
+      "original": {
+        "weighted_f1": 0.2153612177296388,
+        "location_accuracy": 0.006944444444444444,
+        "joint_accuracy": 0.0
+      },
+      "parsed_only_agrees": true,
+      "unmodified_gold_original_scorer": {
+        "n": 24,
+        "weighted_f1": 0.2153612177296388,
+        "location_accuracy": 0.006944444444444444,
+        "joint_accuracy": 0.0
+      },
+      "unmodified_gold_agrees": true
+    },
+    "ALL": {
+      "original": {
+        "weighted_f1": 0.3073958013087715,
+        "location_accuracy": 0.22969924812030074,
+        "joint_accuracy": 0.10997135696383815
+      },
+      "parsed_only_agrees": true,
+      "unmodified_gold_original_scorer": {
+        "n": 132,
+        "weighted_f1": 0.30621315452071796,
+        "location_accuracy": 0.2289141414141414,
+        "joint_accuracy": 0.10928932178932178
+      },
+      "unmodified_gold_agrees": true
+    }
+  },
+  "baseline_audit": {
+    "passed": true,
+    "n": 148,
+    "statuses": {
+      "parsed": 133,
+      "input_limit_rejected": 12,
+      "complete_invalid": 2,
+      "stopped": 1
+    },
+    "response_models": {
+      "deepseek-flash": 135
+    },
+    "finish_reasons": {
+      "stop": 133,
+      "length": 2
+    },
+    "physical_calls": 148,
+    "known_tokens": 30059320,
+    "unknown_reserved_tokens": 1316384,
+    "rejected_unmetered_reserved_tokens": 77597158,
+    "actual_cost_cny": null,
+    "unique_response_ids": 135,
+    "all_inputs_and_original_prompt_exact": true,
+    "attribution_labels_not_used_in_inference": true,
+    "label_acquisition_after_last_model_response": true,
+    "original_complete_scorer_crosscheck_passed": true
+  },
+  "syntax_normalization": {
+    "case": "gaia_a96c6811716c0473b86a23321db79c34",
+    "original_sha256": "abb3a9096fcd6355cafb9e53c868e8d5f1cbff51189e19852e2b29832f268eb3",
+    "effective_sha256": "a9efaa81219afa6dad345430b664cd34e9f78b15421ea6c81531af4ea2be36b3",
+    "deleted_character": ",",
+    "deleted_character_index": 3224,
+    "deleted_byte_index": 3232,
+    "invariant": "Exactly one comma before closing array removed; all other bytes identical. No error categories, locations, descriptions, impact or scores edited.",
+    "label_authority": "Official original invalid JSON retained verbatim; syntax-normalized score is a separately declared variant, not original file bytes.",
+    "original_code_behavior": "Original json.load cannot parse this gold file and main skips the trace. Report that original output separately.",
+    "frozen_predictions_sha256": "3e387a8aa7ac1407759dcec0517fbc530be74b4cd660dafc68dd8d3c8c40c5a8",
+    "frozen_pilot_sha256": "2f5d0c4dedbe945fb335678dd5334c6619e4aefdc18bc319615b420e5615032f"
+  },
+  "lossless_dev12": {
+    "n": 12,
+    "scores": {
+      "GAIA": {
+        "raw": {
+          "n": 6,
+          "weighted_category_f1": 0.34347826086956523,
+          "location_accuracy": 0.3333333333333333,
+          "location_category_joint": 0.05555555555555555,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 4,
+              "fn": 0
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.5,
+              "support": 1,
+              "tp": 1,
+              "fp": 2,
+              "fn": 0
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.6666666666666666,
+              "support": 3,
+              "tp": 2,
+              "fp": 1,
+              "fn": 1
+            },
+            "Formatting Errors": {
+              "f1": 1.0,
+              "support": 2,
+              "tp": 2,
+              "fp": 0,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.5,
+              "support": 2,
+              "tp": 1,
+              "fp": 1,
+              "fn": 1
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Goal Deviation": {
+              "f1": 0.8,
+              "support": 3,
+              "tp": 2,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            }
+          }
+        },
+        "packed": {
+          "n": 6,
+          "weighted_category_f1": 0.26956521739130435,
+          "location_accuracy": 0.3611111111111111,
+          "location_category_joint": 0.08888888888888889,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.3333333333333333,
+              "support": 3,
+              "tp": 1,
+              "fp": 2,
+              "fn": 2
+            },
+            "Formatting Errors": {
+              "f1": 1.0,
+              "support": 2,
+              "tp": 2,
+              "fp": 0,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.4,
+              "support": 2,
+              "tp": 1,
+              "fp": 2,
+              "fn": 1
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Goal Deviation": {
+              "f1": 0.8,
+              "support": 3,
+              "tp": 2,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            }
+          }
+        }
+      },
+      "SWE Bench": {
+        "raw": {
+          "n": 6,
+          "weighted_category_f1": 0.1212121212121212,
+          "location_accuracy": 0.0,
+          "location_category_joint": 0.0,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Formatting Errors": {
+              "f1": 0.6666666666666666,
+              "support": 4,
+              "tp": 3,
+              "fp": 2,
+              "fn": 1
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 1,
+              "fn": 4
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        "packed": {
+          "n": 6,
+          "weighted_category_f1": 0.2222222222222222,
+          "location_accuracy": 0.0,
+          "location_category_joint": 0.0,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 2,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Formatting Errors": {
+              "f1": 0.8888888888888888,
+              "support": 4,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.3333333333333333,
+              "support": 4,
+              "tp": 1,
+              "fp": 1,
+              "fn": 3
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        }
+      },
+      "ALL": {
+        "raw": {
+          "n": 12,
+          "weighted_category_f1": 0.2358974358974359,
+          "location_accuracy": 0.16666666666666666,
+          "location_category_joint": 0.027777777777777776,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 4,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.2857142857142857,
+              "support": 1,
+              "tp": 1,
+              "fp": 5,
+              "fn": 0
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            },
+            "Tool Selection Errors": {
+              "f1": 0.5714285714285714,
+              "support": 3,
+              "tp": 2,
+              "fp": 2,
+              "fn": 1
+            },
+            "Formatting Errors": {
+              "f1": 0.7692307692307693,
+              "support": 6,
+              "tp": 5,
+              "fp": 2,
+              "fn": 1
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.2222222222222222,
+              "support": 6,
+              "tp": 1,
+              "fp": 2,
+              "fn": 5
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 1,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.6666666666666666,
+              "support": 4,
+              "tp": 2,
+              "fp": 0,
+              "fn": 2
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            }
+          }
+        },
+        "packed": {
+          "n": 12,
+          "weighted_category_f1": 0.24986864986864987,
+          "location_accuracy": 0.18055555555555555,
+          "location_category_joint": 0.044444444444444446,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 3,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 4,
+              "fn": 1
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 3,
+              "fn": 2
+            },
+            "Tool Selection Errors": {
+              "f1": 0.2857142857142857,
+              "support": 3,
+              "tp": 1,
+              "fp": 3,
+              "fn": 2
+            },
+            "Formatting Errors": {
+              "f1": 0.9230769230769231,
+              "support": 6,
+              "tp": 6,
+              "fp": 1,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.36363636363636365,
+              "support": 6,
+              "tp": 2,
+              "fp": 3,
+              "fn": 4
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 1,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.6666666666666666,
+              "support": 4,
+              "tp": 2,
+              "fp": 0,
+              "fn": 2
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            }
+          }
+        }
+      }
+    },
+    "usage": {
+      "raw": {
+        "prompt_tokens": 3425244,
+        "completion_tokens": 8361,
+        "total_tokens": 3433605
+      },
+      "packed": {
+        "prompt_tokens": 2116749,
+        "completion_tokens": 8030,
+        "total_tokens": 2124779
+      }
+    },
+    "all_cases_metered_in_both_arms": true,
+    "prompt_token_reduction": 0.38201512067461474,
+    "paired_joint_cases": {
+      "improved": 1,
+      "worsened": 0,
+      "unchanged": 11
+    },
+    "advance_to_prospective_comparison": true,
+    "deployed": false,
+    "decision_protocol": "Do not adopt on12 alone. Only consider larger prospective comparison if joint does not decrease in either domain, aggregate prompt tokens fall at least20%, and invalid predictions do not increase. Otherwise keep raw control and diagnose using these12 development cases. Do not tune on remaining130 labels.",
+    "independent_wire_and_input_checks": true,
+    "actual_cost_cny": null
+  },
+  "owner_graph_dev12": {
+    "scope": "Development12 only, same cached model output. Graph metadata directly changes location; this is not a held-out graph benefit.",
+    "n": 12,
+    "new_model_calls": 0,
+    "changed_errors": 31,
+    "changed_cases": 10,
+    "scores": {
+      "GAIA": {
+        "identity": {
+          "n": 6,
+          "weighted_category_f1": 0.26956521739130435,
+          "location_accuracy": 0.3611111111111111,
+          "location_category_joint": 0.08888888888888889,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.3333333333333333,
+              "support": 3,
+              "tp": 1,
+              "fp": 2,
+              "fn": 2
+            },
+            "Formatting Errors": {
+              "f1": 1.0,
+              "support": 2,
+              "tp": 2,
+              "fp": 0,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.4,
+              "support": 2,
+              "tp": 1,
+              "fp": 2,
+              "fn": 1
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Goal Deviation": {
+              "f1": 0.8,
+              "support": 3,
+              "tp": 2,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            }
+          }
+        },
+        "owner_graph": {
+          "n": 6,
+          "weighted_category_f1": 0.26956521739130435,
+          "location_accuracy": 0.5277777777777778,
+          "location_category_joint": 0.12222222222222223,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 1,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.3333333333333333,
+              "support": 3,
+              "tp": 1,
+              "fp": 2,
+              "fn": 2
+            },
+            "Formatting Errors": {
+              "f1": 1.0,
+              "support": 2,
+              "tp": 2,
+              "fp": 0,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.4,
+              "support": 2,
+              "tp": 1,
+              "fp": 2,
+              "fn": 1
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 0,
+              "fn": 2
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Goal Deviation": {
+              "f1": 0.8,
+              "support": 3,
+              "tp": 2,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            }
+          }
+        }
+      },
+      "SWE Bench": {
+        "identity": {
+          "n": 6,
+          "weighted_category_f1": 0.2222222222222222,
+          "location_accuracy": 0.0,
+          "location_category_joint": 0.0,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 2,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Formatting Errors": {
+              "f1": 0.8888888888888888,
+              "support": 4,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.3333333333333333,
+              "support": 4,
+              "tp": 1,
+              "fp": 1,
+              "fn": 3
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        "owner_graph": {
+          "n": 6,
+          "weighted_category_f1": 0.2222222222222222,
+          "location_accuracy": 0.2314814814814815,
+          "location_category_joint": 0.03472222222222222,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 3,
+              "fn": 0
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 2,
+              "fn": 1
+            },
+            "Tool Selection Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Formatting Errors": {
+              "f1": 0.8888888888888888,
+              "support": 4,
+              "tp": 4,
+              "fp": 1,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.3333333333333333,
+              "support": 4,
+              "tp": 1,
+              "fp": 1,
+              "fn": 3
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 3,
+              "tp": 0,
+              "fp": 0,
+              "fn": 3
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        }
+      },
+      "ALL": {
+        "identity": {
+          "n": 12,
+          "weighted_category_f1": 0.24986864986864987,
+          "location_accuracy": 0.18055555555555555,
+          "location_category_joint": 0.044444444444444446,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 3,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 4,
+              "fn": 1
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 3,
+              "fn": 2
+            },
+            "Tool Selection Errors": {
+              "f1": 0.2857142857142857,
+              "support": 3,
+              "tp": 1,
+              "fp": 3,
+              "fn": 2
+            },
+            "Formatting Errors": {
+              "f1": 0.9230769230769231,
+              "support": 6,
+              "tp": 6,
+              "fp": 1,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.36363636363636365,
+              "support": 6,
+              "tp": 2,
+              "fp": 3,
+              "fn": 4
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 1,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.6666666666666666,
+              "support": 4,
+              "tp": 2,
+              "fp": 0,
+              "fn": 2
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            }
+          }
+        },
+        "owner_graph": {
+          "n": 12,
+          "weighted_category_f1": 0.24986864986864987,
+          "location_accuracy": 0.3796296296296297,
+          "location_category_joint": 0.07847222222222223,
+          "per_category": {
+            "Language-only": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 3,
+              "fn": 1
+            },
+            "Tool-related": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Poor Information Retrieval": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Incorrect Memory Usage": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Tool Output Misinterpretation": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 4,
+              "fn": 1
+            },
+            "Incorrect Problem Identification": {
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 3,
+              "fn": 2
+            },
+            "Tool Selection Errors": {
+              "f1": 0.2857142857142857,
+              "support": 3,
+              "tp": 1,
+              "fp": 3,
+              "fn": 2
+            },
+            "Formatting Errors": {
+              "f1": 0.9230769230769231,
+              "support": 6,
+              "tp": 6,
+              "fp": 1,
+              "fn": 0
+            },
+            "Instruction Non-compliance": {
+              "f1": 0.36363636363636365,
+              "support": 6,
+              "tp": 2,
+              "fp": 3,
+              "fn": 4
+            },
+            "Tool Definition Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Environment Setup Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Rate Limiting": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Authentication Errors": {
+              "f1": 0.0,
+              "support": 1,
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            },
+            "Service Errors": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Not Found": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 1,
+              "fn": 0
+            },
+            "Resource Exhaustion": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Timeout Issues": {
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            "Context Handling Failures": {
+              "f1": 0.0,
+              "support": 5,
+              "tp": 0,
+              "fp": 0,
+              "fn": 5
+            },
+            "Resource Abuse": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 1,
+              "fn": 4
+            },
+            "Goal Deviation": {
+              "f1": 0.6666666666666666,
+              "support": 4,
+              "tp": 2,
+              "fp": 0,
+              "fn": 2
+            },
+            "Task Orchestration": {
+              "f1": 0.0,
+              "support": 4,
+              "tp": 0,
+              "fp": 0,
+              "fn": 4
+            }
+          }
+        }
+      }
+    },
+    "deployed": false,
+    "next": "If useful, validate source support and mixed/tool/ambiguous counterexamples, then freeze prospective128-case candidate. Do not map every wrapper to a model node without conditions."
+  },
+  "new_total_usage": {
+    "physical_calls": 160,
+    "known_tokens": 32184099,
+    "unknown_reserved_tokens": 1316384,
+    "rejected_unmetered_reserved_tokens": 77597158,
+    "actual_cost_cny": null
+  },
+  "future_scope": "Exclude original6+new12+2 output-format diagnostic cases, leaving128 prospective candidate comparisons. Raw benchmark aggregate already known; no untouched-benchmark claim."
+}

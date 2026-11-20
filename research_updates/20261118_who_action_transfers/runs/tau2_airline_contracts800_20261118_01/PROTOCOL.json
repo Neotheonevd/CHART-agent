@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "claude-3-7-sonnet-20250219_airline_default_gpt-4.1-2025-04-14_4trials.json": "40a2c6a246eab27db5cdefda895fbe7f44be78a23d300817248534aa606d66de",
+    "gpt-4.1-2025-04-14_airline_default_gpt-4.1-2025-04-14_4trials.json": "31d19e79b8ddc5934a60701f913ff5fefb41dee5e68f7b813c26254ab2e2d5c8",
+    "gpt-4.1-mini-2025-04-14_airline_base_gpt-4.1-2025-04-14_4trials.json": "41788956547a100fb8e34baf159f36dd1f07f0765798a5fdaf917576c5dba9d0",
+    "o4-mini-2025-04-16_airline_default_gpt-4.1-2025-04-14_4trials.json": "6a3a354c9bce42b52905af096e9cea6f555548acbb17b567fd403c356df7b4ec"
+  },
+  "domain_commit": "40f46d3540dc95aca145ddecb0464fdd9a1e8c15",
+  "policy_sha256": "10dc0525421521208be39cee235bba84a16e2bcba9899eb93d92cd81d2f62fc4",
+  "parent_protocol": "93e97a6f3e4c6734c1cec67214ee4009148e561bcc7c810f994ae5ba0060bb14",
+  "parent_codes": {
+    "scripts/airline_transfer_20261118/candidates.py": "bbf652529ee895359451842d28cd62fb236372c7e5c0739f8a3af3e4133f690a",
+    "scripts/airline_transfer_20261118/run.py": "472dc72c9590228941dfd086b02f5ff5eb76b1ccb869b168eec021e5b607382a",
+    "scripts/airline_transfer_20261118/test_candidates.py": "8e60f792e34f793a4e937ba32ec166a1fc1da802ea4792f097439484812a9a78",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_rejected_claims.py": "3c5ee9fb1878eddb5db103abf7d1df47c420bfa398ac793e262312bf84cc71fa",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_retrospective_sources.py": "9fe67b9d4679b2f0539cee75f1cc990e2d5e8143594254f4194b16f3caf67cc5",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/action_transfers.py": "eaa4c605dc8341ea5683c08f1e4713593e304779048ea446c2aff195d337717c"
+  },
+  "new_codes": {
+    "scripts/airline_transfer_20261118/state_contracts/policy.py": "3f8a08fc8f2e583b0a395f54b2a7e80b96deb8984c3d1bee2431a9529731f824",
+    "scripts/airline_transfer_20261118/state_contracts/study.py": "d043eef6d6fd3f0c8e00eb5db4a66babf7f1f8958130df96e309bbd3fe2ee5d3",
+    "scripts/airline_transfer_20261118/state_contracts/test_contracts.py": "967b4e2c4fe93132e7ad981f28b13ac84283cde9672d3d39b1821c3c954f7e07"
+  },
+  "families": [
+    "itinerary",
+    "party",
+    "baggage",
+    "departure",
+    "eligibility"
+  ],
+  "exposure": "After recording the prior 800-dialogue coverage and the aggregate null result of generic write deduplication. The new contract derives from the official published policy, simulator schemas and tool specifications; no individual failure or score used to design it.",
+  "evidence": "Only assistant tool calls, preceding tool replies paired by call ID, their explicit success, and the public domain-policy clock. Require matching reservation ID for state, exact flight/date for status, and user plus a single observed reservation for compensation. Do not preload the simulator database or task for proposals.",
+  "policy": "Local competing explanations are that the targeted write is permitted or violates a public airline rule. Prohibit changed basic-economy itinerary, changed party size, checked-bag removal, cancellation or cabin change after verified departure, and cancellation or compensation only when all registered eligibility exclusions hold. Pure cabin changes can be valid for basic economy. Keep the archived action on missing evidence.",
+  "intervention": "Primary fixed removal of the latest provably conflicting write. Five leave-one-rule-family-out arms and a control removing the last successful write on the same flagged dialogues. At most one write removed. For every flagged and graded dialogue require exact native unmodified database equality. Keep subsequent utterances and tool arguments fixed and regenerate downstream tool replies.",
+  "metric": "Native end-of-dialogue database equality. Report all 800 entries, task-clustered changes and by original model; no repair success claim for interactive deployments. Emit and count unresolved cases explicitly. Positive effects must be considered alongside regressions and concentration on the same task."
+}

@@ -1,0 +1,446 @@
+{
+  "passed": true,
+  "scope": "Post-score mechanism diagnosis; no new model calls or label-guided reranking",
+  "cases_per_comparison": 184,
+  "changed_final_requests": 30,
+  "unique_new_requests": 16,
+  "annotation_delivered_slots": 30,
+  "response_changed_slots": 30,
+  "changed_final_identities": [],
+  "response_fields_changed": {
+    "alternative_quote": 10,
+    "incumbent_claim": 14,
+    "reason": 30,
+    "use_quote": 4,
+    "incumbent_quote": 8,
+    "alternative_span": 4,
+    "incumbent_status": 4,
+    "incumbent_span": 3
+  },
+  "status_changes": [
+    {
+      "case": "Algorithm-Generated-91",
+      "parent": "route",
+      "changes": {
+        "incumbent_status": {
+          "before": "still_material",
+          "after": "responsibility_displaced"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "parent": "coverage",
+      "changes": {
+        "incumbent_status": {
+          "before": "still_material",
+          "after": "responsibility_displaced"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "parent": "route",
+      "changes": {
+        "incumbent_status": {
+          "before": "premise_refuted",
+          "after": "still_material"
+        }
+      }
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "parent": "coverage",
+      "changes": {
+        "incumbent_status": {
+          "before": "premise_refuted",
+          "after": "still_material"
+        }
+      }
+    }
+  ],
+  "records": [
+    {
+      "case": "Algorithm-Generated-6",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_claim",
+        "reason",
+        "use_quote"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "e0e57bcae673c62e6aab6082abbc18d11f5bb1b0b6a6e4356b58e10068d779af",
+      "result_sha256": "3bca8fd21117a5389452c6905f544f22cd3099db16c0c573735a9c169218a997"
+    },
+    {
+      "case": "Algorithm-Generated-6",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_claim",
+        "reason",
+        "use_quote"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "e0e57bcae673c62e6aab6082abbc18d11f5bb1b0b6a6e4356b58e10068d779af",
+      "result_sha256": "3bca8fd21117a5389452c6905f544f22cd3099db16c0c573735a9c169218a997"
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_quote",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "ca37fac51e795fe5493a5c0518a4fac6e34f897d59776a791f1d65195154ae5a",
+      "result_sha256": "9d0aa9783c866b7e778b8bfb624c05099cd152d268e9305af75695c83191a524"
+    },
+    {
+      "case": "Algorithm-Generated-15",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_quote",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "ca37fac51e795fe5493a5c0518a4fac6e34f897d59776a791f1d65195154ae5a",
+      "result_sha256": "9d0aa9783c866b7e778b8bfb624c05099cd152d268e9305af75695c83191a524"
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_claim",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "dcffa25a89d5f8aa97460179f784d7e57104ecc4c7fe4f19ba356fa16ee105db",
+      "result_sha256": "b9a221eb68c3c35049734f5740363717bed0c2694b22b04abf0bcb43b144bd51"
+    },
+    {
+      "case": "Algorithm-Generated-28",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_claim",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "dcffa25a89d5f8aa97460179f784d7e57104ecc4c7fe4f19ba356fa16ee105db",
+      "result_sha256": "b9a221eb68c3c35049734f5740363717bed0c2694b22b04abf0bcb43b144bd51"
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_quote",
+        "reason",
+        "use_quote"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "979f73eab81cb501ced76cf745dff3bb08ae90feabcc1e3a2f63c5885dc68dc0",
+      "result_sha256": "6cc2f9c40853f064726cf18e168331c5b8f026ad2e5b6c35fda492bac30a6fda"
+    },
+    {
+      "case": "Algorithm-Generated-41",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_quote",
+        "reason",
+        "use_quote"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "979f73eab81cb501ced76cf745dff3bb08ae90feabcc1e3a2f63c5885dc68dc0",
+      "result_sha256": "6cc2f9c40853f064726cf18e168331c5b8f026ad2e5b6c35fda492bac30a6fda"
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_claim",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "3a7ae26dbd797da384efa03f8698fec3584c1d68e160fb1c7d51ee751b1576bd",
+      "result_sha256": "c6e61be021e8d63467ad95c1208150f51a90e99fac9ea6a53b87c0b482e953e8"
+    },
+    {
+      "case": "Algorithm-Generated-52",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_claim",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "3a7ae26dbd797da384efa03f8698fec3584c1d68e160fb1c7d51ee751b1576bd",
+      "result_sha256": "c6e61be021e8d63467ad95c1208150f51a90e99fac9ea6a53b87c0b482e953e8"
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_claim",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "3ab31ee859f1855dff2b176a02daf4b38a1a70152bfef056d9b27303b3d0cd0e",
+      "result_sha256": "406e65fec3dcb0f7da4209106fac4374804caa15a4d7d69b005c1672aa870b3d"
+    },
+    {
+      "case": "Algorithm-Generated-58",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "incumbent_claim",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "3ab31ee859f1855dff2b176a02daf4b38a1a70152bfef056d9b27303b3d0cd0e",
+      "result_sha256": "406e65fec3dcb0f7da4209106fac4374804caa15a4d7d69b005c1672aa870b3d"
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "fdaf64335a9ea1af4bfd2cc1a09931e949ab043190deafab82cdf38fb9959cc0",
+      "result_sha256": "7c47caea6f8530eb51f11d25b4bef2f493ed3348b2f391d55a86dfc80df6d44a"
+    },
+    {
+      "case": "Algorithm-Generated-65",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "fdaf64335a9ea1af4bfd2cc1a09931e949ab043190deafab82cdf38fb9959cc0",
+      "result_sha256": "7c47caea6f8530eb51f11d25b4bef2f493ed3348b2f391d55a86dfc80df6d44a"
+    },
+    {
+      "case": "Algorithm-Generated-80",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_span",
+        "incumbent_claim",
+        "incumbent_quote",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "14e06475cb5b903795591c4b333d0b8dc28a3175b928fad575c8144f9097ecba",
+      "result_sha256": "b60bce0bf02825c0d102f32676f5cce9cb9c51f0fd4f453d6b344fe041046779"
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "232ec8cbc962c8dcb8639a72d06d3bfa57211effc21c239c5e0141e55b20cc61",
+      "result_sha256": "dcff45cd806ed6ff23b981409c482e43e4fae90d82c4ae4d6a7276c0b8414a64"
+    },
+    {
+      "case": "Algorithm-Generated-85",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "232ec8cbc962c8dcb8639a72d06d3bfa57211effc21c239c5e0141e55b20cc61",
+      "result_sha256": "dcff45cd806ed6ff23b981409c482e43e4fae90d82c4ae4d6a7276c0b8414a64"
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_status",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "f5ce7e7f624d5f097c6032be5c06f446db8683fff461a7f9cc12906bbbcabaf2",
+      "result_sha256": "bcf53b4359ee51f6131392f7b90361b1809968b8b134e9d5e43e2394a69c0b44"
+    },
+    {
+      "case": "Algorithm-Generated-91",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_status",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "f5ce7e7f624d5f097c6032be5c06f446db8683fff461a7f9cc12906bbbcabaf2",
+      "result_sha256": "bcf53b4359ee51f6131392f7b90361b1809968b8b134e9d5e43e2394a69c0b44"
+    },
+    {
+      "case": "Algorithm-Generated-103",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_span",
+        "incumbent_claim",
+        "incumbent_quote",
+        "incumbent_span",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "3da833b446e6fa3b7fedf47d871159f43a0f700489e0b9e0bdaf4f7b50eaab55",
+      "result_sha256": "bf968048fff5606a0dca90a91d322817afc95536124706fc2b95db32a4b43139"
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_claim",
+        "incumbent_quote",
+        "incumbent_span",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "d1c9461350e12366743fd36a5ed61be0387ebc2ab0add5659ac7160f95292f85",
+      "result_sha256": "8687d0fdeab663d6587ffd6e23952d7330e4a0ffd2c3d0ae75564344517b22d0"
+    },
+    {
+      "case": "Algorithm-Generated-105",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "incumbent_claim",
+        "incumbent_quote",
+        "incumbent_span",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "d1c9461350e12366743fd36a5ed61be0387ebc2ab0add5659ac7160f95292f85",
+      "result_sha256": "8687d0fdeab663d6587ffd6e23952d7330e4a0ffd2c3d0ae75564344517b22d0"
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "alternative_span",
+        "incumbent_claim",
+        "incumbent_status",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "40c2fa833fe0d98b15cd392dabe52ec942138c5b117fa38274cc189670d787a9",
+      "result_sha256": "7a2d88af57b7a393a67604c073908d31f562c4fd9149d65ef32ebbd4ae4222ea"
+    },
+    {
+      "case": "Algorithm-Generated-107",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "alternative_quote",
+        "alternative_span",
+        "incumbent_claim",
+        "incumbent_status",
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "40c2fa833fe0d98b15cd392dabe52ec942138c5b117fa38274cc189670d787a9",
+      "result_sha256": "7a2d88af57b7a393a67604c073908d31f562c4fd9149d65ef32ebbd4ae4222ea"
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "c3d15da1dabd0a25a8893244376015fb6f73e5a027821dae66bebc22ecb30634",
+      "result_sha256": "16e293fd1d2d415760bbbf8d9e11c0f861636a5a1ed89b4d25aa99c534b3a08e"
+    },
+    {
+      "case": "Algorithm-Generated-125",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "c3d15da1dabd0a25a8893244376015fb6f73e5a027821dae66bebc22ecb30634",
+      "result_sha256": "16e293fd1d2d415760bbbf8d9e11c0f861636a5a1ed89b4d25aa99c534b3a08e"
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "b0cb6102c7c67c06cd03b438227c969c673943589fae61a489dde98178d55646",
+      "result_sha256": "7257d941c0f62f14089bcfbe65238ea95080fce353436c60d16b77c9bb526cee"
+    },
+    {
+      "case": "Algorithm-Generated-126",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "b0cb6102c7c67c06cd03b438227c969c673943589fae61a489dde98178d55646",
+      "result_sha256": "7257d941c0f62f14089bcfbe65238ea95080fce353436c60d16b77c9bb526cee"
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "parent": "route",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "9500857eb971cb5005174530ae6e9fd57bd4a8ff0688aa1bdbf26bd5baee3aab",
+      "result_sha256": "93061a949152d9575552aab393091d0b4f34ecc6b89c061f03d3a5b5d03258a0"
+    },
+    {
+      "case": "Hand-Crafted-32",
+      "parent": "coverage",
+      "annotation_delivered": true,
+      "changed_response_fields": [
+        "reason"
+      ],
+      "changed_final_identity": false,
+      "request_sha256": "9500857eb971cb5005174530ae6e9fd57bd4a8ff0688aa1bdbf26bd5baee3aab",
+      "result_sha256": "93061a949152d9575552aab393091d0b4f34ecc6b89c061f03d3a5b5d03258a0"
+    }
+  ],
+  "disposition": "Do not promote this annotation as an effective optimization: both predeclared comparisons are72/184 with no final prediction changes.",
+  "next_hypothesis": "Inspect whether the Reader handoff classification and final responsibility rules distinguish executing inherited logic from independently choosing a new basis. Require observed decision/use evidence; repeated text alone cannot settle responsibility.",
+  "bounds": "The 30 rows are variant slots, not30 independent tasks. Shared-response controls and public development exposure remain. No stable-gain, unseen/SOTA or new-RSI claim.",
+  "audit_sha256": "81f9e2e11e7f3426631bea3e6627399c60fe91e244f35b4ed444adf019666216",
+  "predictions_sha256": "a9208941400628560d32ff7519813e558712de038be0959c065ae9dcba2ffe27"
+}

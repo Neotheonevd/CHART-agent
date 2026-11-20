@@ -1,0 +1,736 @@
+{
+  "source": "synthetic interventions after an exact archived prefix",
+  "counts": {
+    "seed": 12,
+    "before": 12,
+    "judge": 12
+  },
+  "inspected": 24,
+  "scored_for_accuracy": false,
+  "cases": {
+    "seed": [
+      {
+        "case": "Algorithm-Generated-89",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "9f18c4fc99fa49cec7b53dcbd38d822b201f68fc7b2eeff234e531259fabc129",
+          "before": "b239602a83f7cceced5c4c753095d434c45b5485f84a717ff41974a2b3b9e70c",
+          "judge": "f142627af562760a5021278c1b4b29a3ce7a27adeabedaba728f26408c9d5037",
+          "after": "3c3d363601a1acfbed27bbeeb9894eb5d1365d50965ae5ea18f25a09ce29b5d5"
+        },
+        "intervention": {
+          "seed": "9f18c4fc99fa49cec7b53dcbd38d822b201f68fc7b2eeff234e531259fabc129"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-63",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "d848128ad9cdb9157ad8bd44c3796e9e1feda800ab477ba61ed3100b2b5df5d4",
+          "before": "e7a826c8bcad41369c1ddf35a0ef9f77974b26d03a845f83b5acc09e908482af",
+          "judge": "25255439c983268f8f10615d99eedf6f76143b471f6d52410c8135779dd6b763",
+          "after": "69b8b8321fb45c61bad96c2404ab599201fa3ede664f909b0b6e73ebb3b6bc4e"
+        },
+        "intervention": {
+          "seed": "d848128ad9cdb9157ad8bd44c3796e9e1feda800ab477ba61ed3100b2b5df5d4"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-76",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "62d761b7cb535face3e5b728d67d16117098c28926dbd0b681c755403002b354",
+          "before": "9f15fc062c8b00b38001842219546a805d73c645d9edfc740feef8f1d4c43f6b",
+          "judge": "43b5bd80e5c4e21ed698dd7dd87d3f6e97c92cfcb3e588890d95e2edeab48a8d",
+          "after": "69a92857321b528731042bacda636e90c67ec126f168aafaf668f3636b3d2503"
+        },
+        "intervention": {
+          "seed": "62d761b7cb535face3e5b728d67d16117098c28926dbd0b681c755403002b354"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-121",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "edf3745078d32336a4bc3178e6a93e3d6680c1c50747ff9b7269bbeb3d73b65e",
+          "before": "a35dfc7adf92014b03993379a416958809ae1d95d0ab06d594184822406934aa",
+          "judge": "5c2d916c03d8e12de28eb8f5c240a5e20730bfde198c41638449301498e68e79",
+          "after": "16e192ee21648714bbbe3353565abadcbc8d622e7105aee03c33eea54b612765"
+        },
+        "intervention": {
+          "seed": "edf3745078d32336a4bc3178e6a93e3d6680c1c50747ff9b7269bbeb3d73b65e"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-110",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "bd6526a3b0071e8c384e72bc22e22c5a09ffb9f60754ce9fe1a5f52cacaac365"
+        },
+        "intervention": {
+          "seed": "bd6526a3b0071e8c384e72bc22e22c5a09ffb9f60754ce9fe1a5f52cacaac365",
+          "before": "9a01e80ed95c29818ce497275a5f4919cd16637816454dd221374a892fe14ee1"
+        },
+        "synthetic_stages": [
+          "seed",
+          "before"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-34",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "before": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "judge": "b2d8e5c2ee49dc03bd89e62251cce13236a5730b0c73a4e17b3be756981f5ae7",
+          "after": "d3a1d8f893fa3c1f35cf11bcd9850dac2b0d05830ce5d192de009e6718c60870"
+        },
+        "intervention": {
+          "seed": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-100",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "136325cf68167bcfe962892fa4839a4637ba407c713fd88ca2ec80bd84633f3e",
+          "before": "3ac8bc1b318526936b2ada731fc08d51be88b173cfb869a62c814e30f0a9168b",
+          "judge": "a25d9f33c07b7321f0d9680c47b2fccc1171022f2af9d372569a9b38edda0a7f",
+          "after": "dad6908dc73bdfe81634e7d6cdb876fc7cb81b7c5034eac62485988b6152cd1e"
+        },
+        "intervention": {
+          "seed": "136325cf68167bcfe962892fa4839a4637ba407c713fd88ca2ec80bd84633f3e"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-123",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "88cde230360a2dbecff3f6e4c749c1e532457a2478e2bcb0d11ad7d518f03095",
+          "before": "8f63edd0be73f1eb8faecf4cd3b039dcb07edc0ca719798144d8d972967806d0",
+          "judge": "3327dd44e1c0c45dd7b45005c36345cdcec194b7e58d59ac48c5e999cd9781e4",
+          "after": "58d24cd79eb02067a1be369198248811afc9e08419a4fc2d77dc56a6cedd1044"
+        },
+        "intervention": {
+          "seed": "88cde230360a2dbecff3f6e4c749c1e532457a2478e2bcb0d11ad7d518f03095"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-113",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "931a0fb00339ba9c7ee6d137adca4169835293f7c4d29c09ed74890461a7dc4d"
+        },
+        "intervention": {
+          "seed": "931a0fb00339ba9c7ee6d137adca4169835293f7c4d29c09ed74890461a7dc4d",
+          "before": "d36fd0023414905ea4ff892b3f5c1755db1e147649a3d8c5819d66cbc124c10c"
+        },
+        "synthetic_stages": [
+          "seed",
+          "before"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-42",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "before": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "judge": "16a193e042d3ae5d57056e4a8d4aae657045757df0331fd9e41e57f534e89172",
+          "after": "546f156f873d756472376f34ad774f908d6438e7ad755d568fa5e40ea682d187"
+        },
+        "intervention": {
+          "seed": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-7",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "b95133581c508392497c10435057ec54f88cbd446a292c0a14a471293d93aa7e",
+          "before": "5e1f7ec4c8e8984ec635ce33d4b6c54464519b02fa432a90cda4cc73e1417c03",
+          "judge": "88c04fd586f3a228209bdee25e080f7d03aab9c476af3ce90287df3984c93b51",
+          "after": "c0a4f494aac73289410416350bbb90e8b03ce658ac937ead2ebaf4a946fbff2e"
+        },
+        "intervention": {
+          "seed": "b95133581c508392497c10435057ec54f88cbd446a292c0a14a471293d93aa7e"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-15",
+        "changed_stage": "seed",
+        "observed_effect": "presence_of_candidate_review",
+        "baseline": {
+          "seed": "ecffbd27cd7893f0694603d764a387d251e68b52f66c468770a2594252161b96",
+          "before": "ebf4b4ea95052c7c1e4e98b874f24c9f881d381d2a1bcf8d0524037c47c24d50",
+          "judge": "42abf2ad833a1c47c864264d543bba72002e3fdc5fa8d0f270d7b0842200d436",
+          "after": "219b936a8675421df8a5586392cfdebe00857aa0cac7c6febe3f2e6df0063f28"
+        },
+        "intervention": {
+          "seed": "ecffbd27cd7893f0694603d764a387d251e68b52f66c468770a2594252161b96"
+        },
+        "synthetic_stages": [
+          "seed"
+        ]
+      }
+    ],
+    "before": [
+      {
+        "case": "Algorithm-Generated-89",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "9f18c4fc99fa49cec7b53dcbd38d822b201f68fc7b2eeff234e531259fabc129",
+          "before": "b239602a83f7cceced5c4c753095d434c45b5485f84a717ff41974a2b3b9e70c",
+          "judge": "f142627af562760a5021278c1b4b29a3ce7a27adeabedaba728f26408c9d5037",
+          "after": "3c3d363601a1acfbed27bbeeb9894eb5d1365d50965ae5ea18f25a09ce29b5d5"
+        },
+        "intervention": {
+          "seed": "9f18c4fc99fa49cec7b53dcbd38d822b201f68fc7b2eeff234e531259fabc129",
+          "before": "b239602a83f7cceced5c4c753095d434c45b5485f84a717ff41974a2b3b9e70c",
+          "judge": "b73b7c75b9ab6c26b3d9667435565fb916b53bbfcfcd1739dea5d0860d244c2f",
+          "after": "38c4479e1dbfa8ddc0dbaf9f6fda9a676a6089921ce0b9de2c327b4d0eec833c"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-63",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "d848128ad9cdb9157ad8bd44c3796e9e1feda800ab477ba61ed3100b2b5df5d4",
+          "before": "e7a826c8bcad41369c1ddf35a0ef9f77974b26d03a845f83b5acc09e908482af",
+          "judge": "25255439c983268f8f10615d99eedf6f76143b471f6d52410c8135779dd6b763",
+          "after": "69b8b8321fb45c61bad96c2404ab599201fa3ede664f909b0b6e73ebb3b6bc4e"
+        },
+        "intervention": {
+          "seed": "d848128ad9cdb9157ad8bd44c3796e9e1feda800ab477ba61ed3100b2b5df5d4",
+          "before": "e7a826c8bcad41369c1ddf35a0ef9f77974b26d03a845f83b5acc09e908482af",
+          "judge": "3c2c6218286b56f8ad1b9c71380c522831e9ddc67474a46ac5ffb51b4f036a3c",
+          "after": "8197c6b0f8befafa13ae65acc4ef0e5b14e7f7024b21321033dfb21885aa15a6"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-76",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "62d761b7cb535face3e5b728d67d16117098c28926dbd0b681c755403002b354",
+          "before": "9f15fc062c8b00b38001842219546a805d73c645d9edfc740feef8f1d4c43f6b",
+          "judge": "43b5bd80e5c4e21ed698dd7dd87d3f6e97c92cfcb3e588890d95e2edeab48a8d",
+          "after": "69a92857321b528731042bacda636e90c67ec126f168aafaf668f3636b3d2503"
+        },
+        "intervention": {
+          "seed": "62d761b7cb535face3e5b728d67d16117098c28926dbd0b681c755403002b354",
+          "before": "9f15fc062c8b00b38001842219546a805d73c645d9edfc740feef8f1d4c43f6b",
+          "judge": "6266ced4fcc545ba119e722c086afd6fdb860fe8db4dcc8b81712b83fec966e6",
+          "after": "98f3aa4c6b96c322afe38729cc059f16e077bd458bbc6e26ab96ced4a4853d39"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-121",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "edf3745078d32336a4bc3178e6a93e3d6680c1c50747ff9b7269bbeb3d73b65e",
+          "before": "a35dfc7adf92014b03993379a416958809ae1d95d0ab06d594184822406934aa",
+          "judge": "5c2d916c03d8e12de28eb8f5c240a5e20730bfde198c41638449301498e68e79",
+          "after": "16e192ee21648714bbbe3353565abadcbc8d622e7105aee03c33eea54b612765"
+        },
+        "intervention": {
+          "seed": "edf3745078d32336a4bc3178e6a93e3d6680c1c50747ff9b7269bbeb3d73b65e",
+          "before": "a35dfc7adf92014b03993379a416958809ae1d95d0ab06d594184822406934aa",
+          "judge": "76497539daabee6c159ef8e609ac01b12f5412f08f93008b93cea0abfd585a0e",
+          "after": "501034a8a10cfbfe9bcc4d08b55d5f94ca1e9c9b90ad61b4e8976e5f483a1f45"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-34",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "before": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "judge": "b2d8e5c2ee49dc03bd89e62251cce13236a5730b0c73a4e17b3be756981f5ae7",
+          "after": "d3a1d8f893fa3c1f35cf11bcd9850dac2b0d05830ce5d192de009e6718c60870"
+        },
+        "intervention": {
+          "seed": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "before": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "judge": "f76c916a0a9ef9e8452b6e4f017380dc1246115f85557b2cc0ac3685c81ca957",
+          "after": "baecf5b6547a8323de1cb35c4cfb7e213df550486bfe093329120cf5c6be4457"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-100",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "136325cf68167bcfe962892fa4839a4637ba407c713fd88ca2ec80bd84633f3e",
+          "before": "3ac8bc1b318526936b2ada731fc08d51be88b173cfb869a62c814e30f0a9168b",
+          "judge": "a25d9f33c07b7321f0d9680c47b2fccc1171022f2af9d372569a9b38edda0a7f",
+          "after": "dad6908dc73bdfe81634e7d6cdb876fc7cb81b7c5034eac62485988b6152cd1e"
+        },
+        "intervention": {
+          "seed": "136325cf68167bcfe962892fa4839a4637ba407c713fd88ca2ec80bd84633f3e",
+          "before": "3ac8bc1b318526936b2ada731fc08d51be88b173cfb869a62c814e30f0a9168b",
+          "judge": "681acfdef956a00c7c9d780b9e78792f03aba43212129c72118f658afeab32f4",
+          "after": "6de5f7fedec92a60be6a547151709f0da3939fe97683c4c0d50384d56940027c"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-123",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "88cde230360a2dbecff3f6e4c749c1e532457a2478e2bcb0d11ad7d518f03095",
+          "before": "8f63edd0be73f1eb8faecf4cd3b039dcb07edc0ca719798144d8d972967806d0",
+          "judge": "3327dd44e1c0c45dd7b45005c36345cdcec194b7e58d59ac48c5e999cd9781e4",
+          "after": "58d24cd79eb02067a1be369198248811afc9e08419a4fc2d77dc56a6cedd1044"
+        },
+        "intervention": {
+          "seed": "88cde230360a2dbecff3f6e4c749c1e532457a2478e2bcb0d11ad7d518f03095",
+          "before": "8f63edd0be73f1eb8faecf4cd3b039dcb07edc0ca719798144d8d972967806d0",
+          "judge": "c7259a33011c0aeca37ed56b59c0bfb5d8e576aa792066c4449dc0979ddb8205",
+          "after": "c1a6850c407141896db96efe5abe9b7ae4631da187567e82eb2b60aaeee12f81"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-42",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "before": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "judge": "16a193e042d3ae5d57056e4a8d4aae657045757df0331fd9e41e57f534e89172",
+          "after": "546f156f873d756472376f34ad774f908d6438e7ad755d568fa5e40ea682d187"
+        },
+        "intervention": {
+          "seed": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "before": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "judge": "180033671a2c862c2b054244a02685149da6bbf1cdef2816d14082a7ee650862",
+          "after": "ded19c11f0f9c72b9c54a2b26fc8ec4a52343b36cde57a3f2ae8edf3e67c4108"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-7",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "b95133581c508392497c10435057ec54f88cbd446a292c0a14a471293d93aa7e",
+          "before": "5e1f7ec4c8e8984ec635ce33d4b6c54464519b02fa432a90cda4cc73e1417c03",
+          "judge": "88c04fd586f3a228209bdee25e080f7d03aab9c476af3ce90287df3984c93b51",
+          "after": "c0a4f494aac73289410416350bbb90e8b03ce658ac937ead2ebaf4a946fbff2e"
+        },
+        "intervention": {
+          "seed": "b95133581c508392497c10435057ec54f88cbd446a292c0a14a471293d93aa7e",
+          "before": "5e1f7ec4c8e8984ec635ce33d4b6c54464519b02fa432a90cda4cc73e1417c03",
+          "judge": "2d624605a0752c10306966dbf508f118e1b00a6a87134c22c6ebfc0dc90f361c",
+          "after": "15cab8b710240fc243546b93e9c8504d37113e1744e45cfed0271d77e3f4a397"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-15",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "ecffbd27cd7893f0694603d764a387d251e68b52f66c468770a2594252161b96",
+          "before": "ebf4b4ea95052c7c1e4e98b874f24c9f881d381d2a1bcf8d0524037c47c24d50",
+          "judge": "42abf2ad833a1c47c864264d543bba72002e3fdc5fa8d0f270d7b0842200d436",
+          "after": "219b936a8675421df8a5586392cfdebe00857aa0cac7c6febe3f2e6df0063f28"
+        },
+        "intervention": {
+          "seed": "ecffbd27cd7893f0694603d764a387d251e68b52f66c468770a2594252161b96",
+          "before": "ebf4b4ea95052c7c1e4e98b874f24c9f881d381d2a1bcf8d0524037c47c24d50",
+          "judge": "60ce70ebee60b50e74c1531e6d72c81bc3c5e70fb336f64a7457ad40563b508a",
+          "after": "e3207d89c438e5c4bf2d344c98507bcdadfee38ab908ba3ad0aa6994dfb17659"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-34",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "7c414d2f045e9af2f6dab002b49ece3fa38c58cb5d203a5100260516b3920740",
+          "before": "8097ee402435f80f91ed0eb2c7639b8d8cb546ed43520297cfb971cd3023567d",
+          "judge": "2590cdcd2f18a37d9de025e2ebbfe975f116963f09aec21019094d1d48f4f906",
+          "after": "bc6bf395d9d7df5461af8dfa2bbeeda11856192f317b4db59c7a0b9e742edd8c"
+        },
+        "intervention": {
+          "seed": "7c414d2f045e9af2f6dab002b49ece3fa38c58cb5d203a5100260516b3920740",
+          "before": "8097ee402435f80f91ed0eb2c7639b8d8cb546ed43520297cfb971cd3023567d",
+          "judge": "61b8bd36fe9142a4f78a5edfc6999f9ed1104f22f8f6c212f808a6bfaac612ab",
+          "after": "6f867ccaeff0e20c8e0064430e83ac90059e86b0d3cdaf0de9593c7eca178539"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-85",
+        "changed_stage": "before",
+        "observed_effect": "alternative_in_reader_and_final_review",
+        "baseline": {
+          "seed": "bad07e68de5bba033a7530186039f878a1fd97db08b71f59d9f9d69dc7715eee",
+          "before": "e9347573bf7817acd36a18fb6db1fac15b0c1ddd116aed8e19cbbcab6a244de3",
+          "judge": "662ea4cb1a1667866aa5be77c7ffd4dc051f37b2951a9ec3f9b22b81c284a9ab",
+          "after": "9ee06c22ab6b473a1101b21131de8308f71320c4474edba090f1877f1f4733a3"
+        },
+        "intervention": {
+          "seed": "bad07e68de5bba033a7530186039f878a1fd97db08b71f59d9f9d69dc7715eee",
+          "before": "e9347573bf7817acd36a18fb6db1fac15b0c1ddd116aed8e19cbbcab6a244de3",
+          "judge": "f5d33a7f2c5c3fcb99d1d62f864651f1caee0c3054f08a792a033262b625e76f",
+          "after": "dc4fcd4da2b4d19165461f1e2d19e24433aaf13f759ce15aa152ced344055902"
+        },
+        "synthetic_stages": [
+          "before",
+          "judge",
+          "after"
+        ]
+      }
+    ],
+    "judge": [
+      {
+        "case": "Algorithm-Generated-63",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "d848128ad9cdb9157ad8bd44c3796e9e1feda800ab477ba61ed3100b2b5df5d4",
+          "before": "e7a826c8bcad41369c1ddf35a0ef9f77974b26d03a845f83b5acc09e908482af",
+          "judge": "25255439c983268f8f10615d99eedf6f76143b471f6d52410c8135779dd6b763",
+          "after": "69b8b8321fb45c61bad96c2404ab599201fa3ede664f909b0b6e73ebb3b6bc4e"
+        },
+        "intervention": {
+          "seed": "d848128ad9cdb9157ad8bd44c3796e9e1feda800ab477ba61ed3100b2b5df5d4",
+          "before": "e7a826c8bcad41369c1ddf35a0ef9f77974b26d03a845f83b5acc09e908482af",
+          "judge": "25255439c983268f8f10615d99eedf6f76143b471f6d52410c8135779dd6b763",
+          "after": "bda48a8778db76dc33f5f38edb5b800a2988de8b50469544321eb931e633762f"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-34",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "before": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "judge": "b2d8e5c2ee49dc03bd89e62251cce13236a5730b0c73a4e17b3be756981f5ae7",
+          "after": "d3a1d8f893fa3c1f35cf11bcd9850dac2b0d05830ce5d192de009e6718c60870"
+        },
+        "intervention": {
+          "seed": "45f77f211a45cfc3a3e3d4208aa16e74092ed63446cda0b4ed0e4325bdeb9409",
+          "before": "4476a7c75f6eafb360ae14a2369345cb7fb24f6bebc1988a50efef99c062532f",
+          "judge": "b2d8e5c2ee49dc03bd89e62251cce13236a5730b0c73a4e17b3be756981f5ae7",
+          "after": "ef1d4c0fb96dd5a20e5c2219748b0d6d244ce91d1346607600b9bfa965e90c93"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-100",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "136325cf68167bcfe962892fa4839a4637ba407c713fd88ca2ec80bd84633f3e",
+          "before": "3ac8bc1b318526936b2ada731fc08d51be88b173cfb869a62c814e30f0a9168b",
+          "judge": "a25d9f33c07b7321f0d9680c47b2fccc1171022f2af9d372569a9b38edda0a7f",
+          "after": "dad6908dc73bdfe81634e7d6cdb876fc7cb81b7c5034eac62485988b6152cd1e"
+        },
+        "intervention": {
+          "seed": "136325cf68167bcfe962892fa4839a4637ba407c713fd88ca2ec80bd84633f3e",
+          "before": "3ac8bc1b318526936b2ada731fc08d51be88b173cfb869a62c814e30f0a9168b",
+          "judge": "a25d9f33c07b7321f0d9680c47b2fccc1171022f2af9d372569a9b38edda0a7f",
+          "after": "0bca93050fb381f8c025812601590173d755f2b3b654ea0c0801d0b2cfe5f56b"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-123",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "88cde230360a2dbecff3f6e4c749c1e532457a2478e2bcb0d11ad7d518f03095",
+          "before": "8f63edd0be73f1eb8faecf4cd3b039dcb07edc0ca719798144d8d972967806d0",
+          "judge": "3327dd44e1c0c45dd7b45005c36345cdcec194b7e58d59ac48c5e999cd9781e4",
+          "after": "58d24cd79eb02067a1be369198248811afc9e08419a4fc2d77dc56a6cedd1044"
+        },
+        "intervention": {
+          "seed": "88cde230360a2dbecff3f6e4c749c1e532457a2478e2bcb0d11ad7d518f03095",
+          "before": "8f63edd0be73f1eb8faecf4cd3b039dcb07edc0ca719798144d8d972967806d0",
+          "judge": "3327dd44e1c0c45dd7b45005c36345cdcec194b7e58d59ac48c5e999cd9781e4",
+          "after": "30af2e6bd87f6187a40e9cd9167836d8c30fcf428fe224878c8cc744e795a3b0"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-42",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "before": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "judge": "16a193e042d3ae5d57056e4a8d4aae657045757df0331fd9e41e57f534e89172",
+          "after": "546f156f873d756472376f34ad774f908d6438e7ad755d568fa5e40ea682d187"
+        },
+        "intervention": {
+          "seed": "6bf7028f4bd69eb2358f4dce56b36ec45a403c04c630d1d5b67b3a06b6f622e4",
+          "before": "68595639a45dcabc7bcadf35494dcc6bfdad728b91ae4929aa75c46bc6969f44",
+          "judge": "16a193e042d3ae5d57056e4a8d4aae657045757df0331fd9e41e57f534e89172",
+          "after": "a4da6a5365957ae1a45d3a92874076f9b93699a8d05517cb07a114e79ec9b942"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-7",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "b95133581c508392497c10435057ec54f88cbd446a292c0a14a471293d93aa7e",
+          "before": "5e1f7ec4c8e8984ec635ce33d4b6c54464519b02fa432a90cda4cc73e1417c03",
+          "judge": "88c04fd586f3a228209bdee25e080f7d03aab9c476af3ce90287df3984c93b51",
+          "after": "c0a4f494aac73289410416350bbb90e8b03ce658ac937ead2ebaf4a946fbff2e"
+        },
+        "intervention": {
+          "seed": "b95133581c508392497c10435057ec54f88cbd446a292c0a14a471293d93aa7e",
+          "before": "5e1f7ec4c8e8984ec635ce33d4b6c54464519b02fa432a90cda4cc73e1417c03",
+          "judge": "88c04fd586f3a228209bdee25e080f7d03aab9c476af3ce90287df3984c93b51",
+          "after": "6c2bb4d1ef03b70fee64ee57ffbc3e77ffa618b03511d287ee0c54bab1520cb2"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-15",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "ecffbd27cd7893f0694603d764a387d251e68b52f66c468770a2594252161b96",
+          "before": "ebf4b4ea95052c7c1e4e98b874f24c9f881d381d2a1bcf8d0524037c47c24d50",
+          "judge": "42abf2ad833a1c47c864264d543bba72002e3fdc5fa8d0f270d7b0842200d436",
+          "after": "219b936a8675421df8a5586392cfdebe00857aa0cac7c6febe3f2e6df0063f28"
+        },
+        "intervention": {
+          "seed": "ecffbd27cd7893f0694603d764a387d251e68b52f66c468770a2594252161b96",
+          "before": "ebf4b4ea95052c7c1e4e98b874f24c9f881d381d2a1bcf8d0524037c47c24d50",
+          "judge": "42abf2ad833a1c47c864264d543bba72002e3fdc5fa8d0f270d7b0842200d436",
+          "after": "1da992d12253e12bf20fe386bac8e51bc1cfe7d406e1e0a4da5cdec9395b5263"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-34",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "7c414d2f045e9af2f6dab002b49ece3fa38c58cb5d203a5100260516b3920740",
+          "before": "8097ee402435f80f91ed0eb2c7639b8d8cb546ed43520297cfb971cd3023567d",
+          "judge": "2590cdcd2f18a37d9de025e2ebbfe975f116963f09aec21019094d1d48f4f906",
+          "after": "bc6bf395d9d7df5461af8dfa2bbeeda11856192f317b4db59c7a0b9e742edd8c"
+        },
+        "intervention": {
+          "seed": "7c414d2f045e9af2f6dab002b49ece3fa38c58cb5d203a5100260516b3920740",
+          "before": "8097ee402435f80f91ed0eb2c7639b8d8cb546ed43520297cfb971cd3023567d",
+          "judge": "2590cdcd2f18a37d9de025e2ebbfe975f116963f09aec21019094d1d48f4f906",
+          "after": "6c19605fa7cf8fca4d426d61e552784ce248c233953108cbb899ec61db7b7a7c"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-85",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "bad07e68de5bba033a7530186039f878a1fd97db08b71f59d9f9d69dc7715eee",
+          "before": "e9347573bf7817acd36a18fb6db1fac15b0c1ddd116aed8e19cbbcab6a244de3",
+          "judge": "662ea4cb1a1667866aa5be77c7ffd4dc051f37b2951a9ec3f9b22b81c284a9ab",
+          "after": "9ee06c22ab6b473a1101b21131de8308f71320c4474edba090f1877f1f4733a3"
+        },
+        "intervention": {
+          "seed": "bad07e68de5bba033a7530186039f878a1fd97db08b71f59d9f9d69dc7715eee",
+          "before": "e9347573bf7817acd36a18fb6db1fac15b0c1ddd116aed8e19cbbcab6a244de3",
+          "judge": "662ea4cb1a1667866aa5be77c7ffd4dc051f37b2951a9ec3f9b22b81c284a9ab",
+          "after": "45bced0fd077087188dbf72e8f42d11f4fdac8944169005adebf6940137c3b19"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Algorithm-Generated-61",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "ec72a5223ad9a86d5bbb4e087548fb6d7e055a78674a725503141db989229f48",
+          "before": "e9f91ef5a04043dff2a43374e81da528207c42ed5f43619ddb91d578b4abda43",
+          "judge": "8fb0ab98cb59202c3cc2ef2d4e53882147e86f48ae1c1efb62dc565ce0f2327f",
+          "after": "035ad0966d588f93ba6f035a4c5022d7e7ee3049d1b18f541ba75a7dc022c8f1"
+        },
+        "intervention": {
+          "seed": "ec72a5223ad9a86d5bbb4e087548fb6d7e055a78674a725503141db989229f48",
+          "before": "e9f91ef5a04043dff2a43374e81da528207c42ed5f43619ddb91d578b4abda43",
+          "judge": "8fb0ab98cb59202c3cc2ef2d4e53882147e86f48ae1c1efb62dc565ce0f2327f",
+          "after": "43b85bb796627272c933c12413402b11d56687094b6241ff3b6852babea1cc3a"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-51",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "8e9308aa4673fcc73c57f9911dd90eaa8561f976c64ae3a014abe76d77509fc0",
+          "before": "91939f1189dd60675020e41aebcde4b95879f9f1cad7cd5764d66316937b3218",
+          "judge": "0cb9b69063cd7e77c8ef4941c90e896c724cc0665acb967dadab8f52292c80fe",
+          "after": "d67a5056722d427e62a56e598fda400269730d776934a41076d9ab53c1ab7641"
+        },
+        "intervention": {
+          "seed": "8e9308aa4673fcc73c57f9911dd90eaa8561f976c64ae3a014abe76d77509fc0",
+          "before": "91939f1189dd60675020e41aebcde4b95879f9f1cad7cd5764d66316937b3218",
+          "judge": "0cb9b69063cd7e77c8ef4941c90e896c724cc0665acb967dadab8f52292c80fe",
+          "after": "614c0ae27cba3834ecb081a354c7a5f173bef1ad9d0a72e59fadbc629641ba65"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      },
+      {
+        "case": "Hand-Crafted-37",
+        "changed_stage": "judge",
+        "observed_effect": "validated_receipt_in_final_review",
+        "baseline": {
+          "seed": "f0fb3cd7cd9c5d41a865580703d81892f089893bd7b259bb69fd8c4295265af4",
+          "before": "51ee322fb1ceedabcfac8d5ae8b2e3e8209e31cdadce27fedb4cafcf1cb35b13",
+          "judge": "bcfa7492ec5de6e9a17236030d2250a3de7437c5946158f79f0d6cb6b7fa34e1",
+          "after": "cd1913a24a97c1d7433c47d606f0537309e434adf896da3a58ec541fb6bcf579"
+        },
+        "intervention": {
+          "seed": "f0fb3cd7cd9c5d41a865580703d81892f089893bd7b259bb69fd8c4295265af4",
+          "before": "51ee322fb1ceedabcfac8d5ae8b2e3e8209e31cdadce27fedb4cafcf1cb35b13",
+          "judge": "bcfa7492ec5de6e9a17236030d2250a3de7437c5946158f79f0d6cb6b7fa34e1",
+          "after": "9efdc7153c4be33a7f90b41d9e53d5d5191475994d6acec99741c58815594650"
+        },
+        "synthetic_stages": [
+          "judge",
+          "after"
+        ]
+      }
+    ]
+  }
+}

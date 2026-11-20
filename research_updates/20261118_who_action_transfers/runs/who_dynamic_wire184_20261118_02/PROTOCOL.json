@@ -1,0 +1,33 @@
+{
+  "code": {
+    "scripts/who_dynamic_wire_20261118/retained_entry.py": "66cdfb74a4256c01fdfd284b64a30461a2ed9e9fa3ef6fc7f9c8a39818054706",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_review_experience.py": "5db4eec0e7ecd5790bad8baddf0d9a2386ea3287a71b321e1526404eb6809f59",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_model_io.py": "d628e83611018623245901fb81ff0f5741261a4720742b8aaa7ab589693e9302",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_audited_exchange.py": "76384135c566424d7ad261629bd9efada14b0d0a9f74b26f9dbf9963eddfa529",
+    "scripts/who_dynamic_wire_20261118/archive_exchange.py": "9159b1f857bb3803a7e9d342b1548a8efde74b997a08964c311dbda08555da0e",
+    "scripts/who_dynamic_wire_20261118/structured_transport.py": "90654baaa2d3debf46a1c4211fdf3dc04f9399fe4eedae6d419a6fb296c14168",
+    "scripts/who_dynamic_wire_20261118/wire_audit.py": "48623e7d85dff734272e1ca899245efd2ca48e8a4b673dbab5aa30ded2dc5ca7",
+    "scripts/who_dynamic_wire_20261118/wire_probes.py": "fca60a7c971dd6d2d71dfef6441edb83357d4e1086541c755312bcaecb0b39bf",
+    "scripts/who_dynamic_wire_20261118/wire_study.py": "bb14a3345a9454fe5a1314f067f892bdeb421d8cdc74f52b4c86bba0ecb52a0a",
+    "worktrees/followup_20261111/v28_upgrade/draft_rsi/who_public_prompts.json": "a2be9dfd197c1166b40532ce4ec515e399cf2968234c0a85a0b947095d34cdb6"
+  },
+  "cohort": "5487010c9409cd2cabfad73b531e9dd1dbcc9d2d40745d16ba1a15038a3b335c",
+  "prior": "a7d0779e3d0460926bd4ec93cbe174c8c563ce63a4f5ef952d8e9b64038b451b",
+  "prior_audit": "8d0232d724693c37979727f27fe4cc3a197352053a208cb05e9d5e9e494c7e02",
+  "arms": [
+    "learned",
+    "without_planner_experience",
+    "without_component_experience",
+    "without_explanation_contrast",
+    "retained80",
+    "fixed_separate"
+  ],
+  "n": 184,
+  "model": "deepseek-flash",
+  "calls": "one initial diagnosis, at most three reviews and 200000 post-seed reserved/used tokens per case",
+  "inference": "Construct every request from public task, reference task answer, history and replies actually returned on the current path. Lookup by full serialized provider body. No case-indexed model answer is a policy input.",
+  "calibration": "Two forced final reviewers plus a separately requested indexed diagnosis on the 48 public calibration cases. The indexed speaker and step must register and its rationale must share a textual witness with the step. One vote per mechanism per case. Train by evidence class (terminal, edge, unverified). Switch the review contract or veto a proposed switch at a two-vote net margin. No benchmark correctness.",
+  "deployment": "Freeze both memory tables before the 136-case suffix. Four learned intervention arms use the identical retained-policy warm-up on the first 48. fixed_separate removes contrast on all 184. A score on this previously explored public split is developmental.",
+  "pricing": "Archived physical token usage is shown. No remote calls. Do not impute a bill.",
+  "controls": "Exact replay of the sealed 80/184 policy including ordered receipts. Audit genuine HTTP serialization through a local byte fixture. Intervene on seed, candidate and Reader return before the next generated request, without scoring the synthetic returns."
+}
