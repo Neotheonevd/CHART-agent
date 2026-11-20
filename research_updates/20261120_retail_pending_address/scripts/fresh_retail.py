@@ -21,7 +21,12 @@ def main(args):
     work.mkdir(parents=True, exist_ok=True)
     for name in ("PROTOCOL.json", "PROTOCOL_FROZEN.json"):
         store.save(work / name, store.read(release / name))
-    store.save(work / "GITHUB_protocol.json", receipt)
+    registration = work / "GITHUB_protocol.json"
+    if registration.exists():
+        if store.read(registration) != receipt:
+            raise ValueError("The saved registration belongs to a different protocol")
+    else:
+        store.save(registration, receipt)
     full = plan(check_remote=True)
     groups = ("fresh_validation", "fresh_test")
     if args.stage == "run":
