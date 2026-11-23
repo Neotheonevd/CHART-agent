@@ -69,6 +69,8 @@ def task(api, cohort_case, draw, tax, recovery_seal):
     requests = {arm: body(category_read.PROMPT + category_read.ALLOWANCE[arm], packet) for arm in ARMS}
     assert requests["closed"]["messages"][1] == requests["open"]["messages"][1]
     report["new_calls"] = {arm: dict(request=io.key(req), reserve=api.s.reserve(req)) for arm, req in requests.items()}
+    assert all(api.p.digest(api.p.encoded(req)) == report["new_calls"][arm]["request"]
+               for arm, req in requests.items())
     report["status"] = "ready" if all(v["reserve"] <= remaining for v in report["new_calls"].values()) else "cap"
     return report, case, requests, (offered, selected, trace, positions, sources)
 
@@ -131,7 +133,7 @@ def evaluate_task(api, c, d, tax, parent, expected, dest, live):
         job["meters"][arm] = meter
         def bind(event, quote):
             return base.source.locate(dict(event=event, quote=quote), trace, sources)
-        checks = category_read.assess(api.completion(raw), offered, positions, tax["categories"], bind)
+        checks = category_read.assess(api.completion(raw), offered, positions, tax["categories"], bind, p.distinct)
         job["audit"][arm] = dict(offers=offered, checks=checks)
         for gate in category_read.MODES if arm == "open" else ("primary",):
             key = arm if gate == "primary" else gate

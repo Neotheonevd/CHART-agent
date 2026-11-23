@@ -1,5 +1,4 @@
 """Revise categories at nominated locations using bound, discriminating evidence."""
-import policy
 
 
 PROMPT = """Audit proposed labels at fixed locations in a recorded agent run. Source
@@ -41,7 +40,7 @@ ALLOWANCE = {
 MODES = ("primary", "no_exclusion", "no_binding", "no_drop")
 
 
-def assess(answer, offered, positions, categories, bind):
+def assess(answer, offered, positions, categories, bind, distinct):
     raw = answer.get("checks")
     if not isinstance(raw, list):
         return {}
@@ -70,7 +69,7 @@ def assess(answer, offered, positions, categories, bind):
             action = "keep"
         exclusion_claim = isinstance(rationale, str) and bool(rationale.strip())
         supported = valid_alternative and bool(support) and (
-            basis == "direct" or (policy.distinct(support, witness) and witness[0] > step))
+            basis == "direct" or (distinct(support, witness) and witness[0] > step))
         seen[key] = dict(action=action, category=after if valid_alternative else None,
                          supported=supported, refuted=bool(contrary) and exclusion_claim,
                          exclusion_claim=exclusion_claim, support=support, contrary=contrary, witness=witness)
