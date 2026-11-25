@@ -1,0 +1,41 @@
+{
+  "arms": {
+    "full": {
+      "text": 83,
+      "structured": 84,
+      "logical_calls": 512,
+      "tokens": 2631734,
+      "new_requests": 0,
+      "predictions_seal": "280f3fd0a637b2d592eb1934816e31531127942a08ce3516493ca65ddb6d5e1e"
+    },
+    "without_comparison": {
+      "text": 74,
+      "structured": 75,
+      "logical_calls": 512,
+      "tokens": 2625822,
+      "new_requests": 41,
+      "predictions_seal": "8f196492f46f3182130f3806bcea346faa70dcb74d6fabfd64d098b97e56d8c6"
+    },
+    "flat_comparison": {
+      "text": 80,
+      "structured": 81,
+      "logical_calls": 511,
+      "tokens": 2653161,
+      "new_requests": 100,
+      "predictions_seal": "20ad6357569df906e7274e5c998095ef8e7bd8e98828fa78cff115cb4f20a6d4"
+    },
+    "flat_independent": {
+      "text": 76,
+      "structured": 77,
+      "logical_calls": 511,
+      "tokens": 2647101,
+      "new_requests": 28,
+      "predictions_seal": "53030614fb762e1fca6e484391ccd0812f056cec1af45cbc88d5fc8971f9906c"
+    }
+  },
+  "graph_with_comparison_text": 3,
+  "graph_without_comparison_text": -2,
+  "scope": "Ablate graph-directed evidence access using flat lexical selection of the same number of window slots. Preserve Reader verification and quote binding. Both final-review paths use the comparison switch.",
+  "evaluation": "All 184 cases. The same 48 calibration traces are shared by every arm.",
+  "judger_offline": "One narrow exact-evidence normalization recovers six preserved handoffs in 20 fact comparisons and changes zero decisions. The normalization was not deployed."
+}

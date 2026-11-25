@@ -1,0 +1,99 @@
+"""Source-bound Retail graphs and conservative cross-task skill revision.
+
+The learner receives visible messages only. Benchmark criteria/rewards never enter it.
+Every graph/skill proposal call uses the same metered agent allowance as execution.
+"""
+import hashlib,json
+from tau2.agent import llm_agent
+from tau2.data_model.message import SystemMessage,UserMessage,MultiToolMessage
+
+def digest(x):
+    return hashlib.sha256(json.dumps(x,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+
+class SkillRegistry:
+    def __init__(self):
+        self.drafts={};self.active={};self.events=[];self.sequence=0
+
+    def observe(self, proposal, graph, task):
+        """Retain rejected revisions; promote only after independent task witnesses."""
+        if not proposal:return
+        key=proposal.get('key');rule=proposal.get('rule');citations=proposal.get('sources',[])
+        if not isinstance(key,str) or not key or not isinstance(rule,str):return
+        before=self.drafts.get(key)
+        valid=bool(citations) and all(s in graph['sources'] for s in citations)
+        valid=valid and any(e['kind']=='observed_outcome' and set(e['sources']) & set(citations) for e in graph['repair_edges'])
+        record={'key':key,'rule':rule[:1200],'task':task,'sources':citations,'validated':valid,
+                'parent':digest(before) if before else None,'revision':proposal.get('revision','')}
+        self.events.append(record)
+        witnesses=set(before.get('witnesses',[])) if before and before['rule']==record['rule'] else set()
+        if valid:witnesses.add(task)
+        record['witnesses']=sorted(witnesses);self.drafts[key]=record
+        if len(witnesses)>=2:self.active[key]=record
+
+REGISTRY=SkillRegistry()
+
+def source_messages(history):
+    return {f'e{i}':m.model_dump(mode='json') for i,m in enumerate(history) if m.role!='system'}
+
+def validate_graph(raw,sources):
+    if not isinstance(raw,dict):raise ValueError('Graph must be an object')
+    graph={'sources':sources,'evidence_edges':[],'repair_edges':[],'competitions':[], 'next_check':raw.get('next_check','')}
+    for field in ('evidence_edges','repair_edges','competitions'):
+        for edge in raw.get(field,[]):
+            refs=edge.get('sources',[])
+            if not refs or any(ref not in sources for ref in refs):continue
+            if field=='repair_edges' and edge.get('kind')=='observed_outcome':
+                if not any(sources[s]['role']=='tool' for s in refs):continue
+            graph[field].append(edge)
+    return graph
+
+GRAPH_PROMPT='''Construct a Retail evidence graph and repair graph from source events.
+Return JSON only: evidence_edges [{from,to,relation,sources:[event IDs]}],
+repair_edges [{from,to,kind,sources}], competitions [{claim,alternative,discriminating_fact,sources}],
+next_check, skill_revision: {key,rule,sources,revision} or null.
+Evidence edges describe observed entity/state links, prerequisites, consent and conflicts.
+Repair edges distinguish requested_action, executed_action, observed_outcome and unresolved_blocker.
+An observed_outcome MUST cite a real tool receipt; requests and assistant promises are not outcomes.
+Keep missing conditions explicitly unresolved. Respect user withdrawals and irreversible operations.
+For a local competition, identify one observable fact that distinguishes the interpretations.
+Use next_check to select a useful existing-record read or targeted user confirmation.
+Revise an inherited skill draft only in response to a source-bound defect and observed feedback;
+preserve supported parts and state what changed. Generalize by condition, never task/order/user IDs.
+Drafts are fallible proposals, not validated instructions. Active skills still require current evidence.
+Do not assume a failed benchmark, hidden task goals or access to evaluator feedback.'''
+
+class RetailGraphAgent(llm_agent.LLMAgent):
+    def __init__(self,**kwargs):
+        super().__init__(**kwargs)
+        REGISTRY.sequence+=1;self.task=REGISTRY.sequence;self.graphs=[];self.used=[]
+
+    def generate_next_message(self,message,state):
+        from run_tau2_graph_live import CURRENT
+        incoming=list(message.tool_messages) if isinstance(message,MultiToolMessage) else [message]
+        sources=source_messages([*state.messages,*incoming])
+        inherited={'active':REGISTRY.active,'drafts':REGISTRY.drafts}
+        result=llm_agent.generate(model=self.llm,tools=[],messages=[
+            SystemMessage(role='system',content=GRAPH_PROMPT),
+            UserMessage(role='user',content=json.dumps({'events':sources,'inherited':inherited},ensure_ascii=False))],
+            call_name='retail_graph_revision',**self.llm_args)
+        try:
+            raw=json.loads(result.content)
+            graph=validate_graph(raw,sources)
+            REGISTRY.observe(raw.get('skill_revision'),graph,self.task)
+        except (ValueError,TypeError,KeyError) as exc:
+            graph={'sources':sources,'invalid_graph':type(exc).__name__,'next_check':'Use original visible receipts; graph proposal invalid.'}
+        self.graphs.append(graph)
+        old=state.system_messages
+        active={k:v for k,v in REGISTRY.active.items() if v['task']!=self.task}
+        self.used.extend(active)
+        state.system_messages=[*old,SystemMessage(role='system',content=
+            'Source-bound investigation state (fallible, subordinate to policy). Resolve its open evidence gaps before claiming completion. '
+            'Only reuse skills when their conditions hold; all writes still require consent.\n'+
+            json.dumps({'graph':graph,'validated_prior_skills':active},ensure_ascii=False))]
+        try:return super().generate_next_message(message,state)
+        finally:
+            state.system_messages=old
+            meter=CURRENT.get()
+            if meter is not None:
+                meter.setdefault('private_notes',[]).append({'graph':graph,'applied_prior_skills':list(active),
+                    'skill_registry':{'active':REGISTRY.active,'drafts':REGISTRY.drafts},'lineage':list(REGISTRY.events)})

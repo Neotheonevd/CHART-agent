@@ -1,0 +1,26 @@
+{
+  "who_when": {
+    "runner": "src/who_when/reproduce.py",
+    "results": "results/who_when/predictions.json",
+    "expected": {"n": 184, "official_agent": 121, "official_step": 86, "official_joint": 83, "structured_joint": 84}
+  },
+  "telecom": {
+    "runner": "src/v28_upgrade/run_tau2_carrier_full.py",
+    "results": "results/telecom/rewards.json",
+    "expected": {
+      "CHART": [114, 95, 95, 82],
+      "ReAct": [114, 87, 70, 66],
+      "Reflexion": [114, 90, 61, 57],
+      "stock": [114, 94, 73, 65]
+    }
+  },
+  "trail_gaia": {
+    "runner": "src/v28_upgrade/run_trail_full_comparison.py",
+    "results": "results/trail_gaia/trace_metrics.json",
+    "expected": {
+      "ceri": [117, 57.01, 44.47, 22.33],
+      "continual_search": [117, 52.85, 51.61, 20.77],
+      "official": [117, 35.95, 42.28, 15.99]
+    }
+  }
+}
