@@ -1,5 +1,7 @@
 # CHART-agent
 
+[Paper (PDF)](https://neotheonevd.github.io/papers/CHART.pdf) · [Academic homepage](https://neotheonevd.github.io/)
+
 **Graph-Guided Contrastive Reasoning for Agent Failure Attribution, Repair, and Cross-Task Adaptation**
 
 CHART 从智能体的执行轨迹中定位错误、修复任务，并从验证过的修复经验中学习。给定一条失败轨迹，CHART 先追查错误是从哪一步传下来的，再用任务复测判断修复是否解决了问题。完成验证后，系统记录证据在哪些条件下还有效，供后续任务使用。
